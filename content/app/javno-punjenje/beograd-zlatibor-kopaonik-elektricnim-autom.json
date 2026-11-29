@@ -1,0 +1,104 @@
+{
+  "sr": {
+    "hero": {
+      "value": "273 km",
+      "label": "od Beograda do Kopaonika preko Kraljeva"
+    },
+    "brief": [
+      "Najjači brzi punjači pred uspon su u Čačku, do 140 kW",
+      "Na Kopaoniku su na mapi samo AC punjači, od 11 do 22 kW",
+      "Na Zlatiboru je kod Turističke organizacije punjač od 50 kW, dostupan svima"
+    ],
+    "keys": [
+      {
+        "value": "2 h 15 min",
+        "label": "od Beograda do Zlatibora",
+        "icon": "car"
+      },
+      {
+        "value": "120 kW",
+        "label": "Stop Shop Čačak, 101,67 RSD/min",
+        "icon": "bolt"
+      },
+      {
+        "value": "89 RSD",
+        "label": "minut punjenja 50 kW na Zlatiboru",
+        "icon": "coins"
+      },
+      {
+        "value": "57 %",
+        "label": "veća potrošnja od WLTP na 0 °C, ADAC",
+        "icon": "battery"
+      }
+    ],
+    "important": "Od 1. novembra do 1. aprila zimske gume i lanci su obavezni kad na putu ima snega, leda ili poledice"
+  },
+  "en": {
+    "hero": {
+      "value": "273 km",
+      "label": "from Belgrade to Kopaonik via Kraljevo"
+    },
+    "brief": [
+      "The most powerful fast chargers before the climb are in Čačak, up to 140 kW",
+      "On Kopaonik the map shows only AC chargers, 11 to 22 kW",
+      "On Zlatibor the Tourist Organisation has a 50 kW charger open to everyone"
+    ],
+    "keys": [
+      {
+        "value": "2 h 15 min",
+        "label": "from Belgrade to Zlatibor",
+        "icon": "car"
+      },
+      {
+        "value": "120 kW",
+        "label": "Stop Shop Čačak, 101,67 RSD/min",
+        "icon": "bolt"
+      },
+      {
+        "value": "89 RSD",
+        "label": "per minute, 50 kW charger on Zlatibor",
+        "icon": "coins"
+      },
+      {
+        "value": "57 %",
+        "label": "more consumption than WLTP at 0 °C, ADAC",
+        "icon": "battery"
+      }
+    ],
+    "important": "From 1 November to 1 April winter tyres and chains are mandatory when there is snow, ice or black ice on the road"
+  },
+  "ru": {
+    "hero": {
+      "value": "273 км",
+      "label": "от Белграда до Копаоника через Кралево"
+    },
+    "brief": [
+      "Самые мощные быстрые зарядки перед подъёмом — в Чачаке, до 140 кВт",
+      "На Копаонике на карте только зарядки AC, от 11 до 22 кВт",
+      "На Златиборе у Туристической организации есть зарядка 50 кВт, доступная всем"
+    ],
+    "keys": [
+      {
+        "value": "2 ч 15 мин",
+        "label": "от Белграда до Златибора",
+        "icon": "car"
+      },
+      {
+        "value": "120 кВт",
+        "label": "Stop Shop Čačak, 101,67 RSD/мин",
+        "icon": "bolt"
+      },
+      {
+        "value": "89 RSD",
+        "label": "минута зарядки 50 кВт на Златиборе",
+        "icon": "coins"
+      },
+      {
+        "value": "57 %",
+        "label": "расход выше WLTP при 0 °C, ADAC",
+        "icon": "battery"
+      }
+    ],
+    "important": "С 1 ноября по 1 апреля зимние шины и цепи обязательны, когда на дороге снег, лёд или гололёд"
+  }
+}

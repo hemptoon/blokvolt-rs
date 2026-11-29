@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 27.11.2026
+updated: 29.11.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-11-27
+modified: 2026-11-29
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 29. novembar 2026
+
+- Novi vodič [Električnim autom na Zlatibor i Kopaonik](/javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/): gde puniti na putu od Beograda do Zlatibora i Kopaonika, kakvi su punjači na planinama, koliko domet pada zimi i koja zimska oprema je obavezna.
+
 ## 27. novembar 2026
 
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 27. novembra — evrodizel 233 RSD, benzin BMB 95 201 RSD (nedelju ranije 236 i 204 RSD).
