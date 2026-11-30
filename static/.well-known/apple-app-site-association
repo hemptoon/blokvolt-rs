@@ -7,6 +7,26 @@
     ],
     "components": [
      {
+      "/": "/*.xml",
+      "exclude": true
+     },
+     {
+      "/": "/*.json",
+      "exclude": true
+     },
+     {
+      "/": "/vesti/rss.xml",
+      "exclude": true
+     },
+     {
+      "/": "/en/vesti/rss.xml",
+      "exclude": true
+     },
+     {
+      "/": "/ru/vesti/rss.xml",
+      "exclude": true
+     },
+     {
       "/": "/mapa"
      },
      {

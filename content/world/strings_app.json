@@ -25,14 +25,14 @@
   "ru": "Где вы ездите?"
  },
  "onb_lead": {
-  "sr": "Od zemlje zavise cene, plaćanje i sadržaj. Mapa uvek pokriva ceo svet.",
-  "en": "Prices, payment and content depend on the country. The map always covers the whole world.",
-  "ru": "От страны зависят цены, оплата и содержание. Карта всегда на весь мир."
+  "sr": "Od zemlje zavise cene, plaćanje i sadržaj. Mapa je uvek ista i prikazuje sve zemlje iz podataka.",
+  "en": "Prices, payment and content depend on the country. The map is always the same and shows every country in the data.",
+  "ru": "От страны зависят цены, оплата и содержание. Карта всегда одна и показывает все страны, которые есть в данных."
  },
  "onb_suggested": {
-  "sr": "Predlog prema regionu telefona",
-  "en": "Suggested from the phone's region",
-  "ru": "Предложено по региону телефона"
+  "sr": "Predlog prema mreži i vremenskoj zoni telefona",
+  "en": "Suggested from your phone's network and time zone",
+  "ru": "Предложено по сети и часовому поясу телефона"
  },
  "onb_continue": {
   "sr": "Nastavi",
@@ -70,14 +70,14 @@
   "ru": "Карта, цены по странам, оплата и маршруты"
  },
  "country_set": {
-  "sr": "Postavi kao moju zemlju",
-  "en": "Set as my country",
-  "ru": "Сделать моей страной"
+  "sr": "Izaberi ovu zemlju",
+  "en": "Choose this country",
+  "ru": "Выбрать эту страну"
  },
  "country_is_set": {
-  "sr": "Vaša zemlja",
-  "en": "Your country",
-  "ru": "Ваша страна"
+  "sr": "Izabrana zemlja",
+  "en": "Chosen country",
+  "ru": "Выбранная страна"
  },
  "country_open_map": {
   "sr": "Otvori na mapi",
@@ -90,9 +90,9 @@
   "ru": "Цены и оплата: {country}"
  },
  "travel_banner": {
-  "sr": "Nalazite se u drugoj zemlji: {country}. Prikazati cene i plaćanje?",
-  "en": "You are in another country: {country}. Show prices and payment?",
-  "ru": "Вы в другой стране: {country}. Показать цены и оплату?"
+  "sr": "Izgleda da ste u drugoj zemlji: {country}. Prikazati cene i plaćanje?",
+  "en": "It looks like you are in another country: {country}. Show prices and payment?",
+  "ru": "Похоже, вы в другой стране: {country}. Показать цены и оплату?"
  },
  "travel_show": {
   "sr": "Prikaži",
@@ -110,9 +110,9 @@
   "ru": "Поездка за границу"
  },
  "more_countries": {
-  "sr": "Zemlje",
-  "en": "Countries",
-  "ru": "Страны"
+  "sr": "Zemlje i teritorije",
+  "en": "Countries and territories",
+  "ru": "Страны и территории"
  },
  "currency_title": {
   "sr": "Valuta",
@@ -125,39 +125,24 @@
   "ru": "Местная"
  },
  "currency_local_note": {
-  "sr": "Lokalna je valuta zemlje čije podatke gledate.",
-  "en": "Local is the currency of the country you are viewing.",
-  "ru": "Местная — валюта страны, данные которой вы смотрите."
+  "sr": "Lokalna: cena kako je objavljena u cenovniku mreže.",
+  "en": "Local: the price as published in the network's price list.",
+  "ru": "Местная: цена в том виде, как она опубликована в прайс-листе сети."
  },
  "currency_rate_ecb": {
-  "sr": "Kurs ECB od {date}",
-  "en": "ECB rate of {date}",
+  "sr": "Kurs ECB-a od {date}",
+  "en": "ECB rate, {date}",
   "ru": "Курс ЕЦБ от {date}"
- },
- "data_cache": {
-  "sr": "Sačuvani podaci mape",
-  "en": "Saved map data",
-  "ru": "Сохранённые данные карты"
- },
- "data_cache_note": {
-  "sr": "Mesta koja ste gledali rade i bez interneta.",
-  "en": "Places you have viewed work without a connection.",
-  "ru": "Места, которые вы смотрели, работают без интернета."
- },
- "data_clear": {
-  "sr": "Obriši",
-  "en": "Clear",
-  "ru": "Очистить"
  },
  "layer_date": {
   "sr": "Podaci od {date}",
-  "en": "Data of {date}",
+  "en": "Data as of {date}",
   "ru": "Данные от {date}"
  },
  "fav_gone": {
-  "sr": "Nije u novom sloju podataka",
-  "en": "Not in the new data layer",
-  "ru": "Нет в новом слое данных"
+  "sr": "Više nije u podacima mape",
+  "en": "No longer in the map data",
+  "ru": "Больше нет в данных карты"
  },
  "list_on_screen": {
   "sr": "Na ekranu: {n}",
@@ -170,7 +155,7 @@
   "ru": "Данные по этой стране сейчас недоступны. Попробуйте позже."
  },
  "retry": {
-  "sr": "Pokušajte ponovo",
+  "sr": "Pokušaj ponovo",
   "en": "Try again",
   "ru": "Повторить"
  },
@@ -184,13 +169,48 @@
   "en": "© OpenStreetMap",
   "ru": "© OpenStreetMap"
  },
+ "travel_rs": {
+  "sr": "Izgleda da ste u Srbiji. Za Srbiju aplikacija ima proverene punjače sa cenama, automobile, vodiče i vesti. Uključiti?",
+  "en": "It looks like you are in Serbia. For Serbia the app has checked chargers with prices, cars, guides and news. Switch to it?",
+  "ru": "Похоже, вы в Сербии. Для Сербии в приложении есть проверенные зарядки с ценами, автомобили, гайды и новости. Включить?"
+ },
+ "travel_rs_yes": {
+  "sr": "Uključi",
+  "en": "Switch",
+  "ru": "Включить"
+ },
+ "filters_show_map": {
+  "sr": "Prikaži na mapi",
+  "en": "Show on the map",
+  "ru": "Показать на карте"
+ },
+ "zoom_in_hint": {
+  "sr": "Približite mapu",
+  "en": "Zoom in on the map",
+  "ru": "Приблизьте карту"
+ },
+ "no_chargers_filters": {
+  "sr": "Nema punjača za ove filtere",
+  "en": "No chargers for these filters",
+  "ru": "Нет зарядок для этих фильтров"
+ },
+ "oss_licences": {
+  "sr": "Licence otvorenog koda",
+  "en": "Open-source licences",
+  "ru": "Лицензии открытого кода"
+ },
+ "rs_card_note": {
+  "sr": "Provereni punjači sa cenama, automobili, vodiči i vesti za Srbiju.",
+  "en": "Checked chargers with prices, cars, guides and news for Serbia.",
+  "ru": "Проверенные зарядки с ценами, автомобили, гайды и новости для Сербии."
+ },
  "country_full_langs": {
   "en": "The Serbian section is in Serbian, English and Russian.",
   "sr": "Deo za Srbiju je na srpskom, engleskom i ruskom.",
   "ru": "Раздел о Сербии — на сербском, английском и русском."
  },
  "country_no_page": {
-  "en": "There are few open data for this country yet. The map shows every place that is in them.",
+  "en": "There is little open data for this country yet. The map shows every place in it.",
   "sr": "Za ovu zemlju još ima malo otvorenih podataka. Mapa prikazuje sva mesta koja su u njima.",
   "ru": "По этой стране открытых данных пока мало. На карте — все места, которые в них есть."
  },
@@ -210,7 +230,7 @@
   "ru": "Сохранено для работы без сети"
  },
  "offline_none": {
-  "en": "No network. The saved data are shown.",
+  "en": "No network. Saved data is shown.",
   "sr": "Nema mreže. Prikazani su sačuvani podaci.",
   "ru": "Нет сети. Показаны сохранённые данные."
  },
