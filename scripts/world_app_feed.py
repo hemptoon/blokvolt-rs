@@ -19,7 +19,7 @@ Output in dist-com (GitHub Pages: every file has the same 10-minute cache, so ea
   app/v1/pay.json                AFIR points (ids), roaming apps and their countries, toll systems
   app/v1/routes.json             the corridors of /routes/ (waypoints, stops, gaps, per-country counts)
   app/v1/sources.json            sources and licences of the map and of the prices (attribution)
-  app/v1/mask_rs.geojson         where the app shows the checked Serbian layer instead of the world points
+  app/v1/mask_rs.geojson         where the app shows the checked Serbian layer instead of the world points (OSM boundary)
   (files.card_prices)            /assets/world/prices-<hash>.json — the map's own price file (network price per country)
   app/v1/names/<lang>.json       countries (name, slug, "in …"), regions, city and network names that differ from English
   app/v1/strings/<lang>.json     interface strings of the world screens (parts map, pages, prices, pay, home, app)
@@ -56,6 +56,20 @@ MIN_APP = {'ios': '2.1', 'android': '2.1'}
 LINK_KEYS = ('home', 'map', 'hub', 'gnet', 'prices', 'pay', 'routes', 'sources', 'methodology', 'shell_about')
 APP_LINKS = ('map', 'hub', 'gnet', 'prices', 'pay', 'routes')   # sections that open in the app (universal / app links)
 FORBIDDEN = ('evolako',)
+# Control towns of the mask (selftest): centres of the towns as in the data package of the map (places-<date>.json, GeoNames),
+# never typed from memory. True = inside (the Serbian layer), False = outside. Pairs across the border first.
+MASK_POINTS = (
+    ('Subotica', 19.66667, 46.1, True), ('Szeged', 20.14824, 46.253, False),
+    ('Bačka Palanka', 19.39664, 45.24966, True), ('Vukovar', 19.00225, 45.35161, False), ('Osijek', 18.6942, 45.55066, False),
+    ('Loznica', 19.24267, 44.53118, True), ('Bijeljina', 19.21437, 44.75874, False),
+    ('Vršac', 21.30361, 45.11667, True), ('Timișoara', 21.22571, 45.75372, False), ('Drobeta-Turnu Severin', 22.65288, 44.62693, False),
+    ('Pirot', 22.58611, 43.15306, True), ('Vidin', 22.88236, 43.99159, False), ('Sofia', 23.32415, 42.69751, False),
+    ('Vranje', 21.90028, 42.55139, True), ('Kumanovo', 21.71585, 42.13279, False), ('Skopje', 21.43141, 41.99646, False),
+    ('Novi Pazar', 20.51222, 43.13667, True), ('Priština', 21.16688, 42.67272, False), ('Podgorica', 19.26309, 42.44124, False),
+    ('Sombor', 19.11222, 45.77417, True), ('Kikinda', 20.46528, 45.82972, True), ('Beograd', 20.46513, 44.80401, True),
+    ('Novi Sad', 19.83694, 45.25167, True), ('Niš', 21.90333, 43.32472, True), ('Zagreb', 15.97798, 45.81444, False),
+    ('Budapest', 19.04045, 47.49835, False), ('Sarajevo', 18.35644, 43.84864, False),
+)
 # countries with a feed of their own (kind "full"); every other country is "world". The feed carries data only: what the
 # app shows for a kind (its tabs and functions) is built into the app, never switched on from here.
 FULL = {'RS': {'manifest': RS_MANIFEST, 'languages': ['sr', 'en', 'ru'], 'currency': 'RSD', 'mask': 'mask_rs'}}
@@ -182,6 +196,7 @@ def links(G, langs):
         d['net'] = s['net']                                    # segment: <hub><country>/<net>/<network slug>/
         d['about_data'] = s['hub'] + s['about'] + '/'
         d['download'] = s['hub'] + s['download'] + '/'
+        d['terms'] = __import__('world_shell').terms_url(l)    # terms of use of the world site (English page where a language has none)
         out[l] = d
     out['patterns'] = {'country': '{hub}{country}/', 'city': '{hub}{country}/{city}/', 'network': '{hub}{country}/{net}/{network}/',
                        'prices_country': '{prices}{country}/', 'prices_network': '{prices}{country}/{tariff}/', 'pay_country': '{pay}{country}/',
@@ -391,11 +406,12 @@ def build(G, wc):
             print('world app feed: WARNING BV_WORLD_MANIFEST is not set — attribution and licences come from sources_pages.json')
         if not attribution:
             raise SystemExit('world app feed: no attribution line for the map data (ODbL / CC BY need it)')
+        mg, mbbox = mask_rs()
         src = {'schema': SCHEMA, 'layer_date': wc.date, 'attribution': attribution, 'map': man.get('sources') or wc.sources,
                'kinds': {k: v.get('kind') for k, v in wc.sources.items() if v.get('kind')},
                'prices': {'tariffs': 'row',   # the source of a price stands in its tariff row: source, source_kind, checked
                           'home_electricity': HOME.get('source'), 'fx': {'source': fx_source(FX), 'date': FX.get('date')}},
-               'mask_rs': {'name': 'Natural Earth 1:10m Admin 0 – Countries', 'licence': 'public domain', 'url': 'https://www.naturalearthdata.com/'},
+               'mask_rs': {k: (mg.get('properties') or {}).get(k) for k in ('source', 'licence', 'attribution')},
                'open_data': {'licence': 'ODbL 1.0', 'licence_url': 'https://opendatacommons.org/licenses/odbl/1-0/', 'download': G.SITE + links(G, ['en'])['en']['download']}}
         files['sources'] = w.put('sources.json', src)
         # the price line of a place card: the site's own file of the map (world_prices.prepare), listed, not copied
@@ -404,7 +420,6 @@ def build(G, wc):
             raw = (G.OUT / mj.lstrip('/')).read_bytes()
             h = hashlib.sha256(raw).hexdigest()
             files['card_prices'] = {'path': f'{mj}?v={h[:10]}', 'sha256': h, 'bytes': len(raw)}
-        mg, mbbox = mask_rs()
         files['mask_rs'] = w.put('mask_rs.geojson', None, raw=_dump(mg))
 
         # ---------------- names/<lang>.json, strings/<lang>.json
@@ -540,12 +555,35 @@ def selftest():
         if any(x in json.dumps(v, ensure_ascii=False).lower() for x in FORBIDDEN):
             errs.append(f'strings_app.json: {k} names a firm')
     g, bbox = mask_rs()
-    for name, lon, lat, want in (('Beograd', 20.457, 44.787, True), ('Novi Sad', 19.845, 45.255, True), ('Niš', 21.896, 43.321, True),
-                                 ('Subotica', 19.667, 46.100, True), ('Zagreb', 15.982, 45.815, False), ('Budapest', 19.040, 47.498, False),
-                                 ('Sofia', 23.322, 42.698, False), ('Sarajevo', 18.413, 43.856, False), ('Podgorica', 19.259, 42.441, False),
-                                 ('Skopje', 21.432, 41.998, False), ('Timișoara', 21.227, 45.754, False)):
+    geom = g['geometry']
+    rings = geom['coordinates'] if geom['type'] == 'Polygon' else [r for poly in geom['coordinates'] for r in poly]
+    if len(rings) != 1 or len(rings[0]) < 2000:
+        errs.append(f'app_mask_rs.geojson: one outer ring with at least 2,000 vertices is expected ({len(rings)} rings, {sum(map(len, rings))} vertices) — '
+                    'a coarse outline hides chargers of the neighbours\' border towns')
+    if not (g.get('properties') or {}).get('attribution') or not g['properties'].get('licence'):
+        errs.append('app_mask_rs.geojson: properties.attribution and properties.licence are required')
+    for name, lon, lat, want in MASK_POINTS:
         if inside(g, lon, lat) != want:
             errs.append(f'app_mask_rs.geojson: {name} is {"outside" if want else "inside"} the mask')
+    # the two facts the mask exists for: every station of the checked Serbian map is inside, none of the neighbours' is
+    n_in = n_out = 0
+    for f in ('punjaci-osm.json', 'punjaci-ocm.json'):
+        d = json.load(open(ROOT / 'content' / 'mapa' / f, encoding='utf-8'))
+        for st in next(v for v in d.values() if isinstance(v, list) and v and isinstance(v[0], dict) and 'latitude' in v[0]):
+            n_in += 1
+            if not inside(g, st['longitude'], st['latitude']):
+                errs.append(f"app_mask_rs.geojson: station {st['id']} of the Serbian map is outside the mask")
+    for cc in ('hr', 'ba', 'me', 'mk', 'xk', 'al', 'si'):
+        f = ROOT / 'content' / 'com' / 'local' / cc / 'stanice.json'
+        if not f.exists():
+            continue
+        d = json.load(open(f, encoding='utf-8'))
+        for st in (d.get('stations') if isinstance(d, dict) else d) or []:
+            if st.get('lat') is None:
+                continue
+            n_out += 1
+            if inside(g, st['lon'], st['lat']):
+                errs.append(f"app_mask_rs.geojson: station {st.get('id')} of {cc.upper()} is inside the mask")
     if not (18.5 < bbox[0] < 19.5 and 22.5 < bbox[2] < 23.5 and 41.5 < bbox[1] < 43 and 45.5 < bbox[3] < 46.5):
         errs.append(f'app_mask_rs.geojson: unexpected frame {bbox}')
     for l in I.prod_langs():
@@ -557,7 +595,8 @@ def selftest():
         errs.append('static/.well-known/assetlinks.json is missing')
     for e in errs:
         print('FAIL', e)
-    print(f'world_app_feed selftest: {len(raw)} app strings, mask frame {bbox}, {len(I.prod_langs())} production languages; errors: {len(errs)}')
+    print(f'world_app_feed selftest: {len(raw)} app strings; mask frame {bbox}, {len(rings[0]) if rings else 0} vertices, {len(MASK_POINTS)} control towns, '
+          f'{n_in} Serbian stations inside, {n_out} stations of the neighbours outside; {len(I.prod_langs())} production languages; errors: {len(errs)}')
     return 1 if errs else 0
 
 

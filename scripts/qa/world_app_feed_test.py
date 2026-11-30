@@ -222,7 +222,11 @@ def main(dist, pages=None):
 
     # mask and .well-known
     g = json.load(open(app / 'mask_rs.geojson', encoding='utf-8'))
-    chk(F.inside(g, 20.457, 44.787) and not F.inside(g, 15.982, 45.815), 'mask: Beograd inside, Zagreb outside')
+    chk(all(F.inside(g, lon, lat) == want for _, lon, lat, want in F.MASK_POINTS), f'mask: {len(F.MASK_POINTS)} control towns on their side')
+    chk(bool(g['properties'].get('attribution')) and S['mask_rs'].get('attribution') == g['properties']['attribution'] and bool(S['mask_rs'].get('licence')),
+        'mask: attribution and licence stand in the file and in sources.json')
+    chk(all(str(m['links'][l].get('terms') or '').startswith('/') and (dist / (m['links'][l]['terms'] + 'index.html').lstrip('/')).exists() for l in langs),
+        'links.terms of every language leads to a page of the build')
     wk = dist / '.well-known'
     a = json.load(open(wk / 'apple-app-site-association', encoding='utf-8'))
     comp = a['applinks']['details'][0]['components']

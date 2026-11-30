@@ -30,9 +30,9 @@
   "ru": "От страны зависят цены, оплата и содержание. Карта всегда одна и показывает все страны, которые есть в данных."
  },
  "onb_suggested": {
-  "sr": "Predlog prema mreži i vremenskoj zoni telefona",
-  "en": "Suggested from your phone's network and time zone",
-  "ru": "Предложено по сети и часовому поясу телефона"
+  "sr": "Predlog prema vremenskoj zoni ili mreži telefona",
+  "en": "Suggested from your phone's time zone or network",
+  "ru": "Предложено по часовому поясу или сети телефона"
  },
  "onb_continue": {
   "sr": "Nastavi",
@@ -127,7 +127,7 @@
  "currency_local_note": {
   "sr": "Lokalna: cena kako je objavljena u cenovniku mreže.",
   "en": "Local: the price as published in the network's price list.",
-  "ru": "Местная: цена в том виде, как она опубликована в прайс-листе сети."
+  "ru": "Местная: цена в том виде, в каком она опубликована в прайс-листе сети."
  },
  "currency_rate_ecb": {
   "sr": "Kurs ECB-a od {date}",
@@ -203,6 +203,21 @@
   "sr": "Provereni punjači sa cenama, automobili, vodiči i vesti za Srbiju.",
   "en": "Checked chargers with prices, cars, guides and news for Serbia.",
   "ru": "Проверенные зарядки с ценами, автомобили, гайды и новости для Сербии."
+ },
+ "filters_show_one": {
+  "sr": "Prikaži {n} punjač",
+  "en": "Show {n} charger",
+  "ru": "Показать {n} зарядку"
+ },
+ "filters_show_few": {
+  "sr": "Prikaži {n} punjača",
+  "en": "Show {n} chargers",
+  "ru": "Показать {n} зарядки"
+ },
+ "filters_show_many": {
+  "sr": "Prikaži {n} punjača",
+  "en": "Show {n} chargers",
+  "ru": "Показать {n} зарядок"
  },
  "country_full_langs": {
   "en": "The Serbian section is in Serbian, English and Russian.",

@@ -2890,12 +2890,21 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   English text until `content/world/i18n/<code>/strings_app.json` `{key: text}` exists (`app_english` in its strings
   file). The strings of the site (`strings_map/pages/prices/pay/home.json`) go into the feed as they are — a change of
   a string on the site changes the app.
-- **Mask of the Serbian layer** — `content/world/app_mask_rs.geojson` (Natural Earth 1:10m, public domain,
-  simplified): where the app shows the checked layer of blokvolt.rs and hides the world points. Never drawn, not a
-  statement on borders. Replace the file only with one that keeps Beograd, Novi Sad, Niš and Subotica inside and the
-  neighbours' capitals outside (`selftest` checks it).
+- **Mask of the Serbian layer** — `content/world/app_mask_rs.geojson`: where the app shows the checked layer of
+  blokvolt.rs and hides the world points. The boundary of Serbia in OpenStreetMap through geoBoundaries (gbOpen
+  SRB-ADM0, data of 19.01.2023, ODbL 1.0, © OpenStreetMap contributors — in `properties`), one outer ring of about 6,200
+  points, simplified to about 22 m. Never drawn, not a statement on borders. A coarse outline (the first one, Natural
+  Earth 1:10m, was wrong by 1–2 km) hides chargers of the neighbours' border towns, so `selftest` refuses a ring under
+  2,000 points. To update: take the current ADM0 of geoBoundaries (or the OSM relation), simplify to no more than
+  about 25 m, keep `properties` (source, licence, attribution, bbox), and run `python3 scripts/world_app_feed.py
+  selftest`: the control towns of `MASK_POINTS` stay on their side (Subotica / Szeged, Bačka Palanka / Vukovar, Loznica /
+  Bijeljina, Vršac / Timișoara and Drobeta-Turnu Severin, Pirot / Vidin, Vranje / Kumanovo, Novi Pazar / Priština …;
+  coordinates from the data package, never from memory), **every station of the Serbian map is inside and no station
+  of the neighbours' lists (`content/com/local/<cc>/stanice.json`) is**. Small border places that are in no data file
+  of the repository (Horgoš / Röszke, Mali Zvornik / Zvornik, Ilok, Kladovo, Šid / Tovarnik, Dimitrovgrad / Dragoman,
+  Preševo, Kosovska Mitrovica) are checked by hand on the map when the file changes.
 - **Size.** `app/` may take 6 MB for all languages (production of blokvolt.com: 3.48); the build stops above it. On
-  the data of 12.11.2026 and 14 languages — 1.8 MB in 88 files. A new language adds ≈ 55 KB. `forecast()` of
+  the data of 12.11.2026 and 14 languages — 1.9 MB in 88 files (the mask 123 KB). A new language adds ≈ 55 KB. `forecast()` of
   `world_pages.py` counts `/app/` too: ≈ +2 MB towards the 800 MB limit of production (788 → ≈ 790 MB).
 - **After the merge (production).** The workflow `deploy.yml` of `hemptoon/blokvolt-com` publishes blokvolt.com. The
   feed goes into the Pages artifact only — `scripts/world_i18n.py world-paths` prints `--exclude=/app/`, so that

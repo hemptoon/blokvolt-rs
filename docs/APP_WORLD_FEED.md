@@ -17,8 +17,8 @@ lives only in the Serbian feed.
    sha256>`. A file whose `sha256` is already stored is not downloaded again. Verify `sha256` after a download; on a
    mismatch keep the stored copy.
 3. Load on demand: `countries`, the user's language (`names.<lang>`, `strings.<lang>`), `prices`, `pay`, `routes`,
-   `sources`, `mask_rs` at start (≈ 180 KB in English, ≈ 240 KB with another Latin language and its English fallback,
-   ≈ 400 KB in Russian, whose city names are all different); `country.<CC>` when the country is opened (keep the last ones for
+   `sources`, `mask_rs` at start (≈ 270 KB in English, ≈ 320 KB with another Latin language and its English fallback,
+   ≈ 490 KB in Russian, whose city names are all different; the mask is 123 KB of it and changes very rarely); `country.<CC>` when the country is opened (keep the last ones for
    offline). English is the fallback language: load `names.en` and `strings.en` too when the language is not English.
 4. `schema` other than `blokvolt.app.world/1`, or `minApp` above the running version → keep the stored data and show
    the "update the app" state. New optional fields do not change the schema; a removed or renamed field or file is
@@ -123,7 +123,12 @@ The tiles carry no country code, and the world layer also has places in Serbia, 
   drawn and cannot be selected.** Test: bbox first, then point-in-polygon (even-odd). With MapLibre: a `within`
   filter on the world layer, or filtering of tapped features.
 - Without the Serbian feed (first start without a network) the world points inside the mask are shown as anywhere.
-- The mask is never drawn and is not a statement on borders. Source: Natural Earth 1:10m (public domain), simplified.
+- The mask is never drawn and is not a statement on borders. Source: the boundary of Serbia in OpenStreetMap through
+  geoBoundaries (gbOpen SRB-ADM0), ODbL 1.0, © OpenStreetMap contributors (`properties` of the file and
+  `sources.json → mask_rs`; the line goes into the app's list of sources). One outer ring of about 6,200 points,
+  simplified to about 22 m; inner rings are left out. **Do not simplify it on the client:** border towns lie hundreds
+  of metres from the line, and a coarse outline hides the chargers of the neighbours' towns (Drobeta-Turnu Severin,
+  Tovarnik) or shows the world layer in Serbian ones (Mali Zvornik).
 - A language outside `profiles.RS.languages` shows the Serbian sections in English (`strings.app.country_full_langs`).
 
 ## 5. Data files (language-neutral)
@@ -166,7 +171,8 @@ name, cc, pts}]}`. Names: `names.routes[id] {title, waypoints[], stops[]}` — l
 a stop without a town has `""`.
 
 **sources.json** — `attribution` (one line), `map {id: {name, licence, licence_url, attribution, url}}`, `kinds`,
-`prices` (tariffs, home electricity, exchange rates), `mask_rs`, `open_data` (ODbL, the download page).
+`prices` (tariffs, home electricity, exchange rates), `mask_rs {source, licence, attribution}`, `open_data` (ODbL,
+the download page).
 
 ## 6. Files per language
 
@@ -197,13 +203,14 @@ display only, with the date of the rates.
 ## 7. Size
 
 Budget of `app/` — **6 MB for all languages** (production of blokvolt.com has a size limit); the build stops above
-it. `card_prices` (≈ 67 KB) is a file of the site and is not counted. On the data of 12.11.2026 with 14 languages: 1.8 MB, 88 files; the manifest 34 KB, the largest start file `names/ru.json` 171 KB, the largest
+it. `card_prices` (≈ 67 KB) is a file of the site and is not counted. On the data of 12.11.2026 with 14 languages: 1.9 MB, 88 files; the manifest 34 KB, the largest start file `names/ru.json` 171 KB, the largest
 country file (US) 172 KB.
 
 ## 8. Links (`manifest.links`)
 
-Per language: `home, map, hub, gnet, prices, pay, routes, sources, methodology, shell_about, about_data, download`
-(paths) and `net` (a path segment). `patterns` builds and parses addresses: `country`, `city`, `network`,
+Per language: `home, map, hub, gnet, prices, pay, routes, sources, methodology, shell_about, about_data, download,
+terms` (paths; `terms` — the terms of use of the world site, the English page where the language has none; the privacy
+policy is not here — the app has its address from blokvolt.rs) and `net` (a path segment). `patterns` builds and parses addresses: `country`, `city`, `network`,
 `prices_country`, `prices_network`, `pay_country`, `route`, `place` (`?id=<pid>`), `map_country`, `map_city`,
 `map_network`; `{country}` = `names.<lang>.countries[CC].slug`, `{city}` and `{network}` = the slugs of the country
 file, `{tariff}` = `tariffs[].slug`. A language
