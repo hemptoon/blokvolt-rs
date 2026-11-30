@@ -17,7 +17,8 @@ lives only in the Serbian feed.
    sha256>`. A file whose `sha256` is already stored is not downloaded again. Verify `sha256` after a download; on a
    mismatch keep the stored copy.
 3. Load on demand: `countries`, the user's language (`names.<lang>`, `strings.<lang>`), `prices`, `pay`, `routes`,
-   `sources`, `mask_rs` at start (≈ 250 KB together); `country.<CC>` when the country is opened (keep the last ones for
+   `sources`, `mask_rs` at start (≈ 180 KB in English, ≈ 240 KB with another Latin language and its English fallback,
+   ≈ 400 KB in Russian, whose city names are all different); `country.<CC>` when the country is opened (keep the last ones for
    offline). English is the fallback language: load `names.en` and `strings.en` too when the language is not English.
 4. `schema` other than `blokvolt.app.world/1`, or `minApp` above the running version → keep the stored data and show
    the "update the app" state. New optional fields do not change the schema; a removed or renamed field or file is
@@ -40,7 +41,7 @@ east, north]`.
 | `schema`, `generated`, `site` | `blokvolt.app.world/1`, UTC time of the build, `https://blokvolt.com` |
 | `layer_date` | date of the map data the numbers were counted from (`YYYY-MM-DD`) |
 | `public` | `false` while the world layer is not released (dev builds) |
-| `langs` | languages of this feed, English first; `languages[]` — the registry: `code, label, html, hreflang, intl, dec, thou, pct, dir, script, date, months, plural`, `production` (live on the site), `feed` (has files here) |
+| `langs` | languages of this feed, English first; `languages[]` — the registry (the languages of the feed first, in the same order): `code, label, html, hreflang, intl, dec, thou, pct, dir, script, date, months, plural`, `production` (live on the site), `feed` (has files here) |
 | `minApp` | `{ios, android}` lowest app version that reads this feed |
 | `flags` | facts about this feed and the site, not switches of the app: `prices`, `pay`, `routes` (the files are here), `reports` and `checkins` (the site has these addresses). The server turns on no tab and no function. Build 2.1 does not read `checkins`: drivers' marks are not in the app until release W2 |
 | `map` | see §3 |
@@ -87,8 +88,8 @@ The apps draw the same data as https://blokvolt.com/map/ with MapLibre Native.
   {paint property: value}}`) to the style. OpenFreeMap needs no key; its attribution and © OpenStreetMap stay visible.
 - `view {lat, lon, zoom}` — the first view of the world map (MapLibre itself wants `[lon, lat]`).
 - `reports_api` (POST, the form "report an error") and `checkins_api` — the same addresses and bodies as the site
-  (RUNBOOK 3.41 and 3.44). No key → no control. Both accept `lang` only as `sr`, `en` or `ru` today: send one of the
-  three (English for any other language of the interface).
+  (RUNBOOK 3.41 and 3.44). No key → no control. Send the language of the interface in `lang`; when the answer is
+  the error `lang` (the API knew only `sr`, `en`, `ru` until the site's fix of December 2026), send `en`.
 - Attribution: `sources.json` → `attribution` in the map's info sheet, the sources of the open card (`src[].k` →
   `sources.map[k]`: name, licence, link) in the card.
 
@@ -139,15 +140,16 @@ network_pages}`, `items[]`, one per country of the map:
   electricity), `dc_to_home`, `official {n, unit points | points_semi | stations, source, date, url}`.
 
 **country/<CC>.json** — `cities[] {gid, name (English base name), slug, lat, lon, n, pop}` (every city with a page,
-largest first), `networks[] {key, name, slug, n, page}`, `power {class id: places}`, `sources [{id, n}]`,
+largest first), `networks[] {key, name, slug, n, page}` (the largest networks and every network with a page — fewer than
+`items[].networks`, the count of all networks of the country), `power {"0"…"7": places}` (keys are the class ids as text), `sources [{id, n}]`,
 `tariffs[]` (when the country is in the price layer; `tariffs_updated`): `id, network, slug, plan adhoc |
 subscription, unit kWh | min | session, currency, ac, dc, hpc` (local currency), `ac_eur, dc_eur, hpc_eur`,
 `session_fee, idle_fee` (text of the price list), `sub_month`, `vat`, `valid_from`, `price_date`, `checked`, `source`,
-`source_kind operator | news`, `hpc_150`, `dc_is_hpc_col` (the `dc` column is below 50 kW; the 50 kW+ price is in
+`source_kind operator | news | none` (`none`: the network was checked and publishes no price — a row without numbers), `hpc_150`, `dc_is_hpc_col` (the `dc` column is below 50 kW; the 50 kW+ price is in
 `hpc`), `stale` (older than a year), `index` (counts in the index), `out` (why not), `notes_en` (English only);
 `pay {apps [id], toll {system, url, operator, checked}, networks [{key, dc50}]}`.
 
-**prices.json** — `updated`, `month`, `fx_date`, `home_period`, `unit`, `europe {ac, dc, hpc}` and `europe_n`,
+**prices.json** — `updated`, `month`, `fx_date`, `home_period`, `unit {currency, per, vat, plan}`, `europe {ac, dc, hpc}` and `europe_n`,
 `countries[] {cc, indexed, networks_priced, networks_checked, prices, home, dc_to_home, cost_100km}` (`cost_100km`:
 rows = `cars[]`, columns = `profiles[]`, EUR; the one place with `null` — a cell that cannot be computed), `cars[] {name, kwh_100km}`, `profiles[] {key, home, ac, dc}` (shares;
 the label is `strings.prices[key]`), `history[] {month, europe, europe_n, countries}`, `rules`.
@@ -194,7 +196,7 @@ display only, with the date of the rates.
 ## 7. Size
 
 Budget of `app/` — **6 MB for all languages** (production of blokvolt.com has a size limit); the build stops above
-it. `card_prices` (≈ 67 KB) is a file of the site and is not counted. On the data of 12.11.2026 with 14 languages: 1.8 MB, 88 files; the manifest 34 KB, a start ≈ 250 KB, the largest
+it. `card_prices` (≈ 67 KB) is a file of the site and is not counted. On the data of 12.11.2026 with 14 languages: 1.8 MB, 88 files; the manifest 34 KB, the largest start file `names/ru.json` 171 KB, the largest
 country file (US) 172 KB.
 
 ## 8. Links (`manifest.links`)

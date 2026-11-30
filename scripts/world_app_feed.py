@@ -155,10 +155,18 @@ def inside(g, lon, lat):
 
 
 # ------------------------------------------------------------------ parts
+def fx_source(fx):
+    """The name of the source of the rates without the working notes of content/world/fx.json (text after the first ';')."""
+    return (fx.get('source') or '').split(';')[0].strip() or None
+
+
 def languages(langs):
+    """The registry in one order: the languages of the feed as in `langs`, then the rest as the registry lists them."""
     reg, prod = I.registry(), set(I.prod_langs())
     out = []
-    for code in reg:
+    for code in list(langs) + [c for c in reg if c not in langs]:
+        if code not in reg:      # the pseudo-language of a local check
+            continue
         r = reg[code]
         out.append({'code': code, 'label': r['label'], 'html': r['html'], 'hreflang': r['hreflang'], 'intl': r.get('intl'),
                     'dec': r['dec'], 'thou': r['thou'], 'pct': r['pct'], 'dir': r.get('dir', 'ltr'), 'script': r.get('script', 'latn'),
@@ -214,9 +222,13 @@ def build(G, wc):
         print('world app feed: skipped (no world layer in this build)')
         return None
     import world_home
+    import world_map as WM
     import world_pages as W
     langs = list(I.langs())
-    well_known(G, langs)   # first and on its own: it needs only the registry, so a fault in the data never removes it
+    if wc.public:   # first and on its own: it needs only the registry, so a fault in the data never removes it
+        well_known(G, langs)
+    else:
+        print('world app feed: the world layer is not public — no .well-known (links do not open in the app yet)')
     cfg = wc.cfg
     site, N = wc.site, wc.N
     PR = getattr(G, 'WORLD_PRICES', None)
@@ -348,7 +360,7 @@ def build(G, wc):
                              'countries': {cc: {k: v.get(k) for k in ('ac', 'dc', 'hpc', 'home') if v.get(k) is not None} for cc, v in (h.get('countries') or {}).items()}})
             files['prices'] = w.put('prices.json', {
                 'schema': SCHEMA, 'updated': M.T['updated'], 'month': M.month, 'fx_date': M.FX['date'], 'home_period': HOME.get('period'),
-                'unit': 'EUR/kWh, VAT included, ad hoc', 'europe': dict(M.europe), 'europe_n': M.europe_n,
+                'unit': {'currency': 'EUR', 'per': 'kWh', 'vat': True, 'plan': 'adhoc'}, 'europe': dict(M.europe), 'europe_n': M.europe_n,
                 'countries': pc, 'cars': [{'name': c['name'], 'kwh_100km': c['cons']} for c in cars],
                 'profiles': [{'key': k, 'home': a, 'ac': b, 'dc': c_} for k, a, b, c_ in WP.PROFILES], 'history': hist,
                 'rules': {'stale_days': WP.STALE_DAYS, 'min_cover': WP.MIN_COVER}})
@@ -382,8 +394,8 @@ def build(G, wc):
             raise SystemExit('world app feed: no attribution line for the map data (ODbL / CC BY need it)')
         src = {'schema': SCHEMA, 'layer_date': wc.date, 'attribution': attribution, 'map': man.get('sources') or wc.sources,
                'kinds': {k: v.get('kind') for k, v in wc.sources.items() if v.get('kind')},
-               'prices': {'tariffs': 'published price lists of the networks (source of every row in country/<CC>.json → tariffs[].source)',
-                          'home_electricity': HOME.get('source'), 'fx': {'source': FX.get('source'), 'date': FX.get('date')}},
+               'prices': {'tariffs': 'row',   # the source of a price stands in its tariff row: source, source_kind, checked
+                          'home_electricity': HOME.get('source'), 'fx': {'source': fx_source(FX), 'date': FX.get('date')}},
                'mask_rs': {'name': 'Natural Earth 1:10m Admin 0 – Countries', 'licence': 'public domain', 'url': 'https://www.naturalearthdata.com/'},
                'open_data': {'licence': 'ODbL 1.0', 'licence_url': 'https://opendatacommons.org/licenses/odbl/1-0/', 'download': G.SITE + links(G, ['en'])['en']['download']}}
         files['sources'] = w.put('sources.json', src)
@@ -456,8 +468,9 @@ def build(G, wc):
                     'style': mt.get('style'), 'style_dark': mt.get('style_dark'), 'default_theme': {'tamna': 'dark', 'svetla': 'light'}.get(mt.get('default'), 'dark'),
                     'dark_paint': mt.get('dark_paint') or {},
                     'tiles': {'layer': 'sites', 'id': 'i', 'power': 'p', 'network': 'o', 'confidence': 'c', 'access': 'a', 'sources': 's'},
-                    'view': {'lat': 50.0, 'lon': 12.0, 'zoom': 3.4}, 'label_zoom': 12, 'clusters': False},
-            'languages': languages(langs), 'fx': {'base': 'EUR', 'date': FX.get('date'), 'source': FX.get('source'), 'rates': FX.get('rates')},
+                    'view': {'lat': WM.VIEW['center'][1], 'lon': WM.VIEW['center'][0], 'zoom': WM.VIEW['zoom']},   # the first view of /map/
+                'label_zoom': 12, 'clusters': False},
+            'languages': languages(langs), 'fx': {'base': 'EUR', 'date': FX.get('date'), 'source': fx_source(FX), 'rates': FX.get('rates')},
             'regions': {'order': REG['order'], 'countries': {r: REG['regions'][r].split() for r in REG['order']}, 'tz': {k: v for k, v in REG.get('tz', {}).items() if k != 'about'}},
             'profiles': {'default': {'kind': 'world'}, 'RS': dict(FULL['RS'], kind='full', bbox=mbbox)},
             'guides': {x['code']: (G.SITE + x['url'] if str(x.get('url', '')).startswith('/') else x.get('url')) for x in G.countries if x.get('url')},
