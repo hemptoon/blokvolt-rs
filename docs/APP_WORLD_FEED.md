@@ -158,3 +158,16 @@ without a page of a country has no slug for it: share the English address.
 `6GRVKGPT2V.rs.blokvolt.app`) lists exactly those paths for every built language; `/.well-known/assetlinks.json` is
 the certificate list of `rs.blokvolt.app` (the same file as on blokvolt.rs). Widgets (`/embed/…`), assets and the
 feed stay in the browser. An address the app cannot place opens in the browser.
+
+## 9. Preview
+
+A push to a task branch `g<N>-…` builds a dev preview of blokvolt.com with the real world data (RUNBOOK "Dev previews",
+`.github/workflows/preview.yml`): noindex, never production. The feed of the branch `g11-app-world-feed`:
+
+    https://g11-app-world-feed.blokvolt-com.pages.dev/app/v1/manifest.json
+
+A preview differs from production in three things the apps must not rely on: it is built for the languages of
+`langs_enabled_preview` (30, the missing translations are English marked `[EN] `), `site` and the absolute links still
+name `https://blokvolt.com`, and the check-ins API answers in demo mode. The paths in `files` are relative to the host
+the manifest came from, so an app pointed at the preview host (a debug setting) reads the whole feed from it. The map
+data are the same in both (`map.data_base`, R2).
