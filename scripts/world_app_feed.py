@@ -35,6 +35,7 @@ import csv
 import hashlib
 import json
 import os
+import shutil
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -65,10 +66,19 @@ def _dump(obj):
 
 
 class Writer:
-    def __init__(self, out):
-        self.dir = out / 'app' / 'v1'
-        self.files = {}
+    """Writes into app/v1.tmp; commit() puts the whole folder in place of app/v1 — a half-written feed is never published."""
+    def __init__(self, out, tmp='v1.tmp'):
+        self.final = out / 'app' / 'v1'
+        self.dir = out / 'app' / tmp
+        if self.dir.exists():
+            shutil.rmtree(self.dir)
         self.total = 0
+
+    def commit(self):
+        if self.final.exists():
+            shutil.rmtree(self.final)
+        self.dir.rename(self.final)
+        self.dir = self.final
 
     def put(self, rel, obj, raw=None):
         raw = (raw if raw is not None else _dump(obj)).encode('utf-8')
@@ -155,7 +165,8 @@ def links(G, langs):
         d['download'] = s['hub'] + s['download'] + '/'
         out[l] = d
     out['patterns'] = {'country': '{hub}{country}/', 'city': '{hub}{country}/{city}/', 'network': '{hub}{country}/{net}/{network}/',
-                       'prices_country': '{prices}{country}/', 'pay_country': '{pay}{country}/', 'route': '{routes}{route}/',
+                       'prices_country': '{prices}{country}/', 'prices_network': '{prices}{country}/{tariff}/', 'pay_country': '{pay}{country}/',
+                       'route': '{routes}{route}/',
                        'place': '{map}?id={pid}', 'map_country': '{map}?zemlja={cc}', 'map_city': '{map}?zemlja={cc}&grad={gid}',
                        'map_network': '{map}?zemlja={cc}&mreza={network}'}
     return out
@@ -193,6 +204,7 @@ def build(G, wc):
     import world_home
     import world_pages as W
     langs = list(I.langs())
+    well_known(G, langs)   # first and on its own: it needs only the registry, so a fault in the data never removes it
     cfg = wc.cfg
     site, N = wc.site, wc.N
     PR = getattr(G, 'WORLD_PRICES', None)
@@ -427,13 +439,13 @@ def build(G, wc):
         'counts': {'countries': len(items), 'country_files': len(files['country']), 'routes': len(routes), 'languages': len(langs)},
         'files': files, 'links': links(G, langs)}
     w.put('manifest.json', None, raw=json.dumps(manifest, ensure_ascii=False, separators=(',', ':')))
-    well_known(G, langs)
     blob = ' '.join(p.read_text(encoding='utf-8') for p in w.dir.rglob('*') if p.is_file()).lower()
     bad = [x for x in FORBIDDEN if x in blob]
-    if bad:
-        raise SystemExit(f'world app feed: forbidden word in the feed: {bad}')
-    if w.total > BUDGET:
-        raise SystemExit(f'world app feed: {w.total} bytes — above the budget of {BUDGET} (docs/APP_WORLD_FEED.md §7)')
+    if bad or w.total > BUDGET:
+        shutil.rmtree(w.dir, ignore_errors=True)
+        raise SystemExit(f'world app feed: forbidden word in the feed: {bad}' if bad else
+                         f'world app feed: {w.total} bytes — above the budget of {BUDGET} (docs/APP_WORLD_FEED.md §7)')
+    w.commit()
     print(f"world app feed: {len(items)} countries ({len(files['country'])} with a file), {len(langs)} languages, "
           f"{sum(1 for _ in w.dir.rglob('*.json*'))} files, {w.total // 1024} KB of {BUDGET // 1024} KB; app strings in English: {', '.join(app_fb) or '—'}")
     return manifest

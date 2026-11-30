@@ -51,6 +51,9 @@ def add(level, name, detail=''):
     results.append((level, name, detail))
 
 
+IOS_APP_ID = '6GRVKGPT2V.rs.blokvolt.app'   # team id + bundle id of the BlokVolt app (iOS universal links, RUNBOOK 3.52)
+
+
 def fetch(url, method='GET', follow=True, retries=1):
     """(status, headers dict lower-case, body bytes). Network errors come back as status 0."""
     last = None
@@ -132,6 +135,16 @@ def check_app(base):
         add('OK' if ok else 'FAIL', 'assetlinks.json names the app and its certificate')
     except Exception as e:  # noqa: BLE001
         add('FAIL', 'assetlinks.json', f'HTTP {st}, {e}')
+    # iOS universal links (RUNBOOK 3.52): the file names the app and is served as JSON, without a redirect
+    st, h, body = fetch(base + '/.well-known/apple-app-site-association', follow=False)
+    try:
+        ids = json.loads(body)['applinks']['details'][0]['appIDs']
+        ok = st == 200 and IOS_APP_ID in ids
+        as_json = 'json' in h.get('content-type', '')   # _headers of build.py; Apple also reads the file without it
+        add('FAIL' if not ok else 'OK' if as_json else 'WARN', 'apple-app-site-association names the app, as JSON',
+            '' if ok and as_json else f"HTTP {st}, {h.get('content-type', '')}")
+    except Exception as e:  # noqa: BLE001
+        add('FAIL', 'apple-app-site-association', f'HTTP {st}, {e}')
 
 
 def check_headers(base):
@@ -197,6 +210,23 @@ def check_tls_and_redirects():
         st, h, body = fetch('https://blokvolt.com' + path)
         ok = st == 200 and (b'"stations"' in body if path.endswith('.json') else b'<title>' in body)
         add('OK' if ok else 'FAIL', f'blokvolt.com{path}', '' if st == 200 else f'HTTP {st}')
+    # world feed of the apps and the app links of blokvolt.com (RUNBOOK 3.52). WARN, not FAIL: blokvolt.com is published by
+    # its own hourly workflow, so the files appear some hours after a change here
+    st, h, body = fetch('https://blokvolt.com/app/v1/manifest.json')
+    try:
+        m = json.loads(body)
+        ok = st == 200 and m.get('schema') == 'blokvolt.app.world/1' and bool(m['files']['countries']['sha256'])
+        st2, _, b2 = fetch('https://blokvolt.com' + m['files']['countries']['path'])
+        ok = ok and st2 == 200 and hashlib.sha256(b2).hexdigest() == m['files']['countries']['sha256']
+        add('OK' if ok else 'WARN', 'blokvolt.com world app feed: manifest and countries.json match', '' if ok else f'HTTP {st}/{st2}')
+    except Exception as e:  # noqa: BLE001
+        add('WARN', 'blokvolt.com world app feed', f'HTTP {st}, {str(e)[:80]}')
+    st, h, body = fetch('https://blokvolt.com/.well-known/apple-app-site-association', follow=False)
+    try:
+        ok = st == 200 and IOS_APP_ID in json.loads(body)['applinks']['details'][0]['appIDs']
+        add('OK' if ok else 'WARN', 'blokvolt.com apple-app-site-association names the app', '' if ok else f'HTTP {st}')
+    except Exception as e:  # noqa: BLE001
+        add('WARN', 'blokvolt.com apple-app-site-association', f'HTTP {st}, {str(e)[:80]}')
 
 
 def dns(name, rtype):

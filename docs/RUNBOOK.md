@@ -2905,6 +2905,9 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   listed file with its hash and size, keys of every language against English, no empty text, the budget, no firm
   named, and the numbers of every country file against the English pages of the same build (places, public, DC 50+,
   150 kW+, the DC price, city and route pages) and against the bundle.
+- **Live check.** `scripts/qa/live_smoke.py` (nightly): `apple-app-site-association` of www.blokvolt.rs names the app
+  (FAIL when missing, WARN when not served as JSON); on blokvolt.com the manifest of the feed with the hash of
+  `countries.json` and the association file (WARN only — blokvolt.com is published by its own hourly workflow).
 - **Changing the contract.** A new optional field needs no new version; removing or renaming a field or a file is
   `/app/v2/` next to v1, and v1 stays until the apps in the stores have moved on. `MIN_APP` in the script is the
   lowest app version that reads the feed. A switch for the apps without a release: `flags`.

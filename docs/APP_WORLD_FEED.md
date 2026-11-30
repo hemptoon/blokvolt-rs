@@ -181,8 +181,9 @@ country file (US) 172 KB.
 
 Per language: `home, map, hub, gnet, prices, pay, routes, sources, methodology, shell_about, about_data, download`
 (paths) and `net` (a path segment). `patterns` builds and parses addresses: `country`, `city`, `network`,
-`prices_country`, `pay_country`, `route`, `place` (`?id=<pid>`), `map_country`, `map_city`, `map_network`;
-`{country}` = `names.<lang>.countries[CC].slug`, `{city}` and `{network}` = the slugs of the country file. A language
+`prices_country`, `prices_network`, `pay_country`, `route`, `place` (`?id=<pid>`), `map_country`, `map_city`,
+`map_network`; `{country}` = `names.<lang>.countries[CC].slug`, `{city}` and `{network}` = the slugs of the country
+file, `{tariff}` = `tariffs[].slug`. A language
 without a page of a country has no slug for it: share the English address.
 
 `app_sections` are the sections that open in the app. `/.well-known/apple-app-site-association` (appID
