@@ -24,6 +24,14 @@ lives only in the Serbian feed.
    `/app/v2/`.
 5. `manifest.generated` is the only clock time in the feed. Data files are byte-identical while the data are the same.
 6. No network and nothing stored → the screens that need the feed show the offline state; the map needs a network.
+7. The manifest answers 404 or is not JSON → keep the stored data and try again later. (A fault of the feed never
+   stops the publication of the site: production then goes out without `/app/v1/` until the next good build.)
+
+**Two rules for every file.** A value that is not known **has no key** — there is no `null` in the feed (lists keep
+their length: `cost_100km` and `names.routes[].stops` are described where they stand). Numbers are **as in the
+data, not rounded**: round once, when you show them — prices to 2 decimals (3 below 0.10), as the site does.
+Coordinates are always named (`lat`, `lon`) or, in the two arrays, `center = [lat, lon]` and `bbox = [west, south,
+east, north]`.
 
 ## 2. manifest.json
 
@@ -34,11 +42,11 @@ lives only in the Serbian feed.
 | `public` | `false` while the world layer is not released (dev builds) |
 | `langs` | languages of this feed, English first; `languages[]` — the registry: `code, label, html, hreflang, intl, dec, thou, pct, dir, script, date, months, plural`, `production` (live on the site), `feed` (has files here) |
 | `minApp` | `{ios, android}` lowest app version that reads this feed |
-| `flags` | switches read on every start: `prices`, `pay`, `routes`, `reports` (the "report an error" form), `checkins` (drivers' marks) |
+| `flags` | facts about this feed and the site, not switches of the app: `prices`, `pay`, `routes` (the files are here), `reports` and `checkins` (the site has these addresses). The server turns on no tab and no function. Build 2.1 does not read `checkins`: drivers' marks are not in the app until release W2 |
 | `map` | see §3 |
 | `fx` | `{base: "EUR", date, source, rates: {CUR: units per 1 EUR}}` — ECB reference rates of one day; display only |
 | `regions` | `order` (6 regions), `countries` `{region: [CC]}`, `tz` (time zone → region, regular expressions) |
-| `profiles` | `default: {kind: "world", tabs}`; `RS: {kind: "full", tabs, manifest, languages, currency, mask, bbox}` — see §4 |
+| `profiles` | `default: {kind: "world"}`; `RS: {kind: "full", manifest, languages, currency, mask, bbox}` — see §4 |
 | `guides` | `{CC: URL}` — web guides of the Balkan countries on blokvolt.com (open in the browser) |
 | `counts` | sizes for a quick look |
 | `files` | `countries, prices, pay, routes, sources, mask_rs, card_prices` → `{path, sha256, bytes}`; `country.<CC>`, `names.<lang>`, `strings.<lang>` → the same per key |
@@ -77,8 +85,10 @@ The apps draw the same data as https://blokvolt.com/map/ with MapLibre Native.
   an accepted report "not public"): `app.acc_restricted_reported`. An unknown value → `map.acc_unknown`, never the code.
 - Base map: `style` (light), `style_dark`, `default_theme`; in the dark theme apply `dark_paint` (`{layer id:
   {paint property: value}}`) to the style. OpenFreeMap needs no key; its attribution and © OpenStreetMap stay visible.
+- `view {lat, lon, zoom}` — the first view of the world map (MapLibre itself wants `[lon, lat]`).
 - `reports_api` (POST, the form "report an error") and `checkins_api` — the same addresses and bodies as the site
-  (RUNBOOK 3.41 and 3.44). `null` → hide the control.
+  (RUNBOOK 3.41 and 3.44). No key → no control. Both accept `lang` only as `sr`, `en` or `ru` today: send one of the
+  three (English for any other language of the interface).
 - Attribution: `sources.json` → `attribution` in the map's info sheet, the sources of the open card (`src[].k` →
   `sources.map[k]`: name, licence, link) in the card.
 
@@ -88,13 +98,21 @@ The app has one setting, «Zemlja» (Country): a country or «Ceo svet» (Whole 
 payment pages and the content; the map always covers the whole world. The app suggests a country from the phone's
 region, the operator's network or the time zone (`regions.tz`); it does not use the location for that.
 
-- `profiles.default` — the world profile, used for «Ceo svet» and for every country without an entry of its own:
-  `tabs = ["map", "prices", "travel", "more"]` («Mapa · Cene · Putovanje · Više»). Countries and "how to pay" are
-  sections inside «Putovanje», together with the routes; they are not tabs.
-- `profiles.RS` — `kind = "full"`: Serbia has the checked layer of blokvolt.rs (prices, verification, services, cars,
-  guides, news) from `manifest`, in `languages` and `currency`; `tabs = ["map", "prices", "cars", "guides", "more"]`.
-- `tabs` is the order of the modules of a profile. The app shows a tab only when it has content for it (a `flags`
-  switch that is off, or a feed that is missing, hides the tab — it never shows an empty one).
+There are two kinds of profile, and **both are built into the app** — the feed carries data only and never turns on
+a tab or a function (App Review 2.3.1):
+
+- `world` — «Mapa · Cene · Putovanje · Više». Countries, "how to pay" and the routes are sections inside «Putovanje».
+  It is the profile of «Ceo svet» and of every country without an entry of its own in `profiles`.
+- `full` — «Mapa · Cene · Auta · Vodiči · Više»: a country with a feed of its own.
+
+`profiles` says only which country is of which kind and where its data are: `default: {kind: "world"}`,
+`RS: {kind: "full", manifest, languages, currency, mask, bbox}` — the feed of blokvolt.rs (checked chargers with
+prices, services, cars, guides, news). Build 2.1 knows `full` for RS only: `kind: "full"` of any other country is
+read as `world`. A tab is shown only when the app has content for it.
+
+In `countries.json` the item of such a country has `profile` (`"profile": "RS"`): «Srbija» in the world directory
+opens the card of the full profile with the numbers of the Serbian feed, not a world country screen, and its `places`
+(the open-data count of the world layer) is not shown next to the checked numbers.
 
 The tiles carry no country code, and the world layer also has places in Serbia, so:
 
@@ -112,15 +130,16 @@ The tiles carry no country code, and the world layer also has places in Serbia, 
 network_pages}`, `items[]`, one per country of the map:
 
 - always: `cc`, `region`, `page` (has a country page and a country file), `places` (every charging place on the map);
+  `profile` when the country has a profile of its own (§4);
 - without a page: `public` when known. Nothing else is known — show the number and the map;
 - with a page: `continent`, `bbox [w, s, e, n]`, `center [lat, lon]`, `zoom`, `public`, `ac`, `dc`, `dc50` (DC 50 kW
-  and more), `hpc` (150 kW and more) — public places; `networks`, `cities` (city pages), `connectors [[type, places]]`,
+  and more), `hpc` (150 kW and more) — public places; `networks`, `cities` (city pages), `connectors [{type, n}]`,
   `langs` (languages of its page), `has_prices`, `has_pay`; optional `currency`, `prices {ac, dc, hpc: {eur, method
   "w" weighted | "m" median, n networks, cover}}` (EUR per kWh with VAT, ad hoc), `home {eur, src, period}` (household
   electricity), `dc_to_home`, `official {n, unit points | points_semi | stations, source, date, url}`.
 
 **country/<CC>.json** — `cities[] {gid, name (English base name), slug, lat, lon, n, pop}` (every city with a page,
-largest first), `networks[] {key, name, slug, n, page}`, `power {class id: places}`, `sources [[id, places]]`,
+largest first), `networks[] {key, name, slug, n, page}`, `power {class id: places}`, `sources [{id, n}]`,
 `tariffs[]` (when the country is in the price layer; `tariffs_updated`): `id, network, slug, plan adhoc |
 subscription, unit kWh | min | session, currency, ac, dc, hpc` (local currency), `ac_eur, dc_eur, hpc_eur`,
 `session_fee, idle_fee` (text of the price list), `sub_month`, `vat`, `valid_from`, `price_date`, `checked`, `source`,
@@ -130,7 +149,7 @@ subscription, unit kWh | min | session, currency, ac, dc, hpc` (local currency),
 
 **prices.json** — `updated`, `month`, `fx_date`, `home_period`, `unit`, `europe {ac, dc, hpc}` and `europe_n`,
 `countries[] {cc, indexed, networks_priced, networks_checked, prices, home, dc_to_home, cost_100km}` (`cost_100km`:
-rows = `cars[]`, columns = `profiles[]`, EUR), `cars[] {name, kwh_100km}`, `profiles[] {key, home, ac, dc}` (shares;
+rows = `cars[]`, columns = `profiles[]`, EUR; the one place with `null` — a cell that cannot be computed), `cars[] {name, kwh_100km}`, `profiles[] {key, home, ac, dc}` (shares;
 the label is `strings.prices[key]`), `history[] {month, europe, europe_n, countries}`, `rules`.
 
 **pay.json** — `afir {url, url_consolidated, checked, points [{i, para}]}`, `apps[] {i, id, name, maker, url, url2,
@@ -138,9 +157,10 @@ checked, list_complete, countries}`, `tolls {CC: {system, url, operator, checked
 Texts: `strings.pay_data` — `afir.points[i]`, `apps[i].note`, `tolls.CC.note`; toll systems: `strings.pay["sys_" +
 system]`.
 
-**routes.json** — `layer_date`, `rule`, `routes[] {id, waypoints [[name, lat, lon]], km, km_straight, n_fast, n_hpc,
-gaps [[from km, to km]], countries [{cc, n, hpc, nets}], stops [{pid, km, off_km, lat, lon, cls, kw, net, name, cc,
-pts}]}`. Names: `names.routes[id] {title, waypoints[], stops[]}`.
+**routes.json** — `layer_date`, `rule`, `routes[] {id, waypoints [{name, lat, lon}], km, km_straight, n_fast, n_hpc,
+gaps [{from_km, to_km}], countries [{cc, n, hpc, nets [{name, n}]}], stops [{pid, km, off_km, lat, lon, cls, kw, net,
+name, cc, pts}]}`. Names: `names.routes[id] {title, waypoints[], stops[]}` — lists as long as the lists of the route;
+a stop without a town has `""`.
 
 **sources.json** — `attribution` (one line), `map {id: {name, licence, licence_url, attribution, url}}`, `kinds`,
 `prices` (tariffs, home electricity, exchange rates), `mask_rs`, `open_data` (ODbL, the download page).
@@ -154,11 +174,11 @@ the English base name** of the country files, `routes`.
 **strings/<lang>.json** — parts `map`, `pages`, `prices`, `pay`, `home` are the strings of the site (same keys, same
 texts; `{name}` placeholders; plural keys `pl_*` are `"one|few|many"` for en/sr/ru and `{CLDR category: text}` for
 the other languages; two keys hold a link in HTML: `map.ch_ft_data`, `pages.ft_data`), `pay_data` (§5), `app` — the
-strings only the apps have (`content/world/strings_app.json`: en, sr, ru; another language gets English until
-`content/world/i18n/<code>/strings_app.json` exists — then `app_english` is `true`). `app` is the one source of the new
+strings only the apps have (`content/world/strings_app.json`: en, sr, ru). Another language gets the English text and
+`app_english: true` until `content/world/i18n/<code>/strings_app.json` exists. `app` is the one source of the new
 shell strings for iOS and Android: the tab «Putovanje» (`tab_travel`), the setting «Zemlja» (`country_title`,
 `country_world`, `country_full_note`, `country_world_note`, `country_set` …), the first start (`onb_*`), the trip
-banner (`travel_*`), currency, saved data, `layer_date`, errors. Strings the apps already have (the other tabs,
+banner (`travel_*`), currency, `layer_date`, errors. Strings the apps already have (the other tabs,
 language, theme, share) are not repeated here.
 
 A label the site already has is taken from the site parts, never written again: cities `pages.h_cities`, networks

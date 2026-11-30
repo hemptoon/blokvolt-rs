@@ -57,8 +57,9 @@ MIN_APP = {'ios': '2.1', 'android': '2.1'}
 LINK_KEYS = ('home', 'map', 'hub', 'gnet', 'prices', 'pay', 'routes', 'sources', 'methodology', 'shell_about')
 APP_LINKS = ('map', 'hub', 'gnet', 'prices', 'pay', 'routes')   # sections that open in the app (universal / app links)
 FORBIDDEN = ('evolako',)
-# tabs of the app per profile (the country chosen in the app, «Zemlja»): the world profile and a country with a full feed
-TABS = {'world': ('map', 'prices', 'travel', 'more'), 'full': ('map', 'prices', 'cars', 'guides', 'more')}
+# countries with a feed of their own (kind "full"); every other country is "world". The feed carries data only: what the
+# app shows for a kind (its tabs and functions) is built into the app, never switched on from here.
+FULL = {'RS': {'manifest': RS_MANIFEST, 'languages': ['sr', 'en', 'ru'], 'currency': 'RSD', 'mask': 'mask_rs'}}
 
 
 def _dump(obj):
@@ -81,7 +82,7 @@ class Writer:
         self.dir = self.final
 
     def put(self, rel, obj, raw=None):
-        raw = (raw if raw is not None else _dump(obj)).encode('utf-8')
+        raw = (raw if raw is not None else _dump(prune(obj))).encode('utf-8')
         p = self.dir / rel
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_bytes(raw)
@@ -90,8 +91,19 @@ class Writer:
         return {'path': f'{FEED}/{rel}?v={h[:10]}', 'sha256': h, 'bytes': len(raw)}
 
 
-def r4(x):
-    return None if x is None else round(float(x), 4)
+def strict():
+    """Previews and CI (BV_WORLD_PREVIEW=1 or BV_APP_FEED_STRICT=1): a fault of the feed stops the build; production goes on
+    without the feed (gen_com.py) and the apps keep what they have."""
+    return os.environ.get('BV_WORLD_PREVIEW') == '1' or os.environ.get('BV_APP_FEED_STRICT') == '1'
+
+
+def prune(x):
+    """One rule of the contract: a value that is not known has no key (never null). Lists keep their length."""
+    if isinstance(x, dict):
+        return {k: prune(v) for k, v in x.items() if v is not None}
+    if isinstance(x, list):
+        return [prune(v) for v in x]
+    return x
 
 
 def load_app_strings(langs):
@@ -179,7 +191,7 @@ def price_summary(c):
     for k in ('ac', 'dc', 'hpc'):
         v = c['cls'][k]
         if v['value'] is not None:
-            out[k] = {'eur': r4(v['value']), 'method': v['method'], 'n': v['n'], 'cover': round(v['cover'], 3)}
+            out[k] = {'eur': v['value'], 'method': v['method'], 'n': v['n'], 'cover': v['cover']}
     return out or None
 
 
@@ -223,228 +235,258 @@ def build(G, wc):
     hub = next(p for p in site.pages if p['type'] == 'hub')['data']
     cpages = {p['cc']: p for p in site.pages if p['type'] == 'country'}
     public_below = {x[0]: x[1] for x in hub.get('countries_below', [])}
-    w = Writer(G.OUT)
-    files = {'country': {}, 'names': {}, 'strings': {}}
-    en_city = {}       # gid -> English name (the base name of the country files)
-    net_keys = set()
 
-    # ---------------- countries.json + country/<CC>.json
-    items = []
-    for cc in sorted(set(by_cc) | set(cpages)):
-        p = cpages.get(cc)
-        e = {'cc': cc, 'region': reg_of.get(cc), 'page': bool(p)}
-        if by_cc.get(cc):
-            e['places'] = by_cc[cc]                         # every charging place of the map in the country
-        if not p:
-            if cc in public_below:
-                e['public'] = public_below[cc]
+    def write(w):
+        """Every file of the feed into the folder of w; called twice in a strict build to prove the bytes repeat."""
+        files = {'country': {}, 'names': {}, 'strings': {}}
+        en_city = {}       # gid -> English name (the base name of the country files)
+        net_keys = set()
+
+        # ---------------- countries.json + country/<CC>.json
+        items = []
+        for cc in sorted(set(by_cc) | set(cpages)):
+            p = cpages.get(cc)
+            e = {'cc': cc, 'region': reg_of.get(cc), 'page': bool(p)}
+            if cc in FULL:
+                e['profile'] = cc                               # the app opens the country's own profile, not a world screen
+            if by_cc.get(cc):
+                e['places'] = by_cc[cc]                         # every charging place of the map in the country
+            if not p:
+                if cc in public_below:
+                    e['public'] = public_below[cc]
+                items.append(e)
+                continue
+            d, st = p['data'], p['data']['stats']
+            if 'places' not in e:
+                e['places'] = d.get('n_all')
+            c = M.countries.get(cc) if M else None
+            e.update(continent=d.get('continent'), bbox=d['bbox'], center=d['center'], zoom=d['zoom'], public=st['n'], ac=st['ac'], dc=st['dc'],
+                     dc50=st['dc50'], hpc=st['hpc'], networks=st['n_nets'], cities=len(d['city_pages']),
+                     connectors=[{'type': t, 'n': n} for t, n in st['conn'][:8]],
+                     langs=[l for l in langs if site.has(cc, l)], has_prices=bool(psite and cc in psite.countries), has_pay=cc in pay_countries)
+            if M and cc in M.countries:
+                e['currency'] = __import__('world_prices_data').CURRENCY.get(cc, 'EUR')
+                ps = price_summary(c)
+                if ps:
+                    e['prices'] = ps
+                if c.get('home') is not None:
+                    e['home'] = {'eur': c['home'], 'src': c.get('home_src'), 'period': HOME.get('period')}
+                if c.get('ratio'):
+                    e['dc_to_home'] = c['ratio']
+            oc = official.get(cc)
+            if oc:
+                e['official'] = {k: oc[k] for k in ('n', 'unit', 'source', 'date', 'url') if oc.get(k) is not None}
             items.append(e)
-            continue
-        d, st = p['data'], p['data']['stats']
-        if 'places' not in e:
-            e['places'] = d.get('n_all')
-        c = M.countries.get(cc) if M else None
-        e.update(continent=d.get('continent'), bbox=d['bbox'], center=d['center'], zoom=d['zoom'], public=st['n'], ac=st['ac'], dc=st['dc'],
-                 dc50=st['dc50'], hpc=st['hpc'], networks=st['n_nets'], cities=len(d['city_pages']), connectors=st['conn'][:8],
-                 langs=[l for l in langs if site.has(cc, l)], has_prices=bool(psite and cc in psite.countries), has_pay=cc in pay_countries)
-        if M and cc in M.countries:
-            e['currency'] = __import__('world_prices_data').CURRENCY.get(cc, 'EUR')
-            ps = price_summary(c)
-            if ps:
-                e['prices'] = ps
-            if c.get('home') is not None:
-                e['home'] = {'eur': r4(c['home']), 'src': c.get('home_src'), 'period': HOME.get('period')}
-            if c.get('ratio'):
-                e['dc_to_home'] = round(c['ratio'], 2)
-        oc = official.get(cc)
-        if oc:
-            e['official'] = {k: oc[k] for k in ('n', 'unit', 'source', 'date', 'url') if oc.get(k) is not None}
-        items.append(e)
 
-        cities = []
-        for gid, n in d['city_pages']:
-            info = d['city_info'][str(gid)]
-            name = N.city_name(info, 'en')
-            en_city[gid] = (info, name)
-            cities.append({'gid': gid, 'name': name, 'slug': N.city_slugs[(cc, gid)], 'lat': info['lat'], 'lon': info['lon'], 'n': n,
-                           'pop': info.get('pop') or None})
-        nets, seen = [], set()
-        for net, n in list(st['nets']) + [x for x in d['net_pages'] if x[0] not in {y for y, _ in st['nets']}]:
-            if net in seen:
-                continue
-            seen.add(net)
-            net_keys.add(net)
-            nets.append({'key': net, 'name': N.net_name(net, 'en'), 'slug': N.net_slug(net), 'n': n, 'page': (cc, net) in site.net_pages})
-        cd = {'schema': SCHEMA, 'cc': cc, 'layer_date': wc.date, 'cities': cities, 'networks': nets,
-              'power': st.get('power'), 'sources': st.get('sources') or []}
-        if M and cc in M.countries:
-            rows = [tariff_row(r) for r in M.rows if r['cc'] == cc]
-            for r in rows:
-                if psite and (cc, r['network']) in psite.slug:
-                    r['slug'] = psite.slug[(cc, r['network'])][1]
-            cd['tariffs'] = rows
-            cd['tariffs_updated'] = M.T['updated']
-        pay = {}
-        apps = [a['id'] for a in P['apps'] if cc in a['countries']]
-        if apps:
-            pay['apps'] = apps
-        t = (P.get('tolls') or {}).get(cc)
-        if t:
-            pay['toll'] = {k: t[k] for k in ('system', 'url', 'operator', 'checked') if t.get(k)}
-        if cc in pay_countries and M:
-            import world_pay
-            pay['networks'] = [{'key': k, 'dc50': v.get('dc50') or 0} for k, v in world_pay.pay_order(M.W['networks'].get(cc, {}))[:10]]
-        if pay:
-            cd['pay'] = pay
-        files['country'][cc] = w.put(f'country/{cc}.json', cd)
-    hs = hub['stats']
-    world = {'places': sum(by_cc.values()) if by_cc else None, 'countries': len(by_cc) or None, 'public': hs['n'], 'dc50': hs['dc50'],
-             'hpc': hs['hpc'], 'networks': hs['n_nets'], 'country_pages': len(cpages), 'city_pages': hub.get('n_city_pages'),
-             'network_pages': hub.get('n_net_pages')}
-    files['countries'] = w.put('countries.json', {'schema': SCHEMA, 'layer_date': wc.date, 'world': world, 'items': items})
+            cities = []
+            for gid, n in d['city_pages']:
+                info = d['city_info'][str(gid)]
+                name = N.city_name(info, 'en')
+                en_city[gid] = (info, name)
+                cities.append({'gid': gid, 'name': name, 'slug': N.city_slugs[(cc, gid)], 'lat': info['lat'], 'lon': info['lon'], 'n': n,
+                               'pop': info.get('pop') or None})
+            nets, seen = [], set()
+            for net, n in list(st['nets']) + [x for x in d['net_pages'] if x[0] not in {y for y, _ in st['nets']}]:
+                if net in seen:
+                    continue
+                seen.add(net)
+                net_keys.add(net)
+                nets.append({'key': net, 'name': N.net_name(net, 'en'), 'slug': N.net_slug(net), 'n': n, 'page': (cc, net) in site.net_pages})
+            cd = {'schema': SCHEMA, 'cc': cc, 'layer_date': wc.date, 'cities': cities, 'networks': nets,
+                  'power': st.get('power'), 'sources': [{'id': k, 'n': n} for k, n in (st.get('sources') or [])]}
+            if M and cc in M.countries:
+                rows = [tariff_row(r) for r in M.rows if r['cc'] == cc]
+                for r in rows:
+                    if psite and (cc, r['network']) in psite.slug:
+                        r['slug'] = psite.slug[(cc, r['network'])][1]
+                cd['tariffs'] = rows
+                cd['tariffs_updated'] = M.T['updated']
+            pay = {}
+            apps = [a['id'] for a in P['apps'] if cc in a['countries']]
+            if apps:
+                pay['apps'] = apps
+            t = (P.get('tolls') or {}).get(cc)
+            if t:
+                pay['toll'] = {k: t[k] for k in ('system', 'url', 'operator', 'checked') if t.get(k)}
+            if cc in pay_countries and M:
+                import world_pay
+                pay['networks'] = [{'key': k, 'dc50': v.get('dc50') or 0} for k, v in world_pay.pay_order(M.W['networks'].get(cc, {}))[:10]]
+            if pay:
+                cd['pay'] = pay
+            files['country'][cc] = w.put(f'country/{cc}.json', cd)
+        hs = hub['stats']
+        world = {'places': sum(by_cc.values()) if by_cc else None, 'countries': len(by_cc) or None, 'public': hs['n'], 'dc50': hs['dc50'],
+                 'hpc': hs['hpc'], 'networks': hs['n_nets'], 'country_pages': len(cpages), 'city_pages': hub.get('n_city_pages'),
+                 'network_pages': hub.get('n_net_pages')}
+        files['countries'] = w.put('countries.json', {'schema': SCHEMA, 'layer_date': wc.date, 'world': world, 'items': items})
 
-    # ---------------- prices.json
-    if M:
-        cars = M.cars()
-        import world_prices as WP
-        pc = []
-        for cc, c in M.countries.items():
-            if not c['nets_priced'] and c.get('home') is None:
-                continue
-            row = {'cc': cc, 'indexed': bool(c['indexed']), 'networks_priced': len(c['nets_priced']), 'networks_checked': len(c['nets_checked'])}
-            ps = price_summary(c)
-            if ps:
-                row['prices'] = ps
-            if c.get('home') is not None:
-                row['home'] = r4(c['home'])
-            if c.get('ratio'):
-                row['dc_to_home'] = round(c['ratio'], 2)
-            cost = [[None if v is None else round(v, 2) for v in M.profile_cost(c, car['cons'])] for car in cars]
-            if any(v is not None for cs in cost for v in cs):
-                row['cost_100km'] = cost             # EUR; rows = cars, columns = profiles
-            pc.append(row)
-        hist = []
-        hd = WORLD / 'index_history'
-        for f in sorted(hd.glob('*.json')) if hd.exists() else []:
-            h = json.load(open(f, encoding='utf-8'))
-            hist.append({'month': h['month'], 'europe': h.get('europe'), 'europe_n': h.get('europe_n'),
-                         'countries': {cc: {k: v.get(k) for k in ('ac', 'dc', 'hpc', 'home') if v.get(k) is not None} for cc, v in (h.get('countries') or {}).items()}})
-        files['prices'] = w.put('prices.json', {
-            'schema': SCHEMA, 'updated': M.T['updated'], 'month': M.month, 'fx_date': M.FX['date'], 'home_period': HOME.get('period'),
-            'unit': 'EUR/kWh, VAT included, ad hoc', 'europe': {k: r4(v) for k, v in M.europe.items()}, 'europe_n': M.europe_n,
-            'countries': pc, 'cars': [{'name': c['name'], 'kwh_100km': c['cons']} for c in cars],
-            'profiles': [{'key': k, 'home': a, 'ac': b, 'dc': c_} for k, a, b, c_ in WP.PROFILES], 'history': hist,
-            'rules': {'stale_days': WP.STALE_DAYS, 'min_cover': WP.MIN_COVER}})
+        # ---------------- prices.json
+        if M:
+            cars = M.cars()
+            import world_prices as WP
+            pc = []
+            for cc, c in M.countries.items():
+                if not c['nets_priced'] and c.get('home') is None:
+                    continue
+                row = {'cc': cc, 'indexed': bool(c['indexed']), 'networks_priced': len(c['nets_priced']), 'networks_checked': len(c['nets_checked'])}
+                ps = price_summary(c)
+                if ps:
+                    row['prices'] = ps
+                if c.get('home') is not None:
+                    row['home'] = c['home']
+                if c.get('ratio'):
+                    row['dc_to_home'] = c['ratio']
+                cost = [list(M.profile_cost(c, car['cons'])) for car in cars]
+                if any(v is not None for cs in cost for v in cs):
+                    row['cost_100km'] = cost             # EUR; rows = cars, columns = profiles
+                pc.append(row)
+            hist = []
+            hd = WORLD / 'index_history'
+            for f in sorted(hd.glob('*.json')) if hd.exists() else []:
+                h = json.load(open(f, encoding='utf-8'))
+                hist.append({'month': h['month'], 'europe': h.get('europe'), 'europe_n': h.get('europe_n'),
+                             'countries': {cc: {k: v.get(k) for k in ('ac', 'dc', 'hpc', 'home') if v.get(k) is not None} for cc, v in (h.get('countries') or {}).items()}})
+            files['prices'] = w.put('prices.json', {
+                'schema': SCHEMA, 'updated': M.T['updated'], 'month': M.month, 'fx_date': M.FX['date'], 'home_period': HOME.get('period'),
+                'unit': 'EUR/kWh, VAT included, ad hoc', 'europe': dict(M.europe), 'europe_n': M.europe_n,
+                'countries': pc, 'cars': [{'name': c['name'], 'kwh_100km': c['cons']} for c in cars],
+                'profiles': [{'key': k, 'home': a, 'ac': b, 'dc': c_} for k, a, b, c_ in WP.PROFILES], 'history': hist,
+                'rules': {'stale_days': WP.STALE_DAYS, 'min_cover': WP.MIN_COVER}})
 
-    # ---------------- pay.json, routes.json, sources.json, mask
-    files['pay'] = w.put('pay.json', {
-        'schema': SCHEMA, 'updated': P['updated'],
-        'afir': {'url': P['afir']['url'], 'url_consolidated': P['afir'].get('url_consolidated'), 'checked': P['afir']['checked'],
-                 'points': [{'i': i, 'para': x.get('para')} for i, x in enumerate(P['afir']['points'])]},
-        'apps': [{'i': i, **{k: a.get(k) for k in ('id', 'name', 'maker', 'url', 'url2', 'checked', 'list_complete', 'countries') if a.get(k) is not None}}
-                 for i, a in enumerate(P['apps'])],
-        'tolls': {cc: {k: t[k] for k in ('system', 'url', 'operator', 'checked') if t.get(k)} for cc, t in (P.get('tolls') or {}).items()},
-        'countries': sorted(pay_countries)})
-    routes = []
-    for rt in RT['routes']:
-        routes.append({'id': rt['id'], 'waypoints': [[n, la, lo] for n, la, lo in rt['waypoints']], 'km': rt['km'], 'km_straight': rt['km_straight'],
-                       'n_fast': rt['n_fast'], 'n_hpc': rt['n_hpc'], 'gaps': rt['gaps'], 'countries': rt.get('countries'),
-                       'stops': [{k: s.get(k) for k in ('pid', 'km', 'off_km', 'lat', 'lon', 'cls', 'kw', 'net', 'name', 'cc', 'pts')} for s in rt['stops']]})
-    files['routes'] = w.put('routes.json', {'schema': SCHEMA, 'layer_date': RT.get('layer_date'), 'rule': RT.get('rule'), 'routes': routes})
-    mp = os.environ.get('BV_WORLD_MANIFEST')   # the manifest of the data package (sources with licences); optional
-    man = json.load(open(mp, encoding='utf-8')) if mp and Path(mp).exists() else {}
-    src = {'schema': SCHEMA, 'layer_date': wc.date, 'attribution': man.get('attribution'), 'map': man.get('sources') or wc.sources,
-           'kinds': {k: v.get('kind') for k, v in wc.sources.items() if v.get('kind')},
-           'prices': {'tariffs': 'published price lists of the networks (source of every row in country/<CC>.json → tariffs[].source)',
-                      'home_electricity': HOME.get('source'), 'fx': {'source': FX.get('source'), 'date': FX.get('date')}},
-           'mask_rs': {'name': 'Natural Earth 1:10m Admin 0 – Countries', 'licence': 'public domain', 'url': 'https://www.naturalearthdata.com/'},
-           'open_data': {'licence': 'ODbL 1.0', 'licence_url': 'https://opendatacommons.org/licenses/odbl/1-0/', 'download': G.SITE + links(G, ['en'])['en']['download']}}
-    files['sources'] = w.put('sources.json', src)
-    # the price line of a place card: the site's own file of the map (world_prices.prepare), listed, not copied
-    mj = (PR or {}).get('map_json')
-    if mj and (G.OUT / mj.lstrip('/')).exists():
-        raw = (G.OUT / mj.lstrip('/')).read_bytes()
-        h = hashlib.sha256(raw).hexdigest()
-        files['card_prices'] = {'path': f'{mj}?v={h[:10]}', 'sha256': h, 'bytes': len(raw)}
-    mg, mbbox = mask_rs()
-    files['mask_rs'] = w.put('mask_rs.geojson', None, raw=_dump(mg))
+        # ---------------- pay.json, routes.json, sources.json, mask
+        files['pay'] = w.put('pay.json', {
+            'schema': SCHEMA, 'updated': P['updated'],
+            'afir': {'url': P['afir']['url'], 'url_consolidated': P['afir'].get('url_consolidated'), 'checked': P['afir']['checked'],
+                     'points': [{'i': i, 'para': x.get('para')} for i, x in enumerate(P['afir']['points'])]},
+            'apps': [{'i': i, **{k: a.get(k) for k in ('id', 'name', 'maker', 'url', 'url2', 'checked', 'list_complete', 'countries') if a.get(k) is not None}}
+                     for i, a in enumerate(P['apps'])],
+            'tolls': {cc: {k: t[k] for k in ('system', 'url', 'operator', 'checked') if t.get(k)} for cc, t in (P.get('tolls') or {}).items()},
+            'countries': sorted(pay_countries)})
+        routes = []
+        for rt in RT['routes']:
+            routes.append({'id': rt['id'], 'waypoints': [{'name': n, 'lat': la, 'lon': lo} for n, la, lo in rt['waypoints']], 'km': rt['km'],
+                           'km_straight': rt['km_straight'], 'n_fast': rt['n_fast'], 'n_hpc': rt['n_hpc'],
+                           'gaps': [{'from_km': a, 'to_km': b} for a, b in rt['gaps']],
+                           'countries': [{'cc': c['cc'], 'n': c['n'], 'hpc': c['hpc'], 'nets': [{'name': k, 'n': n} for k, n in c.get('nets') or []]}
+                                         for c in rt.get('countries') or []],
+                           'stops': [{k: s.get(k) for k in ('pid', 'km', 'off_km', 'lat', 'lon', 'cls', 'kw', 'net', 'name', 'cc', 'pts')} for s in rt['stops']]})
+        files['routes'] = w.put('routes.json', {'schema': SCHEMA, 'layer_date': RT.get('layer_date'), 'rule': RT.get('rule'), 'routes': routes})
+        mp = os.environ.get('BV_WORLD_MANIFEST')   # the manifest of the data package (sources with licences); optional
+        man = json.load(open(mp, encoding='utf-8')) if mp and Path(mp).exists() else {}
+        attribution = man.get('attribution')
+        if not attribution:   # no data manifest in this build: the same line from the sources of the layer (sources_pages.json)
+            used = [k for k, _ in hs.get('sources') or [] if k in wc.sources]
+            attribution = ' · '.join(dict.fromkeys(wc.sources[k].get('attribution') or wc.sources[k]['name'] for k in used))
+            print('world app feed: WARNING BV_WORLD_MANIFEST is not set — attribution and licences come from sources_pages.json')
+        if not attribution:
+            raise SystemExit('world app feed: no attribution line for the map data (ODbL / CC BY need it)')
+        src = {'schema': SCHEMA, 'layer_date': wc.date, 'attribution': attribution, 'map': man.get('sources') or wc.sources,
+               'kinds': {k: v.get('kind') for k, v in wc.sources.items() if v.get('kind')},
+               'prices': {'tariffs': 'published price lists of the networks (source of every row in country/<CC>.json → tariffs[].source)',
+                          'home_electricity': HOME.get('source'), 'fx': {'source': FX.get('source'), 'date': FX.get('date')}},
+               'mask_rs': {'name': 'Natural Earth 1:10m Admin 0 – Countries', 'licence': 'public domain', 'url': 'https://www.naturalearthdata.com/'},
+               'open_data': {'licence': 'ODbL 1.0', 'licence_url': 'https://opendatacommons.org/licenses/odbl/1-0/', 'download': G.SITE + links(G, ['en'])['en']['download']}}
+        files['sources'] = w.put('sources.json', src)
+        # the price line of a place card: the site's own file of the map (world_prices.prepare), listed, not copied
+        mj = (PR or {}).get('map_json')
+        if mj and (G.OUT / mj.lstrip('/')).exists():
+            raw = (G.OUT / mj.lstrip('/')).read_bytes()
+            h = hashlib.sha256(raw).hexdigest()
+            files['card_prices'] = {'path': f'{mj}?v={h[:10]}', 'sha256': h, 'bytes': len(raw)}
+        mg, mbbox = mask_rs()
+        files['mask_rs'] = w.put('mask_rs.geojson', None, raw=_dump(mg))
 
-    # ---------------- names/<lang>.json, strings/<lang>.json
-    app_s, app_fb = load_app_strings(langs)
-    site_s = {part: I.load(part, tuple(langs)) for part in STRING_PARTS}
-    cn = {r['cc']: r for r in csv.DictReader(open(WORLD / 'names' / 'countries.csv', encoding='utf-8'))}
-    all_cc = [x['cc'] for x in items]
-    import world_pay
-    for l in langs:
-        countries = {}
-        for cc in all_cc:
-            if cc not in cn:
-                continue
-            e = {'name': N.country(cc, l), 'in': N.country_u(cc, l)}
-            if cc in cpages and site.has(cc, l):
-                e['slug'] = N.country_slug(cc, l)
-            countries[cc] = e
-        cities = {}
-        if l != 'en':
-            for gid, (info, en) in en_city.items():
-                nm = N.city_name(info, l)
-                if nm != en:
-                    cities[str(gid)] = nm
-        nets = {k: N.net_name(k, l) for k in sorted(net_keys) if N.net_name(k, l) != N.net_name(k, 'en')}
-        rnames = {}
-        for ri, rt in enumerate(RT['routes']):
-            rnames[rt['id']] = {'title': PAYR.route_title(rt, l) if PAYR else None,
-                                'waypoints': [world_pay.town(x[0], l) for x in rt['waypoints']],
-                                'stops': [I.data_text(l, 'routes', f'routes[{ri}].stops[{si}].city', s['city']) if isinstance(s.get('city'), dict) else None
-                                          for si, s in enumerate(rt['stops'])]}
-        names = {'schema': SCHEMA, 'lang': l, 'countries': countries, 'cities': cities, 'networks': nets, 'routes': rnames,
-                 'regions': {r: site_s['home'][l]['tab_' + r] for r in REG['order'] if site_s['home'][l].get('tab_' + r)}}
-        files['names'][l] = w.put(f'names/{l}.json', names)
-        st = {'schema': SCHEMA, 'lang': l, 'app': app_s[l], 'app_english': l in app_fb}
-        for part in STRING_PARTS:
-            st[part] = site_s[part][l]
-        pd = {}
-        if PAYR:
-            for i, t in enumerate(PAYR.afir_points(l)):
-                pd[f'afir.points[{i}]'] = t
-            for i, a in enumerate(P['apps']):
-                t = PAYR.app_note(i, a, l)
-                if t:
-                    pd[f'apps[{i}].note'] = t
-            for cc in (P.get('tolls') or {}):
-                t = PAYR.toll(cc, l)
-                if t and t.get('note'):
-                    pd[f'tolls.{cc}.note'] = t['note']
-        st['pay_data'] = pd
-        files['strings'][l] = w.put(f'strings/{l}.json', st)
+        # ---------------- names/<lang>.json, strings/<lang>.json
+        app_s, app_fb = load_app_strings(langs)
+        site_s = {part: I.load(part, tuple(langs)) for part in STRING_PARTS}
+        cn = {r['cc']: r for r in csv.DictReader(open(WORLD / 'names' / 'countries.csv', encoding='utf-8'))}
+        all_cc = [x['cc'] for x in items]
+        import world_pay
+        for l in langs:
+            countries = {}
+            for cc in all_cc:
+                if cc not in cn:
+                    continue
+                e = {'name': N.country(cc, l), 'in': N.country_u(cc, l)}
+                if cc in cpages and site.has(cc, l):
+                    e['slug'] = N.country_slug(cc, l)
+                countries[cc] = e
+            cities = {}
+            if l != 'en':
+                for gid, (info, en) in en_city.items():
+                    nm = N.city_name(info, l)
+                    if nm != en:
+                        cities[str(gid)] = nm
+            nets = {k: N.net_name(k, l) for k in sorted(net_keys) if N.net_name(k, l) != N.net_name(k, 'en')}
+            rnames = {}
+            for ri, rt in enumerate(RT['routes']):
+                rnames[rt['id']] = {'title': PAYR.route_title(rt, l) if PAYR else None,
+                                    'waypoints': [world_pay.town(x[0], l) for x in rt['waypoints']],
+                                    'stops': [I.data_text(l, 'routes', f'routes[{ri}].stops[{si}].city', s['city']) if isinstance(s.get('city'), dict) else ''
+                                              for si, s in enumerate(rt['stops'])]}
+            names = {'schema': SCHEMA, 'lang': l, 'countries': countries, 'cities': cities, 'networks': nets, 'routes': rnames,
+                     'regions': {r: site_s['home'][l]['tab_' + r] for r in REG['order'] if site_s['home'][l].get('tab_' + r)}}
+            files['names'][l] = w.put(f'names/{l}.json', names)
+            st = {'schema': SCHEMA, 'lang': l, 'app': app_s[l], 'app_english': l in app_fb}
+            for part in STRING_PARTS:
+                st[part] = site_s[part][l]
+            pd = {}
+            if PAYR:
+                for i, t in enumerate(PAYR.afir_points(l)):
+                    pd[f'afir.points[{i}]'] = t
+                for i, a in enumerate(P['apps']):
+                    t = PAYR.app_note(i, a, l)
+                    if t:
+                        pd[f'apps[{i}].note'] = t
+                for cc in (P.get('tolls') or {}):
+                    t = PAYR.toll(cc, l)
+                    if t and t.get('note'):
+                        pd[f'tolls.{cc}.note'] = t['note']
+            st['pay_data'] = pd
+            files['strings'][l] = w.put(f'strings/{l}.json', st)
 
-    # ---------------- manifest.json
-    mt = cfg.get('map_theme') or {}
-    flags = dict(FLAGS, reports=bool(cfg.get('reports_api')), checkins=bool(cfg.get('checkins_api')))
-    manifest = {
-        'schema': SCHEMA, 'generated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'site': G.SITE, 'layer_date': wc.date,
-        'public': bool(wc.public), 'langs': langs, 'minApp': MIN_APP, 'flags': flags,
-        'map': {'data_base': cfg['data_base'], 'latest': cfg['data_base'].rstrip('/') + '/latest.json',
-                'reports_api': cfg.get('reports_api') or None, 'checkins_api': cfg.get('checkins_api') or None,
-                'style': mt.get('style'), 'style_dark': mt.get('style_dark'), 'default_theme': {'tamna': 'dark', 'svetla': 'light'}.get(mt.get('default'), 'dark'),
-                'dark_paint': mt.get('dark_paint') or {},
-                'tiles': {'layer': 'sites', 'id': 'i', 'power': 'p', 'network': 'o', 'confidence': 'c', 'access': 'a', 'sources': 's'},
-                'view': {'center': [12.0, 50.0], 'zoom': 3.4}, 'label_zoom': 12, 'clusters': False},
-        'languages': languages(langs), 'fx': {'base': 'EUR', 'date': FX.get('date'), 'source': FX.get('source'), 'rates': FX.get('rates')},
-        'regions': {'order': REG['order'], 'countries': {r: REG['regions'][r].split() for r in REG['order']}, 'tz': {k: v for k, v in REG.get('tz', {}).items() if k != 'about'}},
-        'profiles': {'default': {'kind': 'world', 'tabs': list(TABS['world'])},
-                     'RS': {'kind': 'full', 'tabs': list(TABS['full']), 'manifest': RS_MANIFEST, 'languages': ['sr', 'en', 'ru'], 'currency': 'RSD',
-                            'mask': 'mask_rs', 'bbox': mbbox}},
-        'guides': {x['code']: (G.SITE + x['url'] if str(x.get('url', '')).startswith('/') else x.get('url')) for x in G.countries if x.get('url')},
-        'counts': {'countries': len(items), 'country_files': len(files['country']), 'routes': len(routes), 'languages': len(langs)},
-        'files': files, 'links': links(G, langs)}
-    w.put('manifest.json', None, raw=json.dumps(manifest, ensure_ascii=False, separators=(',', ':')))
+        # ---------------- manifest.json
+        mt = cfg.get('map_theme') or {}
+        flags = dict(FLAGS, reports=bool(cfg.get('reports_api')), checkins=bool(cfg.get('checkins_api')))
+        manifest = {
+            'schema': SCHEMA, 'generated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'site': G.SITE, 'layer_date': wc.date,
+            'public': bool(wc.public), 'langs': langs, 'minApp': MIN_APP, 'flags': flags,
+            'map': {'data_base': cfg['data_base'], 'latest': cfg['data_base'].rstrip('/') + '/latest.json',
+                    'reports_api': cfg.get('reports_api') or None, 'checkins_api': cfg.get('checkins_api') or None,
+                    'style': mt.get('style'), 'style_dark': mt.get('style_dark'), 'default_theme': {'tamna': 'dark', 'svetla': 'light'}.get(mt.get('default'), 'dark'),
+                    'dark_paint': mt.get('dark_paint') or {},
+                    'tiles': {'layer': 'sites', 'id': 'i', 'power': 'p', 'network': 'o', 'confidence': 'c', 'access': 'a', 'sources': 's'},
+                    'view': {'lat': 50.0, 'lon': 12.0, 'zoom': 3.4}, 'label_zoom': 12, 'clusters': False},
+            'languages': languages(langs), 'fx': {'base': 'EUR', 'date': FX.get('date'), 'source': FX.get('source'), 'rates': FX.get('rates')},
+            'regions': {'order': REG['order'], 'countries': {r: REG['regions'][r].split() for r in REG['order']}, 'tz': {k: v for k, v in REG.get('tz', {}).items() if k != 'about'}},
+            'profiles': {'default': {'kind': 'world'}, 'RS': dict(FULL['RS'], kind='full', bbox=mbbox)},
+            'guides': {x['code']: (G.SITE + x['url'] if str(x.get('url', '')).startswith('/') else x.get('url')) for x in G.countries if x.get('url')},
+            'counts': {'countries': len(items), 'country_files': len(files['country']), 'routes': len(routes), 'languages': len(langs)},
+            'files': files, 'links': links(G, langs)}
+        w.put('manifest.json', None, raw=json.dumps(manifest, ensure_ascii=False, separators=(',', ':')))
+        return manifest, items, files, app_fb
+
+    w = Writer(G.OUT)
+    manifest, items, files, app_fb = write(w)
     blob = ' '.join(p.read_text(encoding='utf-8') for p in w.dir.rglob('*') if p.is_file()).lower()
     bad = [x for x in FORBIDDEN if x in blob]
     if bad or w.total > BUDGET:
         shutil.rmtree(w.dir, ignore_errors=True)
         raise SystemExit(f'world app feed: forbidden word in the feed: {bad}' if bad else
                          f'world app feed: {w.total} bytes — above the budget of {BUDGET} (docs/APP_WORLD_FEED.md §7)')
+    if strict():   # previews and CI: the same data must give the same bytes (the apps download by sha256)
+        w2 = Writer(G.OUT, 'v1.chk')
+        write(w2)
+        diff = [str(f.relative_to(w.dir)) for f in sorted(w.dir.rglob('*')) if f.is_file() and f.name != 'manifest.json'
+                and f.read_bytes() != (w2.dir / f.relative_to(w.dir)).read_bytes()]
+        n2 = sum(1 for f in w2.dir.rglob('*') if f.is_file())
+        m1, m2 = (dict(json.load(open(x.dir / 'manifest.json', encoding='utf-8')), generated='') for x in (w, w2))
+        if m1 != m2:
+            diff.append('manifest.json')
+        shutil.rmtree(w2.dir, ignore_errors=True)
+        if diff or n2 != sum(1 for f in w.dir.rglob('*') if f.is_file()):
+            shutil.rmtree(w.dir, ignore_errors=True)
+            raise SystemExit(f'world app feed: two passes over the same data differ: {diff[:5]}')
     w.commit()
     print(f"world app feed: {len(items)} countries ({len(files['country'])} with a file), {len(langs)} languages, "
           f"{sum(1 for _ in w.dir.rglob('*.json*'))} files, {w.total // 1024} KB of {BUDGET // 1024} KB; app strings in English: {', '.join(app_fb) or '—'}")
@@ -461,9 +503,12 @@ def well_known(G, langs):
     for l in langs:
         s = I.slugs(l)
         comps.append({'/': s['embed'] + '*', 'exclude': True})
+        for k in ('download', 'about'):                     # under the directory, but pages of the site (no native screen)
+            comps.append({'/': s['hub'] + s[k] + '/*', 'exclude': True})
         paths += [s[k] for k in APP_LINKS]
     for p in sorted(set(paths)):
-        comps.append({'/': p + '*'})
+        comps.append({'/': p.rstrip('/')})                  # /map
+        comps.append({'/': p + '*'})                        # /map/ and everything under it
     aasa = {'applinks': {'details': [{'appIDs': [APP_ID_IOS], 'components': comps}]}}
     (wk / 'apple-app-site-association').write_text(json.dumps(aasa, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     src = ROOT / 'static' / '.well-known' / 'assetlinks.json'   # one list of certificates for blokvolt.rs and blokvolt.com

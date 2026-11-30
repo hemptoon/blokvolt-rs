@@ -36,6 +36,16 @@ def text_of(p):
     return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', h)).replace('&nbsp;', ' ').replace(' ', ' ')
 
 
+def price_tiles(html):
+    """{ac|dc|hpc: (data-e, shown text)} of the price tiles of a price page (English)."""
+    out = {}
+    for label, e, shown in re.findall(r'<div class="fact"><span>([^<]+)</span><b><span class="pz" data-e="([^"]+)"[^>]*>([^<]+)</span></b></div>', html):
+        k = 'hpc' if label.startswith('HPC') else 'dc' if label.startswith('DC') else 'ac' if label.startswith('AC') else None
+        if k and k not in out:
+            out[k] = (e, shown)
+    return out
+
+
 def main(dist, pages=None):
     dist = Path(dist)
     app = dist / 'app' / 'v1'
@@ -48,8 +58,9 @@ def main(dist, pages=None):
     chk(m['map']['data_base'].startswith('https://') and m['map']['data_base'].endswith('/'), 'map.data_base is an https folder')
     chk(m['profiles']['RS']['manifest'] == F.RS_MANIFEST and m['profiles']['RS'].get('mask') == 'mask_rs' and len(m['profiles']['RS'].get('bbox') or []) == 4,
         'profiles.RS names the Serbian manifest, the mask and its frame')
-    chk(m['profiles']['default'].get('tabs') == list(F.TABS['world']) and m['profiles']['RS'].get('tabs') == list(F.TABS['full']),
-        'profiles name their tabs (world: map, prices, travel, more; full: map, prices, cars, guides, more)')
+    chk(m['profiles']['default'] == {'kind': 'world'} and m['profiles']['RS'].get('kind') == 'full' and 'tabs' not in m['profiles']['RS'],
+        'profiles carry data only: the kind, the feed, languages, currency, mask (no tabs, no functions)')
+    chk(set(m['map']['view']) == {'lat', 'lon', 'zoom'}, 'map.view is {lat, lon, zoom}')
     langs = m['langs']
     chk(langs[:1] == ['en'] and len(langs) == len(set(langs)), 'langs start with en, no repeats')
     reg = {x['code']: x for x in m['languages']}
@@ -133,10 +144,11 @@ def main(dist, pages=None):
         if not (slug and page.exists()):
             chk(False, f"{x['cc']}: no English country page {L['hub']}{slug}/")
             continue
-        t = text_of(page)
+        html = page.read_text(encoding='utf-8')
         n_pages += 1
-        for k in ('places', 'public', 'dc50', 'hpc'):
-            chk(fmt(x[k]) in t, f"{x['cc']}: {k} = {fmt(x[k])} is on {L['hub']}{slug}/")
+        tiles = dict(re.findall(r'<div class="fact"><span>([^<]+)</span><b>([^<]+)</b></div>', html))
+        for k, key in (('places', 'st_places'), ('public', 'st_public'), ('dc50', 'st_dc50_pub'), ('hpc', 'st_hpc_pub')):
+            chk(tiles.get(en['pages'][key]) == fmt(x[k]), f"{x['cc']}: tile «{en['pages'][key]}» is {tiles.get(en['pages'][key])}, the feed has {fmt(x[k])}")
         cd = json.load(open(app / 'country' / f"{x['cc']}.json", encoding='utf-8'))
         chk(len(cd['cities']) == x['cities'] and all(c['slug'] and c['name'] for c in cd['cities']), f"{x['cc']}: cities of the file = cities of the list")
         chk(len({c['slug'] for c in cd['cities']}) == len(cd['cities']), f"{x['cc']}: city slugs are unique")
@@ -148,8 +160,12 @@ def main(dist, pages=None):
             pp = dist / (L['prices'] + f'{slug}/index.html').lstrip('/')
             chk(pp.exists() and bool(cd.get('tariffs')), f"{x['cc']}: price page and tariff rows")
             n_prices += 1
-            if pp.exists() and x.get('prices', {}).get('dc'):
-                chk(f"{x['prices']['dc']['eur']:.2f}" in text_of(pp), f"{x['cc']}: DC price {x['prices']['dc']['eur']:.2f} is on the price page")
+            if pp.exists():
+                got = price_tiles(pp.read_text(encoding='utf-8'))
+                for k in ('ac', 'dc', 'hpc'):
+                    v = (x.get('prices') or {}).get(k, {}).get('eur')
+                    want = None if v is None else (f'{v:.4f}', f'€{v:.{3 if abs(v) < 0.1 else 2}f}/kWh')
+                    chk(got.get(k) == want, f"{x['cc']}: price {k} on the page {got.get(k)}, from the feed {want}")
         else:
             chk(not (dist / (L['prices'] + f'{slug}/index.html').lstrip('/')).exists(), f"{x['cc']}: no price page, as the feed says")
         if x.get('has_pay'):
@@ -160,15 +176,44 @@ def main(dist, pages=None):
         bc = {p['cc']: p for p in idx['pages'] if p['type'] == 'country'}
         chk(set(bc) == {x['cc'] for x in with_page}, 'countries with a page = country pages of the bundle')
         chk(all(items[cc]['public'] == p['n'] for cc, p in bc.items()), 'public places = the bundle (index.json n)')
+        for cc, p in bc.items():
+            st = json.load(open(Path(pages) / p['file'], encoding='utf-8'))['stats']
+            chk(all(items[cc][k] == st[k] for k in ('ac', 'dc', 'dc50', 'hpc')) and items[cc]['networks'] == st['n_nets'],
+                f'{cc}: ac, dc, dc50, hpc and networks = the bundle')
         chk(sum(x['cities'] for x in with_page) == idx['counts']['cities'], f"city pages: {sum(x['cities'] for x in with_page)} = {idx['counts']['cities']}")
         chk(m['layer_date'] == idx['date'], 'layer_date = date of the bundle')
     P = json.load(open(app / 'prices.json', encoding='utf-8'))
     hub = dist / (L['prices'] + 'index.html').lstrip('/')
-    if hub.exists() and P['europe'].get('dc'):
-        chk(f"{P['europe']['dc']:.2f}" in text_of(hub), f"the European DC price {P['europe']['dc']:.2f} is on {L['prices']}")
+    if hub.exists():
+        got = price_tiles(hub.read_text(encoding='utf-8'))
+        for k in ('ac', 'dc', 'hpc'):
+            v = P['europe'].get(k)
+            want = None if v is None else (f'{v:.4f}', f'€{v:.{3 if abs(v) < 0.1 else 2}f}/kWh')
+            chk(got.get(k) == want, f'Europe: price {k} on {L["prices"]} {got.get(k)}, from the feed {want}')
     R = json.load(open(app / 'routes.json', encoding='utf-8'))
     for rt in R['routes']:
         chk((dist / (L['routes'] + f"{rt['id']}/index.html").lstrip('/')).exists(), f"route page {rt['id']} exists")
+    S = json.load(open(app / 'sources.json', encoding='utf-8'))
+    chk(bool((S.get('attribution') or '').strip()) and 'OpenStreetMap' in S['attribution'], 'sources.attribution is not empty and names OpenStreetMap')
+    chk(bool(S['map']) and all(v.get('licence') and v.get('name') for v in S['map'].values()), 'every source of the map has a name and a licence')
+    rs = items.get('RS') or {}
+    chk(rs.get('profile') == 'RS', 'Serbia in the world list leads to its own profile')
+    nulls = []
+
+    def no_null(x, where):
+        if isinstance(x, dict):
+            for k, v in x.items():
+                if v is None:
+                    nulls.append(f'{where}.{k}')
+                else:
+                    no_null(v, f'{where}.{k}')
+        elif isinstance(x, list):
+            for v in x:
+                no_null(v, where + '[]')
+    for p in list(app.rglob('*.json')):
+        no_null(json.load(open(p, encoding='utf-8')), p.name)
+    chk(not nulls, f'a value that is not known has no key (null found: {sorted(set(nulls))[:6]})')
+    chk(not (dist / 'app' / 'v1.tmp').exists() and not (dist / 'app' / 'v1.chk').exists(), 'no working folder is left in app/')
     pay = json.load(open(app / 'pay.json', encoding='utf-8'))
     chk(set(pay['countries']) == {x['cc'] for x in with_page if x.get('has_pay')}, 'pay countries = countries with has_pay')
 
@@ -182,6 +227,14 @@ def main(dist, pages=None):
     chk(all(any(c['/'] == m['links'][l][k] + '*' and not c.get('exclude') for c in comp) for l in langs for k in F.APP_LINKS),
         'apple-app-site-association: every app section of every language')
     chk(comp[0].get('exclude') and comp[0]['/'] == '/app/*', 'apple-app-site-association: the feed itself stays in the browser')
+    first_open = next(i for i, c in enumerate(comp) if not c.get('exclude'))
+    chk(all(c.get('exclude') for c in comp[:first_open]) and not any(c.get('exclude') for c in comp[first_open:]),
+        'apple-app-site-association: every exclusion stands before the first opened path')
+    chk(all({'/': m['links'][l][k] + '*', 'exclude': True} in comp for l in langs for k in ('download', 'about_data')),
+        'apple-app-site-association: download and about-data pages stay in the browser')
+    rs_a = json.load(open(ROOT / 'static' / '.well-known' / 'apple-app-site-association', encoding='utf-8'))['applinks']['details'][0]['components']
+    chk(rs_a[0] == {'/': '/*.xml', 'exclude': True} and rs_a[1] == {'/': '/*.json', 'exclude': True} and {'/': '/vesti/rss.xml', 'exclude': True} in rs_a,
+        'www.blokvolt.rs association: feeds and data files stay in the browser, first')
     al = json.load(open(wk / 'assetlinks.json', encoding='utf-8'))
     chk(al[0]['target']['package_name'] == 'rs.blokvolt.app' and al[0]['target']['sha256_cert_fingerprints'], 'assetlinks.json names the app and its certificates')
     chk((dist / '.nojekyll').exists(), '.nojekyll is in the build (GitHub Pages serves .well-known)')
