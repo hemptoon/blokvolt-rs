@@ -16,8 +16,11 @@ check(P({ h: '' }).h === '(direct)', 'no referrer → (direct)');
 check(P({ h: 'localhost' }).h === '(local)' && P({ h: '192.168.1.5' }).h === '(local)', 'local hosts grouped');
 for (const h of ['a b.com', 'x'.repeat(90) + '.com', 'evil.com/path', 'ana@mail.com', '<script>', 'com']) check(P({ h }).error === 'host', 'bad host ' + h.slice(0, 20), P({ h }));
 check(P({ h: 'a.rs', k: 'cene' }).error === 'kind', 'unknown widget');
-check(P({ h: 'a.rs', l: 'de' }).error === 'lang', 'unknown language');
-check(!P({ h: 'a.rs', l: 'ru' }).error, 'ru ok');
+// the widget sends the language of its page; the world layer has more languages than sr/en/ru (until 01.12.2026 the
+// views of the other languages were refused with "lang"): a registry language is counted as it is, anything else as en
+check(!P({ h: 'a.rs', l: 'ru' }).error && P({ h: 'a.rs', l: 'ru' }).l === 'ru', 'ru ok');
+for (const l of ['de', 'fr', 'pt', 'fi']) check(!P({ h: 'a.rs', l }).error && P({ h: 'a.rs', l }).l === l, 'widget language ' + l + ' counted as it is', P({ h: 'a.rs', l }));
+for (const l of ['xx', 'DE', '<script>', '', null, 5]) check(!P({ h: 'a.rs', l }).error && P({ h: 'a.rs', l }).l === 'en', 'widget language ' + JSON.stringify(l) + ' → en (the counter keeps a short list of languages)', P({ h: 'a.rs', l }));
 check(vzParse([]).error === 'json' && vzParse(null).error === 'json', 'not an object');
 console.log(fails ? `${fails} FAIL` : 'vidzet_world_test: ALL OK');
 process.exit(fails ? 1 : 0);

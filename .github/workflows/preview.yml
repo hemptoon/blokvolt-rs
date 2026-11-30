@@ -69,6 +69,7 @@ jobs:
           python3 scripts/world_embed.py selftest
           python3 scripts/world_search.py selftest
           node scripts/qa/vidzet_world_test.mjs
+          node --no-warnings scripts/qa/svet_lang_test.mjs
           python3 content/world/names/check_names.py
           BV_WORLD_PREVIEW=1 BV_WORLD_PAGES="$PAGES" BV_WORLD_MANIFEST="$MANIFEST" BV_WORLD_DATA=/world-data/ python3 scripts/gen_com.py
           mkdir -p dist-com/world-data
