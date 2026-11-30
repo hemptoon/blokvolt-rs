@@ -82,6 +82,7 @@
  "acc_restricted_customers_staff": "Samo za goste i zaposlene",
  "acc_restricted_private": "Privatni",
  "acc_private_notice_required": "Privatni, uz najavu",
+ "acc_restricted_reported": "Prijavljeno kao nejavno",
  "acc_unknown": "Pristup nije poznat",
  "conn_other": "drugo",
  "rep": "Prijavite grešku",

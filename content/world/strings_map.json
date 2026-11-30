@@ -414,6 +414,11 @@
   "sr": "Privatni, uz najavu",
   "ru": "Частный, по предварительной записи"
  },
+ "acc_restricted_reported": {
+  "en": "Reported as not public",
+  "sr": "Prijavljeno kao nejavno",
+  "ru": "По сообщению водителей — не публичный"
+ },
  "acc_unknown": {
   "en": "Access not known",
   "sr": "Pristup nije poznat",

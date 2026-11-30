@@ -50,7 +50,9 @@ FONT = ['Noto Sans Bold']                                   # the label font of 
 VIEW = {'center': [12.0, 50.0], 'zoom': 3.4}                # Europe when the link has no #z/lat/lon
 # keys the script builds at run time ('acc_' + access_class, 'r_' + report type)
 DYN_KEYS = ['acc_' + a for a in ('public', 'public_membership', 'public_pay_at_location', 'public_notice_required',
-                                  'restricted_customers_staff', 'restricted_private', 'private_notice_required', 'unknown')] + \
+                                  'restricted_customers_staff', 'restricted_private', 'private_notice_required', 'unknown',
+                                  # set by an accepted "nije_javni" report (worker SV_ACCESS, world_reports.ACCESS_DEFAULT)
+                                  'restricted_reported')] + \
            ['r_' + x for x in ('ne_postoji', 'ne_radi', 'lokacija', 'snaga', 'nije_javni', 'drugo')] + \
            ['ci_' + x for x in ('radi', 'ne_radi', 'zauzeto', 'u_kwh', 'u_min', 'u_session', 'last_ne_radi', 'last_zauzeto')]   # G6
 CHROME = ('skip', 'home', 'menu', 'country_menu', 'ft_claim', 'ft_checked', 'ft_data', 'report', 'fix_subject', 'ft_charging', 'ft_region')

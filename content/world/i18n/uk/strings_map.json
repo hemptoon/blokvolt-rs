@@ -82,6 +82,7 @@
  "acc_restricted_customers_staff": "Для клієнтів і працівників",
  "acc_restricted_private": "Приватний",
  "acc_private_notice_required": "Приватний, за попереднім записом",
+ "acc_restricted_reported": "Повідомлено як непублічний",
  "acc_unknown": "Доступ невідомий",
  "conn_other": "інше",
  "rep": "Повідомити про помилку",

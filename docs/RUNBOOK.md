@@ -2743,6 +2743,12 @@ The registry and the rules are in `docs/WORLD_I18N.md`; the work plan is `claude
   pages of the 11 languages released on 13.11.2026 (de, fr, nl, es, it, pl, sv, nb, da, fi, pt) were lost — the card
   showed the general "not sent" message. After a release of new languages, send one test report from a page of a new
   language (owner, or on his word) and look for it in `/admin/svet/`.
+- **Access after a report.** An accepted „nije javni“ report gives the place the access `restricted_reported` (worker
+  `SV_ACCESS`, `world_reports.ACCESS_DEFAULT` → `overrides.csv`). The card shows an access class through the string
+  `acc_<class>`; this one had no string until 01.12.2026 and the card would have shown the raw code. Now
+  `acc_restricted_reported` is in `strings_map.json` and in every `i18n/<code>/strings_map.json`, and in
+  `world_map.DYN_KEYS` (a missing translation stops the build). A new access class in the data = a new `acc_` string in
+  all languages first.
 - Currency: an extra language opens the price pages of its own non-euro countries in the local currency (SEK, NOK, DKK, PLN,
   CZK, HUF, RON, BGN, CHF); everywhere else EUR.
 - Greek: Onest has no Greek letters; Greek pages load `world-grek.css` (Inter's Greek subset, OFL, mapped into 'Onest').

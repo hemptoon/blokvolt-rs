@@ -82,6 +82,7 @@
  "acc_restricted_customers_staff": "Klientiem un darbiniekiem",
  "acc_restricted_private": "Privāta",
  "acc_private_notice_required": "Privāta, ar iepriekšēju pieteikšanos",
+ "acc_restricted_reported": "Ziņots, ka nav publiska",
  "acc_unknown": "Piekļuve nav zināma",
  "conn_other": "cits",
  "rep": "Ziņot par kļūdu",
