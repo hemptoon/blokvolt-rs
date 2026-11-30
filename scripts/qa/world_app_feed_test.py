@@ -51,7 +51,10 @@ def main(dist, pages=None):
     app = dist / 'app' / 'v1'
     m = json.load(open(app / 'manifest.json', encoding='utf-8'))
     chk(m.get('schema') == F.SCHEMA, f'schema is {m.get("schema")}')
-    for k in ('generated', 'site', 'layer_date', 'langs', 'minApp', 'flags', 'map', 'languages', 'fx', 'regions', 'profiles', 'files', 'links'):
+    chk('generated' not in m and re.fullmatch(r'[0-9a-f]{12}', str(m.get('build') or '')) is not None
+        and hashlib.sha256(F._dump({k: v for k, v in m.items() if k != 'build'}).encode('utf-8')).hexdigest()[:12] == m['build'],
+        'manifest: no clock time, build = hash of its content')
+    for k in ('build', 'site', 'layer_date', 'langs', 'minApp', 'flags', 'map', 'languages', 'fx', 'regions', 'profiles', 'files', 'links'):
         chk(k in m, f'manifest has no {k}')
     for k in ('data_base', 'latest', 'style', 'style_dark', 'default_theme', 'dark_paint', 'tiles'):
         chk(m['map'].get(k) not in (None, '', {}), f'manifest.map has no {k}')

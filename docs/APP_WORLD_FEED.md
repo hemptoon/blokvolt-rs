@@ -23,7 +23,8 @@ lives only in the Serbian feed.
 4. `schema` other than `blokvolt.app.world/1`, or `minApp` above the running version → keep the stored data and show
    the "update the app" state. New optional fields do not change the schema; a removed or renamed field or file is
    `/app/v2/`.
-5. `manifest.generated` is the only clock time in the feed. Data files are byte-identical while the data are the same.
+5. No file carries a clock time. `manifest.build` (12 hex characters) names the content of the whole feed: the same
+   `build` → nothing changed; two builds on the same data give the same bytes, the manifest included.
 6. No network and nothing stored → the screens that need the feed show the offline state; the map needs a network.
 7. The manifest answers 404 or is not JSON → keep the stored data and try again later. (A fault of the feed never
    stops the publication of the site: production then goes out without `/app/v1/` until the next good build.)
@@ -38,7 +39,7 @@ east, north]`.
 
 | Field | Meaning |
 |---|---|
-| `schema`, `generated`, `site` | `blokvolt.app.world/1`, UTC time of the build, `https://blokvolt.com` |
+| `schema`, `build`, `site` | `blokvolt.app.world/1`; the hash of the manifest's content (file hashes and every field) — changes exactly when the feed changes; `https://blokvolt.com` |
 | `layer_date` | date of the map data the numbers were counted from (`YYYY-MM-DD`) |
 | `public` | `false` while the world layer is not released (dev builds) |
 | `langs` | languages of this feed, English first; `languages[]` — the registry (the languages of the feed first, in the same order): `code, label, html, hreflang, intl, dec, thou, pct, dir, script, date, months, plural`, `production` (live on the site), `feed` (has files here) |
@@ -225,3 +226,33 @@ A preview differs from production in three things the apps must not rely on: it 
 name `https://blokvolt.com`, and the check-ins API answers in demo mode. The paths in `files` are relative to the host
 the manifest came from, so an app pointed at the preview host (a debug setting) reads the whole feed from it. The map
 data are the same in both (`map.data_base`, R2).
+
+## 10. After the merge (production of blokvolt.com)
+
+blokvolt.com is published by the workflow `deploy.yml` of the repository `hemptoon/blokvolt-com` (hourly, from `main` of
+blokvolt-rs). Two things there decide what is live:
+
+- **The feed** goes into the Pages artifact with the rest of the world layer and is kept out of that repository's own
+  commits (`scripts/world_i18n.py world-paths` prints `--exclude=/app/`). Nothing to change there: after the first
+  build `https://blokvolt.com/app/v1/manifest.json` answers 200.
+- **`.well-known`** — the artifact is made by `actions/upload-pages-artifact` (v5.0.0), which leaves hidden files and
+  folders out unless told otherwise, so `/.well-known/` is **not** served until that step gets one line (to check
+  against the action's README; the owner's change in that repository):
+
+      - uses: actions/upload-pages-artifact@…  # v5.0.0
+        with:
+          path: ${{ runner.temp }}/artifact
+          include-hidden-files: true
+
+  Until then the links of blokvolt.com do not open in the app; the feed works.
+
+Check after the first production build and again after that line:
+
+    curl -sI https://blokvolt.com/app/v1/manifest.json                         # 200
+    curl -sI https://blokvolt.com/.well-known/apple-app-site-association      # 200, no redirect
+    curl -sI https://blokvolt.com/.well-known/assetlinks.json                 # 200, application/json
+    curl -sI https://www.blokvolt.rs/.well-known/apple-app-site-association   # 200, application/json
+    curl -s  https://app-site-association.cdn-apple.com/a/v1/blokvolt.com     # Apple's copy (about a day later)
+
+The app's entitlements name `applinks:blokvolt.com` and `applinks:www.blokvolt.rs` — the hosts that answer without a
+redirect.

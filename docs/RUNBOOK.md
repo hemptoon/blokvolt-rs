@@ -2874,8 +2874,8 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   the price model of `world_prices.py`, `pay.json`, `routes.json`, `official_counts.json`, `home_electricity.json`,
   `fx.json`, `regions.json`, the language registry and strings of `world_i18n.py`, `BV_WORLD_MANIFEST` (sources and
   licences; without it — `sources_pages.json`). So the feed follows the weekly data and the monthly prices by itself;
-  nothing is edited by hand. Data files carry no clock time: the same data give the same bytes, and the apps download
-  only what changed (`sha256` in the manifest).
+  nothing is edited by hand. No file carries a clock time — the manifest has `build`, the hash of its content: the
+  same data give the same bytes, and the apps download only what changed (`sha256` in the manifest).
 - **Profiles.** The app has one setting, «Zemlja»: a country or «Ceo svet». The two kinds of profile (`world`, `full`)
   and their tabs are built into the app; `profiles` of the manifest says only which country is `full` and where its
   feed, languages, currency and mask are (`FULL` in the script). The feed carries data only — it never turns on a tab
@@ -2895,7 +2895,16 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   statement on borders. Replace the file only with one that keeps Beograd, Novi Sad, Niš and Subotica inside and the
   neighbours' capitals outside (`selftest` checks it).
 - **Size.** `app/` may take 6 MB for all languages (production of blokvolt.com: 3.48); the build stops above it. On
-  the data of 12.11.2026 and 14 languages — 1.8 MB in 88 files. A new language adds ≈ 55 KB.
+  the data of 12.11.2026 and 14 languages — 1.8 MB in 88 files. A new language adds ≈ 55 KB. `forecast()` of
+  `world_pages.py` counts `/app/` too: ≈ +2 MB towards the 800 MB limit of production (788 → ≈ 790 MB).
+- **After the merge (production).** The workflow `deploy.yml` of `hemptoon/blokvolt-com` publishes blokvolt.com. The
+  feed goes into the Pages artifact only — `scripts/world_i18n.py world-paths` prints `--exclude=/app/`, so that
+  repository gets no commit of the feed. `/.well-known/` is **not served** until the step
+  `actions/upload-pages-artifact` there gets `include-hidden-files: true` (the action leaves hidden files out by
+  default — check its README; the owner's change in that repository): until then the links of blokvolt.com do not
+  open in the app, the feed works. Check: `curl -sI https://blokvolt.com/app/v1/manifest.json` → 200,
+  `…/.well-known/apple-app-site-association` → 200 without a redirect, `…/.well-known/assetlinks.json` → 200
+  `application/json`; the same two on www.blokvolt.rs.
 - **App links.** blokvolt.com: `/.well-known/apple-app-site-association` is written by the build from the language
   registry (map, directory, networks, prices, how to pay and routes of every built language; `/embed/`, `/assets/`,
   `/app/` stay in the browser) and `/.well-known/assetlinks.json` is a copy of `static/.well-known/assetlinks.json`,

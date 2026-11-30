@@ -12,7 +12,7 @@ Hook in gen_com.py (one line, after every world module has run):
 Without the world layer (BV_WORLD_PAGES not set) nothing is written.
 
 Output in dist-com (GitHub Pages: every file has the same 10-minute cache, so each file is listed with ?v=<hash>):
-  app/v1/manifest.json           schema blokvolt.app.world/1: map, languages, fx, regions, profiles, files, links, flags
+  app/v1/manifest.json           schema blokvolt.app.world/1: build, map, languages, fx, regions, profiles, files, links, flags
   app/v1/countries.json          every country of the map: numbers, frame, price summary, home electricity, official count
   app/v1/country/<CC>.json       cities and networks with pages, tariff rows, payment apps, toll system, sources
   app/v1/prices.json             the price index (Europe, countries, cost of 100 km, history)
@@ -25,7 +25,7 @@ Output in dist-com (GitHub Pages: every file has the same 10-minute cache, so ea
   app/v1/strings/<lang>.json     interface strings of the world screens (parts map, pages, prices, pay, home, app)
   .well-known/apple-app-site-association, .well-known/assetlinks.json   links of blokvolt.com open in the app
 
-Rules: numbers only from the data of the build; data files carry no clock time (byte-identical for the same data);
+Rules: numbers only from the data of the build; no file carries a clock time (byte-identical for the same data);
 data and strings apart; no firm of the register is named here (RUNBOOK §0); budget of app/ — 6 MB for all languages.
 
 CLI:  python3 scripts/world_app_feed.py selftest     (static inputs: strings_app.json, the mask, the registry)
@@ -37,7 +37,6 @@ import json
 import os
 import shutil
 import sys
-from datetime import datetime, timezone
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -461,7 +460,7 @@ def build(G, wc):
         mt = cfg.get('map_theme') or {}
         flags = dict(FLAGS, reports=bool(cfg.get('reports_api')), checkins=bool(cfg.get('checkins_api')))
         manifest = {
-            'schema': SCHEMA, 'generated': datetime.now(timezone.utc).strftime('%Y-%m-%dT%H:%M:%SZ'), 'site': G.SITE, 'layer_date': wc.date,
+            'schema': SCHEMA, 'site': G.SITE, 'layer_date': wc.date,
             'public': bool(wc.public), 'langs': langs, 'minApp': MIN_APP, 'flags': flags,
             'map': {'data_base': cfg['data_base'], 'latest': cfg['data_base'].rstrip('/') + '/latest.json',
                     'reports_api': cfg.get('reports_api') or None, 'checkins_api': cfg.get('checkins_api') or None,
@@ -476,7 +475,11 @@ def build(G, wc):
             'guides': {x['code']: (G.SITE + x['url'] if str(x.get('url', '')).startswith('/') else x.get('url')) for x in G.countries if x.get('url')},
             'counts': {'countries': len(items), 'country_files': len(files['country']), 'routes': len(routes), 'languages': len(langs)},
             'files': files, 'links': links(G, langs)}
-        w.put('manifest.json', None, raw=json.dumps(manifest, ensure_ascii=False, separators=(',', ':')))
+        manifest = prune(manifest)
+        # no clock time anywhere: `build` names the content (every file hash and every field of the manifest), so two
+        # builds on the same data give the same manifest byte for byte and the site's repository gets no empty commits
+        manifest['build'] = hashlib.sha256(_dump(manifest).encode('utf-8')).hexdigest()[:12]
+        w.put('manifest.json', None, raw=_dump(manifest))
         return manifest, items, files, app_fb
 
     w = Writer(G.OUT)
@@ -490,12 +493,9 @@ def build(G, wc):
     if strict():   # previews and CI: the same data must give the same bytes (the apps download by sha256)
         w2 = Writer(G.OUT, 'v1.chk')
         write(w2)
-        diff = [str(f.relative_to(w.dir)) for f in sorted(w.dir.rglob('*')) if f.is_file() and f.name != 'manifest.json'
-                and f.read_bytes() != (w2.dir / f.relative_to(w.dir)).read_bytes()]
+        diff = [str(f.relative_to(w.dir)) for f in sorted(w.dir.rglob('*')) if f.is_file()
+                and not ((w2.dir / f.relative_to(w.dir)).exists() and f.read_bytes() == (w2.dir / f.relative_to(w.dir)).read_bytes())]
         n2 = sum(1 for f in w2.dir.rglob('*') if f.is_file())
-        m1, m2 = (dict(json.load(open(x.dir / 'manifest.json', encoding='utf-8')), generated='') for x in (w, w2))
-        if m1 != m2:
-            diff.append('manifest.json')
         shutil.rmtree(w2.dir, ignore_errors=True)
         if diff or n2 != sum(1 for f in w.dir.rglob('*') if f.is_file()):
             shutil.rmtree(w.dir, ignore_errors=True)
