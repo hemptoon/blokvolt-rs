@@ -1,0 +1,217 @@
+{
+ "tab_map": {
+  "en": "Map",
+  "sr": "Mapa",
+  "ru": "Карта"
+ },
+ "tab_countries": {
+  "en": "Countries",
+  "sr": "Zemlje",
+  "ru": "Страны"
+ },
+ "tab_prices": {
+  "en": "Prices",
+  "sr": "Cene",
+  "ru": "Цены"
+ },
+ "tab_pay": {
+  "en": "How to pay",
+  "sr": "Kako platiti",
+  "ru": "Как платить"
+ },
+ "tab_more": {
+  "en": "More",
+  "sr": "Više",
+  "ru": "Ещё"
+ },
+ "profile_title": {
+  "en": "Region",
+  "sr": "Region",
+  "ru": "Регион"
+ },
+ "profile_world": {
+  "en": "World",
+  "sr": "Svet",
+  "ru": "Мир"
+ },
+ "profile_rs": {
+  "en": "Serbia",
+  "sr": "Srbija",
+  "ru": "Сербия"
+ },
+ "profile_auto": {
+  "en": "Choose by my location",
+  "sr": "Izaberi prema lokaciji",
+  "ru": "Выбирать по местоположению"
+ },
+ "profile_world_p": {
+  "en": "The map of the world, prices by country and how to pay abroad.",
+  "sr": "Mapa sveta, cene po zemljama i kako se plaća u inostranstvu.",
+  "ru": "Карта мира, цены по странам и как платить за границей."
+ },
+ "profile_rs_p": {
+  "en": "Checked chargers with prices, cars, guides and news for Serbia.",
+  "sr": "Provereni punjači sa cenama, automobili, vodiči i vesti za Srbiju.",
+  "ru": "Проверенные зарядки с ценами, автомобили, гайды и новости для Сербии."
+ },
+ "profile_rs_langs": {
+  "en": "The Serbian section is in Serbian, English and Russian.",
+  "sr": "Deo za Srbiju je na srpskom, engleskom i ruskom.",
+  "ru": "Раздел о Сербии — на сербском, английском и русском."
+ },
+ "countries_search": {
+  "en": "Country or city",
+  "sr": "Zemlja ili grad",
+  "ru": "Страна или город"
+ },
+ "country_places": {
+  "en": "charging places on the map",
+  "sr": "mesta za punjenje na mapi",
+  "ru": "мест зарядки на карте"
+ },
+ "country_public": {
+  "en": "public",
+  "sr": "javnih",
+  "ru": "публичных"
+ },
+ "country_open_map": {
+  "en": "Open on the map",
+  "sr": "Otvori na mapi",
+  "ru": "Открыть на карте"
+ },
+ "country_cities": {
+  "en": "Cities",
+  "sr": "Gradovi",
+  "ru": "Города"
+ },
+ "country_networks": {
+  "en": "Networks",
+  "sr": "Mreže",
+  "ru": "Сети"
+ },
+ "country_prices": {
+  "en": "Charging prices",
+  "sr": "Cene punjenja",
+  "ru": "Цены зарядки"
+ },
+ "country_pay": {
+  "en": "How to pay",
+  "sr": "Kako platiti",
+  "ru": "Как платить"
+ },
+ "country_no_page": {
+  "en": "There are few open data for this country yet. The map shows every place that is in them.",
+  "sr": "Za ovu zemlju još ima malo otvorenih podataka. Mapa prikazuje sva mesta koja su u njima.",
+  "ru": "По этой стране открытых данных пока мало. На карте — все места, которые в них есть."
+ },
+ "country_official": {
+  "en": "Official count",
+  "sr": "Zvanični broj",
+  "ru": "Официальное число"
+ },
+ "prices_per_kwh": {
+  "en": "EUR per kWh, VAT included, without a subscription",
+  "sr": "EUR po kWh, sa PDV-om, bez pretplate",
+  "ru": "EUR за кВт·ч, с НДС, без подписки"
+ },
+ "prices_home": {
+  "en": "Electricity at home",
+  "sr": "Struja kod kuće",
+  "ru": "Электричество дома"
+ },
+ "prices_none": {
+  "en": "No published price lists were found for this country yet.",
+  "sr": "Za ovu zemlju još nisu pronađeni objavljeni cenovnici.",
+  "ru": "По этой стране пока не найдено опубликованных прайс-листов."
+ },
+ "price_row_old": {
+  "en": "Price list older than a year",
+  "sr": "Cenovnik stariji od godinu dana",
+  "ru": "Прайс-лист старше года"
+ },
+ "currency_title": {
+  "en": "Currency",
+  "sr": "Valuta",
+  "ru": "Валюта"
+ },
+ "currency_local": {
+  "en": "Local",
+  "sr": "Lokalna",
+  "ru": "Местная"
+ },
+ "data_date": {
+  "en": "Data of {date}",
+  "sr": "Podaci od {date}",
+  "ru": "Данные от {date}"
+ },
+ "data_about": {
+  "en": "About the data",
+  "sr": "O podacima",
+  "ru": "О данных"
+ },
+ "data_sources": {
+  "en": "Sources and licences",
+  "sr": "Izvori i licence",
+  "ru": "Источники и лицензии"
+ },
+ "offline_saved": {
+  "en": "Saved for use without a network",
+  "sr": "Sačuvano za rad bez mreže",
+  "ru": "Сохранено для работы без сети"
+ },
+ "offline_none": {
+  "en": "No network. The saved data are shown.",
+  "sr": "Nema mreže. Prikazani su sačuvani podaci.",
+  "ru": "Нет сети. Показаны сохранённые данные."
+ },
+ "offline_map": {
+  "en": "The map needs a network. Countries, prices and how to pay work without it.",
+  "sr": "Mapi je potrebna mreža. Zemlje, cene i kako platiti rade i bez nje.",
+  "ru": "Карте нужна сеть. Страны, цены и «как платить» работают и без неё."
+ },
+ "open_site": {
+  "en": "Open on blokvolt.com",
+  "sr": "Otvori na blokvolt.com",
+  "ru": "Открыть на blokvolt.com"
+ },
+ "share": {
+  "en": "Share",
+  "sr": "Podeli",
+  "ru": "Поделиться"
+ },
+ "retry": {
+  "en": "Try again",
+  "sr": "Pokušaj ponovo",
+  "ru": "Повторить"
+ },
+ "lang_title": {
+  "en": "Language",
+  "sr": "Jezik",
+  "ru": "Язык"
+ },
+ "theme_title": {
+  "en": "Map theme",
+  "sr": "Tema mape",
+  "ru": "Тема карты"
+ },
+ "theme_dark": {
+  "en": "Dark",
+  "sr": "Tamna",
+  "ru": "Тёмная"
+ },
+ "theme_light": {
+  "en": "Light",
+  "sr": "Svetla",
+  "ru": "Светлая"
+ },
+ "route_gap": {
+  "en": "No fast charger for {km} km",
+  "sr": "Bez brzog punjača {km} km",
+  "ru": "Без быстрой зарядки {km} км"
+ },
+ "route_stops": {
+  "en": "Stops on the way",
+  "sr": "Stanice na putu",
+  "ru": "Остановки в пути"
+ }
+}
