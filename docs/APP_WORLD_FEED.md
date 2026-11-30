@@ -38,10 +38,10 @@ lives only in the Serbian feed.
 | `map` | see §3 |
 | `fx` | `{base: "EUR", date, source, rates: {CUR: units per 1 EUR}}` — ECB reference rates of one day; display only |
 | `regions` | `order` (6 regions), `countries` `{region: [CC]}`, `tz` (time zone → region, regular expressions) |
-| `profiles` | `default: {kind: "world"}`; `RS: {kind: "full", manifest, languages, currency, mask, bbox}` — see §4 |
+| `profiles` | `default: {kind: "world", tabs}`; `RS: {kind: "full", tabs, manifest, languages, currency, mask, bbox}` — see §4 |
 | `guides` | `{CC: URL}` — web guides of the Balkan countries on blokvolt.com (open in the browser) |
 | `counts` | sizes for a quick look |
-| `files` | `countries, prices, pay, routes, sources, mask_rs` → `{path, sha256, bytes}`; `country.<CC>`, `names.<lang>`, `strings.<lang>` → the same per key |
+| `files` | `countries, prices, pay, routes, sources, mask_rs, card_prices` → `{path, sha256, bytes}`; `country.<CC>`, `names.<lang>`, `strings.<lang>` → the same per key |
 | `links` | see §8 |
 
 ## 3. The map (`manifest.map`)
@@ -64,6 +64,17 @@ The apps draw the same data as https://blokvolt.com/map/ with MapLibre Native.
   try the 8 neighbouring 5-character cells. A card: `n` name, `net`, `kw`, `dc`, `p`, `conn [[type, count, kW]]`,
   `pts`, `acc`, `cc`, `city` (GeoNames id), `src [{k, u}]` (source ids of `sources`, link), `lc` last confirmed
   (`YYYY-MM`), `conf`, `osm`, `more`.
+- **Price line of a card** — `files.card_prices` (the file the map of the site reads, `/assets/world/prices-<hash>.json`,
+  listed here, not copied): `date`, `fx`, `rates`, `nets {"<CC>|<network>": {n, ac, dc, hpc, cur, l, d, old, u}}`. The
+  key is the card's `cc` + `|` + the card's `net` (or `networks[o]` of the point). `ac / dc / hpc` — EUR per kWh with
+  VAT, ad hoc; `l` — the same three in the local currency `cur` (`null` for EUR); `d` — the date of the price; `old` —
+  older than 12 months; `u {lang: path}` — the network's tariff page. **It is the list price of the network in that
+  country, not the price of this station.** Shown as on the site: label `map.c_price`, the values `AC … · DC … · HPC …`
+  with `map.c_price_kwh`, under it `map.c_price_note` with the date, `map.c_price_old` when `old`, the link
+  `map.c_price_more`. No line when the card has no network, the key is not in `nets`, or all three values are `null`
+  (per minute and subscription tariffs are not in this file — they are in `country/<CC>.json` → `tariffs`).
+- Access of a card (`acc`): `map.acc_<value>`. One value has no string on the site yet — `restricted_reported` (after
+  an accepted report "not public"): `app.acc_restricted_reported`. An unknown value → `map.acc_unknown`, never the code.
 - Base map: `style` (light), `style_dark`, `default_theme`; in the dark theme apply `dark_paint` (`{layer id:
   {paint property: value}}`) to the style. OpenFreeMap needs no key; its attribution and © OpenStreetMap stay visible.
 - `reports_api` (POST, the form "report an error") and `checkins_api` — the same addresses and bodies as the site
@@ -71,11 +82,21 @@ The apps draw the same data as https://blokvolt.com/map/ with MapLibre Native.
 - Attribution: `sources.json` → `attribution` in the map's info sheet, the sources of the open card (`src[].k` →
   `sources.map[k]`: name, licence, link) in the card.
 
-## 4. Profiles and the mask of the Serbian layer
+## 4. Profiles («Zemlja») and the mask of the Serbian layer
 
-`profiles.RS.kind = "full"`: for Serbia the app has the checked layer of blokvolt.rs (prices, verification, services,
-cars, guides, news) in `languages` and `currency`. The tiles carry no country code, and the world layer also has
-places in Serbia, so:
+The app has one setting, «Zemlja» (Country): a country or «Ceo svet» (Whole world). It decides the prices, the
+payment pages and the content; the map always covers the whole world. The app suggests a country from the phone's
+region, the operator's network or the time zone (`regions.tz`); it does not use the location for that.
+
+- `profiles.default` — the world profile, used for «Ceo svet» and for every country without an entry of its own:
+  `tabs = ["map", "prices", "travel", "more"]` («Mapa · Cene · Putovanje · Više»). Countries and "how to pay" are
+  sections inside «Putovanje», together with the routes; they are not tabs.
+- `profiles.RS` — `kind = "full"`: Serbia has the checked layer of blokvolt.rs (prices, verification, services, cars,
+  guides, news) from `manifest`, in `languages` and `currency`; `tabs = ["map", "prices", "cars", "guides", "more"]`.
+- `tabs` is the order of the modules of a profile. The app shows a tab only when it has content for it (a `flags`
+  switch that is off, or a feed that is missing, hides the tab — it never shows an empty one).
+
+The tiles carry no country code, and the world layer also has places in Serbia, so:
 
 - `files.mask_rs` (GeoJSON, one polygon, `bbox` in `profiles.RS.bbox`) is the territory where the Serbian layer is
   shown. **While the Serbian layer is active (the app holds the Serbian feed), a world point inside the mask is not
@@ -83,7 +104,7 @@ places in Serbia, so:
   filter on the world layer, or filtering of tapped features.
 - Without the Serbian feed (first start without a network) the world points inside the mask are shown as anywhere.
 - The mask is never drawn and is not a statement on borders. Source: Natural Earth 1:10m (public domain), simplified.
-- A language outside `profiles.RS.languages` shows the Serbian sections in English (`strings.app.profile_rs_langs`).
+- A language outside `profiles.RS.languages` shows the Serbian sections in English (`strings.app.country_full_langs`).
 
 ## 5. Data files (language-neutral)
 
@@ -134,7 +155,17 @@ the English base name** of the country files, `routes`.
 texts; `{name}` placeholders; plural keys `pl_*` are `"one|few|many"` for en/sr/ru and `{CLDR category: text}` for
 the other languages; two keys hold a link in HTML: `map.ch_ft_data`, `pages.ft_data`), `pay_data` (§5), `app` — the
 strings only the apps have (`content/world/strings_app.json`: en, sr, ru; another language gets English until
-`content/world/i18n/<code>/strings_app.json` exists — then `app_english` is `true`).
+`content/world/i18n/<code>/strings_app.json` exists — then `app_english` is `true`). `app` is the one source of the new
+shell strings for iOS and Android: the tab «Putovanje» (`tab_travel`), the setting «Zemlja» (`country_title`,
+`country_world`, `country_full_note`, `country_world_note`, `country_set` …), the first start (`onb_*`), the trip
+banner (`travel_*`), currency, saved data, `layer_date`, errors. Strings the apps already have (the other tabs,
+language, theme, share) are not repeated here.
+
+A label the site already has is taken from the site parts, never written again: cities `pages.h_cities`, networks
+`pages.h_nets`, charging places `pages.st_places`, public `pages.st_public`, fast `pages.st_dc50_pub`, 150 kW+
+`pages.st_hpc_pub`, sources `pages.h_sources`, charging prices `prices.kick_country`, no prices `prices.no_prices`,
+home electricity `prices.lg_home`, old price `map.c_price_old`, how to pay `pay.nav_pay`, stops `pay.h_stops`, gaps
+`pay.th_gaps`, access classes `map.acc_*`, report types `map.r_*`, check-ins `map.ci_*`.
 
 Numbers and dates are formatted by the client from `languages[]` (`dec`, `thou`, `pct`, `date`, `months`).
 Currency: prices are in EUR; the local price of a tariff row is in the row; other conversions use `fx.rates`, for
@@ -143,7 +174,7 @@ display only, with the date of the rates.
 ## 7. Size
 
 Budget of `app/` — **6 MB for all languages** (production of blokvolt.com has a size limit); the build stops above
-it. On the data of 12.11.2026 with 14 languages: 1.8 MB, 88 files; the manifest 34 KB, a start ≈ 250 KB, the largest
+it. `card_prices` (≈ 67 KB) is a file of the site and is not counted. On the data of 12.11.2026 with 14 languages: 1.8 MB, 88 files; the manifest 34 KB, a start ≈ 250 KB, the largest
 country file (US) 172 KB.
 
 ## 8. Links (`manifest.links`)

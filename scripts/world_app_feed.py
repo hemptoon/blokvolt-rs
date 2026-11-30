@@ -20,6 +20,7 @@ Output in dist-com (GitHub Pages: every file has the same 10-minute cache, so ea
   app/v1/routes.json             the corridors of /routes/ (waypoints, stops, gaps, per-country counts)
   app/v1/sources.json            sources and licences of the map and of the prices (attribution)
   app/v1/mask_rs.geojson         where the app shows the checked Serbian layer instead of the world points
+  (files.card_prices)            /assets/world/prices-<hash>.json — the map's own price file (network price per country)
   app/v1/names/<lang>.json       countries (name, slug, "in …"), regions, city and network names that differ from English
   app/v1/strings/<lang>.json     interface strings of the world screens (parts map, pages, prices, pay, home, app)
   .well-known/apple-app-site-association, .well-known/assetlinks.json   links of blokvolt.com open in the app
@@ -55,6 +56,8 @@ MIN_APP = {'ios': '2.1', 'android': '2.1'}
 LINK_KEYS = ('home', 'map', 'hub', 'gnet', 'prices', 'pay', 'routes', 'sources', 'methodology', 'shell_about')
 APP_LINKS = ('map', 'hub', 'gnet', 'prices', 'pay', 'routes')   # sections that open in the app (universal / app links)
 FORBIDDEN = ('evolako',)
+# tabs of the app per profile (the country chosen in the app, «Zemlja»): the world profile and a country with a full feed
+TABS = {'world': ('map', 'prices', 'travel', 'more'), 'full': ('map', 'prices', 'cars', 'guides', 'more')}
 
 
 def _dump(obj):
@@ -345,6 +348,12 @@ def build(G, wc):
            'mask_rs': {'name': 'Natural Earth 1:10m Admin 0 – Countries', 'licence': 'public domain', 'url': 'https://www.naturalearthdata.com/'},
            'open_data': {'licence': 'ODbL 1.0', 'licence_url': 'https://opendatacommons.org/licenses/odbl/1-0/', 'download': G.SITE + links(G, ['en'])['en']['download']}}
     files['sources'] = w.put('sources.json', src)
+    # the price line of a place card: the site's own file of the map (world_prices.prepare), listed, not copied
+    mj = (PR or {}).get('map_json')
+    if mj and (G.OUT / mj.lstrip('/')).exists():
+        raw = (G.OUT / mj.lstrip('/')).read_bytes()
+        h = hashlib.sha256(raw).hexdigest()
+        files['card_prices'] = {'path': f'{mj}?v={h[:10]}', 'sha256': h, 'bytes': len(raw)}
     mg, mbbox = mask_rs()
     files['mask_rs'] = w.put('mask_rs.geojson', None, raw=_dump(mg))
 
@@ -411,8 +420,9 @@ def build(G, wc):
                 'view': {'center': [12.0, 50.0], 'zoom': 3.4}, 'label_zoom': 12, 'clusters': False},
         'languages': languages(langs), 'fx': {'base': 'EUR', 'date': FX.get('date'), 'source': FX.get('source'), 'rates': FX.get('rates')},
         'regions': {'order': REG['order'], 'countries': {r: REG['regions'][r].split() for r in REG['order']}, 'tz': {k: v for k, v in REG.get('tz', {}).items() if k != 'about'}},
-        'profiles': {'default': {'kind': 'world'},
-                     'RS': {'kind': 'full', 'manifest': RS_MANIFEST, 'languages': ['sr', 'en', 'ru'], 'currency': 'RSD', 'mask': 'mask_rs', 'bbox': mbbox}},
+        'profiles': {'default': {'kind': 'world', 'tabs': list(TABS['world'])},
+                     'RS': {'kind': 'full', 'tabs': list(TABS['full']), 'manifest': RS_MANIFEST, 'languages': ['sr', 'en', 'ru'], 'currency': 'RSD',
+                            'mask': 'mask_rs', 'bbox': mbbox}},
         'guides': {x['code']: (G.SITE + x['url'] if str(x.get('url', '')).startswith('/') else x.get('url')) for x in G.countries if x.get('url')},
         'counts': {'countries': len(items), 'country_files': len(files['country']), 'routes': len(routes), 'languages': len(langs)},
         'files': files, 'links': links(G, langs)}

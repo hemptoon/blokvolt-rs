@@ -48,6 +48,8 @@ def main(dist, pages=None):
     chk(m['map']['data_base'].startswith('https://') and m['map']['data_base'].endswith('/'), 'map.data_base is an https folder')
     chk(m['profiles']['RS']['manifest'] == F.RS_MANIFEST and m['profiles']['RS'].get('mask') == 'mask_rs' and len(m['profiles']['RS'].get('bbox') or []) == 4,
         'profiles.RS names the Serbian manifest, the mask and its frame')
+    chk(m['profiles']['default'].get('tabs') == list(F.TABS['world']) and m['profiles']['RS'].get('tabs') == list(F.TABS['full']),
+        'profiles name their tabs (world: map, prices, travel, more; full: map, prices, cars, guides, more)')
     langs = m['langs']
     chk(langs[:1] == ['en'] and len(langs) == len(set(langs)), 'langs start with en, no repeats')
     reg = {x['code']: x for x in m['languages']}
@@ -69,11 +71,20 @@ def main(dist, pages=None):
             chk(False, f'{name}: {path} is not in the build')
             continue
         raw = f.read_bytes()
-        total += len(raw)
+        total += len(raw) if path.startswith('/app/v1/') else 0
         h = hashlib.sha256(raw).hexdigest()
         chk(h == v['sha256'] and len(raw) == v['bytes'] and v['path'].endswith('?v=' + h[:10]), f'{name}: sha256, bytes and ?v= match the file')
     on_disk = {'/' + str(p.relative_to(dist)) for p in app.rglob('*') if p.is_file()} - {'/app/v1/manifest.json'}
-    chk(on_disk == set(listed), f'files on disk and in the manifest differ: {sorted(on_disk ^ set(listed))[:5]}')
+    in_app = {p for p in listed if p.startswith('/app/v1/')}   # card_prices is the site's own file under /assets/world/
+    chk(on_disk == in_app, f'files on disk and in the manifest differ: {sorted(on_disk ^ in_app)[:5]}')
+    cp = m['files'].get('card_prices')
+    chk(bool(cp) and cp['path'].startswith('/assets/world/prices-'), 'card_prices lists the price file of the map')
+    if cp and (dist / cp['path'].split('?')[0].lstrip('/')).exists():
+        pj = json.load(open(dist / cp['path'].split('?')[0].lstrip('/'), encoding='utf-8'))
+        chk(bool(pj.get('nets')) and all('|' in k and ('ac' in v and 'dc' in v and 'hpc' in v and 'd' in v) for k, v in pj['nets'].items()),
+            'card_prices: keys <CC>|<network>, values with ac, dc, hpc and the date')
+        chk(any(('"' + cp['path'].split('?')[0] + '"') in p.read_text(encoding='utf-8') for p in [dist / 'map' / 'index.html'] if p.exists()),
+            'card_prices is the file the map page itself reads')
     chk(total <= F.BUDGET, f'app/ is {total} bytes — above the budget {F.BUDGET}')
     for l in langs:
         chk(l in m['files']['names'] and l in m['files']['strings'], f'{l}: names and strings are listed')

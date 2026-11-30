@@ -2876,7 +2876,11 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   licences; without it — `sources_pages.json`). So the feed follows the weekly data and the monthly prices by itself;
   nothing is edited by hand. Data files carry no clock time: the same data give the same bytes, and the apps download
   only what changed (`sha256` in the manifest).
-- **Strings only the apps have** — `content/world/strings_app.json` `{key: {en, sr, ru}}`. Another language shows the
+- **Profiles.** The app has one setting, «Zemlja»: a country or «Ceo svet». `profiles` of the manifest names the tabs
+  of the world profile (`map, prices, travel, more`) and of a country with a full feed (RS: `map, prices, cars, guides,
+  more`); `TABS` in the script. A new country with its own feed = a new entry of `profiles`.
+- **Strings only the apps have** — `content/world/strings_app.json` `{key: {en, sr, ru}}`: the one source of the new
+  shell strings of both apps (tab «Putovanje», «Zemlja», first start, trip banner …). Another language shows the
   English text until `content/world/i18n/<code>/strings_app.json` `{key: text}` exists (`app_english` in its strings
   file). The strings of the site (`strings_map/pages/prices/pay/home.json`) go into the feed as they are — a change of
   a string on the site changes the app.
