@@ -34,8 +34,9 @@ const CASES = [
   ['sr', 'Kraljevo punjač', '/gradovi/kraljevo/', 3],
   ['sr', 'Paraćin', '/gradovi/paracin/', 1],
   ['sr', 'paracin', '/gradovi/paracin/', 1],
-  ['sr', 'Нови Сад', '/gradovi/novi-sad/', 1],
-  ['sr', 'Novi Sad', '/gradovi/novi-sad/', 1],
+  // 01.12.2026: the A1 guide „Beograd–Novi Sad–Subotica: punjači“ has the name in its title and is a fair #1; the town page stays in the top 2
+  ['sr', 'Нови Сад', '/gradovi/novi-sad/', 2],
+  ['sr', 'Novi Sad', '/gradovi/novi-sad/', 2],
   ['sr', 'Beograd', '/gradovi/beograd/', 1],
   ['sr', 'cacak', '/gradovi/cacak/', 1],
   ['sr', 'nis', ['/gradovi/nis/', '/javno-punjenje/beograd-nis-elektricnim-autom/'], 3],   // "nis" is also NIS Petrol; since the Belgrade–Niš guide (14.11.2026) the town page is 4th
@@ -62,7 +63,7 @@ const CASES = [
   ['sr', 'osiguranje', '/podaci/osiguranje-elektricnog-automobila/', 2],
   ['sr', 'kredit', '/podaci/krediti-i-lizing/', 2],
   ['sr', 'apk', ['/aplikacija/', '/pomoc/android-aplikacija-apk/'], 2],
-  ['sr', 'punjač ne radi', '/pomoc/punjac-ne-radi/', 3],   // 26.10.2026: the motorway network page ("punjači … stanje", which work) is a fair #2
+  ['sr', 'punjač ne radi', ['/javno-punjenje/punjac-ne-radi-sta-proveriti/', '/pomoc/punjac-ne-radi/'], 3],   // 26.10.2026: the motorway network page is a fair #2; 01.12.2026: the guide „Punjač ne radi: šta proveriti“ (25.11) answers it best
   ['sr', 'orion', '/javno-punjenje/orion-emobility/', 2],
   ['sr', 'lidl', '/javno-punjenje/lidl-echarge/', 1],
   ['sr', 'yesla', '/javno-punjenje/yesla/', 1],
