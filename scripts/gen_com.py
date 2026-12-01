@@ -655,6 +655,13 @@ def main():
     import world_embed; world_embed.run(sys.modules[__name__], wc)  # G5: /embed/map/, /map-for-your-site/, /developers/
     import world_home; world_home.run(sys.modules[__name__], wc)  # HOME2: world home /, /sr/, /ru/ with the map first
     __import__('world_search').run(sys.modules[__name__], wc)  # SEARCH: one search index per language + /search/ (after all pages)
+    try:   # G11: world feed for the apps /app/v1/ + .well-known (scripts/world_app_feed.py, RUNBOOK 3.52)
+        __import__('world_app_feed').build(sys.modules[__name__], wc)
+    except (Exception, SystemExit) as e:   # the feed never stops the publication of the site: previews and CI fail, production goes on
+        if os.environ.get('BV_WORLD_PREVIEW') == '1' or os.environ.get('BV_APP_FEED_STRICT') == '1':
+            raise
+        shutil.rmtree(OUT / 'app', ignore_errors=True)   # no half-written feed: the apps keep the data they have
+        print(f'::error::world app feed NOT built ({type(e).__name__}: {e}) — blokvolt.com is published without /app/v1/')
     if wc is not None:
         world_pages.forecast(wc)  # LANG0: size of production per language set (stops the build above 800 MB)
     if wc is not None and wc.public:  # REL1: the world sitemaps again, now with the pages of G0/G3/G4/G5/G7/G10 written after world_pages

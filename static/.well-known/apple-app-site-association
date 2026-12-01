@@ -1,0 +1,123 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "6GRVKGPT2V.rs.blokvolt.app"
+    ],
+    "components": [
+     {
+      "/": "/*.xml",
+      "exclude": true
+     },
+     {
+      "/": "/*.json",
+      "exclude": true
+     },
+     {
+      "/": "/vesti/rss.xml",
+      "exclude": true
+     },
+     {
+      "/": "/en/vesti/rss.xml",
+      "exclude": true
+     },
+     {
+      "/": "/ru/vesti/rss.xml",
+      "exclude": true
+     },
+     {
+      "/": "/mapa"
+     },
+     {
+      "/": "/mapa/*"
+     },
+     {
+      "/": "/servisi"
+     },
+     {
+      "/": "/servisi/*"
+     },
+     {
+      "/": "/elektricni-automobili"
+     },
+     {
+      "/": "/elektricni-automobili/*"
+     },
+     {
+      "/": "/vesti"
+     },
+     {
+      "/": "/vesti/*"
+     },
+     {
+      "/": "/vodici"
+     },
+     {
+      "/": "/vodici/*"
+     },
+     {
+      "/": "/en/mapa"
+     },
+     {
+      "/": "/en/mapa/*"
+     },
+     {
+      "/": "/en/servisi"
+     },
+     {
+      "/": "/en/servisi/*"
+     },
+     {
+      "/": "/en/elektricni-automobili"
+     },
+     {
+      "/": "/en/elektricni-automobili/*"
+     },
+     {
+      "/": "/en/vesti"
+     },
+     {
+      "/": "/en/vesti/*"
+     },
+     {
+      "/": "/en/vodici"
+     },
+     {
+      "/": "/en/vodici/*"
+     },
+     {
+      "/": "/ru/mapa"
+     },
+     {
+      "/": "/ru/mapa/*"
+     },
+     {
+      "/": "/ru/servisi"
+     },
+     {
+      "/": "/ru/servisi/*"
+     },
+     {
+      "/": "/ru/elektricni-automobili"
+     },
+     {
+      "/": "/ru/elektricni-automobili/*"
+     },
+     {
+      "/": "/ru/vesti"
+     },
+     {
+      "/": "/ru/vesti/*"
+     },
+     {
+      "/": "/ru/vodici"
+     },
+     {
+      "/": "/ru/vodici/*"
+     }
+    ]
+   }
+  ]
+ }
+}

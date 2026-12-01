@@ -879,6 +879,7 @@ if __name__ == '__main__':
                     # a language with its own folder (/de/, /sr/) goes whole; a language that shares a folder with a regional
                     # section (/hr/, /mk/) goes by its world folders only (/hr/svijet/, /hr/karta-svijeta/ …)
                     ps.add('/' + seg[0] + '/' if seg[0] not in ('hr', 'mk', 'ba', 'me', 'al', 'xk', 'si') else '/' + '/'.join(seg[:2]) + '/')
+        ps.add('/app/')   # G11: the world feed of the apps (scripts/world_app_feed.py) — as the world pages, in the Pages artifact only
         print(' '.join(f'--exclude={x}' for x in sorted(ps)))
     elif cmd == 'registry':
         print(json.dumps({c: babel_entry(c) for c in L_CODES}, ensure_ascii=False, indent=1))

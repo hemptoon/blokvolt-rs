@@ -3091,6 +3091,10 @@ CSP = '; '.join([
     '  Content-Type: application/json',
     '  Access-Control-Allow-Origin: *',
     '  Cache-Control: public, max-age=3600',
+    # iOS universal links of the app (rs.blokvolt.app): the same five sections as the Android App Links (RUNBOOK 3.52)
+    '/.well-known/apple-app-site-association',
+    '  Content-Type: application/json',
+    '  Cache-Control: public, max-age=3600',
     '/offline',
     '  X-Robots-Tag: noindex',
     # the widgets (RUNBOOK 3.40): any site may frame them; their CSP (all but frame-ancestors) is a <meta> in the page

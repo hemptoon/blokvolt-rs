@@ -1,0 +1,267 @@
+{
+ "tab_travel": {
+  "sr": "Putovanje",
+  "en": "Travel",
+  "ru": "Поездки"
+ },
+ "tab_cars_short": {
+  "sr": "Auta",
+  "en": "Cars",
+  "ru": "Авто"
+ },
+ "country_title": {
+  "sr": "Zemlja",
+  "en": "Country",
+  "ru": "Страна"
+ },
+ "country_world": {
+  "sr": "Ceo svet",
+  "en": "Whole world",
+  "ru": "Весь мир"
+ },
+ "onb_title": {
+  "sr": "Gde vozite?",
+  "en": "Where do you drive?",
+  "ru": "Где вы ездите?"
+ },
+ "onb_lead": {
+  "sr": "Od zemlje zavise cene, plaćanje i sadržaj. Mapa je uvek ista i prikazuje sve zemlje iz podataka.",
+  "en": "Prices, payment and content depend on the country. The map is always the same and shows every country in the data.",
+  "ru": "От страны зависят цены, оплата и содержание. Карта всегда одна и показывает все страны, которые есть в данных."
+ },
+ "onb_suggested": {
+  "sr": "Predlog prema vremenskoj zoni ili mreži telefona",
+  "en": "Suggested from your phone's time zone or network",
+  "ru": "Предложено по часовому поясу или сети телефона"
+ },
+ "onb_continue": {
+  "sr": "Nastavi",
+  "en": "Continue",
+  "ru": "Продолжить"
+ },
+ "onb_skip": {
+  "sr": "Preskoči",
+  "en": "Skip",
+  "ru": "Пропустить"
+ },
+ "onb_language": {
+  "sr": "Jezik",
+  "en": "Language",
+  "ru": "Язык"
+ },
+ "country_search_ph": {
+  "sr": "Potražite zemlju",
+  "en": "Find a country",
+  "ru": "Найдите страну"
+ },
+ "country_recent": {
+  "sr": "Nedavno",
+  "en": "Recent",
+  "ru": "Недавние"
+ },
+ "country_full_note": {
+  "sr": "Mapa sa cenama, automobili, vodiči i vesti",
+  "en": "Map with prices, cars, guides and news",
+  "ru": "Карта с ценами, автомобили, гайды и новости"
+ },
+ "country_world_note": {
+  "sr": "Mapa, cene po zemljama, plaćanje i rute",
+  "en": "Map, prices by country, payment and routes",
+  "ru": "Карта, цены по странам, оплата и маршруты"
+ },
+ "country_set": {
+  "sr": "Izaberi ovu zemlju",
+  "en": "Choose this country",
+  "ru": "Выбрать эту страну"
+ },
+ "country_is_set": {
+  "sr": "Izabrana zemlja",
+  "en": "Chosen country",
+  "ru": "Выбранная страна"
+ },
+ "country_open_map": {
+  "sr": "Otvori na mapi",
+  "en": "Open on the map",
+  "ru": "Открыть на карте"
+ },
+ "country_prices_pay": {
+  "sr": "Cene i plaćanje: {country}",
+  "en": "Prices and payment: {country}",
+  "ru": "Цены и оплата: {country}"
+ },
+ "travel_banner": {
+  "sr": "Izgleda da ste u drugoj zemlji: {country}. Prikazati cene i plaćanje?",
+  "en": "It looks like you are in another country: {country}. Show prices and payment?",
+  "ru": "Похоже, вы в другой стране: {country}. Показать цены и оплату?"
+ },
+ "travel_show": {
+  "sr": "Prikaži",
+  "en": "Show",
+  "ru": "Показать"
+ },
+ "travel_later": {
+  "sr": "Ne sada",
+  "en": "Not now",
+  "ru": "Не сейчас"
+ },
+ "more_abroad": {
+  "sr": "Put u inostranstvo",
+  "en": "Travelling abroad",
+  "ru": "Поездка за границу"
+ },
+ "more_countries": {
+  "sr": "Zemlje i teritorije",
+  "en": "Countries and territories",
+  "ru": "Страны и территории"
+ },
+ "currency_title": {
+  "sr": "Valuta",
+  "en": "Currency",
+  "ru": "Валюта"
+ },
+ "currency_local": {
+  "sr": "Lokalna",
+  "en": "Local",
+  "ru": "Местная"
+ },
+ "currency_local_note": {
+  "sr": "Lokalna: cena kako je objavljena u cenovniku mreže.",
+  "en": "Local: the price as published in the network's price list.",
+  "ru": "Местная: цена в том виде, в каком она опубликована в прайс-листе сети."
+ },
+ "currency_rate_ecb": {
+  "sr": "Kurs ECB-a od {date}",
+  "en": "ECB rate, {date}",
+  "ru": "Курс ЕЦБ от {date}"
+ },
+ "layer_date": {
+  "sr": "Podaci od {date}",
+  "en": "Data as of {date}",
+  "ru": "Данные от {date}"
+ },
+ "fav_gone": {
+  "sr": "Više nije u podacima mape",
+  "en": "No longer in the map data",
+  "ru": "Больше нет в данных карты"
+ },
+ "list_on_screen": {
+  "sr": "Na ekranu: {n}",
+  "en": "On screen: {n}",
+  "ru": "На экране: {n}"
+ },
+ "err_country": {
+  "sr": "Podaci za ovu zemlju trenutno nisu dostupni. Pokušajte ponovo kasnije.",
+  "en": "Data for this country is not available right now. Try again later.",
+  "ru": "Данные по этой стране сейчас недоступны. Попробуйте позже."
+ },
+ "retry": {
+  "sr": "Pokušaj ponovo",
+  "en": "Try again",
+  "ru": "Повторить"
+ },
+ "about_data": {
+  "sr": "O podacima",
+  "en": "About the data",
+  "ru": "О данных"
+ },
+ "map_attribution": {
+  "sr": "© OpenStreetMap",
+  "en": "© OpenStreetMap",
+  "ru": "© OpenStreetMap"
+ },
+ "travel_rs": {
+  "sr": "Izgleda da ste u Srbiji. Za Srbiju aplikacija ima proverene punjače sa cenama, automobile, vodiče i vesti. Uključiti?",
+  "en": "It looks like you are in Serbia. For Serbia the app has checked chargers with prices, cars, guides and news. Switch to it?",
+  "ru": "Похоже, вы в Сербии. Для Сербии в приложении есть проверенные зарядки с ценами, автомобили, гайды и новости. Включить?"
+ },
+ "travel_rs_yes": {
+  "sr": "Uključi",
+  "en": "Switch",
+  "ru": "Включить"
+ },
+ "filters_show_map": {
+  "sr": "Prikaži na mapi",
+  "en": "Show on the map",
+  "ru": "Показать на карте"
+ },
+ "zoom_in_hint": {
+  "sr": "Približite mapu",
+  "en": "Zoom in on the map",
+  "ru": "Приблизьте карту"
+ },
+ "no_chargers_filters": {
+  "sr": "Nema punjača za ove filtere",
+  "en": "No chargers for these filters",
+  "ru": "Нет зарядок для этих фильтров"
+ },
+ "oss_licences": {
+  "sr": "Licence otvorenog koda",
+  "en": "Open-source licences",
+  "ru": "Лицензии открытого кода"
+ },
+ "rs_card_note": {
+  "sr": "Provereni punjači sa cenama, automobili, vodiči i vesti za Srbiju.",
+  "en": "Checked chargers with prices, cars, guides and news for Serbia.",
+  "ru": "Проверенные зарядки с ценами, автомобили, гайды и новости для Сербии."
+ },
+ "filters_show_one": {
+  "sr": "Prikaži {n} punjač",
+  "en": "Show {n} charger",
+  "ru": "Показать {n} зарядку"
+ },
+ "filters_show_few": {
+  "sr": "Prikaži {n} punjača",
+  "en": "Show {n} chargers",
+  "ru": "Показать {n} зарядки"
+ },
+ "filters_show_many": {
+  "sr": "Prikaži {n} punjača",
+  "en": "Show {n} chargers",
+  "ru": "Показать {n} зарядок"
+ },
+ "country_full_langs": {
+  "en": "The Serbian section is in Serbian, English and Russian.",
+  "sr": "Deo za Srbiju je na srpskom, engleskom i ruskom.",
+  "ru": "Раздел о Сербии — на сербском, английском и русском."
+ },
+ "country_no_page": {
+  "en": "There is little open data for this country yet. The map shows every place in it.",
+  "sr": "Za ovu zemlju još ima malo otvorenih podataka. Mapa prikazuje sva mesta koja su u njima.",
+  "ru": "По этой стране открытых данных пока мало. На карте — все места, которые в них есть."
+ },
+ "country_official": {
+  "en": "Official count",
+  "sr": "Zvanični broj",
+  "ru": "Официальное число"
+ },
+ "prices_per_kwh": {
+  "en": "EUR per kWh, VAT included, without a subscription",
+  "sr": "EUR po kWh, sa PDV-om, bez pretplate",
+  "ru": "EUR за кВт·ч, с НДС, без подписки"
+ },
+ "offline_saved": {
+  "en": "Saved for use without a network",
+  "sr": "Sačuvano za rad bez mreže",
+  "ru": "Сохранено для работы без сети"
+ },
+ "offline_none": {
+  "en": "No network. Saved data is shown.",
+  "sr": "Nema mreže. Prikazani su sačuvani podaci.",
+  "ru": "Нет сети. Показаны сохранённые данные."
+ },
+ "offline_map": {
+  "en": "The map needs a network. Countries, prices and how to pay work without it.",
+  "sr": "Mapi je potrebna mreža. Zemlje, cene i kako platiti rade i bez nje.",
+  "ru": "Карте нужна сеть. Страны, цены и «как платить» работают и без неё."
+ },
+ "open_site": {
+  "en": "Open on blokvolt.com",
+  "sr": "Otvori na blokvolt.com",
+  "ru": "Открыть на blokvolt.com"
+ },
+ "acc_restricted_reported": {
+  "sr": "Prijavljeno kao nejavno",
+  "en": "Reported as not public",
+  "ru": "По сообщению водителей — не публичное"
+ }
+}

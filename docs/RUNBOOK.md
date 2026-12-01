@@ -2885,6 +2885,84 @@ fold identical); `node scripts/qa/world_search_ui.mjs dist-com <shots>` (Playwri
 after the first focus, ≤ 30 ms a key press).
 **Not done here:** the old K3 index (`search-index*.json`) is still written by `world_pages.py` and read by nothing.
 
+### 3.52 World feed for the apps — /app/v1/ on blokvolt.com, app links on both domains (G11, since 30.11.2026)
+
+One app (`rs.blokvolt.app`, iOS and Android) serves Serbia and the world. Serbia keeps its feed on blokvolt.rs (3.22);
+the world screens of the app (map of the world, countries, prices, how to pay, routes) read
+`https://blokvolt.com/app/v1/manifest.json`, schema `blokvolt.app.world/1`. The contract — every field, how a client
+updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change the two together.
+
+- **Build.** `scripts/world_app_feed.py`, one line in `gen_com.py` after the world search. It runs only with the world
+  layer (`BV_WORLD_PAGES`; without it: "world app feed: skipped") and takes everything from the same objects as the
+  pages: the pages bundle (countries, cities, networks), `world_home.counts_by_country()` (all places of a country),
+  the price model of `world_prices.py`, `pay.json`, `routes.json`, `official_counts.json`, `home_electricity.json`,
+  `fx.json`, `regions.json`, the language registry and strings of `world_i18n.py`, `BV_WORLD_MANIFEST` (sources and
+  licences; without it — `sources_pages.json`). So the feed follows the weekly data and the monthly prices by itself;
+  nothing is edited by hand. No file carries a clock time — the manifest has `build`, the hash of its content: the
+  same data give the same bytes, and the apps download only what changed (`sha256` in the manifest).
+- **Profiles.** The app has one setting, «Zemlja»: a country or «Ceo svet». The two kinds of profile (`world`, `full`)
+  and their tabs are built into the app; `profiles` of the manifest says only which country is `full` and where its
+  feed, languages, currency and mask are (`FULL` in the script). The feed carries data only — it never turns on a tab
+  or a function.
+- **A fault never stops the site.** The hook in `gen_com.py` catches every error of the feed: a preview or CI build
+  (`BV_WORLD_PREVIEW=1` or `BV_APP_FEED_STRICT=1`) fails, production prints `::error::world app feed NOT built …`,
+  removes `app/` and publishes the site without it — the apps keep the data they have. The feed is written to
+  `app/v1.tmp` and moved in one step; `.well-known` is written first. A strict build also writes the feed twice and
+  compares the bytes.
+- **Strings only the apps have** — `content/world/strings_app.json` `{key: {en, sr, ru}}`: the one source of the new
+  shell strings of both apps (tab «Putovanje», «Zemlja», first start, trip banner …). Another language shows the
+  English text until `content/world/i18n/<code>/strings_app.json` `{key: text}` exists (`app_english` in its strings
+  file). The strings of the site (`strings_map/pages/prices/pay/home.json`) go into the feed as they are — a change of
+  a string on the site changes the app.
+- **Mask of the Serbian layer** — `content/world/app_mask_rs.geojson`: where the app shows the checked layer of
+  blokvolt.rs and hides the world points. The boundary of Serbia in OpenStreetMap through geoBoundaries (gbOpen
+  SRB-ADM0, data of 19.01.2023, ODbL 1.0, © OpenStreetMap contributors — in `properties`), one outer ring of about 6,200
+  points, simplified to about 22 m. Never drawn, not a statement on borders. A coarse outline (the first one, Natural
+  Earth 1:10m, was wrong by 1–2 km) hides chargers of the neighbours' border towns, so `selftest` refuses a ring under
+  2,000 points. To update: take the current ADM0 of geoBoundaries (or the OSM relation), simplify to no more than
+  about 25 m, keep `properties` (source, licence, attribution, bbox), and run `python3 scripts/world_app_feed.py
+  selftest`: the control towns of `MASK_POINTS` stay on their side (Subotica / Szeged, Bačka Palanka / Vukovar, Loznica /
+  Bijeljina, Vršac / Timișoara and Drobeta-Turnu Severin, Pirot / Vidin, Vranje / Kumanovo, Novi Pazar / Priština …;
+  coordinates from the data package, never from memory), **every station of the Serbian map is inside and no station
+  of the neighbours' lists (`content/com/local/<cc>/stanice.json`) is**. Small border places that are in no data file
+  of the repository (Horgoš / Röszke, Mali Zvornik / Zvornik, Ilok, Kladovo, Šid / Tovarnik, Dimitrovgrad / Dragoman,
+  Preševo, Kosovska Mitrovica) are checked by hand on the map when the file changes.
+- **Size.** `app/` may take 6 MB for all languages (production of blokvolt.com: 3.48); the build stops above it. On
+  the data of 12.11.2026 and 14 languages — 1.9 MB in 88 files (the mask 123 KB). A new language adds ≈ 55 KB. `forecast()` of
+  `world_pages.py` counts `/app/` too: ≈ +2 MB towards the 800 MB limit of production (788 → ≈ 790 MB).
+- **After the merge (production).** The workflow `deploy.yml` of `hemptoon/blokvolt-com` publishes blokvolt.com. The
+  feed goes into the Pages artifact only — `scripts/world_i18n.py world-paths` prints `--exclude=/app/`, so that
+  repository gets no commit of the feed. `/.well-known/` is **not served** until the step
+  `actions/upload-pages-artifact` there gets `include-hidden-files: true` (the action leaves hidden files out by
+  default — check its README; the owner's change in that repository): until then the links of blokvolt.com do not
+  open in the app, the feed works. Check: `curl -sI https://blokvolt.com/app/v1/manifest.json` → 200,
+  `…/.well-known/apple-app-site-association` → 200 without a redirect, `…/.well-known/assetlinks.json` → 200
+  `application/json`; the same two on www.blokvolt.rs.
+- **App links.** blokvolt.com: `/.well-known/apple-app-site-association` is written by the build from the language
+  registry (map, directory, networks, prices, how to pay and routes of every built language; `/embed/`, `/assets/`,
+  `/app/` stay in the browser) and `/.well-known/assetlinks.json` is a copy of `static/.well-known/assetlinks.json`,
+  so the certificates of the app live in one file. GitHub Pages serves the file without an extension as
+  `application/octet-stream`, which Apple accepts; `.nojekyll` keeps the folder in the site. blokvolt.rs:
+  `static/.well-known/apple-app-site-association` — the five sections the Android app already opens (`/mapa/`,
+  `/servisi/`, `/elektricni-automobili/`, `/vesti/`, `/vodici/`, with `/en/` and `/ru/`), served as
+  `application/json` (`_headers` in `build.py`). A new native section of the app = a line in this file, in the
+  Android manifest and in the iOS entitlements (`applinks:www.blokvolt.rs`, `applinks:blokvolt.com`); Apple's servers
+  cache the file for about a day.
+- **Checks.** `python3 scripts/world_app_feed.py selftest` (strings, mask, registry — no data needed; in Preview) and
+  `python3 scripts/qa/world_app_feed_test.py dist-com "$PAGES"` after a build with the world layer (in Preview): every
+  listed file with its hash and size, keys of every language against English, no empty text, the budget, no firm
+  named, and the numbers of every country file against the English pages of the same build (places, public, DC 50+,
+  150 kW+, the DC price, city and route pages) and against the bundle.
+- **Live check.** `scripts/qa/live_smoke.py` (nightly): `apple-app-site-association` of www.blokvolt.rs names the app
+  (FAIL when missing, WARN when not served as JSON); on blokvolt.com the manifest of the feed with the hash of
+  `countries.json` and the association file (WARN only — blokvolt.com is published by its own hourly workflow).
+- **Changing the contract.** A new optional field needs no new version; removing or renaming a field or a file is
+  `/app/v2/` next to v1, and v1 stays until the apps in the stores have moved on. `MIN_APP` in the script is the
+  lowest app version that reads the feed. A switch for the apps without a release: `flags`.
+- **Not in the feed on purpose:** the search index (the apps search countries, cities and networks of the feed and
+  places through the same geocoder as the routes), the points themselves (PMTiles and cards on R2, read directly), the
+  texts of the long pages (methodology, terms — the app opens the site).
+
 ## 4. Build and check
 
 ```bash

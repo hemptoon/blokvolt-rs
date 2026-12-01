@@ -68,6 +68,7 @@ jobs:
           python3 scripts/world_press.py selftest
           python3 scripts/world_embed.py selftest
           python3 scripts/world_search.py selftest
+          python3 scripts/world_app_feed.py selftest
           node scripts/qa/vidzet_world_test.mjs
           python3 content/world/names/check_names.py
           BV_WORLD_PREVIEW=1 BV_WORLD_PAGES="$PAGES" BV_WORLD_MANIFEST="$MANIFEST" BV_WORLD_DATA=/world-data/ python3 scripts/gen_com.py
@@ -80,6 +81,7 @@ jobs:
           BV_WORLD_PREVIEW=1 python3 scripts/qa/world_embed_check.py dist-com
           BV_WORLD_PREVIEW=1 python3 scripts/qa/world_lang_check.py dist-com
           node scripts/qa/world_search_test.mjs dist-com
+          BV_WORLD_PREVIEW=1 python3 scripts/qa/world_app_feed_test.py dist-com "$PAGES"
           python3 scripts/qa/tails_rules_test.py dist-com "$PAGES"
           rm -f dist-com/CNAME
           n=$(find dist-com -type f | wc -l)
