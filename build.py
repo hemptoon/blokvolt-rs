@@ -1361,7 +1361,16 @@ CARD_IMG = {
     "/podaci/statistika-ev-srbija/": "vd-statistika",
     "/podaci/tarife-eps/": "vd-tarife",
     "/podaci/cena-goriva-i-struje/": "vd-gorivo",
-    "/podaci/wallbox-modeli/": "vd-wallbox-modeli"
+    "/podaci/wallbox-modeli/": "vd-wallbox-modeli",
+    "/kineski-elektricni-auto-u-srbiji": "vd-kineski",
+    "/nalog-elektricnog-auta": "vd-nalog",
+    "/javno-punjenje/drzavni-punjaci-orion-aplikacija/": "vd-orion",
+    "/javno-punjenje/punjac-ne-radi-sta-proveriti/": "vd-ne-radi",
+    "/javno-punjenje/beograd-nis-elektricnim-autom/": "vd-beograd-nis",
+    "/javno-punjenje/beograd-novi-sad-subotica-punjaci/": "vd-beograd-subotica",
+    "/javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/": "vd-zlatibor",
+    "/javno-punjenje/da-li-brzo-punjenje-unistava-bateriju/": "vd-brzo-baterija",
+    "/javno-punjenje/punjenje-u-trznim-centrima-i-garazama/": "vd-trzni-centri"
 }
 
 

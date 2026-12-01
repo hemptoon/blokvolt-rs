@@ -982,6 +982,30 @@ Guide cards (/vodici/, home "Vodiči", 28.10.2026): one set of thumbnails `stati
 article keeps its own hero image). Style — studio still life on a light-grey background, an object or the same
 generic white scale-model car (no brand look-alikes: generate with the existing model car as `image_references`),
 no text, no logos. A new guide on a hub gets its own `vd-` thumbnail in the same style.
+
+**Source and pool (01.12.2026).** All `vd-` pictures come from one Higgsfield archive, `predmeti-studio` (52 studio frames
+of 28–29.10.2026, list in `claude/Higgsfield_Generacija_2026-11-17.md`; on the owner's Mac in
+`Desktop/Автопостинг/Blokvolt + Evolako/13 Предметы на светлом фоне (студия)`). 38 frames were used whole on 28.10.2026;
+the other 14 carry a model car that looks like a Tesla, so they are used only as crops without the car. The nine cards
+added on 01.12.2026 (`vd-kineski`, `vd-nalog`, `vd-orion`, `vd-ne-radi`, `vd-beograd-nis`, `vd-beograd-subotica`,
+`vd-zlatibor`, `vd-brzo-baterija`, `vd-trzni-centri`) and the pool are such crops: one object of a frame, the rest of the
+frame replaced by its own grey background. The archive has no more whole frames in this style, and Higgsfield has no
+credits (free plan), so new pictures come from the pool:
+
+- `static/assets/img/vd-pool-01-480.webp` … `vd-pool-20-480.webp`, described in `content/data/vd-pool.json` (motif,
+  topics, source frame, `same_frame_as` = the card made from the same frame, `used_by`).
+  01–03 wallbox white / black / grey; 04 Type 2 cable; 05 CCS2 plug; 06 four plugs in a row; 07 DIN sub-meter;
+  08 household meter; 09 circuit breakers; 10 service bell and a blank card; 11 alarm clock; 12 calculator; 13 rising wooden bars;
+  14 fuel nozzle (darker background); 15 smartphone; 16 car key with a kraft tag; 17 blank licence plate; 18 white
+  suitcase; 19 map with a coastline; 20 service bell. All free on 01.12.2026.
+- **A new guide (scheduled task, no browser, no credits):** take the free pool entry whose topics fit best, put
+  `"<url>": "vd-pool-NN"` into `CARD_IMG` (patch of build.py) and set `used_by` in `content/data/vd-pool.json` (write) in
+  the same outbox item as the guide. Avoid the entry whose `same_frame_as` card sits in the same group when another fits.
+  When no free entry fits or the pool is empty, map the guide to the nearest existing `vd-` card by meaning (two cards may
+  share a picture). Never leave a card without a picture and never report „нужна миниатюра“ to the owner.
+- New pool pictures (when Higgsfield has credits again, or from another archive): same style, 480×360 webp, the next
+  number, an entry in `vd-pool.json`. Look at every picture at full size before it goes in: no car that resembles a
+  brand, no seams of the cut-out background.
 ### 3.14 Company updates (/za-firme/) and corrections (/ispravka/)
 
 Both forms post to `/api/zahtev` (stored in D1 `requests`). Readers come first and companies last (owner's decision,

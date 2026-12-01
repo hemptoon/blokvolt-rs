@@ -145,6 +145,16 @@
    "n": "Petrol BS Beograd Ada",
    "a": "Obrenovački put 1a, Beograd (Čukarica)",
    "src": [{"d": "own", "l": "Petrol", "u": "https://www.petrol.eu/publications/2021/09/petrol-is-developing-and-expanding-the-electric-charging-network-in-serbia.html", "upd": "2026-11-09"}]
+  },
+  "ocm-202430": {
+   "a": "Miladina Pećinara 2, Zlatibor",
+   "net": "orion-emobility",
+   "c": [["ccs2", "dc", 50, 1]], "dc": 50, "ac": null,
+   "ax": {"who": "all", "t": "Dostupno svima"},
+   "fee": {"paid": true, "t": "50 RSD naknada za priključenje, prva 3 minuta besplatno, zatim 89 RSD po minutu", "src": "Turistička organizacija Zlatibor, 01.12.2026"},
+   "v": {"s": "ok", "by": ["to"], "d": "01.12.2026"},
+   "note": "Po spisku Turističke organizacije Zlatibor ovo je BMW punjač snage 50 kW, a na roming mapi je jednosmerni (DC) punjač 50 kW sa CCS priključkom u mreži Orion eMobility.",
+   "src": [{"d": "own", "l": "Turistička organizacija Zlatibor", "u": "https://www.zlatibor.org.rs/sr/novosti/vesti/punjaci-za-elektricne-automobile-na-zlatiboru", "upd": "2026-12-01"}]
   }
  }
 }

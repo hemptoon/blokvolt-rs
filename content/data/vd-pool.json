@@ -1,0 +1,187 @@
+{
+ "about": "Pool of guide-card thumbnails (RUNBOOK 3.13). A new guide on /vodici/ takes the free entry that fits its topic best: CARD_IMG in build.py gets the file name (\"vd-pool-NN\"), and this file gets used_by = the guide URL, in the same outbox item. Do not put an entry next to the vd- card made from the same frame (same_frame_as) in one group of VODICI_GROUPS if another free entry fits. All files 480x360 webp, studio still life on light grey, no text, no logos.",
+ "source": "Higgsfield archive predmeti-studio (52 frames, 28-29.10.2026); on the owner's Mac: Desktop/Автопостинг/Blokvolt + Evolako/13 Предметы на светлом фоне (студия)",
+ "items": [
+  {
+   "id": "vd-pool-01",
+   "motif_sr": "Beli wallbox sa namotanim kablom",
+   "motif_en": "white wallbox with a coiled cable",
+   "topics": "wallbox, kućni punjač, izbor modela",
+   "frame": "20261028_0233",
+   "same_frame_as": "vd-wallbox-modeli",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-02",
+   "motif_sr": "Crni wallbox sa namotanim kablom",
+   "motif_en": "black wallbox with a coiled cable",
+   "topics": "wallbox, kućni punjač, garaža",
+   "frame": "20261028_0233",
+   "same_frame_as": "vd-wallbox-modeli",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-03",
+   "motif_sr": "Sivi wallbox sa namotanim kablom",
+   "motif_en": "grey wallbox with a coiled cable",
+   "topics": "wallbox, montaža, punjač na zidu",
+   "frame": "20261028_0233",
+   "same_frame_as": "vd-wallbox-modeli",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-04",
+   "motif_sr": "Kabl Tip 2 (Mode 3), namotan",
+   "motif_en": "coiled Type 2 charging cable",
+   "topics": "kabl za punjenje, sopstveni kabl, AC punjenje",
+   "frame": "20261028_0261",
+   "same_frame_as": "vd-ko-placa",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-05",
+   "motif_sr": "Utikač CCS2, krupno",
+   "motif_en": "CCS2 connector close-up",
+   "topics": "brzo DC punjenje, priključci, kompatibilnost",
+   "frame": "20261028_0239",
+   "same_frame_as": "vd-utikac",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-06",
+   "motif_sr": "Četiri utikača u nizu",
+   "motif_en": "four charging connectors in a row",
+   "topics": "standardi priključaka, adapteri, strani auto",
+   "frame": "20261028_0268",
+   "same_frame_as": null,
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-07",
+   "motif_sr": "DIN brojilo (podbrojilo)",
+   "motif_en": "DIN-rail sub-meter",
+   "topics": "merenje potrošnje, MID brojilo, ko plaća struju",
+   "frame": "20261028_0261",
+   "same_frame_as": "vd-ko-placa",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-08",
+   "motif_sr": "Kućno brojilo struje",
+   "motif_en": "household electricity meter",
+   "topics": "tarife, EPS, potrošnja, priključna snaga",
+   "frame": "20261028_0231",
+   "same_frame_as": "vd-tarife",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-09",
+   "motif_sr": "Zaštitni prekidači, krupno",
+   "motif_en": "circuit breakers (RCD + MCB) close-up",
+   "topics": "instalacija, osigurači, bezbednost, razvodna tabla",
+   "frame": "20261028_0259",
+   "same_frame_as": "vd-bezbednost",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-10",
+   "motif_sr": "Zvonce i bela kartica",
+   "motif_en": "service bell and a blank RFID card",
+   "topics": "kartica za punjenje, recepcija, prijava, podrška",
+   "frame": "20261028_0237",
+   "same_frame_as": null,
+   "used_by": null,
+   "note": "motif close to vd-smestaj (bell, card, car) and to vd-pool-20"
+  },
+  {
+   "id": "vd-pool-11",
+   "motif_sr": "Budilnik",
+   "motif_en": "alarm clock",
+   "topics": "vreme punjenja, noćna tarifa, koliko traje",
+   "frame": "20261028_0231",
+   "same_frame_as": "vd-tarife",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-12",
+   "motif_sr": "Digitron",
+   "motif_en": "calculator",
+   "topics": "troškovi, računica, isplativost",
+   "frame": "20261028_0260",
+   "same_frame_as": "vd-racun-zgrada",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-13",
+   "motif_sr": "Drveni stubići koji rastu",
+   "motif_en": "rising wooden bars",
+   "topics": "statistika, rast tržišta, poređenje",
+   "frame": "20261028_0234",
+   "same_frame_as": null,
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-14",
+   "motif_sr": "Pištolj za gorivo",
+   "motif_en": "fuel nozzle (darker grey background)",
+   "topics": "gorivo protiv struje, hibrid, troškovi goriva",
+   "frame": "20261028_0169",
+   "same_frame_as": "vd-gorivo",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-15",
+   "motif_sr": "Pametni telefon",
+   "motif_en": "smartphone",
+   "topics": "aplikacije, nalog, plaćanje, mapa",
+   "frame": "20261028_0218",
+   "same_frame_as": "vd-rent",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-16",
+   "motif_sr": "Ključ auta sa priveskom",
+   "motif_en": "car key with a kraft tag",
+   "topics": "kupovina, prodaja, polovni auto, cena",
+   "frame": "20261028_0256",
+   "same_frame_as": null,
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-17",
+   "motif_sr": "Prazna registarska tablica",
+   "motif_en": "blank licence plate with the blue band",
+   "topics": "registracija, tablice, porezi, papiri",
+   "frame": "20261028_0251",
+   "same_frame_as": "vd-registracija",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-18",
+   "motif_sr": "Beli kofer",
+   "motif_en": "white suitcase",
+   "topics": "putovanje, odmor, najam, inostranstvo",
+   "frame": "20261028_0209",
+   "same_frame_as": "vd-najam",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-19",
+   "motif_sr": "Mapa sa obalom",
+   "motif_en": "map with a coastline",
+   "topics": "put na more, region, rute",
+   "frame": "20261028_0208",
+   "same_frame_as": "vd-region",
+   "used_by": null
+  },
+  {
+   "id": "vd-pool-20",
+   "motif_sr": "Zvonce na pultu",
+   "motif_en": "service bell on a desk",
+   "topics": "usluga, podrška, hotel, prijava kvara",
+   "frame": "20261028_0216",
+   "same_frame_as": "vd-smestaj",
+   "used_by": null
+  }
+ ]
+}
