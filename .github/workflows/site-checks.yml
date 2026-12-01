@@ -66,6 +66,8 @@ jobs:
         run: node --no-warnings scripts/qa/zastita_worker_test.mjs
       - name: Visit counter (/api/s/p → the bot through the BOT binding; RUNBOOK 3.16)
         run: node --no-warnings scripts/qa/schet_worker_test.mjs
+      - name: World forms take every language of the world layer (reports, check-ins, widget views; RUNBOOK 3.48)
+        run: node --no-warnings scripts/qa/svet_lang_test.mjs
       - name: Publishing queue (/api/outbox/* only for outbox.yml of the two repositories; outbox.py path rules; RUNBOOK 3.39)
         run: |
           node --no-warnings scripts/qa/outbox_auth_test.mjs

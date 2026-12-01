@@ -82,6 +82,7 @@
  "acc_restricted_customers_staff": "Klientidele ja töötajatele",
  "acc_restricted_private": "Privaatne",
  "acc_private_notice_required": "Privaatne, eelneval teatamisel",
+ "acc_restricted_reported": "Teatatud kui mitteavalik",
  "acc_unknown": "Juurdepääs teadmata",
  "conn_other": "muu",
  "rep": "Teata veast",

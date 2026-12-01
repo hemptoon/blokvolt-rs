@@ -82,6 +82,7 @@
  "acc_restricted_customers_staff": "Para clientes y personal",
  "acc_restricted_private": "Privado",
  "acc_private_notice_required": "Privado, con aviso previo",
+ "acc_restricted_reported": "Notificado como no público",
  "acc_unknown": "Acceso desconocido",
  "conn_other": "otro",
  "rep": "Informar de un error",

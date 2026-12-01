@@ -35,10 +35,14 @@ for (const [o, e] of [[{ pid: 0 }, 'pid'], [{ pid: 'x' }, 'pid'], [{ pid: 900000
   [{ s: null }, 'empty'], [{ amt: -1, unit: 'kwh', cur: 'EUR', ym: '2026-10' }, 'amount'], [{ amt: 'x', unit: 'kwh', cur: 'EUR', ym: '2026-10' }, 'amount'],
   [{ amt: 200000, unit: 'kwh', cur: 'EUR', ym: '2026-10' }, 'amount'], [{ amt: 1, unit: 'litre', cur: 'EUR', ym: '2026-10' }, 'unit'],
   [{ amt: 1, unit: 'kwh', cur: 'EURO', ym: '2026-10' }, 'currency'], [{ amt: 1, unit: 'kwh', cur: 'EUR', ym: '2026-12' }, 'month'],
-  [{ amt: 1, unit: 'kwh', cur: 'EUR', ym: '2025-10' }, 'month'], [{ amt: 1, unit: 'kwh', cur: 'EUR', ym: '2026-13' }, 'month'], [{ lang: 'de' }, 'lang']]) {
+  [{ amt: 1, unit: 'kwh', cur: 'EUR', ym: '2025-10' }, 'month'], [{ amt: 1, unit: 'kwh', cur: 'EUR', ym: '2026-13' }, 'month']]) {
   check(P(o).error === e, 'unit: ' + JSON.stringify(o).slice(0, 60) + ' → ' + e, P(o));
 }
 check(scMonthOk('2025-11', T0) && !scMonthOk('2025-10', T0), 'unit: 12 months back is the limit');
+// the card sends the language of the page: a language of the world registry is kept, anything else is stored as en
+// (until 01.12.2026 only sr/en/ru passed and the pages of the other languages got 400 "lang")
+for (const l of ['sr', 'en', 'ru', 'de', 'fr', 'pt', 'lv']) check(!P({ lang: l }).error && P({ lang: l }).lang === l, 'unit: lang ' + l + ' kept', P({ lang: l }));
+for (const l of ['xx', 'DE', 'de-AT', '<script>', '', null, 5]) check(!P({ lang: l }).error && P({ lang: l }).lang === 'en', 'unit: lang ' + JSON.stringify(l) + ' → en, no error', P({ lang: l }));
 check(P({ hp: 'x' }).trap === true, 'unit: honeypot');
 check(P({ cls: 'dc', cc: 'DE', g: 'u281z', net: 'EnBW' }).cls === 'dc' && P({ cls: 'xx' }).cls === null && P({ cc: 'de' }).cc === null, 'unit: hints kept or dropped');
 check(P({ net: 'see www.spam.com' }).net === null, 'unit: a link as network name dropped');
@@ -148,6 +152,18 @@ r = await call('GET', '/api/svet/stanje?pid=4000', { headers: { origin: 'https:/
 check(r.j.d30.zauzeto === 0 && r.j.last.s === 'radi', 'a hidden check-in leaves the card');
 r = await call('POST', '/api/admin/svet/stanje', { bearer: ADMIN, json: { id: one.id, a: 'nope' } });
 check(r.status === 400, 'unknown admin action → 400');
+
+// languages of the world layer: a check-in from a German, French or Portuguese page is stored with its language,
+// an unknown language as en
+for (const [i, l] of ['de', 'fr', 'pt'].entries()) {
+  r = await ci({ pid: 5001 + i, lang: l });
+  const row = (await rows('pid = ' + (5001 + i)))[0];
+  check(r.status === 200 && r.j.ok && row && row.lang === l && row.s === 'radi', 'check-in from a ' + l + ' page → 200, stored with its language', [r.status, r.j, row && row.lang]);
+}
+r = await ci({ pid: 5010, s: '', amt: 0.59, unit: 'kwh', cur: 'EUR', ym: ymNow, lang: 'it' });
+check(r.status === 200 && (await rows('pid = 5010'))[0].lang === 'it' && (await rows('pid = 5010'))[0].amt === 0.59, 'price from an it page → 200, stored', r);
+r = await ci({ pid: 5011, lang: 'xx' });
+check(r.status === 200 && (await rows('pid = 5011'))[0].lang === 'en', 'check-in with an unknown language → 200, stored as en', r);
 
 // the K6 reports still answer next to it
 r = await call('POST', '/api/svet/prijava', { json: { pid: 1001, type: 'ne_radi', lang: 'en', hp: '' } });

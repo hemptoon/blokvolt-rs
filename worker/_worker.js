@@ -2511,6 +2511,17 @@ function svOrigin(request) {
 }
 const svCors = allow => (allow ? { 'access-control-allow-origin': allow, vary: 'origin' } : { vary: 'origin' });
 
+// The world forms of blokvolt.com (reports, check-ins, widget views) send the language of the page, and the world layer
+// has more languages than the Serbian site: this is the registry of content/world/config.json → langs (RUNBOOK 3.48).
+// A registry language is stored as it is; anything else is stored as 'en' — a driver's report is never refused because
+// of a language code. (Until 01.12.2026 these forms took only sr/en/ru — LANGS of the Serbian site — and answered 400
+// "lang" to the pages of the other languages, live since 13.11.2026.) The language is shown in /admin/svet/ and counted
+// in its statistics; nothing is sent or chosen by it. scripts/qa/svet_lang_test.mjs (Site checks) fails when the
+// registry of config.json has a language that is missing here.
+const WORLD_LANGS = new Set(['en', 'sr', 'ru', 'de', 'fr', 'es', 'it', 'nl', 'pl', 'pt', 'sv', 'nb', 'da', 'fi', 'cs', 'sk', 'hu', 'ro',
+  'bg', 'el', 'tr', 'uk', 'sl', 'hr', 'bs', 'mk', 'sq', 'et', 'lt', 'lv']);
+const worldLang = v => (typeof v === 'string' && WORLD_LANGS.has(v) ? v : 'en');
+
 // the checks of a report, without the database (exported for the tests through globalThis.SVET_TEST)
 function svParse(b) {
   if (!b || typeof b !== 'object' || Array.isArray(b)) return { error: 'json' };
@@ -2534,8 +2545,7 @@ function svParse(b) {
     email = normEmail(String(b.email));
     if (!email) return { error: 'email' };
   }
-  const lang = b.lang == null || b.lang === '' ? 'en' : String(b.lang);
-  if (!LANGS.has(lang)) return { error: 'lang' };
+  const lang = worldLang(b.lang);
   const cc = typeof b.cc === 'string' && /^[A-Z]{2}$/.test(b.cc) ? b.cc : null;
   const g = typeof b.g === 'string' && /^[0-9b-hjkmnp-z]{1,9}$/.test(b.g) ? b.g : null;
   const spam = !!text && (LINKY.test(text) || RUDE.test(text));
@@ -2721,7 +2731,7 @@ async function svetApi(request, env, p, m, url) {
   }
   return bad('not found', 404);
 }
-if (globalThis.SVET_TEST) Object.assign(globalThis.SVET_TEST, { parse: svParse, majority: svMajority });
+if (globalThis.SVET_TEST) Object.assign(globalThis.SVET_TEST, { parse: svParse, majority: svMajority, worldLangs: [...WORLD_LANGS] });
 
 // ================================================================ world map: drivers' check-ins (G6)
 // „Radi / Ne radi / Zauzeto“ and „Koliko si platio“ in the card of the world map of blokvolt.com. A place is its public
@@ -2781,8 +2791,7 @@ function scParse(b, t) {
   }
   if (s === null && amt === null) return { error: 'empty' };
   const cls = b.cls != null && SC_CLS.has(String(b.cls)) ? String(b.cls) : null;
-  const lang = b.lang == null || b.lang === '' ? 'en' : String(b.lang);
-  if (!LANGS.has(lang)) return { error: 'lang' };
+  const lang = worldLang(b.lang);
   const cc = typeof b.cc === 'string' && /^[A-Z]{2}$/.test(b.cc) ? b.cc : null;
   const g = typeof b.g === 'string' && /^[0-9b-hjkmnp-z]{1,9}$/.test(b.g) ? b.g : null;
   let net = typeof b.net === 'string' ? clean(b.net, 80) : '';
@@ -2927,8 +2936,7 @@ function vzParse(b) {
   else if (!VZ_HOST.test(h)) return { error: 'host' };
   const k = String(b.k || 'map');
   if (!VZ_KINDS.has(k)) return { error: 'kind' };
-  const l = b.l == null || b.l === '' ? 'en' : String(b.l);
-  if (!LANGS.has(l)) return { error: 'lang' };
+  const l = worldLang(b.l);
   return { h, k, l };
 }
 const VZ_IP_DAY = 60;   // V10: views one IP may count per day across all hosts

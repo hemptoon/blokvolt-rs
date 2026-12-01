@@ -11,6 +11,7 @@
 import { createRequire } from 'node:module';
 import { pathToFileURL, fileURLToPath } from 'node:url';
 import path from 'node:path';
+import { readFileSync } from 'node:fs';
 
 const REPO = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..');
 async function loadMiniflare() {
@@ -29,18 +30,29 @@ function check(cond, what, detail) {
 // ---- unit: the field checks, in plain Node
 globalThis.SVET_TEST = {};
 await import(pathToFileURL(path.join(REPO, 'worker', '_worker.js')).href);
-const { parse, majority } = globalThis.SVET_TEST;
+const { parse, majority, worldLangs } = globalThis.SVET_TEST;
 const P = o => parse(Object.assign({ pid: 123, type: 'ne_radi', hp: '', lang: 'sr' }, o));
 check(P({}).pid === 123 && !P({}).error, 'unit: a minimal report passes');
 check(P({ pid: '456' }).pid === 456, 'unit: pid as digit string');
 for (const [o, e] of [[{ pid: 0 }, 'pid'], [{ pid: -1 }, 'pid'], [{ pid: 1.5 }, 'pid'], [{ pid: 'x1' }, 'pid'], [{ pid: 3000000000 }, 'pid'],
   [{ type: 'bogus' }, 'type'], [{ type: 'lokacija' }, 'point'], [{ type: 'lokacija', lat: 91, lon: 1 }, 'point'],
   [{ type: 'lokacija', lat: 1, lon: 'x' }, 'point'], [{ text: 'a'.repeat(301) }, 'text'], [{ text: 5 }, 'text'],
-  [{ email: 'not-an-address' }, 'email'], [{ lang: 'de' }, 'lang']]) {
+  [{ email: 'not-an-address' }, 'email']]) {
   check(P(o).error === e, 'unit: ' + JSON.stringify(o).slice(0, 50) + ' → ' + e, P(o));
 }
 check(P({ text: 'a'.repeat(300) }).text.length === 300, 'unit: 300 characters pass');
 check(P({ lang: undefined }).lang === 'en', 'unit: missing lang → en');
+// the form sends the language of the page, and the world layer has more languages than the Serbian site: a language of
+// the registry is kept, anything else is stored as en — a report is never refused because of the language code
+// (until 01.12.2026 only sr/en/ru passed and the pages of the other languages got 400 "lang")
+for (const l of ['sr', 'en', 'ru', 'de', 'fr', 'pt', 'lv']) check(!P({ lang: l }).error && P({ lang: l }).lang === l, 'unit: lang ' + l + ' kept', P({ lang: l }));
+for (const l of ['xx', 'DE', 'de-AT', 'deutsch', '<script>', '', null, 5, {}, ['de']]) {
+  check(!P({ lang: l }).error && P({ lang: l }).lang === 'en', 'unit: lang ' + JSON.stringify(l) + ' → en, no error', P({ lang: l }));
+}
+const REG = Object.keys(JSON.parse(readFileSync(path.join(REPO, 'content', 'world', 'config.json'), 'utf8')).langs);
+check(REG.length >= 14 && REG.every(l => worldLangs.includes(l)) && worldLangs.every(l => REG.includes(l)),
+  'unit: WORLD_LANGS of the worker = the languages of content/world/config.json → langs',
+  { missing_in_worker: REG.filter(l => !worldLangs.includes(l)), not_in_registry: worldLangs.filter(l => !REG.includes(l)) });
 check(P({ hp: 'x' }).trap === true, 'unit: honeypot');
 check(P({ type: 'lokacija', lat: 48.1371234567, lon: '11.5753' }).lat === 48.137123, 'unit: point rounded to 6 decimals');
 check(P({ type: 'ne_radi', lat: 1, lon: 2 }).lat === null, 'unit: lat/lon ignored for other types');
@@ -202,6 +214,23 @@ check(r.j.ok && r.j.total === (await rows()).length && r.j.by_type.lokacija === 
   r.j.decided_by.admin > 0 && r.j.decided_by.auto > 0 && r.j.by_lang.sr > 0, 'stats: by type, country, decided_by', r.j);
 r = await call('GET', '/api/admin/svet?view=bogus', { bearer: ADMIN });
 check(r.status === 400, 'unknown view → 400');
+
+// languages of the world layer: the report of a German, French, Portuguese or Latvian page is stored with its
+// language; an unknown or malformed language is stored as en and the report is still taken
+for (const [i, l] of ['de', 'fr', 'pt', 'lv'].entries()) {
+  r = await rep({ pid: 8901 + i, lang: l });
+  const row = (await rows('pid = ' + (8901 + i)))[0];
+  check(r.status === 200 && r.j.ok === true && row && row.lang === l && row.status === 'new', 'report from a ' + l + ' page → 200, stored with its language',
+    [r.status, r.j, row && row.lang]);
+}
+for (const [i, l] of ['xx', 'DE', 'de-AT', '<script>', 5, null].entries()) {
+  r = await rep({ pid: 8911 + i, lang: l });
+  const row = (await rows('pid = ' + (8911 + i)))[0];
+  check(r.status === 200 && r.j.ok === true && row && row.lang === 'en', 'report with lang ' + JSON.stringify(l) + ' → 200, stored as en', [r.status, r.j, row && row.lang]);
+}
+r = await call('GET', '/api/admin/svet?view=stats&days=7', { bearer: ADMIN });
+check(r.j.by_lang.de === 1 && r.j.by_lang.fr === 1 && r.j.by_lang.pt === 1 && r.j.by_lang.lv === 1 && !('xx' in r.j.by_lang) && !('<script>' in r.j.by_lang),
+  'stats count the languages of the world layer, nothing else', r.j.by_lang);
 
 // e-mail clean-up: older than 90 days, or 30 days after the decision
 await rep({ pid: 9000, email: 'a@example.com' });

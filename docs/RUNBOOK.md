@@ -2650,7 +2650,8 @@ block. `BV_WORLD_CHECKINS` overrides it for one local build (tests).
   CAPTCHA, nothing blocks a reader (3.28): honeypot `hp`; 20 check-ins a day per fingerprint (HMAC of the IP bucket with
   the day key — the same `ipHash` as everywhere, the IP itself is never stored); one per place and fingerprint a day,
   a second one is answered ok and not stored. Price: 0 < amount ≤ 100 000, ISO currency, month YYYY-MM not in the future
-  and ≤ 12 months back. pid ≥ 900 000 000 (Balkans) → 400 `balkan`.
+  and ≤ 12 months back. pid ≥ 900 000 000 (Balkans) → 400 `balkan`. `lang` = the language of the page: a language of
+  the world registry is stored as it is, anything else as `en` (3.48, "Forms and the worker").
 - `GET ?pid=` — `last_ok` (last „radi“), `last` (last state), `d30` (distinct drivers per state in 30 days), 90 days
   back, hidden rows excluded, `cache-control: max-age=60`. The card shows „Drivers confirmed it works: 3 days ago ·
   Check-ins in the last 30 days: 5“ (relative date in the page language).
@@ -2714,7 +2715,7 @@ Built by `gen_com.py` with the world layer, right after the price pages; noindex
 - **Pages** (`scripts/world_embed.py`, called by `gen_com.py` after `world_shell`, only with the world pages): `/embed/map/`, `/sr/embed/mapa/`, `/ru/embed/karta/` — the world map (`static/com/world-map.js` with `cfg.embed`) for an iframe on any site; configurator `/map-for-your-site/`, `/sr/mapa-za-vas-sajt/`, `/ru/karta-dlya-sajta/`; `/developers/`, `/sr/za-programere/`, `/ru/razrabotchikam/`. Words: `content/world/strings_embed.json` (+ `emb_open` in `strings_map.json`).
 - **Widget address:** `?zemlja=<cc>&grad=<geonameid>&mreza=<slug,…>&snaga=ac,dc,hpc,nepoznato&tema=tamna`, view in `#z/lat/lon`; the language is the path. The widget has no reports, two-finger gestures (the host page keeps scrolling), the card button and the corner badge open the same view on blokvolt.com with `utm_source=<host>&utm_medium=widget`. Attribution line is always visible. noindex, never in the sitemap.
 - **Framing:** `dist-com/_headers` (Cloudflare Pages): `/*` X-Frame-Options SAMEORIGIN; the three widget paths detach it and send `frame-ancestors *`. The page CSP is a `<meta>` (no frame-ancestors). GitHub Pages ignores `_headers`.
-- **View count:** POST `/api/svet/vidzet` `{h, k, l}` on the blokvolt.rs worker → D1 `world_widget_views (day, host, k, l, n)`; host name from `document.referrer` only, no IP, no cookie; one count per host and daily IP fingerprint (`rl`). Totals: GET `/api/admin/vidzet` (owner's key). **Request access** on /developers/: POST `/api/svet/zahtev` → `requests` kind `api` (the bot's request topic, as /za-programere/). Both routes accept only blokvolt.com origins (`svOrigin`).
+- **View count:** POST `/api/svet/vidzet` `{h, k, l}` on the blokvolt.rs worker → D1 `world_widget_views (day, host, k, l, n)`; host name from `document.referrer` only, no IP, no cookie; one count per host and daily IP fingerprint (`rl`); `l` = the language of the widget page (world registry, anything else is counted as `en`, 3.48). Totals: GET `/api/admin/vidzet` (owner's key). **Request access** on /developers/: POST `/api/svet/zahtev` → `requests` kind `api` (the bot's request topic, as /za-programere/). Both routes accept only blokvolt.com origins (`svOrigin`).
 - **Demo mode:** with `widget_api` and `requests_api` empty the widget sends nothing and the form says it is a preview (previews: `preview.yml` empties them). Production since the world release (REL1, 11.11.2026): `"widget_api": "https://www.blokvolt.rs/api/svet/vidzet"`, `"requests_api": "https://www.blokvolt.rs/api/svet/zahtev"`.
 - **Checks:** `python3 scripts/world_embed.py selftest`; after a build `python3 scripts/qa/world_embed_check.py dist-com [--browser]` (iframe on a mock foreign origin, one count with the host only, link back with utm, configurator code, 360/768/1440 without horizontal scroll); `node scripts/qa/vidzet_world_test.mjs` (field checks of the count).
 
@@ -2752,6 +2753,26 @@ The registry and the rules are in `docs/WORLD_I18N.md`; the work plan is `claude
   browser's languages first, keyboard, mobile sheet); a language without the page leads to the nearest page above
   (country → hub). The hint strip „This page is also available in …“ shows once, never redirects, closing is kept in
   `localStorage` `bv:langhint`. With only en/sr/ru the pages are byte-identical to before (except the `?v=` of changed JS).
+- **Forms and the worker.** The report form of the map card (`/api/svet/prijava`), the drivers' check-ins
+  (`/api/svet/stanje`) and the view count of the widget (`/api/svet/vidzet`) send the language of the page. The worker
+  has its own list for them, `WORLD_LANGS` in `worker/_worker.js` = the keys of `langs` in `content/world/config.json`
+  (`scripts/qa/svet_lang_test.mjs`, plain Node, in Site checks on every push and in the previews, fails when the two
+  differ or when a language of the registry is refused; the Miniflare tests `svet_worker_test.mjs` and
+  `svet_stanje_worker_test.mjs` post real forms in de, fr, pt): a language of the registry is stored as it is,
+  anything else is stored as `en` — a form is never refused because of a language code. **A new language in the
+  registry = the same code in `WORLD_LANGS`, in the same commit.** The language is only shown in `/admin/svet/` and
+  counted in its statistics (`by_lang`); nothing is sent or chosen by it. `/api/svet/zahtev` (the form of /developers/)
+  keeps sr/en/ru and writes `en` for the others. History: until the fix of 01.12.2026 the three handlers checked
+  `LANGS` of the Serbian site (sr, en, ru) and answered 400 `lang`, so reports, check-ins and widget views from the
+  pages of the 11 languages released on 13.11.2026 (de, fr, nl, es, it, pl, sv, nb, da, fi, pt) were lost — the card
+  showed the general "not sent" message. After a release of new languages, send one test report from a page of a new
+  language (owner, or on his word) and look for it in `/admin/svet/`.
+- **Access after a report.** An accepted „nije javni“ report gives the place the access `restricted_reported` (worker
+  `SV_ACCESS`, `world_reports.ACCESS_DEFAULT` → `overrides.csv`). The card shows an access class through the string
+  `acc_<class>`; this one had no string until 01.12.2026 and the card would have shown the raw code. Now
+  `acc_restricted_reported` is in `strings_map.json` and in every `i18n/<code>/strings_map.json`, and in
+  `world_map.DYN_KEYS` (a missing translation stops the build). A new access class in the data = a new `acc_` string in
+  all languages first.
 - Currency: an extra language opens the price pages of its own non-euro countries in the local currency (SEK, NOK, DKK, PLN,
   CZK, HUF, RON, BGN, CHF); everywhere else EUR.
 - Greek: Onest has no Greek letters; Greek pages load `world-grek.css` (Inter's Greek subset, OFL, mapped into 'Onest').

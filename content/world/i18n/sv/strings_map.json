@@ -82,6 +82,7 @@
  "acc_restricted_customers_staff": "För kunder och personal",
  "acc_restricted_private": "Privat",
  "acc_private_notice_required": "Privat, med förhandsanmälan",
+ "acc_restricted_reported": "Rapporterad som inte publik",
  "acc_unknown": "Okänd åtkomst",
  "conn_other": "annan",
  "rep": "Rapportera ett fel",
