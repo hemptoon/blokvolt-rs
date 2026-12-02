@@ -15,6 +15,10 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 
 - [Punjenje u regionu](/javno-punjenje/region/): cene mreže Mobiliti u Mađarskoj po cenovniku za registrovane korisnike — na većini punjača DC 250 Ft/kWh, na ultrabrzim (od 150 kW) 269 Ft/kWh; ranije navedene cene od 199 i 253 Ft više ne važe.
 - [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): po spisku JP „Putevi Srbije“ od 26. novembra radi 27 od 37 punjača, 5 trenutno ne radi, a 5 se priključuje. Proradio je punjač na odmorištu Korbevac (A1, Niš–Preševo, DC 75 kW). Na naplatnoj stanici Beograd sada radi punjač u smeru Niš–Beograd, a ne radi onaj u smeru Beograd–Niš; ne radi ni punjač na odmorištu Jerina. Na spisak je dodata naplatna stanica Prilipac (A2), gde se punjač priključuje do kraja godine, a na budućim deonicama je planirano 5 punjača.
+- [Evolako](/firme/evolako/): firma sada prodaje i same punjače, bez ugradnje, u prodavnici shop.evolako.rs. Na stranici firme su tri Iocharger modela: Mini 11/22 kW za 69.900 RSD, IOCAH20 sa utičnicom za 83.900 RSD i IOCAH20 sa kablom za 94.900 RSD. Isporuka je od sredine januara 2027; uz bržu isporuku cene su više. Cene paketa sa ugradnjom nisu promenjene.
+- [Evolako](/firme/evolako/): cene su konačne — Evolako (preduzetnik) nije u sistemu PDV-a, pa uz cene više ne piše „sa PDV-om“. Prioritetni servis uz pretplatu je 72 sata u Beogradu, Novom Sadu i Vojvodini; u ostalim mestima termin se dogovara porukom.
+- [Evolako](/firme/evolako/): na stranici firme je i broj telefona, +381 65 3816083.
+- [Wallbox modeli i cene](/podaci/wallbox-modeli/): dodate su tri cene iz prodavnice Evolako. Cene dva ista Iocharger modela kod Emobility proverene su 1. decembra: nisu promenjene, a uređaji su na stanju. Poređenje je u delu „Isti model kod više prodavaca“.
 
 ## 2. decembar 2026
 

@@ -305,6 +305,15 @@ the rows (brand, model, kW, price, VAT status, seller slug, note, product URL), 
 `next_check` current and run `scripts/gen_wallbox.py`. Only add a row when the seller publishes the
 price itself; "na upit" stays out of the table.
 
+A row checked after the last full pass carries its own `date`: `gen_wallbox.py` shows that date in the row's source line,
+and the page's „Ažurirano“ follows the optional `updated` key of the JSON (`checked` stays the date of the last full pass
+over every seller). The same device at two sellers gets the same `brand` and the same `model` text before the first
+bracket, so the page lists it under „Isti model kod više prodavaca“; what differs (stock, VAT, delivery date, a dearer
+faster-delivery price) goes into `note`, `stock`, `vat` or `compare_notes`, never into the model name. The shop of the
+„Izdvojeno“ firm (shop.evolako.rs, since 02.12.2026) is listed by the same rule as every seller: only models with a
+published price, the same columns, and the note says when the device is delivered. The generator keeps the page's
+`thumb:` key, which is set by hand.
+
 ### 3.6c Adding a city page
 
 Add an entry to `content/data/gradovi.json` — nothing else is needed: the page, the menu column

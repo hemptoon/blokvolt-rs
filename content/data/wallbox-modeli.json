@@ -301,8 +301,8 @@
    "seller": "emobility-d-o-o",
    "url": "https://emobility.rs/prodavnica/",
    "note": "na sajtu 59.100 + PDV",
-   "stock": "",
-   "date": "22.09.2026"
+   "stock": "na stanju",
+   "date": "01.12.2026"
   },
   {
    "brand": "Iocharger",
@@ -313,8 +313,44 @@
    "seller": "emobility-d-o-o",
    "url": "https://emobility.rs/prodavnica/",
    "note": "na sajtu 80.900 + PDV",
-   "stock": "",
-   "date": "22.09.2026"
+   "stock": "na stanju",
+   "date": "01.12.2026"
+  },
+  {
+   "brand": "Iocharger",
+   "model": "Mini Smart AC 22 kW",
+   "kw": 22,
+   "price_rsd": 69900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/iocharger-mini-22-kw-rfid/",
+   "note": "IOCAH30-22T, kabl 5 m, RFID, podešava se i na 11 kW; uz bržu isporuku (3–5 radnih dana) 76.900",
+   "stock": "rezervacija bez plaćanja, isporuka od sredine januara 2027",
+   "date": "01.12.2026"
+  },
+  {
+   "brand": "Iocharger",
+   "model": "Smart AC 22 kW sa utičnicom",
+   "kw": 22,
+   "price_rsd": 83900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/iocharger-iocah20-uticnica/",
+   "note": "IOCAH20-22S, ekran, RFID; uz bržu isporuku (3–5 radnih dana) 90.900",
+   "stock": "rezervacija bez plaćanja, isporuka od sredine januara 2027",
+   "date": "01.12.2026"
+  },
+  {
+   "brand": "Iocharger",
+   "model": "Smart AC 22 kW sa kablom",
+   "kw": 22,
+   "price_rsd": 94900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/iocharger-iocah20-kabl/",
+   "note": "IOCAH20-22T, kabl 5 m, ekran, RFID; uz bržu isporuku (3–5 radnih dana) 103.900",
+   "stock": "rezervacija bez plaćanja, isporuka od sredine januara 2027",
+   "date": "01.12.2026"
   },
   {
    "brand": "Morek",
@@ -777,6 +813,8 @@
   "**Sungrow**: 70.092 RSD za AC011E-01 (11 kW) kod SP Solara prema 90.000 RSD za „Sungrow 7,4/11/22 kW sa kablom“ kod ChargeGo — kod ChargeGo je u ceni kabl, a cena je akcijska (redovna 120.000).",
   "**Schneider Electric**: ista marka, tri linije i tri cene za 11 kW — Charge 93.120 RSD (Elmaks), EVlink Home 120.360 (Elmaks i Elektro Centar Nais), EVlink Wallbox 157.028,40 (EP Solutions).",
   "**Wallbox Pulsar**: Plus i Max se razlikuju po snazi i opremi, ne samo po imenu — Pulsar Plus 7,4 kW je oko 96.000–98.000 RSD, Pulsar Max 22 kW oko 110.000, a Pulsar Pro 22 kW 141.600 (Emobility).",
-  "**ABB Terra AC 22 kW**: najveći raspon u registru — 76.483 RSD (Tehnodućan, sa RFID i 4G, online popust sa 95.604), 78.820 (Jakov Sistem, akcija sa 119.710), 111.972 (Elektronapon, bez kabla) i 275.559 (Bazzar, sa RFID i 4G). Oznake modela nisu iste, pa ni uređaji nisu isti — razlika je u kablu, RFID-u i 4G modulu — ali višestruka razlika u ceni zaslužuje da se pre kupovine uporede tačne oznake."
- ]
+  "**ABB Terra AC 22 kW**: najveći raspon u registru — 76.483 RSD (Tehnodućan, sa RFID i 4G, online popust sa 95.604), 78.820 (Jakov Sistem, akcija sa 119.710), 111.972 (Elektronapon, bez kabla) i 275.559 (Bazzar, sa RFID i 4G). Oznake modela nisu iste, pa ni uređaji nisu isti — razlika je u kablu, RFID-u i 4G modulu — ali višestruka razlika u ceni zaslužuje da se pre kupovine uporede tačne oznake.",
+  "**Iocharger**: Mini 22 kW i Smart AC 22 kW sa kablom prodaju i Emobility i Evolako. Kod Emobility su uređaji na stanju (cena na sajtu je bez PDV-a, ovde je sa PDV-om). Kod Evolako je niža cena za rezervaciju iz serije koja stiže sredinom januara 2027; uz bržu isporuku (3–5 radnih dana) Evolako naplaćuje 76.900 i 103.900 RSD, više nego Emobility."
+ ],
+ "updated": "02.12.2026"
 }

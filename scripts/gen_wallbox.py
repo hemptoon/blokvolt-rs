@@ -16,7 +16,18 @@ for f in sorted((ROOT / 'content' / 'firme').glob('*.json')):
     FIRMS[d['slug']] = d
 OUT = ROOT / 'content' / 'podaci' / 'wallbox-modeli.md'
 CHECKED = DATA['checked']
-MODIFIED = '-'.join(reversed(CHECKED.split('.')))
+# `checked` is the date of the last full pass over every seller; `updated` (optional) is the date of a later change of
+# single rows. A row checked after the full pass carries its own `date`, and its source line shows that date.
+UPDATED = DATA.get('updated') or CHECKED
+MODIFIED = '-'.join(reversed(UPDATED.split('.')))
+
+
+def _key(d):
+    return tuple(reversed((d or '').split('.')))
+
+
+def row_date(r):
+    return r['date'] if _key(r.get('date')) > _key(CHECKED) else CHECKED
 ROWS = DATA['rows']
 
 
@@ -116,15 +127,19 @@ cheap11 = min((r for r in ROWS if 11 <= r['kw'] < 22), key=lambda x: x['price_rs
 cheap22 = min((r for r in ROWS if r['kw'] >= 22 and not r.get('commercial')), key=lambda x: x['price_rsd'])
 mid = [r for r in ROWS if 'MID' in (r['model'] + r.get('note', ''))]
 
-sources = ' | '.join(sorted({f"{FIRMS[r['seller']]['name']} — cene sa sajta ({CHECKED}) :: {r['url']}" for r in ROWS}))
+sources = ' | '.join(sorted({f"{FIRMS[r['seller']]['name']} — cene sa sajta ({row_date(r)}) :: {r['url']}" for r in ROWS}))
+
+# keys of the page head that are set by hand or by another tool (the list thumbnail) survive a regeneration
+_old = OUT.read_text(encoding='utf-8') if OUT.exists() else ''
+KEEP = ''.join(l + '\n' for l in _old.split('---')[1].strip().split('\n') if l.startswith('thumb:')) if _old.startswith('---') else ''
 
 md = f"""---
-title: Wallbox modeli u Srbiji 2026: cene kućnih punjača kod prodavaca
+{KEEP}title: Wallbox modeli u Srbiji 2026: cene kućnih punjača kod prodavaca
 h1: Wallbox modeli i cene
 description: {n_models} {pl(n_models, 'model', 'modela', 'modela')} kućnih punjača sa javnom cenom kod {n_sellers} {pl(n_sellers, 'prodavca', 'prodavca', 'prodavaca')} u Srbiji: 11 kW od {price(cheap11['price_rsd'])} RSD, 22 kW od {price(cheap22['price_rsd'])} RSD. Cena samog uređaja, bez ugradnje.
 kicker: Modeli punjača
 lead: Cene samih uređaja kod prodavaca u Srbiji, po snazi. Isti model kod drugog prodavca može da košta i 30 % više.
-updated: {CHECKED}
+updated: {UPDATED}
 next_check: {DATA['next_check']}
 published: 2026-09-23
 modified: {MODIFIED}
