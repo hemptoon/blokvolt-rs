@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 01.12.2026
+updated: 02.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-01
+modified: 2026-12-02
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 2. decembar 2026
+
+- Novi vodič [Tranzit: Mađarska, Rumunija, Bugarska](/javno-punjenje/tranzit-madjarska-rumunija-bugarska/): kako se plaća punjenje na putu kroz Mađarsku, Rumuniju i Bugarsku, cene brzog punjenja bez registracije, blokada iznosa na kartici i kada se isplati pretplata.
+
 ## 1. decembar 2026
 
 - [Mapa punjača](/mapa/#ocm-202430): punjač Turističke organizacije Zlatibor (Miladina Pećinara 2) je BMW punjač DC 50 kW sa CCS priključkom u mreži Orion eMobility, a ne AC 22 kW; cena po spisku Turističke organizacije: 50 RSD naknada za priključenje, prva 3 minuta besplatno, zatim 89 RSD po minutu.

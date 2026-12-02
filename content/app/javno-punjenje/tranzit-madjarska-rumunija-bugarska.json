@@ -1,0 +1,104 @@
+{
+ "sr": {
+  "hero": {
+   "value": "298 Ft",
+   "label": "po kWh, Mobiliti u Mađarskoj bez naloga"
+  },
+  "brief": [
+   "Novi javni punjači od 50 kW u EU moraju da prime platnu karticu, bez registracije",
+   "Kad platite karticom, deo iznosa se privremeno blokira",
+   "Za jedan prolaz pretplata se retko isplati"
+  ],
+  "keys": [
+   {
+    "value": "298 Ft/kWh",
+    "label": "Mobiliti, Mađarska",
+    "icon": "card"
+   },
+   {
+    "value": "2,94 lei/kWh",
+    "label": "Petrom na terminalu, Rumunija",
+    "icon": "card"
+   },
+   {
+    "value": "0,50 €/kWh",
+    "label": "Eldrive DC, Bugarska",
+    "icon": "card"
+   },
+   {
+    "value": "50 €",
+    "label": "blokada na terminalu Eldrive",
+    "icon": "alert"
+   }
+  ],
+  "important": "Cenu za svaki punjač proverite pre početka punjenja; cenu u romingu proverite u aplikaciji"
+ },
+ "en": {
+  "hero": {
+   "value": "298 Ft",
+   "label": "per kWh, Mobiliti in Hungary, no account"
+  },
+  "brief": [
+   "New public chargers of 50 kW in the EU must accept a bank card, without registration",
+   "When you pay by card, part of the amount is held temporarily",
+   "For a single trip a subscription rarely pays off"
+  ],
+  "keys": [
+   {
+    "value": "298 Ft/kWh",
+    "label": "Mobiliti, Hungary",
+    "icon": "card"
+   },
+   {
+    "value": "2,94 lei/kWh",
+    "label": "Petrom at the terminal, Romania",
+    "icon": "card"
+   },
+   {
+    "value": "0,50 €/kWh",
+    "label": "Eldrive DC, Bulgaria",
+    "icon": "card"
+   },
+   {
+    "value": "50 €",
+    "label": "hold at the Eldrive terminal",
+    "icon": "alert"
+   }
+  ],
+  "important": "Check the price of each charger before you start charging; check the roaming price in the app"
+ },
+ "ru": {
+  "hero": {
+   "value": "298 Ft",
+   "label": "за кВт·ч, Mobiliti в Венгрии без аккаунта"
+  },
+  "brief": [
+   "Новые публичные зарядки от 50 кВт в ЕС должны принимать банковскую карту, без регистрации",
+   "При оплате картой часть суммы временно блокируется",
+   "Для одной поездки подписка окупается редко"
+  ],
+  "keys": [
+   {
+    "value": "298 Ft/кВт·ч",
+    "label": "Mobiliti, Венгрия",
+    "icon": "card"
+   },
+   {
+    "value": "2,94 лей",
+    "label": "за кВт·ч, Petrom на терминале, Румыния",
+    "icon": "card"
+   },
+   {
+    "value": "0,50 €/кВт·ч",
+    "label": "Eldrive DC, Болгария",
+    "icon": "card"
+   },
+   {
+    "value": "50 €",
+    "label": "блокировка на терминале Eldrive",
+    "icon": "alert"
+   }
+  ],
+  "important": "Цену каждой зарядки проверяйте до начала зарядки; цену в роуминге проверяйте в приложении"
+ }
+}
