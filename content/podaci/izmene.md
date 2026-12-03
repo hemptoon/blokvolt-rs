@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 02.12.2026
+updated: 03.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-02
+modified: 2026-12-03
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 3. decembar 2026
+
+- [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): po spisku JP „Putevi Srbije“ od 26. novembra radi 27 od 37 punjača, 5 trenutno ne radi, a 5 se priključuje. Proradio je punjač na odmorištu Korbevac (A1, Niš–Preševo, DC 75 kW). Na naplatnoj stanici Beograd sada radi punjač u smeru Niš–Beograd, a ne radi onaj u smeru Beograd–Niš; ne radi ni punjač na odmorištu Jerina. Na spisak je dodata naplatna stanica Prilipac (A2), gde se punjač priključuje do kraja godine, a na budućim deonicama je planirano 5 punjača.
+
 ## 2. decembar 2026
 
 - Novi vodič [Tranzit: Mađarska, Rumunija, Bugarska](/javno-punjenje/tranzit-madjarska-rumunija-bugarska/): kako se plaća punjenje na putu kroz Mađarsku, Rumuniju i Bugarsku, cene brzog punjenja bez registracije, blokada iznosa na kartici i kada se isplati pretplata.

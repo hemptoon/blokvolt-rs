@@ -1,8 +1,8 @@
 {
  "about": "Official list of the state chargers on motorways (JP Putevi Srbije), copied by hand from the three tables (images) on the source page. status: 1 = U funkciji, 0 = (trenutno) nije u funkciji, -1 = u postupku priključenja. ids = stations of punjaci-ocm/osm that are this site (their status is taken from here); lat/lon/pos only for working sites that have no station in the open data: position of the toll plaza or rest area in OpenStreetMap (pos = that OSM element; the charger is somewhere on it). Refresh with the monthly update.",
- "source": "https://www.putevi-srbije.rs/index.php/en/electric-chargers",
- "checked": "16.11.2026",
- "planned": 3,
+ "source": "https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di",
+ "checked": "03.12.2026",
+ "planned": 5,
  "sites": [
   {
    "name": "Naplatna stanica Subotica",
@@ -42,12 +42,12 @@
     {
      "dir": "Beograd–Niš",
      "power": "DC 75 kW, AC 22 kW",
-     "status": 1
+     "status": 0
     },
     {
      "dir": "Niš–Beograd",
      "power": "DC 75 kW, AC 22 kW",
-     "status": 0
+     "status": 1
     }
    ]
   },
@@ -61,7 +61,7 @@
     {
      "dir": "Beograd–Niš",
      "power": "DC 75 kW, AC 22 kW",
-     "status": 1
+     "status": 0
     }
    ]
   },
@@ -107,10 +107,13 @@
     {
      "dir": "Niš–Preševo",
      "power": "DC 75 kW",
-     "status": -1,
-     "when": "do kraja septembra 2026"
+     "status": 1
     }
-   ]
+   ],
+   "lat": 42.5959,
+   "lon": 22.0167,
+   "place": "Korbevac",
+   "pos": "https://www.openstreetmap.org/way/658355021"
   },
   {
    "name": "Odmorište Boljkovci",
@@ -143,6 +146,19 @@
    "lon": 20.3129,
    "place": "Lalinci",
    "pos": "https://www.openstreetmap.org/way/701462781"
+  },
+  {
+   "name": "Naplatna stanica Prilipac",
+   "road": "A2",
+   "ids": [],
+   "chargers": [
+    {
+     "dir": "",
+     "power": "DC 120 kW",
+     "status": -1,
+     "when": "do kraja godine"
+    }
+   ]
   },
   {
    "name": "Naplatna stanica Šid",
