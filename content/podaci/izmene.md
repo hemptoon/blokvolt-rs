@@ -18,7 +18,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 - [Evolako](/firme/evolako/): firma sada prodaje i same punjače, bez ugradnje, u prodavnici shop.evolako.rs. Na stranici firme su tri Iocharger modela: Mini 11/22 kW za 69.900 RSD, IOCAH20 sa utičnicom za 83.900 RSD i IOCAH20 sa kablom za 94.900 RSD. Isporuka je od sredine januara 2027; uz bržu isporuku cene su više. Cene paketa sa ugradnjom nisu promenjene.
 - [Evolako](/firme/evolako/): cene su konačne — Evolako (preduzetnik) nije u sistemu PDV-a, pa uz cene više ne piše „sa PDV-om“. Prioritetni servis uz pretplatu je 72 sata u Beogradu, Novom Sadu i Vojvodini; u ostalim mestima termin se dogovara porukom.
 - [Evolako](/firme/evolako/): na stranici firme je i broj telefona, +381 65 3816083.
-- [Wallbox modeli i cene](/podaci/wallbox-modeli/): dodate su tri cene iz prodavnice Evolako. Cene dva ista Iocharger modela kod Emobility proverene su 1. decembra: nisu promenjene, a uređaji su na stanju. Poređenje je u delu „Isti model kod više prodavaca“.
+- [Wallbox modeli i cene](/podaci/wallbox-modeli/): dodate su tri cene iz prodavnice Evolako. Cene dva ista Iocharger modela kod Emobility proverene su 3. decembra: nisu promenjene; Mini ima oznaku „U dolasku“. Poređenje je u delu „Isti model kod više prodavaca“.
 
 ## 2. decembar 2026
 

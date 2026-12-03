@@ -35,25 +35,25 @@
   {
    "url": "https://www.evolako.rs/paketi-i-cene",
    "label": "evolako.rs/paketi-i-cene",
-   "date": "29.10.2026"
+   "date": "03.12.2026"
   },
   {
    "url": "https://www.evolako.rs/cesta-pitanja",
    "label": "evolako.rs/cesta-pitanja",
-   "date": "29.10.2026"
+   "date": "03.12.2026"
   },
   {
    "url": "https://www.evolako.rs/llms.txt",
    "label": "evolako.rs/llms.txt",
-   "date": "29.10.2026"
+   "date": "03.12.2026"
   },
   {
    "url": "https://shop.evolako.rs/",
    "label": "shop.evolako.rs",
-   "date": "01.12.2026"
+   "date": "03.12.2026"
   }
  ],
- "verified": "29.10.2026",
+ "verified": "03.12.2026",
  "confidence": "visoko",
  "notes": "",
  "kind": "instalater"
