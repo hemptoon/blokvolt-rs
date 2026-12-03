@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "27 od 37", "label": "državnih punjača na autoputevima radi"},
+    "brief": [
+      "Punjač DC 75 kW na odmorištu Korbevac radi u smeru Niš–Preševo",
+      "Punjenje je besplatno i pokreće se u aplikaciji Orion eMobility"
+    ]
+  },
+  "en": {
+    "hero": {"value": "27 of 37", "label": "state chargers on motorways are working"},
+    "brief": [
+      "The DC 75 kW charger at the Korbevac rest area works in the Niš–Preševo direction",
+      "Charging is free and is started in the Orion eMobility app"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "27 из 37", "label": "госзарядок на автомагистралях работают"},
+    "brief": [
+      "Зарядка DC 75 кВт на площадке Корбевац работает в направлении Ниш — Прешево",
+      "Зарядка бесплатная и запускается в приложении Orion eMobility"
+    ]
+  }
+}
