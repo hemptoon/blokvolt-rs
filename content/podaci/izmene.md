@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 3. decembar 2026
 
+- [Punjenje u regionu](/javno-punjenje/region/): cene mreže Mobiliti u Mađarskoj po cenovniku za registrovane korisnike — na većini punjača DC 250 Ft/kWh, na ultrabrzim (od 150 kW) 269 Ft/kWh; ranije navedene cene od 199 i 253 Ft više ne važe.
 - [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): po spisku JP „Putevi Srbije“ od 26. novembra radi 27 od 37 punjača, 5 trenutno ne radi, a 5 se priključuje. Proradio je punjač na odmorištu Korbevac (A1, Niš–Preševo, DC 75 kW). Na naplatnoj stanici Beograd sada radi punjač u smeru Niš–Beograd, a ne radi onaj u smeru Beograd–Niš; ne radi ni punjač na odmorištu Jerina. Na spisak je dodata naplatna stanica Prilipac (A2), gde se punjač priključuje do kraja godine, a na budućim deonicama je planirano 5 punjača.
 
 ## 2. decembar 2026

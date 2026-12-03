@@ -837,19 +837,19 @@
           "size": "„2000 töltő ponton” (stranica bez datuma, provereno 22.09.2026); mapa na toltopont.eu.",
           "prices": [
             {
-              "what": "DC 50 kW – registrovani korisnici",
-              "price": "od 199 Ft („Az 50 kW-os DC töltőkön akár 199 Ft-ért …”)",
-              "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "what": "DC 50–150 kW – registrovani korisnici",
+              "price": "250 Ft/kWh na većini punjača; ostali 170–330 Ft/kWh („Töltők többsége: 250 Ft/kWh”)",
+              "vat": "sa PDV-om (bruttó)",
+              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 03.12.2026",
               "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
               "confidence": "visoka",
-              "note": "Jedinica (Ft/kWh) nije ispisana uz broj; cena se razlikuje po punjaču: „Az adott töltőre érvényes ár a Mobiliti appban ellenőrizhető!”"
+              "note": "Cena se razlikuje po punjaču: „Az adott töltőre érvényes ár a Mobiliti appban ellenőrizhető!”"
             },
             {
-              "what": "Ultrabrzi DC – registrovani korisnici",
-              "price": "od 253 Ft („az ultragyors töltőkön akár 253 Ft-ért”)",
-              "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "what": "Ultrabrzi DC (od 150 kW) – registrovani korisnici",
+              "price": "269 Ft/kWh na većini punjača; ostali 138–330 Ft/kWh",
+              "vat": "sa PDV-om (bruttó)",
+              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 03.12.2026",
               "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
               "confidence": "visoka"
             },
@@ -1502,7 +1502,7 @@
     "MOL Plugee (HR i HU) – zvanični cenovnici nisu dostupni: molplugee.hr, molplugee.hu i mol.hu se nisu učitali (robots.txt timeout); korišćeni samo medijski podaci (postanivozac.com 05.01.2026; villanyautosok.hu 03.01.2025).",
     "E.ON Drive (HU) i Shell Recharge (HU) – aktuelne cene nisu pronađene; stranice eon.hu/shell.hu se učitavaju samo uz JavaScript (nije dostupno).",
     "Mađarska e-matrica za strana električna vozila – zvanična potvrda nije pronađena (nemzetiutdij.hu i ematrica.nemzetiutdij.hu rade samo uz JavaScript); EAFO pregled podsticaja ne navodi izuzeće.",
-    "Mobiliti – ad hoc cenovnik (prikazuje se samo u web aplikaciji start.mobiliti.hu → charging.mobiliti.hu, JavaScript); jedinica uz „akár 199 Ft / 253 Ft” nije ispisana.",
+    "Mobiliti – ad hoc cenovnik (prikazuje se samo u web aplikaciji start.mobiliti.hu → charging.mobiliti.hu, JavaScript).",
     "Crna Gora – cenovnici operatera (Jugopetrol, EVC Montenegro, punjači na Pelevom Brijegu) nisu javno objavljeni; operater punjača na autoputu Princeza Ksenija nije naveden ni u jednom izvoru.",
     "Crna Gora – plaćanje platnom karticom direktno na punjaču: nijedan izvor ne navodi.",
     "EPBiH – cenovnik još nije objavljen (najavljen na mojaenergija.epbih.ba/elektromobilnost/); da li je testni period besplatan – nije navedeno.",
