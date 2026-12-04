@@ -1,0 +1,104 @@
+{
+ "sr": {
+  "hero": {
+   "value": "100 km",
+   "label": "rezerve do sledećeg punjača"
+  },
+  "brief": [
+   "ABRP planira put besplatno, a za ekran u autu treba Premium",
+   "Planer u autu zna stvarni nivo baterije i greje bateriju pred brzi punjač",
+   "Za svaku stanicu u planu znajte i sledeću"
+  ],
+  "keys": [
+   {
+    "value": "5 €",
+    "label": "ABRP Premium mesečno",
+    "icon": "coins"
+   },
+   {
+    "value": "26 %",
+    "label": "veća potrošnja na 120 umesto 100 km/h",
+    "icon": "road"
+   },
+   {
+    "value": "15–25 %",
+    "label": "manji domet oko nule",
+    "icon": "battery"
+   },
+   {
+    "value": "10–30 %",
+    "label": "baterija kad idete na brzi punjač",
+    "icon": "bolt"
+   }
+  ],
+  "important": "Većina auta greje bateriju sama samo kad je brzi punjač zadat kao cilj u navigaciji auta"
+ },
+ "en": {
+  "hero": {
+   "value": "100 km",
+   "label": "of reserve to the next charger"
+  },
+  "brief": [
+   "ABRP plans a trip for free; the in-car screen needs Premium",
+   "The car's own planner knows the real battery level and warms the battery before a fast charger",
+   "For every stop in the plan, know the next one too"
+  ],
+  "keys": [
+   {
+    "value": "5 €",
+    "label": "ABRP Premium per month",
+    "icon": "coins"
+   },
+   {
+    "value": "26 %",
+    "label": "higher use at 120 instead of 100 km/h",
+    "icon": "road"
+   },
+   {
+    "value": "15–25 %",
+    "label": "less range around freezing",
+    "icon": "battery"
+   },
+   {
+    "value": "10–30 %",
+    "label": "battery when you head to a fast charger",
+    "icon": "bolt"
+   }
+  ],
+  "important": "Most cars warm the battery on their own only when a fast charger is set as the destination in the car's navigation"
+ },
+ "ru": {
+  "hero": {
+   "value": "100 км",
+   "label": "запаса до следующей зарядки"
+  },
+  "brief": [
+   "ABRP планирует поездку бесплатно, для экрана в машине нужен Premium",
+   "Планировщик в машине знает реальный заряд и греет батарею перед быстрой зарядкой",
+   "Для каждой остановки в плане знайте и следующую"
+  ],
+  "keys": [
+   {
+    "value": "5 €",
+    "label": "ABRP Premium в месяц",
+    "icon": "coins"
+   },
+   {
+    "value": "26 %",
+    "label": "больше расход на 120 вместо 100 км/ч",
+    "icon": "road"
+   },
+   {
+    "value": "15–25 %",
+    "label": "меньше запас хода около нуля",
+    "icon": "battery"
+   },
+   {
+    "value": "10–30 %",
+    "label": "заряд, когда ехать на быструю зарядку",
+    "icon": "bolt"
+   }
+  ],
+  "important": "Большинство машин сами греют батарею, только если быстрая зарядка задана целью в навигации самой машины"
+ }
+}

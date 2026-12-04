@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 03.12.2026
+updated: 04.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-03
+modified: 2026-12-04
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 4. decembar 2026
+
+- Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
+
 ## 3. decembar 2026
 
 - [Punjenje u regionu](/javno-punjenje/region/): cene mreže Mobiliti u Mađarskoj po cenovniku za registrovane korisnike — na većini punjača DC 250 Ft/kWh, na ultrabrzim (od 150 kW) 269 Ft/kWh; ranije navedene cene od 199 i 253 Ft više ne važe.
