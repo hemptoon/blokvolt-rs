@@ -1,0 +1,108 @@
+{
+ "about": "Open charging data of Serbia and its neighbours for blokvolt.com / blokvolt.rs — see README.md",
+ "started": "2026-12-04T04:48:30Z",
+ "countries": {
+  "HR": {
+   "osm": {
+    "fetched": "2026-12-04T04:52:02Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/croatia-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 599
+   },
+   "ocm": {
+    "pois": 285
+   }
+  },
+  "BA": {
+   "osm": {
+    "fetched": "2026-12-04T04:55:22Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/bosnia-herzegovina-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 195
+   },
+   "ocm": {
+    "pois": 41
+   }
+  },
+  "ME": {
+   "osm": {
+    "fetched": "2026-12-04T04:56:41Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/montenegro-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 17
+   },
+   "ocm": {
+    "pois": 32
+   }
+  },
+  "MK": {
+   "osm": {
+    "fetched": "2026-12-04T04:57:52Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/macedonia-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 30
+   },
+   "ocm": {
+    "pois": 13
+   }
+  },
+  "AL": {
+   "osm": {
+    "fetched": "2026-12-04T04:59:18Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/albania-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 78
+   },
+   "ocm": {
+    "pois": 15
+   }
+  },
+  "XK": {
+   "osm": {
+    "fetched": "2026-12-04T05:00:24Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/kosovo-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 8
+   },
+   "ocm": {
+    "pois": 17
+   }
+  },
+  "SI": {
+   "osm": {
+    "fetched": "2026-12-04T05:08:00Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/slovenia-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 518
+   },
+   "ocm": {
+    "pois": 214
+   }
+  },
+  "RS": {
+   "osm": {
+    "fetched": "2026-12-04T05:14:33Z",
+    "source": "geofabrik",
+    "server": "https://download.geofabrik.de/europe/serbia-latest.osm.pbf",
+    "timestamp_osm_base": "2026-12-03T23:00:51Z",
+    "elements": 115
+   },
+   "ocm": {
+    "pois": 116
+   }
+  }
+ },
+ "ocm_export": {
+  "repo": "https://github.com/openchargemap/ocm-export",
+  "commit": "8e3bedca48ca94807d96b2f5e7ee02cffe63ae54",
+  "date": "2026-04-22T18:59:34+08:00"
+ },
+ "finished": "2026-12-04T05:14:34Z"
+}
