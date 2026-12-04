@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 4. decembar 2026
 
+- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 4. decembra — evrodizel 233 RSD, benzin BMB 95 198 RSD (nedelju ranije 233 i 201 RSD).
 - Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
 - Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
 
