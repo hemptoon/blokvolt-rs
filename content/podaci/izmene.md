@@ -14,6 +14,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ## 4. decembar 2026
 
 - Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
+- Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
 
 ## 3. decembar 2026
 
