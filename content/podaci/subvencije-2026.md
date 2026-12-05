@@ -1,13 +1,13 @@
 ---
 title: Subvencije za električne automobile 2026 — iznos, rok, uslovi
 h1: Subvencije za električne automobile 2026
-description: Država daje 5.000 € za nov električni automobil, 500 € za motocikl i 250 € za moped. Samo BEV, prijava preko eUprave do 1. decembra 2026.
+description: Subvencija 2026: 5.000 € za nov električni automobil, 500 € za motocikl, 250 € za moped. Prijem zahteva preko eUprave završen je 1. decembra.
 kicker: Subvencije
-lead: Za nov električni automobil država 2026. daje 5.000 €, a zahtev se podnosi preko eUprave do 1. decembra.
-updated: 28.10.2026
-next_check: 20.11.2026
+lead: Za nov električni automobil država 2026. daje 5.000 €; prijem zahteva preko eUprave završen je 1. decembra.
+updated: 05.12.2026
+next_check: 15.01.2027
 published: 2026-09-22
-modified: 2026-11-10
+modified: 2026-12-05
 priority: 0.9
 sources: Uredba o uslovima i načinu sprovođenja subvencionisane kupovine novih vozila koja imaju isključivo električni pogon (Sl. glasnik RS 12/2026, 86/2026) :: https://www.paragraf.rs/propisi/uredba-o-uslovima-subvencionisane-kupovine-elektricnih-hibridnih-vozila.html | eUprava — životna situacija „Električna vozila“ (usluge 01107 i 01108) :: https://euprava.gov.rs/%C5%BEivotna-oblast/18/%C5%BEivotna-situacija/184 | Najčešća pitanja i odgovori — Ministarstvo zaštite životne sredine (PDF) :: https://euprava.gov.rs/media/dokumenta/Najcesca_pitanja_odgovori_subvencija_mv.pdf | Biznis.rs, 10.09.2026 — rok produžen do 1. decembra :: https://biznis.rs/vesti/srbija/produzen-rok-za-subvencije-za-elektricna-vozila-prijave-do-1-decembra/ | 021.rs, 12.09.2026 — rok produžen, 170 miliona pre rebalansa :: https://www.021.rs/info/biznis-i-ekonomija/455006/rok-za-subvencije-za-elektricna-vozila-produzen-do-1-decembra | Tanjug, 07.08.2026 — preko 1.000 zahteva, ~600 vozila finansirano :: https://www.tanjug.rs/ekonomija/srbija/271957/pavkov-veliko-interesovanje-za-elektricna-vozila-u-srbiji-1000-prijava-za-subvencije/vest | Biznis.rs, 31.08.2026 — Skupština usvojila rebalans budžeta za 2026. :: https://biznis.rs/vesti/srbija/skupstina-srbije-usvojila-rebalans-republickog-budzeta-za-2026-godinu/ | Paragraf (Euronews), 28.09.2026 — uslovi i prekid dodele ako novac bude potrošen :: https://www.paragraf.rs/dnevne-vesti/071026/071026-vest10.html | Paragraf dnevne vesti, 12.02.2026 — 170 miliona dinara za 2026 :: https://www.paragraf.rs/dnevne-vesti/120226/120226-vest10.html | B92, 08.01.2026 — rezultati 2025: 980 odobrenih zahteva :: https://www.b92.net/automobili/visoki-napon/196442/subvencije-dale-rezultat-gotovo-1000-elektricnih-automobila-kupljeno-u-2025-pomoc-stize-i-u-2026/vest
 image: ac-punjac-bulevar
@@ -17,7 +17,7 @@ image_alt: Mali električni auto na punjenju na bulevaru
 - **5.000 €** za nov električni automobil, oko **586.000 RSD**
 - **500 €** za motocikl, **250 €** za moped
 - Samo **potpuno električna vozila**; hibridi i plug-in hibridi nemaju subvenciju od 2025.
-- Prijava preko **eUprave** do **1. decembra 2026.**
+- Prijem zahteva preko **eUprave** završen je **1. decembra 2026.**; uredba za 2027. do 4. decembra nije objavljena
 - Budžet: **170 miliona RSD** na početku godine; novi iznos nije objavljen
 </div>
 
@@ -33,7 +33,7 @@ Koje marke se zvanično prodaju u Srbiji, ko ih uvozi i od koje cene: [električ
 <summary>Detalji: kategorije i Uredba</summary>
 
 - Automobil: putnički (M1) ili laki komercijalni (N1, do 3,5 t). Motocikl: L3–L7, uz teške tricikle. Moped: L1 i L2, uz lake tricikle.
-- Isplata u dinarima, po srednjem kursu NBS na dan isplate.
+- Isplata u dinarima, po srednjem kursu NBS na dan uplate kupoprodajne cene (čl. 4).
 - Podnosioce određuje čl. 2, način korišćenja čl. 5 Uredbe. U jednom zahtevu može biti više vozila istog tipa i načina finansiranja.
 - Uredba nema gornju granicu cene, zabranu prodaje u roku od godinu dana ni ograničenje „jedno vozilo po podnosiocu“.
 - Kod finansijskog lizinga kupac pre isplate subvencije uplaćuje davaocu lizinga najmanje 15 % kupoprodajne cene (čl. 5 st. 2).
@@ -41,6 +41,8 @@ Koje marke se zvanično prodaju u Srbiji, ko ih uvozi i od koje cene: [električ
 </details>
 
 ## Kako se podnosi
+
+Za 2026. zahtevi su primani od 1. marta do 1. decembra. Ovako je postupak išao:
 
 1. Prijava na eUpravu (ConsentID ili kvalifikovani elektronski sertifikat): usluga 01107 za građane, 01108 za pravna lica.
 2. Dokumenta iz Uredbe, 16 stavki, među njima homologacija, COC, predugovor ili predračun, ovlašćenje dilera i podaci o računu.
@@ -50,7 +52,7 @@ Koje marke se zvanično prodaju u Srbiji, ko ih uvozi i od koje cene: [električ
 <details markdown="1">
 <summary>Detalji: rok</summary>
 
-Prijave traju od 1. marta. Prvobitni rok, 30. septembar, produžen je uredbom u Sl. glasniku 86/2026. Dokumenta su u čl. 6 st. 2 Uredbe; COC je sertifikat o usaglašenosti.
+Prijave su trajale od 1. marta do 1. decembra 2026, uključujući i taj dan (čl. 9 st. 1). Prvobitni rok, 30. septembar, produžen je uredbom u Sl. glasniku 86/2026. Dokumenta su u čl. 6 st. 2 Uredbe; COC je sertifikat o usaglašenosti.
 
 </details>
 
@@ -58,7 +60,7 @@ Prijave traju od 1. marta. Prvobitni rok, 30. septembar, produžen je uredbom u 
 
 ## Stanje budžeta
 
-Do početka avgusta stiglo je preko 1.000 zahteva i finansirano oko 600 vozila, za oko 3 miliona € (oko 350 miliona RSD). To je duplo više od prvobitnog budžeta: novac je dodavan, ali novi zvanični limit nije objavljen ni posle rebalansa budžeta, koji je Skupština usvojila 31. avgusta. Uredan zahtev ulazi u red. Ako novac bude potrošen pre 1. decembra, dodela se prekida, a ministarstvo to objavljuje na svom sajtu. Do 28. oktobra ni mediji ni eUprava nisu objavili da je novac potrošen, a usluga na eUpravi je aktivna.
+Do početka avgusta stiglo je preko 1.000 zahteva i finansirano oko 600 vozila, za oko 3 miliona € (oko 350 miliona RSD). To je duplo više od prvobitnog budžeta: novac je dodavan, ali novi zvanični limit nije objavljen ni posle rebalansa budžeta, koji je Skupština usvojila 31. avgusta. Uredni zahtevi predati do 1. decembra obrađuju se po redu prijema, do visine sredstava za 2026. Ako novca nema dovoljno, dodela se prekida i nastavlja kada se obezbede sredstva; podnosilac tada dostavlja novi predračun i izjavu dobavljača da može da isporuči vozilo (čl. 9 st. 3–6). Do 28. oktobra ni mediji ni eUprava nisu objavili da je novac potrošen, a usluga na eUpravi tada je bila aktivna.
 
 <details markdown="1">
 <summary>Detalji: hronologija i 2025.</summary>

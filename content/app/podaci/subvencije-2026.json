@@ -3,7 +3,7 @@
   "sr": {
     "hero": {"value": "5.000 €", "label": "za nov električni automobil, oko 586.000 RSD"},
     "brief": [
-      "Prijava preko eUprave do 1. decembra 2026, po redosledu urednih zahteva, dok ima sredstava",
+      "Prijem zahteva preko eUprave završen je 1. decembra 2026; uredba za 2027. nije objavljena",
       "Samo potpuno električna vozila; hibridi i plug-in hibridi nemaju subvenciju od 2025",
       "Budžet je bio 170 miliona RSD na početku godine; novi iznos nije objavljen"
     ],
@@ -26,7 +26,7 @@
   "en": {
     "hero": {"value": "5.000 €", "label": "for a new electric car, about 586.000 RSD"},
     "brief": [
-      "Apply via eUprava until 1 December 2026; complete applications in order, while funds last",
+      "Applications via eUprava closed on 1 December 2026; no decree for 2027 has been published",
       "Fully electric vehicles only; hybrids and plug-in hybrids have had no subsidy since 2025",
       "The budget was 170 million RSD at the start of the year; no new amount has been published"
     ],
@@ -49,7 +49,7 @@
   "ru": {
     "hero": {"value": "5.000 €", "label": "на новый электромобиль, около 586.000 RSD"},
     "brief": [
-      "Заявка через eUprava до 1 декабря 2026, в порядке очереди, пока есть средства",
+      "Приём заявок через eUprava закончился 1 декабря 2026; постановления на 2027 год пока нет",
       "Только полностью электрические; гибриды и плагин-гибриды с 2025 года субсидию не получают",
       "Бюджет на начало года — 170 миллионов RSD; новая сумма не объявлена"
     ],

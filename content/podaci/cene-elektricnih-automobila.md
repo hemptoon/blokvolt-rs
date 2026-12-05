@@ -15,7 +15,7 @@ sources: Uredba o subvencionisanoj kupovini novih vozila isključivo na elektri�
 <div class="sum" markdown="1">
 - Najjeftiniji: **17.990 €** (Dacia Spring), posle subvencije **12.990 €**
 - **83** modela 26 marki sa javnom cenom, **18** ispod 30.000 €
-- Subvencija **5.000 €** za nov automobil, prijava do **1. decembra 2026.** ([uslovi](/podaci/subvencije-2026/))
+- Subvencija **5.000 €** za nov automobil; prijem zahteva za 2026. završen je **1. decembra** ([uslovi](/podaci/subvencije-2026/))
 </div>
 
 ## Najjeftiniji električni automobili u Srbiji

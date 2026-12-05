@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "5.000 €", "label": "za nov električni auto, zahtevi do 1. decembra"},
+    "brief": [
+      "Rok nije produžen: novi zahtevi po uredbi za 2026. više ne mogu da se podnesu",
+      "Predati zahtevi obrađuju se po redu prijema; uredba za 2027. do 4. decembra nije objavljena"
+    ]
+  },
+  "en": {
+    "hero": {"value": "5.000 €", "label": "for a new electric car, apply by 1 December"},
+    "brief": [
+      "Deadline not extended: new applications under the 2026 decree are no longer possible",
+      "Submitted applications go in order received; no 2027 decree published by 4 December"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "5.000 €", "label": "на новый электромобиль, заявки до 1 декабря"},
+    "brief": [
+      "Срок не продлён: новые заявки по постановлению на 2026 год подать нельзя",
+      "Поданные заявки — по очереди; постановление на 2027 год к 4 декабря не опубликовано"
+    ]
+  }
+}
