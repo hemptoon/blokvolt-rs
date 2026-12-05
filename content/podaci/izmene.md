@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 04.12.2026
+updated: 05.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-04
+modified: 2026-12-05
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 5. decembar 2026
+
+- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 4. decembra — evrodizel 233 RSD, benzin BMB 95 198 RSD (nedelju ranije 233 i 201 RSD).
+
 ## 4. decembar 2026
 
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 4. decembra — evrodizel 233 RSD, benzin BMB 95 198 RSD (nedelju ranije 233 i 201 RSD).
