@@ -5,10 +5,10 @@ h1: Cena struje za domaćinstva u Srbiji 2026
 description: Kilovat struje sa svim dažbinama: od 4,15 RSD noću u zelenoj do 38,26 RSD danju u crvenoj zoni. Jednotarifno brojilo i od koliko sati je jeftinija struja.
 kicker: Cene struje
 lead: Kilovat struje za domaćinstva košta od 4,15 do 38,26 RSD sa svim dažbinama, zavisno od zone i tarife. Noću je više od tri puta jeftiniji nego danju.
-updated: 23.09.2026
-next_check: 15.11.2026
+updated: 05.12.2026
+next_check: 05.01.2027
 published: 2026-09-23
-modified: 2026-09-23
+modified: 2026-12-05
 priority: 0.85
 sources: EPS — cene električne energije za garantovano snabdevanje (odluka od 01.10.2025, bez akcize i PDV-a) :: https://www.eps.rs/cir/snabdevanje/Pages/cene.aspx | EPS, 01.09.2025 — nova cena od 01.10.2025, rast zbog cene pristupa prenosnom i distributivnom sistemu :: https://www.eps.rs/lat/vesti/Stranice/nova-cena-ee-gs.aspx | Paragraf, 25.08.2025 — plava zona do 1.200 kWh, metodologija do kraja 2026 :: https://www.paragraf.rs/dnevne-vesti/250825/250825-vest6.html | 021.rs — naknada za podsticaj povlašćenih proizvođača u 2026. ista kao u 2025 (0,801 RSD/kWh) :: https://www.021.rs/info/srbija/433015/vlada-srbije-naknada-za-podsticaj-povlascenih-proizvodjaca-elektricne-energije-kao-i-u-2025 | EPS — objašnjenje računa (obračunska snaga 60,8947 RSD/kW, naknada za energetsku efikasnost 0,015 RSD/kWh) :: https://www.eps.rs/lat/snabdevanje/Stranice/objasnjenje-racuna-kp.aspx | Nova.rs, 13.08.2026 — Elektrodistribucija Srbije: sati niže tarife po regionima (Beograd 24–8, Vojvodina 23–7, centralna Srbija 22–6) :: https://nova.rs/vesti/biznis/u-koliko-sati-pocinje-jeftina-struja-srbija-je-podeljena-na-tri-zone-evo-tacne-satnice | Novosti, 09.04.2018 — EPS: niža tarifa traje osam sati bez obzira na sezonu, vikend i praznike :: https://www.novosti.rs/vesti/naslovna/ekonomija/aktuelno.239.html:721175-SAROLIKA-NOCNA-TARIFA-Traje-osam-sati-ne-pocinje-svuda-u-Srbiji-u-isto-vreme | Danas, 01.10.2025 — nove cene po zonama i tarifama, granica plave zone spuštena sa 1.600 na 1.200 kWh :: https://www.danas.rs/vesti/ekonomija/poskupljenje-struje-cenovnik-racuni-tarife/ | Servisinfo — cene za jednotarifno merenje po zonama (sekundarni izvor, bez datuma) :: https://www.servisinfo.com/cena-struje
 ---

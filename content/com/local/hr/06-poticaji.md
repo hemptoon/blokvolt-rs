@@ -6,13 +6,13 @@ nav: Poticaji
 icon: gift
 priority: 0.9
 title: Poticaji za električne automobile u Hrvatskoj 2026. | BlokVolt
-description: Poziv FZOEU EnU-2/26 za građane: do 9.000 € za električni automobil, 20 milijuna €, prijave od 28. 10. 2026. Zatvoreni pozivi i porezne olakšice.
+description: Poziv FZOEU EnU-2/26 za građane (do 9.000 € po automobilu, 20 mil. €) privremeno je zatvoren 5. 11. 2026. nakon 17.759 prijava. Ostali pozivi i olakšice.
 h1: Poticaji za električne automobile 2026.
 lead: Koji su pozivi otvoreni, koji zatvoreni, a koji tek najavljeni — za građane, tvrtke, taksiste i privatne iznajmljivače — te koje olakšice električni automobil ima bez poziva.
-card: Poziv za građane od 20 mil. € (prijave od 28. 10. 2026.), zatvoreni pozivi za tvrtke, taksi i dostavu, olakšice.
+card: Poziv za građane od 20 mil. € privremeno zatvoren 5. 11. 2026., zatvoreni pozivi za tvrtke, taksi i dostavu, olakšice.
 related: home, stats, buildings
 ---
-**Stanje {{ C.checked }}:** FZOEU je 9. 10. 2026. objavio poziv za građane EnU-2/26; prijave počinju 28. 10. 2026. u 9 sati ([FZOEU, 16. 10. 2026.](https://www.fzoeu.hr/hr/prijave-za-poticaje-za-elektricna-vozila-zapocinju-28-listopada/10897)). Kućne punionice nisu predmet tog poziva. Pozivi za tvrtke (EnU-4/26) te za taksiste, dostavu i dijeljenje vozila (MF-2025-3-1) su zatvoreni. Za privatne iznajmljivače otvorena je mjera za punionice Ministarstva turizma i sporta.
+**Stanje {{ C.checked }}:** poziv FZOEU-a za građane EnU-2/26 ([poziv, 9. 10. 2026.](https://www.fzoeu.hr/docs/275/Javni%20poziv%20EnU-2_26.pdf)) otvoren je 5. 11. 2026. u 9 sati i istoga dana u 12 sati privremeno zatvoren, nakon 17.759 prijava, od toga 16.915 za električne automobile ([FZOEU, 5. 11. 2026.](https://www.fzoeu.hr/hr/javni-poziv-privremeno-zatvoren-zaprimljeno-17-759-prijava-za-energetski-ucinkovita-vozila/10927)). Fond navodi da će ovisno o iskazanom interesu i rezultatima obrade osigurati dodatna sredstva; datum ponovnog otvaranja nije objavljen. Kućne punionice nisu predmet tog poziva. Pozivi za tvrtke (EnU-4/26) te za taksiste, dostavu i dijeljenje vozila (MF-2025-3-1) su zatvoreni, a mjera Ministarstva turizma i sporta za punionice privatnih iznajmljivača bila je otvorena do 13. 11. 2026.
 
 {{ w.subsidies() }}
 

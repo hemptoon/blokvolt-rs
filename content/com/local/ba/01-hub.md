@@ -37,7 +37,7 @@ Kod kuće noću 100 km košta oko 2 KM — otprilike deset puta manje nego benzi
 
 ## Ukratko, oktobar 2026.
 
-- **Poticaj FBiH.** Poziv JP EV 2026 Fonda za zaštitu okoliša FBiH (do 12.000 KM po električnom vozilu) privremeno je zatvoren 18.09.2026.; 16 podnosilaca dobilo je ukupno 184.000 KM, a prijave se ponovo primaju od 30.10.2026. u 8 h. [Poticaji]({{ PAGES.subsidies.path }})
+- **Poticaj FBiH.** Poziv JP EV 2026 Fonda za zaštitu okoliša FBiH (do 12.000 KM po električnom vozilu) ponovo je privremeno zatvoren 01.12.2026., jer su raspoloživa sredstva rezervisana u vrlo kratkom roku; datum novog otvaranja nije objavljen. [Poticaji]({{ PAGES.subsidies.path }})
 - **Carina.** Nova električna vozila do kraja 2026. uvoze se bez carine.
 - **Koridor Vc.** Na A1 su brzi punjači EPBiH na odmorištu Lepenica (samo prema Sarajevu) i MOON kod Počitelja. [Na putu]({{ PAGES.road.path }})
 - **Cijene.** Elektroprivreda BiH i MOON nemaju javne cjenovnike; na mnogim punjačima punjenje je još besplatno. [Cijene]({{ PAGES.prices.path }})

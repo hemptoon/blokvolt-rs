@@ -1,15 +1,15 @@
 {
  "slug": "easypark",
- "name": "EasyPark — aplikacija na 6 OMV stanica",
+ "name": "EasyPark — aplikacija na 5 OMV stanica",
  "kind": "app",
  "order": 6,
- "short": "Aplikacija za plaćanje navedena na stranici OMV-a uz 6 stanica. Sajt EasyPark-a za Srbiju sa uslovima punjenja nismo našli — podaci su nepotpuni.",
+ "short": "Aplikacija za plaćanje navedena na stranici OMV-a uz 5 stanica. Sajt EasyPark-a za Srbiju sa uslovima punjenja nije pronađen — podaci su nepotpuni.",
  "website": "https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije",
  "domain": "omv.rs (navod)",
  "app": "EasyPark",
  "city": "—",
- "coverage": "OMV Beška 1, Bubanj Potok, Novi Sad (Partizanska), Ražanj, Ruma (+ jedna lokacija koju OMV ne imenuje)",
- "network": "6 OMV lokacija (sajt OMV-a, 22.09.2026)",
+ "coverage": "OMV Beška 1, Bubanj Potok, Novi Sad (Partizanska), Ražanj, Ruma",
+ "network": "5 OMV lokacija (tabela na sajtu OMV-a, 05.12.2026)",
  "power": "DC 60–75 kW",
  "billing": "Nije objavljeno. Napomena: OMV Novi Sad (Partizanska) je 22.09.2026 dostupan i u aplikaciji Orion eMobility (DC 50 kW 50 RSD/min, AC 22 kW 700 RSD za 60 min, + 50 RSD priključenje) — vidi karticu Orion.",
  "verdicts": {
@@ -33,20 +33,20 @@
   {
    "url": "https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije",
    "label": "omv.rs — lokacije sa aplikacijom EasyPark",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   }
  ],
- "verified": "22.09.2026",
+ "verified": "05.12.2026",
  "confidence": "niska — jedini izvor je stranica OMV-a",
  "notes": "Ako imate podatke sa lica mesta (cena, uslovi), <a href=\"/ispravka/\">javite nam</a> — dopunjujemo sa datumom.",
- "card": "6 OMV stanica · DC 60–75 kW",
+ "card": "5 OMV stanica · DC 60–75 kW",
  "kind_label": "Aplikacija za plaćanje",
  "publish": true,
  "short_name": "EasyPark",
  "seo_title": "EasyPark punjenje na OMV stanicama: aplikacija i lokacije",
  "h1": "EasyPark na OMV stanicama",
- "lead": "Aplikacija za plaćanje na šest OMV stanica. Uslovi za Srbiju nisu objavljeni.",
- "network_short": "6 OMV stanica",
+ "lead": "Aplikacija za plaćanje na pet OMV stanica. Uslovi za Srbiju nisu objavljeni.",
+ "network_short": "5 OMV stanica",
  "power_short": "DC 60–75 kW",
  "billing_short": "Nije objavljeno.",
  "payment_short": "Aplikacija EasyPark"

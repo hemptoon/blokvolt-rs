@@ -4,11 +4,11 @@ h1: Predgrevanje baterije po markama
 description: Kako se uključuje predgrevanje baterije pred brzo punjenje kod Tesle, VW-a, Škode, Hyundaija, Kie i Renaulta, i zašto zimi štedi novac na punjaču.
 lead: Topla baterija na brzom punjaču prima veću snagu, a kod većine auta grejanje pokreće navigacija do punjača.
 kicker: Vodič
-updated: 29.10.2026
-next_check: 28.11.2026
+updated: 05.12.2026
+next_check: 05.01.2027
 path: /javno-punjenje/predgrevanje-baterije-pred-brzo-punjenje/
 published: 2026-10-29
-modified: 2026-10-29
+modified: 2026-12-05
 priority: 0.7
 image: konektor-noc
 image_alt: Kabl brzog punjača priključen u električni auto noću, na mokrom parkingu

@@ -5,7 +5,7 @@ order: 6
 nav: Cijena struje
 icon: bolt
 priority: 0.85
-title: Cijena struje u Hrvatskoj 2026. – kWh kod HEP-a, Bijeli i Plavi | BlokVolt
+title: Cijena struje u Hrvatskoj 2026. – HEP, Bijeli i Plavi | BlokVolt
 description: Kilovatsat s mrežarinom, OIE i PDV-om noću od 0,101 € (tarifni model Bijeli), danju 0,199 €, jednotarifno 0,177 €. Prag od 3.000 kWh, sati niže tarife i punjenje auta.
 kicker: Struja za kućanstva
 h1: Cijena struje u Hrvatskoj 2026. za kućanstva

@@ -9,9 +9,9 @@
  "app": "Emobility Spectra (iOS/Android)",
  "city": "Novi Sad",
  "coverage": "Novi Sad, Zrenjanin, Subotica, Beograd, Valjevo, Kragujevac",
- "network": "Veličina mreže nije objavljena. U aplikaciji 20.10.2026 (sopstvene lokacije, bez roaminga): JMEV CUBI (Novi Sad, 2× DC 90 kW), Hotel Zenit (Novi Sad, AC 13,8 kW, besplatno), GIORGIO Luxury (Beograd, AC 11 kW), Battery Magic (Valjevo, 2× DC 120 kW), garaža JKP Pijace i parkinzi (Zrenjanin, 2× DC 120 kW) i dva punjača auto-kuće Tasić (Subotica DC 30 kW i Kragujevac DC 25 kW, besplatno u radno vreme). Punjači AK Tasić Jagodina (vidljiv 04.10.2026) i CITY TAXI Novi Sad više se ne prikazuju.",
+ "network": "Veličina mreže nije objavljena. U aplikaciji 04.12.2026 (sopstvene lokacije, bez rominga): CITY TAXI (Novi Sad, DC do 180 kW), JMEV CUBI (Novi Sad, 2× DC 90 kW), Hotel Zenit (Novi Sad, AC 13,8 kW), Salaš 265 i Salaš 137 (Čenej, AC 17,2 kW), GIORGIO Luxury (Beograd, AC 11 kW), Battery Magic (Valjevo, DC 120 kW, CCS i GB/T), garaža JKP Pijace i parkinzi (Zrenjanin, 2× DC 120 kW) i dva punjača auto-kuće Tasić (Subotica DC 30 kW i Kragujevac DC 25 kW, besplatno u radno vreme). Punjač AK Tasić Jagodina se od 20.10.2026. ne prikazuje.",
  "power": "AC 11–17,2 kW, DC 90–180 kW (punjači vidljivi u aplikaciji); punjač Battery Magic ima i kineski konektor GB/T",
- "billing": "Kombinovani obračun: cena po „jedinici punjenja“ (54–60 RSD, zavisi od punjača i tarife) + 1,20 RSD po minutu, PDV uračunat (aplikacija, 04.10.2026). Po objašnjenju u aplikaciji, jedinicu računa punjač iz snage, vremena i profila punjenja; ona nije zakonski overeno merenje i ne odgovara tačno potrošnji u kWh. Tri punjača AK Tasić u aplikaciji su besplatna („Free of charge“).",
+ "billing": "Kombinovani obračun: cena po „jedinici punjenja“ (45–60 RSD, zavisi od punjača i tarife) + 1,20 RSD po minutu, PDV uračunat (aplikacija, 04.12.2026). Po objašnjenju u aplikaciji, jedinicu računa punjač iz snage, vremena i profila punjenja; ona nije zakonski overeno merenje i ne odgovara tačno potrošnji u kWh. Besplatni su punjači AK Tasić u Subotici i Kragujevcu i Salaš 137 u Čeneju („Free of charge“); Hotel Zenit se od decembra 2026. naplaćuje.",
  "verdicts": {
   "cenovnik": "Nije objavljen — samo u aplikaciji",
   "naplata": "Po „jedinici“ + po minutu",
@@ -26,57 +26,97 @@
  },
  "prices": [
   {
+   "what": "DC 180 kW — CITY TAXI, Novi Sad (ECO tarifa)",
+   "value": "45 RSD po jedinici + 1,20 RSD/min",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "DC 90 kW — JMEV CUBI, Novi Sad",
+   "value": "45 RSD po jedinici + 1,20 RSD/min",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "AC 13,8 kW — Hotel Zenit, Novi Sad (ECO tarifa)",
+   "value": "45 RSD po jedinici + 1,20 RSD/min",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "AC 17,2 kW — Salaš 265, Čenej (ECO tarifa)",
+   "value": "45 RSD po jedinici + 1,20 RSD/min",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
    "what": "DC 120 kW — Battery Magic, Valjevo",
    "value": "60 RSD po jedinici + 1,20 RSD/min",
-   "date": "04.10.2026",
-   "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
    "url": "https://emobility.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "AC 11 kW — GIORGIO Luxury, Beograd",
    "value": "54 RSD po jedinici + 1,20 RSD/min",
-   "date": "04.10.2026",
-   "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
    "url": "https://emobility.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 30 kW — AK Tasić, Subotica",
    "value": "besplatno („Free of charge“)",
-   "date": "04.10.2026",
-   "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
    "url": "https://emobility.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 25 kW — AK Tasić, Kragujevac",
    "value": "besplatno („Free of charge“)",
-   "date": "04.10.2026",
-   "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
    "url": "https://emobility.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
-   "what": "DC 30 kW — AK Tasić, Jagodina",
+   "what": "AC 17,2 kW — Salaš 137, Čenej",
+   "value": "besplatno („Free of charge“)",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "DC 120 kW — garaža JKP Pijace i parkinzi, Zrenjanin",
+   "value": "u aplikaciji „Free of charge“; po napomeni u aplikaciji plaća se na blagajni garaže",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "Istorija: AC 13,8 kW — Hotel Zenit, Novi Sad",
+   "value": "besplatno",
+   "date": "20.10.2026",
+   "source": "aplikacija Emobility Spectra — snimak ekrana",
+   "url": "https://emobility.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "Istorija: DC 30 kW — AK Tasić, Jagodina (od 20.10.2026. punjač se u aplikaciji ne prikazuje)",
    "value": "besplatno („Free of charge“)",
    "date": "04.10.2026",
-   "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
-   "url": "https://emobility.rs/",
-   "confidence": "primarni izvor (aplikacija)"
-  },
-  {
-   "what": "Istorija: DC 180 kW — CITY TAXI Novi Sad (ECO tarifa; 04.10.2026 punjač se u aplikaciji ne prikazuje)",
-   "value": "45 RSD po jedinici + 1,20 RSD/min",
-   "date": "22.09.2026",
-   "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
-   "url": "https://emobility.rs/",
-   "confidence": "primarni izvor (aplikacija)"
-  },
-  {
-   "what": "Istorija: AC 17,2 kW — Salaš 265 (ECO tarifa; 04.10.2026 punjač se u aplikaciji ne prikazuje)",
-   "value": "45 RSD po jedinici + 1,20 RSD/min",
-   "date": "22.09.2026",
    "source": "aplikacija Emobility Spectra — snimak ekrana redakcije",
    "url": "https://emobility.rs/",
    "confidence": "primarni izvor (aplikacija)"
@@ -94,37 +134,37 @@
   },
   {
    "url": "https://apps.apple.com/us/app/emobility-spectra/id6476980928",
-   "label": "App Store — Emobility Spectra (verzija 2026.5.0, 11.06.2026)",
-   "date": "22.09.2026"
+   "label": "App Store — Emobility Spectra (verzija 2026.10.0, 04.11.2026)",
+   "date": "05.12.2026"
   },
   {
    "url": "https://emobility.rs/",
-   "label": "aplikacija Emobility Spectra — cene po punjaču (snimci ekrana redakcije, 22.09. i 04.10.2026)",
-   "date": "04.10.2026"
+   "label": "aplikacija Emobility Spectra — cene po punjaču (snimci ekrana, 22.09.2026, 04.10.2026 i 04.12.2026)",
+   "date": "04.12.2026"
   },
   {
    "url": "https://emobility.rs/podrska/",
-   "label": "emobility.rs/podrska — kako se pokreće punjenje, preautorizacija, račun",
-   "date": "06.10.2026"
+   "label": "emobility.rs/podrska — kako se pokreće punjenje, preautorizacija i oslobađanje razlike, račun",
+   "date": "05.12.2026"
   }
  ],
- "verified": "04.10.2026",
+ "verified": "04.12.2026",
  "confidence": "visoka za cene iz aplikacije (04.10.2026) · veličina mreže nepoznata",
  "notes": "Ista firma je u registru kućnih punjača: <a href=\"/firme/emobility-d-o-o/\">Emobility d.o.o.</a>",
- "card": "54–60 RSD po „jedinici“ + 1,20 RSD/min · 3 besplatna",
+ "card": "45–60 RSD po „jedinici“ + 1,20 RSD/min · 3 besplatna",
  "kind_label": "Operator mreže + aplikacija",
  "publish": true,
  "short_name": "Emobility Spectra",
  "seo_title": "Emobility Spectra punjači: cene i lokacije",
  "h1": "Emobility Spectra: punjači i cene",
  "lead": "Mreža iz Novog Sada sa sopstvenom aplikacijom. Naplata po „jedinici punjenja“ i po minutu.",
- "network_short": "7 lokacija u aplikaciji",
+ "network_short": "10 lokacija u aplikaciji",
  "power_short": "AC 11 – DC 180 kW",
- "billing_short": "54–60 RSD po „jedinici“ + 1,20 RSD/min.",
+ "billing_short": "45–60 RSD po „jedinici“ + 1,20 RSD/min.",
  "payment_short": "Novčanik u aplikaciji, RFID",
  "map_note": "Na mapi punjača je 7 lokacija ove mreže iz aplikacije Emobility Spectra (20.10.2026). Tačke su postavljene po adresi iz aplikacije.",
  "kako": {
-  "checked": "06.10.2026",
+  "checked": "05.12.2026",
   "steps": [
    {
     "i": "app",
@@ -158,7 +198,7 @@
    "Konektor priključite kad aplikacija potvrdi da je punjač spreman.",
    "Posle punjenja fiskalni račun je u aplikaciji i stiže na e-mail."
   ],
-  "pay": "Platna kartica uz preautorizaciju (iznos nije objavljen): posle sesije naplaćuje se stvarni iznos, a ostatak banka oslobađa po svojim pravilima.",
+  "pay": "Platna kartica uz preautorizaciju (iznos zavisi od lokacije i uslova punjenja): posle obračuna sesije naplaćuje se stvarni iznos, a razliku Emobility odmah oslobađa — kada će se to videti na računu, zavisi od banke.",
   "after": "Na ECO tarifi: 10 minuta posle punjenja bez naknade, zatim 10,20 RSD/min zauzeća.",
   "apps": [
    {

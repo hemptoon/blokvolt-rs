@@ -3,13 +3,13 @@
  "name": "Lidl eCharge — Novi Sad, Liman",
  "kind": "besplatno",
  "order": 10,
- "short": "Besplatno punjenje na parkingu Lidl prodavnice u Novom Sadu (Ive Andrića 16) tokom radnog vremena, do 60 minuta dnevno.",
+ "short": "Besplatno punjenje na parkingu Lidl prodavnice u Novom Sadu (Ive Andrića 16) tokom radnog vremena, do 60 minuta dnevno. U Kaluđerici Lidl navodi dva punjača, besplatna za kupce tokom kupovine.",
  "website": "https://kompanija.lidl.rs/press-centar/subitems/saopstenja-za-medije/2022/besplatno-punjenje-e-automobila-u-lidlu-na-limanu",
  "domain": "lidl.rs",
  "app": "Lidl eCharge / bilo koja RFID kartica",
  "city": "Novi Sad",
- "coverage": "jedna lokacija (Liman); druge Lidl prodavnice sa punjačima nisu potvrđene",
- "network": "2 mesta za punjenje: DC do 20 kW (CCS / CHAdeMO) i AC 11 kW",
+ "coverage": "Liman (Novi Sad); Kaluđerica (Smederevski put 39): dva punjača, besplatna za kupce tokom kupovine (saopštenje Lidla, 27.05.2024) — snaga i ograničenje vremena nisu navedeni",
+ "network": "Liman: 2 mesta za punjenje, DC do 20 kW (CCS / CHAdeMO) i AC 11 kW. Kaluđerica: dva punjača na parkingu prodavnice (saopštenje Lidla, 27.05.2024).",
  "power": "DC 20 kW, AC 11 kW",
  "billing": "Besplatno tokom radnog vremena prodavnice (svakog dana 08–22), najviše 60 minuta dnevno.",
  "verdicts": {
@@ -42,7 +42,12 @@
   {
    "url": "https://kompanija.lidl.rs/press-centar/subitems/saopstenja-za-medije/2022/besplatno-punjenje-e-automobila-u-lidlu-na-limanu",
    "label": "lidl.rs — saopštenje (2022)",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
+  },
+  {
+   "url": "https://kompanija.lidl.rs/press-centar/subitems/saopstenja-za-medije/2024/lidl-otvara-dve-nove-prodavnice",
+   "label": "lidl.rs — saopštenje: dva punjača u Kaluđerici, besplatna za kupce (27.05.2024)",
+   "date": "05.12.2026"
   },
   {
    "url": "https://evfix.rs/stanice-za-punjenje-ev/besplatno-punjenje/lidl-echarge/",
@@ -60,7 +65,7 @@
  "seo_title": "Lidl eCharge u Novom Sadu: besplatno punjenje na Limanu",
  "h1": "Lidl eCharge: besplatno punjenje na Limanu",
  "lead": "Besplatno punjenje na parkingu Lidla na Limanu u Novom Sadu, do 60 minuta dnevno.",
- "network_short": "1 lokacija, 2 mesta",
+ "network_short": "2 lokacije: Liman i Kaluđerica",
  "power_short": "DC 20 kW, AC 11 kW",
  "billing_short": "Besplatno, do 60 min dnevno, 08–22 h.",
  "payment_short": "RFID kartica ili aplikacija Lidl"

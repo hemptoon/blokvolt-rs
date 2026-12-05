@@ -3,7 +3,7 @@
  "name": "Croatia",
  "checked": "27.10.2026",
  "currency": "EUR",
- "summary": "Croatia's electric-car market is small but grew quickly in 2026: Eurostat counts about 12,600 battery-electric passenger cars on the road at the end of 2025, and ACEA reports 2,457 new BEVs in January–September 2026, about three and a half times the same period of 2025. Public charging is run by 32 companies, led by HEP's ELEN network, Petrol and Hrvatski Telekom, with published prices of about €0.35–0.42/kWh for AC and €0.66–0.78/kWh for fast DC without a subscription. A €20 million FZOEU grant for private individuals (EnU-2/26: up to €9,000 per new electric car) takes applications from 28 October 2026; it does not cover home chargers. Home wallboxes are sold by solar and electrical firms, the supplier E.ON, online shops and a DIY chain at roughly €475–1,500 for the unit; in apartment buildings, installing charging points is a co-owners' decision taken by a majority of ownership shares under the building-management law in force since 2025.",
+ "summary": "Croatia's electric-car market is small but grew quickly in 2026: Eurostat counts about 12,600 battery-electric passenger cars on the road at the end of 2025, and ACEA reports 2,457 new BEVs in January–September 2026, about three and a half times the same period of 2025. Public charging is run by 32 companies, led by HEP's ELEN network, Petrol and Hrvatski Telekom, with published prices of about €0.35–0.42/kWh for AC and €0.66–0.78/kWh for fast DC without a subscription. A €20 million FZOEU grant for private individuals (EnU-2/26: up to €9,000 per new electric car) opened on 5 November 2026 and was temporarily closed three hours later after 17,759 applications; it does not cover home chargers. Home wallboxes are sold by solar and electrical firms, the supplier E.ON, online shops and a DIY chain at roughly €475–1,500 for the unit; in apartment buildings, installing charging points is a co-owners' decision taken by a majority of ownership shares under the building-management law in force since 2025.",
  "stats": [
   {
    "label": "Battery-electric passenger cars on the road",
@@ -807,14 +807,14 @@
   },
   {
    "programme": "FZOEU EnU-2/26 – co-financing of energy-efficient vehicles for private individuals",
-   "status": "open",
+   "status": "paused",
    "amount": "Up to 9.000,00 € for a new electric M1 car priced up to 35.000,00 € incl. VAT and up to 7.000,00 € above that price (cars above 62.500,00 € incl. VAT are not eligible); up to 2.500,00 € for electric L1–L7 vehicles priced up to 35.000,00 € incl. VAT; never more than 40% of eligible costs. Total budget 20.000.000,00 €.",
    "who": "Adult private individuals ('punoljetne fizičke osobe – građani') resident in Croatia; one vehicle per applicant.",
-   "deadline": "Applications from 28.10.2026 at 09:00 (moved from 21.10.2026, FZOEU notice of 16.10.2026), only through eFZOEU with a NIAS login, first come first served, until 31.12.2026 or until funds run out. Purchase and registration by 31.03.2028; payout request by 30.04.2028.",
-   "note": "Call dated 09.10.2026. Only the purchase of a new electric vehicle is eligible (ownership or financial leasing; operating leasing excluded; advance payments made from 01.01.2026 count); the vehicle must be kept for 2 years after payout. Only electric-drive vehicles qualify and electric bicycles are excluded, so plug-in hybrids are not covered. Home chargers are not part of the call: the words 'punionica' and 'punjač' do not appear in its text. Shown as 'otvoren' on FZOEU's list of calls on 27.10.2026, with submissions from 28.10.2026.",
-   "source": "https://www.fzoeu.hr/docs/275/Javni%20poziv%20EnU-2_26.pdf",
-   "source_title": "FZOEU – Javni poziv za sufinanciranje energetski učinkovitih vozila za fizičke osobe (EnU-2/26)",
-   "source_date": "call dated 09.10.2026; start of applications moved to 28.10.2026 (FZOEU, 16.10.2026)",
+   "deadline": "Applications opened on 05.11.2026 at 09:00 (start moved from 21.10.2026 and then from 28.10.2026), only through eFZOEU with a NIAS login, first come first served; temporarily closed on 05.11.2026 at 12:00 after 17,759 applications (16,915 for electric cars). FZOEU says it will add funds depending on demand and on the results of processing; no reopening date announced. Purchase and registration by 31.03.2028; payout request by 30.04.2028.",
+   "note": "Call dated 09.10.2026. Only the purchase of a new electric vehicle is eligible (ownership or financial leasing; operating leasing excluded; advance payments made from 01.01.2026 count); the vehicle must be kept for 2 years after payout. Only electric-drive vehicles qualify and electric bicycles are excluded, so plug-in hybrids are not covered. Home chargers are not part of the call: the words 'punionica' and 'punjač' do not appear in its text. On 05.12.2026 FZOEU's list of calls shows it as 'privremeno zatvoren', with submissions from 05.11.2026 at 09:00. Call text (09.10.2026): https://www.fzoeu.hr/docs/275/Javni%20poziv%20EnU-2_26.pdf",
+   "source": "https://www.fzoeu.hr/hr/javni-poziv-privremeno-zatvoren-zaprimljeno-17-759-prijava-za-energetski-ucinkovita-vozila/10927",
+   "source_title": "FZOEU – Javni poziv privremeno zatvoren, zaprimljeno 17.759 prijava za energetski učinkovita vozila",
+   "source_date": "05.11.2026 (call EnU-2/26 dated 09.10.2026)",
    "confidence": "high"
   },
   {
@@ -823,7 +823,7 @@
    "amount": "—",
    "who": "—",
    "deadline": "—",
-   "note": "No FZOEU call for home or building chargers is listed on 27.10.2026. The citizens' call EnU-2/26 (09.10.2026) covers only vehicles, although a media report before it was published (Index.hr, 21.07.2026) said it would for the first time include home chargers. Separately, the Ministry of Tourism and Sport's Measure E co-finances AC chargers (3.6–22 kW) for private renters with 'Domaćin (Local host)' status, applications 24.09.–13.11.2026 (mint.gov.hr, 21.09.2026; not re-checked on 27.10.2026). The EU Alternative Fuels Observatory mentions 'periodic co-financing schemes for private, business, and public charging infrastructure', usually opened alongside vehicle calls (page updated 18.04.2025).",
+   "note": "No FZOEU call for home or building chargers is listed on 27.10.2026. The citizens' call EnU-2/26 (09.10.2026) covers only vehicles, although a media report before it was published (Index.hr, 21.07.2026) said it would for the first time include home chargers. Separately, the Ministry of Tourism and Sport's Measure E co-finances AC chargers (3.6–22 kW) for private renters with 'Domaćin (Local host)' status, applications 24.09.–13.11.2026 (mint.gov.hr, 21.09.2026; the deadline has passed). The EU Alternative Fuels Observatory mentions 'periodic co-financing schemes for private, business, and public charging infrastructure', usually opened alongside vehicle calls (page updated 18.04.2025).",
    "source": "https://www.fzoeu.hr/hr/nacionalni-javni-pozivi-i-natjecaji/1367",
    "source_title": "FZOEU – Nacionalni javni pozivi i natječaji",
    "source_date": "no date on page; checked 27.10.2026",
@@ -951,7 +951,7 @@
   "Prices not published by the operator or not readable: Tesla (for other EVs), Kaufland, Hrvatski Telekom eSpots (no official page found); GreenWay's pricing page shows no Croatian prices (loaded dynamically, 27.10.2026); Electrip's price page did not load on 27.10.2026; Eleport and MOON prices not checked.",
   "EV fleet: CVH/MUP statistics by fuel type were not found; the fleet figures are Eurostat's (road_eqs_carpda).",
   "2026 registrations: ACEA gives no country-level BEV share; the 4.2% share for January–September 2026 is calculated from ACEA's BEV and total figures.",
-  "Subsidies: the EnU-4/26 deadline-extension decision (PDF) has no readable text; remaining budget not published. EnU-2/26 (citizens): applications open on 28.10.2026 at 09:00, so no figures on applications or the remaining budget exist yet; the call PDF (09.10.2026) still gives 21.10.2026 as the start, which FZOEU moved on 16.10.2026.",
+  "Subsidies: the EnU-4/26 deadline-extension decision (PDF) has no readable text; remaining budget not published. EnU-2/26 (citizens): FZOEU published only the number of applications (17,759 on 05.11.2026), not the amount requested or how many grants the €20 million will cover.",
   "Buildings: Croatia's transposition of the EPBD recast charging provisions, the full text of the August 2026 draft regulation on permit-free works, HEP ODS rules and fees for a separate charger connection in a building, and the Strujni krug members-only building guide were not checked."
  ]
 }

@@ -12,7 +12,7 @@ lead: Šta je Eko-fond do sada subvencionisao, ima li trenutno otvoren konkurs i
 card: Eko-fond: do 7.200 € po vozilu u 2025., SKLAD e-mobility; otvorenog konkursa trenutno nema.
 related: home, stats, prices
 ---
-**Stanje 27.10.2026.:** Eko-fond nema otvoren konkurs ni za električna vozila ni za punjače. Konkursi SKLAD e-mobility objavljeni 27.02.2026. i 15.05.2026. su zatvoreni, a posljednja odluka o odabiru donesena je 03.06.2026. Direktor Eko-fonda najavio je da će 2026. biti „u znaku velikih ulaganja u energetsku efikasnost i e-mobilnost” ([Eko-fond, 17.11.2025.](https://www.eko-fond.co.me/vijesti-template?id=427)). Prema Eko-fondu, fond s Ministarstvom saobraćaja razmatra nove programe i modele subvencionisanja, koji ne moraju biti ograničeni na kupovinu vozila ([CdM, 30.09.2026.](https://www.cdm.me/ekonomija/za-razvoj-e-mobilnosti-potrebni-stabilno-finansiranje-i-planski-razvoj-infrastrukture/)); datum novog konkursa nije objavljen.
+**Stanje 05.12.2026.:** Eko-fond nema otvoren konkurs ni za električna vozila ni za punjače. Konkursi SKLAD e-mobility objavljeni 27.02.2026. i 15.05.2026. su zatvoreni, a posljednja odluka o odabiru donesena je 03.06.2026. Direktor Eko-fonda najavio je da će 2026. biti „u znaku velikih ulaganja u energetsku efikasnost i e-mobilnost” ([Eko-fond, 17.11.2025.](https://www.eko-fond.co.me/vijesti-template?id=427)). Prema Eko-fondu, fond s Ministarstvom saobraćaja razmatra nove programe i modele subvencionisanja, koji ne moraju biti ograničeni na kupovinu vozila ([CdM, 30.09.2026.](https://www.cdm.me/ekonomija/za-razvoj-e-mobilnosti-potrebni-stabilno-finansiranje-i-planski-razvoj-infrastrukture/)); datum novog konkursa nije objavljen.
 
 {{ w.subsidies() }}
 

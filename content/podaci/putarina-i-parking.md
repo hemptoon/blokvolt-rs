@@ -5,10 +5,10 @@ h1: Putarina i parking
 description: Električni automobil ima 10 % popusta na putarinu uz ENP i ne plaća porez na upotrebu. Besplatnog parkinga nema; Novi Sad naplaćuje 500 RSD/h kod punjača.
 kicker: Putarina, parking
 lead: Električni automobil ima popust na putarinu, ali besplatnog parkinga u Beogradu, Novom Sadu i Nišu nema.
-updated: 22.09.2026
-next_check: 15.12.2026
+updated: 05.12.2026
+next_check: 05.01.2027
 published: 2026-09-22
-modified: 2026-09-22
+modified: 2026-12-05
 priority: 0.8
 sources: Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | JP Putevi Srbije — ENP (elektronska naplata putarine) :: https://www.putevi-srbije.rs/index.php/sr/enp-elektronska-naplata-putarine | B92, 03.01.2026 — cene putarina 2026 :: https://www.b92.net/biz/srbija/vesti/195630/cena-putarina-srbija-2026-novi-cenovnik/vest | JKP Parking servis Novi Sad — cenovnik usluga (Sl. list Grada Novog Sada 35/26) :: https://parkingns.rs/nacini-placanja/cenovnik-usluga/ | Moj Novi Sad, 29.01.2026 — 500 dinara na sat za električne automobile :: https://www.mojnovisad.com/parking-servis-naplacivace-parkiranje-za-elektricne-automobile-500-dinara-na-sat/ | JKP Parking servis Beograd — zonski sistem :: https://www.parking-servis.co.rs/eng/zonski-sistem-parkiranja | Parking servis Niš — cenovnik :: https://www.nisparking.rs/sr/плаћање/остало/ценовник | Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Grin Auto — cenovnik premije AO po snazi motora (25.04.2024) :: https://www.grinauto.net/cenovnik-premije-osiguranja/
 ---

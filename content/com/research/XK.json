@@ -142,12 +142,12 @@
    "confidence": "medium"
   },
   {
-   "what": "Fuel for comparison (late October 2026)",
-   "price": "diesel €1.90/l, petrol €1.62/l",
-   "note": "No official fuel price found. Indicative prices of one retailer (Petrol Company, updated 26.10.2026: Euro Diesel €1.90, petrol €1.62; diesel €1.85 for purchases above 100 litres); VAT not stated. A media report of 27.09.2026 (Periskopi) gave diesel €1.95 and petrol €1.65.",
+   "what": "Fuel for comparison (early December 2026)",
+   "price": "diesel €1.68/l, petrol €1.35/l",
+   "note": "No official fuel price found. Indicative prices of one retailer (Petrol Company, updated 02.12.2026: Euro Diesel €1.68, petrol €1.35; diesel €1.60 for purchases above 100 litres; 26.10.2026: €1.90 and €1.62); VAT not stated. A media report of 27.09.2026 (Periskopi) gave diesel €1.95 and petrol €1.65.",
    "source": "https://petrolcompany.biz/cmimet",
    "source_title": "Petrol Company – prices",
-   "source_date": "26.10.2026",
+   "source_date": "02.12.2026",
    "confidence": "medium"
   }
  ],

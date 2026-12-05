@@ -59,7 +59,8 @@
    "closed": "Zatvoreno",
    "exhausted": "Sredstva iskorištena",
    "announced": "Najavljeno",
-   "none": "Nema programa"
+   "none": "Nema programa",
+   "paused": "Privremeno zatvoreno"
   },
   "map_fix_subject": "Ispravka punionice",
   "calc": {

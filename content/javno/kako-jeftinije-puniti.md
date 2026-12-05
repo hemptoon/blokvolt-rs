@@ -4,14 +4,14 @@ h1: Kako platiti manje na javnom punjaču
 description: Većina javnih punjača u Srbiji naplaćuje minut, a ne kWh. Zašto je najjeftinije puniti od 10–20 % do oko 80 % i birati punjač po snazi auta.
 lead: Kad se plaća minut, kilovat-sat je najjeftiniji dok auto puni najbrže, a to je u donjoj polovini baterije.
 kicker: Vodič
-updated: 30.09.2026
-next_check: 30.10.2026
+updated: 05.12.2026
+next_check: 05.01.2027
 path: /javno-punjenje/kako-jeftinije-puniti/
 published: 2026-09-30
-modified: 2026-09-30
+modified: 2026-12-05
 priority: 0.7
 image: vest-punjenje-utikac
-sources: Charge&GO — cene po minutu u aplikaciji, 22.09.2026 :: https://chargego.rs/ | Charge&GO — opšti uslovi od 26.06.2024 (zauzeće: 5 RSD po započetom minutu posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Orion eMobility — aplikacija (cene po minutu, naknada za priključenje, roming), 22.09.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | ADAC, 18.03.2026 — krive brzog punjenja, leto i zima :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC, 07.08.2025 — saveti za brzo punjenje: prazna baterija, deljenje snage, predgrevanje :: https://www.presseportal.de/pm/7849/6092045 | ADAC — kako da baterija duže traje :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-akku-schonen/ | Fastned — brzina punjenja i stanje baterije :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | EVKX.net — kriva punjenja VW ID.3 Pro (MY24–26) :: https://evkx.net/models/volkswagen/id.3/id.3_pro/chargingcurve/ | EV Database — VW ID.3 Pro (MY24–26) :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro | EV Database — Dacia Spring Electric 65 :: https://ev-database.org/car/2127/Dacia-Spring-Electric-65 | InsideEVs — Tesla: LFP baterije puniti do 100 % :: https://insideevs.com/news/557527/tesla-model3-lfp-charging-recommendations/
+sources: Charge&GO — cene po minutu u aplikaciji, 22.09.2026 :: https://chargego.rs/ | Charge&GO — opšti uslovi od 26.06.2024 (zauzeće: 5 RSD po započetom minutu posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Orion eMobility — aplikacija (cene po minutu, naknada za priključenje, roming), 22.09.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | ADAC, 12.11.2026 — krive brzog punjenja, leto i zima :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC, 07.08.2025 — saveti za brzo punjenje: prazna baterija, deljenje snage, predgrevanje :: https://www.presseportal.de/pm/7849/6092045 | ADAC — kako da baterija duže traje :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-akku-schonen/ | Fastned — brzina punjenja i stanje baterije :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | EVKX.net — kriva punjenja VW ID.3 Pro (MY24–26) :: https://evkx.net/models/volkswagen/id.3/id.3_pro/chargingcurve/ | EV Database — VW ID.3 Pro (MY24–26) :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro | EV Database — Dacia Spring Electric 65 :: https://ev-database.org/car/2127/Dacia-Spring-Electric-65 | InsideEVs — Tesla: LFP baterije puniti do 100 % :: https://insideevs.com/news/557527/tesla-model3-lfp-charging-recommendations/
 ---
 <div class="sum" markdown="1">
 - Charge&GO i Orion naplaćuju **vreme**: minut košta isto i kad auto prima 100 kW i kad prima 20 kW

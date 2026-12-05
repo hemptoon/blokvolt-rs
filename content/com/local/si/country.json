@@ -1,7 +1,7 @@
 {
  "cc": "SI",
- "checked": "27. 10. 2026",
- "checked_iso": "2026-10-27",
+ "checked": "5. 12. 2026",
+ "checked_iso": "2026-12-05",
  "slugs": {
   "prices": "cene/"
  },
@@ -450,11 +450,11 @@
   ]
  },
  "fuel": {
-  "petrol": 1.506,
-  "diesel": 1.848,
-  "date": "10. 11. 2026",
+  "petrol": 1.395,
+  "diesel": 1.666,
+  "date": "1. 12. 2026",
   "src": "https://www.energetika-portal.si/podrocja/energetika/cene-naftnih-derivatov/regulirane-cene-naftnih-derivatov/",
-  "src_label": "Energetika portal (MOPE) — regulirane cene naftnih derivatov zunaj avtocest, veljavne od 10. 11. 2026 (veljajo en teden; tedenski pregled na tej strani)"
+  "src_label": "Energetika portal (MOPE) — regulirane cene naftnih derivatov zunaj avtocest, veljavne od 1. 12. 2026 (veljajo en teden; tedenski pregled na tej strani)"
  },
  "calc": {
   "km": 1200,
@@ -483,13 +483,13 @@
  "subsidies": [
   {
    "name": "Borzen JP SUB-EV26 — subvencije za električna vozila (Podnebni sklad)",
-   "status": "exhausted",
+   "status": "closed",
    "who": "sklop A: polnoletne osebe s stalnim prebivališčem v Sloveniji (ne samostojni podjetniki); sklop B: podjetja, samostojni podjetniki in osebe javnega prava",
    "amount": "sklop A, nova vozila M1 po skupni ceni z DDV: 7.800 € (do 25.000 €), 7.200 € (do 35.000 €), 6.500 € (do 45.000 €), 4.500 € (do 65.000 €); rabljena ali testna M1/N1: 3.000 € (do 45.000 €), 2.000 € (do 65.000 €); vozila L: 300–1.500 €. Sredstva: 25.604.648,00 € (A) in 8.000.000,00 € (B).",
    "cond": "vozilo kupljeno od 1. 1. 2026 in prvič registrirano v Sloveniji; za vozila nad 45.000 € (sklop A) so veljale le vloge, oddane do 31. 8. 2026",
-   "dates": "vloge od 18. 6. 2026; zaprošeni zneski že presegajo sredstva pri obeh sklopih (Borzen; vlada, 12. 8. 2026), zato so poznejše vloge lahko zavrnjene. Ministrstvo je 5. 8. 2026 sporočilo, da sredstev ne bo povečalo; nadaljnji pozivi so odvisni od nove uredbe o Podnebnem skladu. 27. 10. 2026 je bil poziv še na seznamu odprtih pozivov; obvestila o zaprtju ni bilo.",
+   "dates": "vloge od 18. 6. 2026; Borzen je 5. 11. 2026 objavil zaključek javnega poziva, oddaja novih vlog ni več mogoča. Fizične osebe so oddale 5.133 vlog za 32,7 milijona € (na voljo 25,6 milijona €), pravne osebe 2.113 vlog za 11,6 milijona € (na voljo 8,0 milijona €). Ministrstvo je 5. 8. 2026 sporočilo, da sredstev ne bo povečalo; nadaljnji pozivi so odvisni od nove uredbe o Podnebnem skladu.",
    "src": "https://borzen.si/sl-si/podpore-za-mobilnost/subvencije-za-nakup-elektricnih-vozil/subvencije-za-e-vozila-fizicnih-in-pravnih-oseb-2026",
-   "src_label": "Borzen — subvencije za e-vozila 2026"
+   "src_label": "Borzen — subvencije za e-vozila 2026 (poziv zaključen 5. 11. 2026)"
   },
   {
    "name": "Borzen JP SZPI 2026 — subvencije za zasebne polnilnice",
@@ -497,7 +497,7 @@
    "who": "sklop A: polnoletne osebe s stalnim prebivališčem v Sloveniji in davčno številko; sklop B: samostojni podjetniki in pravne osebe",
    "amount": "55 % upravičenih stroškov nakupa in vgradnje: do 1.000 € na polnilno mesto, največ 2 mesti (sklop A); do 1.300 € na mesto (sklop B). Sredstva: 4.000.000 € za leti 2026 in 2027.",
    "cond": "nova AC-polnilnica 3,7–22 kW s priključkom tipa 2, z dinamičnim upravljanjem obremenitve in overjenim (MID) števcem za vsako polnilno mesto, vgrajena po 1. 10. 2025 na naslovu stalnega prebivališča ali na lastni nepremičnini; lastništvo vsaj 5 let; za fizične osebe je DDV upravičen strošek",
-   "dates": "vloge od 14. 5. 2026; poziv je odprt do porabe sredstev (za leto 2026 je za fizične osebe namenjenih 1,6 milijona €); stanje preverite na borzen.si. 27. 10. 2026 je bil poziv še na seznamu odprtih pozivov.",
+   "dates": "vloge od 14. 5. 2026; poziv je odprt do porabe sredstev. 5. 12. 2026 ga Borzen vodi kot odprtega z oznako »Zaključuje se«: fizične osebe so zaprosile za 2.907.455,12 € od 3.200.000 € za leti 2026 in 2027 (za leto 2026 je bilo namenjenih 1,6 milijona €), pravne osebe za 830.514,84 € od 800.000 €. Novega poziva po zaključku tega Borzen ne predvideva.",
    "src": "https://borzen.si/sl-si/podpore-za-mobilnost/subvencije-za-nakup-elektricnih-polnilnih-mest-za-ev-2026",
    "src_label": "Borzen — subvencije za polnilna mesta 2026"
   },

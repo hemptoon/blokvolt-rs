@@ -17,7 +17,7 @@ card: Harta, çmimet, kalkulatori me tarifat e ERE-së, lehtësitë tatimore dhe
 
 ## Sa kushton 100 km
 
-Makina elektrike konsumon rreth 17 kWh për 100 km. Me çmimet e publikuara deri më 27.10.2026:
+Makina elektrike konsumon rreth 17 kWh për 100 km. Me çmimet e publikuara deri më 27.10.2026 (karburanti nga {{ C.fuel.date }}):
 
 | Ku karikoni | Çmimi për kWh | 100 km |
 |---|---|---|

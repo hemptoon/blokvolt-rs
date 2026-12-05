@@ -5,7 +5,7 @@ order: 5
 nav: Çmimi i energjisë
 icon: bolt
 priority: 0.85
-title: Çmimi i energjisë elektrike në Shqipëri 2026 – kWh për familjet | BlokVolt
+title: Çmimi i energjisë elektrike për familjet në Shqipëri 2026 | BlokVolt
 description: Kilovat-ora për familjet me TVSH: 10,2 lekë deri në 700 kWh në muaj dhe 11,4 lekë mbi 700 kWh për gjithë konsumin. Pragu, karikimi i makinës dhe burimet e ERE-së.
 kicker: Energjia për familjet
 h1: Çmimi i energjisë elektrike në Shqipëri në vitin 2026

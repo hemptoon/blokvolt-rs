@@ -8,7 +8,7 @@ updated: 15.10.2026
 next_check: 14.11.2026
 path: /javno-punjenje/ccs2-type2-chademo-gbt/
 published: 2026-10-15
-modified: 2026-10-15
+modified: 2026-12-05
 priority: 0.7
 image: vest-ccs2-tip2-utikaci
 image_alt: Utikači CCS2 za brzo punjenje (levo) i Type 2 (desno), jedan pored drugog
@@ -79,7 +79,7 @@ Pre puta uključite filter CHAdeMO na [mapi punjača](/mapa/) i označite usputn
 <details markdown="1">
 <summary>Detalji: adapter CCS2 na CHAdeMO</summary>
 
-- Postoji adapter kojim CHAdeMO auto puni na CCS2 punjaču. Kod jednog prodavca u EU košta 994,80 evra.
+- Postoji adapter kojim CHAdeMO auto puni na CCS2 punjaču. Kod jednog prodavca u EU košta 970,80 evra.
 - Prodavac navodi da su sa Nissan Leaf e+ (62 kWh) postigli 75 kW i da adapter tehnički podnosi 200 kW. To su podaci prodavca.
 - Pre kupovine proverite da li je vaš model na spisku podržanih vozila.
 

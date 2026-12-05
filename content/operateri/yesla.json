@@ -3,15 +3,15 @@
  "name": "Yesla — mreža brzih punjača",
  "kind": "cpo",
  "order": 7,
- "short": "Mreža brzih punjača sa sopstvenom aplikacijom: pet lokacija u aplikaciji (Železnik, Voždovac, Obrenovac, Smederevo, Srem), naplata po kWh.",
+ "short": "Mreža punjača sa sopstvenom aplikacijom: sedam lokacija u aplikaciji (Železnik, Banjica, Obrenovac, Smederevo, Šid i dve nove AC lokacije u Beogradu), naplata po kWh.",
  "website": "https://yesla.rs/",
  "domain": "yesla.rs",
  "app": "Yesla (iOS/Android)",
  "city": "Beograd",
- "coverage": "Beograd (Železnik, Voždovac), Obrenovac, Smederevo, Srem",
- "network": "U aplikaciji 04.10.2026: ZELEZNIK-01 (Stevana Filipovića 1V, 2× CCS2 160 kW), SC Voždovac (Crnotravska 4: CHAdeMO 50 kW, CCS2 50 kW, Type 2 43 kW), YESLA-MONETA (Aleksandra Ace Simovića 92B, 2× CCS2 160 kW), GOLD PARK 02 (Crvene armije 65, Smederevo, 2× CCS2 160 kW), YESLA-NOVA (Sremskog fronta 1, 2× CCS2 120 kW).",
- "power": "DC 50–160 kW; AC 43 kW (SC Voždovac)",
- "billing": "Po kWh, PDV uračunat: 48 RSD/kWh na punjaču ZELEZNIK-01, 78 RSD/kWh na ostalim (aplikacija, 04.10.2026). Pre svake sesije na kartici se rezerviše 3.000 RSD; naplaćuje se stvarni iznos, ostatak se vraća.",
+ "coverage": "Beograd (Železnik, Banjica i još dve lokacije), Obrenovac, Smederevo, Srem",
+ "network": "U aplikaciji 04.12.2026 (pregledana mapa od Beograda do Obrenovca, Smedereva, Šida i Novog Sada): ZELEZNIK-01 (Stevana Filipovića 1V, 2× CCS2 160 kW), YESLA-BANJICA, ranije SC Voždovac (Crnotravska 4: CHAdeMO 50 kW, CCS2 50 kW, Type 2 43 kW), YESLA-MONETA (Aleksandra Ace Simovića 92B, Obrenovac, 2× CCS2 160 kW), GOLD PARK 01 i 02 (Crvene armije 65, Smederevo, po 2× CCS2 160 kW), YESLA-NOVA (Sremskog fronta 1, Šid, 2× CCS2 120 kW) i tri nova AC punjača u Beogradu: YESLA-PIRKE-01 (Rucovićeva 5, Type 2 11 kW) i YESLA-ZAVICAJ-01 i 02 (Oblakovska 59, Type 2 22 kW).",
+ "power": "DC 50–160 kW; AC 43 kW (YESLA-BANJICA) i AC 11–22 kW (nove lokacije u Beogradu)",
+ "billing": "Po kWh, PDV uračunat: 48 RSD/kWh na punjaču ZELEZNIK-01, 78 RSD/kWh na ostalim (aplikacija, 04.12.2026). Pre svake sesije na kartici se rezerviše 3.000 RSD; naplaćuje se stvarni iznos, ostatak se vraća.",
  "verdicts": {
   "cenovnik": "Samo u aplikaciji",
   "naplata": "Po kWh",
@@ -28,24 +28,32 @@
   {
    "what": "DC 160 kW — ZELEZNIK-01, Železnik (Beograd)",
    "value": "48 RSD/kWh",
-   "date": "04.10.2026",
-   "source": "aplikacija Yesla — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla — snimak ekrana",
    "url": "https://yesla.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
-   "what": "DC 50 kW i AC 43 kW — SC Voždovac, Beograd",
+   "what": "DC 50 kW i AC 43 kW — YESLA-BANJICA (ranije SC Voždovac), Beograd",
    "value": "78 RSD/kWh",
-   "date": "04.10.2026",
-   "source": "aplikacija Yesla — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla — snimak ekrana",
    "url": "https://yesla.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
-   "what": "DC 120–160 kW — YESLA-MONETA, GOLD PARK 02 (Smederevo), YESLA-NOVA",
+   "what": "DC 120–160 kW — YESLA-MONETA (Obrenovac), GOLD PARK 01 i 02 (Smederevo), YESLA-NOVA (Šid)",
    "value": "78 RSD/kWh",
-   "date": "04.10.2026",
-   "source": "aplikacija Yesla — snimak ekrana redakcije",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla — snimak ekrana",
+   "url": "https://yesla.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "AC 11–22 kW — YESLA-PIRKE-01, YESLA-ZAVICAJ-01 i 02, Beograd",
+   "value": "78 RSD/kWh",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla — snimak ekrana",
    "url": "https://yesla.rs/",
    "confidence": "primarni izvor (aplikacija)"
   }
@@ -58,12 +66,12 @@
   {
    "url": "https://yesla.rs/instructions.html",
    "label": "yesla.rs — uputstvo: QR kod ili ID punjača, rezervacija 3.000 RSD, fiskalni račun",
-   "date": "06.10.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://yesla.rs/",
-   "label": "aplikacija Yesla — cene po punjaču (snimci ekrana redakcije)",
-   "date": "04.10.2026"
+   "label": "aplikacija Yesla — cene po punjaču (snimci ekrana, 04.10. i 04.12.2026)",
+   "date": "04.12.2026"
   },
   {
    "url": "https://play.google.com/store/apps/details?id=rs.yesla.mobile",
@@ -71,22 +79,22 @@
    "date": "06.10.2026"
   }
  ],
- "verified": "04.10.2026",
- "confidence": "srednja — cene iz aplikacije (04.10.2026); mesto YESLA-NOVA i YESLA-MONETA po položaju na mapi aplikacije",
- "notes": "Pet lokacija Yesla je na mapi punjača, sa tačkama iz aplikacije mreže.",
- "card": "5 lokacija · 48–78 RSD/kWh",
+ "verified": "04.12.2026",
+ "confidence": "srednja — cene iz aplikacije (04.12.2026); mesto YESLA-NOVA i YESLA-MONETA po položaju na mapi aplikacije; za nove AC lokacije u Beogradu aplikacija ne daje tačku",
+ "notes": "Pet lokacija Yesla je na mapi punjača, sa tačkama iz aplikacije mreže; dve nove AC lokacije u Beogradu (tri punjača) još nisu na mapi, jer aplikacija za njih ne daje tačku.",
+ "card": "7 lokacija · 48–78 RSD/kWh",
  "kind_label": "Operator mreže + aplikacija",
  "publish": true,
  "short_name": "Yesla",
  "seo_title": "Yesla punjači: cena po kWh i lokacije",
  "h1": "Yesla: brzi punjači i cena po kWh",
- "lead": "Nova mreža brzih punjača u Beogradu i okolini. Naplata po kWh: 78 RSD, a na jednom punjaču u Železniku 48 RSD.",
- "network_short": "5 lokacija",
- "power_short": "DC 50–160 kW",
+ "lead": "Mreža punjača u Beogradu i okolini. Naplata po kWh: 78 RSD, a na jednom punjaču u Železniku 48 RSD.",
+ "network_short": "7 lokacija",
+ "power_short": "AC 11 – DC 160 kW",
  "billing_short": "48–78 RSD/kWh.",
  "payment_short": "Kartica u aplikaciji",
  "kako": {
-  "checked": "06.10.2026",
+  "checked": "05.12.2026",
   "steps": [
    {
     "i": "app",

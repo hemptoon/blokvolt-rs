@@ -1,7 +1,7 @@
 {
  "cc": "HR",
- "checked": "27. 10. 2026.",
- "checked_iso": "2026-10-27",
+ "checked": "5. 12. 2026.",
+ "checked_iso": "2026-12-05",
  "slugs": {
   "prices": "cijene/"
  },
@@ -1088,16 +1088,16 @@
   ]
  },
  "fuel": {
-  "petrol": 1.69,
-  "diesel": 1.88,
-  "date": "27. 10. 2026.",
-  "period": "od 27. 10. 2026., 7 dana",
+  "petrol": 1.53,
+  "diesel": 1.79,
+  "date": "25. 11. 2026.",
+  "period": "od 25. 11. do 30. 11. 2026. (novija odluka nije pronađena 5. 12. 2026.)",
   "without_measures": [
-   1.83,
-   2.19
+   1.63,
+   2.0
   ],
-  "src": "https://vlada.gov.hr/od-utorka-nove-cijene-goriva-47486/47486",
-  "src_label": "Vlada RH — najviše maloprodajne cijene goriva od 27. 10. 2026."
+  "src": "https://vlada.gov.hr/od-srijede-nize-cijene-goriva/47651",
+  "src_label": "Vlada RH — najviše maloprodajne cijene goriva od 25. 11. 2026."
  },
  "calc": {
   "km": 1200,
@@ -1155,21 +1155,21 @@
   },
   {
    "name": "FZOEU — energetski učinkovita vozila za građane, EnU-2/26",
-   "status": "open",
+   "status": "paused",
    "who": "punoljetni građani s prebivalištem u Hrvatskoj; jedno vozilo po osobi",
    "amount": "osobni automobil (M1) do 9.000 € ako stoji do 35.000 € s PDV-om, do 7.000 € ako je skuplji; L1–L7 do 2.500 €; uvijek najviše 40 % cijene; ukupno 20 mil. €",
    "cond": "novo vozilo na električni pogon, prvi put registrirano u Hrvatskoj; M1 najviše 62.500 €, L1–L7 najviše 35.000 € s PDV-om; kupnja ili financijski leasing (operativni ne), predujam priznat od 1. 1. 2026.; vozilo zadržati 2 godine od isplate; plug-in hibridi i električni bicikli nisu obuhvaćeni; kućne punionice nisu predmet poziva",
-   "dates": "poziv objavljen 9. 10. 2026.; prijave od 28. 10. 2026. u 9 h (pomaknuto s 21. 10.), samo elektronički kroz eFZOEU uz NIAS, redom zaprimanja, do 31. 12. 2026. ili do iskorištenja sredstava; kupnja i registracija do 31. 3. 2028.",
-   "src": "https://www.fzoeu.hr/docs/275/Javni%20poziv%20EnU-2_26.pdf",
-   "src_label": "FZOEU — Javni poziv EnU-2/26 (PDF, 9. 10. 2026.); početak prijava 28. 10.: FZOEU, 16. 10. 2026."
+   "dates": "poziv objavljen 9. 10. 2026.; prijave su otvorene 5. 11. 2026. u 9 h (početak pomaknut s 21. 10. i s 28. 10.), samo elektronički kroz eFZOEU uz NIAS, redom zaprimanja; 5. 11. 2026. u 12 h poziv je privremeno zatvoren, nakon 17.759 prijava (16.915 za električne automobile). FZOEU navodi da će ovisno o iskazanom interesu i rezultatima obrade osigurati dodatna sredstva; datum ponovnog otvaranja nije objavljen. Kupnja i registracija do 31. 3. 2028.",
+   "src": "https://www.fzoeu.hr/hr/javni-poziv-privremeno-zatvoren-zaprimljeno-17-759-prijava-za-energetski-ucinkovita-vozila/10927",
+   "src_label": "FZOEU — Javni poziv privremeno zatvoren, zaprimljeno 17.759 prijava (5. 11. 2026.); uvjeti iz poziva EnU-2/26 od 9. 10. 2026."
   },
   {
    "name": "Ministarstvo turizma i sporta — Mjera E: punionice za privatne iznajmljivače",
-   "status": "open",
+   "status": "closed",
    "who": "privatni iznajmljivači sa statusom „Domaćin (Local host)”",
    "amount": "iznos nije objavljen u sažetku poziva",
    "cond": "AC punionice od 3,6 do 22 kW za automobile, bicikle i romobile: oprema, ugradnja, softver za naplatu",
-   "dates": "prijave od 24. 9. 2026. do 13. 11. 2026. u 12 h (ili do iskorištenja), preko portala eTurizam",
+   "dates": "prijave su bile otvorene od 24. 9. do 13. 11. 2026. u 12 h (ili do iskorištenja), preko portala eTurizam; rok iz poziva je istekao",
    "src": "https://mint.gov.hr/javni-pozivi-i-natjecaji-11414/t-u-r-i-z-a-m/22181",
    "src_label": "Ministarstvo turizma i sporta, 21. 9. 2026."
   }

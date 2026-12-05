@@ -119,8 +119,8 @@
    {"label": "Buletini Ekonomik — tarifa fikse 2,32 € në muaj", "url": "https://buletiniekonomik.com/2025/10/rritja-e-fshehte-e-tarifes-fikse-trashi-fitimet-e-kesco-s-per-4-8-milione-euro-ne-vit/", "date": "22.10.2025"}
   ]
  },
- "fuel": {"petrol": 1.62, "diesel": 1.90, "diesel_bulk": 1.85, "date": "26.10.2026",
-          "src": "https://petrolcompany.biz/cmimet", "src_label": "Petrol Company — çmimet orientuese të karburantit, 26.10.2026",
+ "fuel": {"petrol": 1.35, "diesel": 1.68, "diesel_bulk": 1.60, "date": "02.12.2026",
+          "src": "https://petrolcompany.biz/cmimet", "src_label": "Petrol Company — çmimet orientuese të karburantit, 02.12.2026",
           "alt": {"petrol": 1.65, "diesel": 1.95, "date": "27.09.2026",
                   "src": "https://periskopi.com/sq/2026/9/nafta-arrin-1-95-euro-berjani-paralajmeron-cmimet-ditet-vijim-mbeten-paparashikueshme",
                   "src_label": "Periskopi, 27.09.2026"}},

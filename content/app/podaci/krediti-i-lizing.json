@@ -1,7 +1,7 @@
 {
   "cover": {"image": "krediti-i-lizing", "alt": {"sr": "Žena potpisuje papire za stolom pored prozora", "en": "A woman signing papers at a table by the window", "ru": "Женщина подписывает документы за столом у окна"}},
   "sr": {
-    "hero": {"value": "4,99 %", "label": "Raiffeisen, fiksna kamata u EUR"},
+    "hero": {"value": "5,79 %", "label": "Raiffeisen, fiksna kamata u EUR"},
     "brief": [
       "Erste „Zeleni auto kredit“: EKS 7,40 % u EUR, 8,25 % u RSD",
       "Obični auto krediti: 6,95–8,45 % u RSD, oko 5–7,65 % u EUR",
@@ -15,7 +15,7 @@
     "important": "Uz subvenciju u lizingu Uredba traži najmanje 15 % učešća"
   },
   "en": {
-    "hero": {"value": "4,99 %", "label": "Raiffeisen, fixed interest rate in EUR"},
+    "hero": {"value": "5,79 %", "label": "Raiffeisen, fixed interest rate in EUR"},
     "brief": [
       "Erste “Zeleni auto kredit”: EKS 7,40 % in EUR, 8,25 % in RSD",
       "Regular car loans: 6,95–8,45 % in RSD, about 5–7,65 % in EUR",
@@ -29,7 +29,7 @@
     "important": "With the subsidy in leasing, the Decree requires at least 15 % down"
   },
   "ru": {
-    "hero": {"value": "4,99 %", "label": "Raiffeisen, фиксированная ставка в EUR"},
+    "hero": {"value": "5,79 %", "label": "Raiffeisen, фиксированная ставка в EUR"},
     "brief": [
       "Erste «Zeleni auto kredit»: EKS 7,40 % в EUR, 8,25 % в RSD",
       "Обычные автокредиты: 6,95–8,45 % в RSD, около 5–7,65 % в EUR",

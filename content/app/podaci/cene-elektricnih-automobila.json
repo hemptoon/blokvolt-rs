@@ -4,11 +4,11 @@
     "hero": {"value": "17.990 €", "label": "najjeftiniji nov: Dacia Spring"},
     "brief": [
       "Posle subvencije od 5.000 € Dacia Spring košta 12.990 €",
-      "83 modela 26 marki imaju javnu cenu, 18 je ispod 30.000 €",
+      "85 modela 26 marki imaju javnu cenu, 18 je ispod 30.000 €",
       "„Cena od“ je najniža cena uvoznika, po pravilu sa PDV-om, ponegde akcijska"
     ],
     "keys": [
-      {"value": "83", "label": "modela sa javnom cenom", "icon": "car"},
+      {"value": "85", "label": "modela sa javnom cenom", "icon": "car"},
       {"value": "18", "label": "modela ispod 30.000 €", "icon": "coins"}
     ],
     "bars": {
@@ -28,11 +28,11 @@
     "hero": {"value": "17.990 €", "label": "cheapest new car: Dacia Spring"},
     "brief": [
       "After the 5.000 € subsidy the Dacia Spring costs 12.990 €",
-      "83 models from 26 brands have a public price, 18 cost under 30.000 €",
+      "85 models from 26 brands have a public price, 18 cost under 30.000 €",
       "“Price from” is the importer's lowest price, as a rule incl. VAT, some promotional"
     ],
     "keys": [
-      {"value": "83", "label": "models with a public price", "icon": "car"},
+      {"value": "85", "label": "models with a public price", "icon": "car"},
       {"value": "18", "label": "models under 30.000 €", "icon": "coins"}
     ],
     "bars": {
@@ -52,11 +52,11 @@
     "hero": {"value": "17.990 €", "label": "самый дешёвый новый: Dacia Spring"},
     "brief": [
       "После субсидии 5.000 € Dacia Spring стоит 12.990 €",
-      "Публичная цена есть у 83 моделей 26 марок, 18 — дешевле 30.000 €",
+      "Публичная цена есть у 85 моделей 26 марок, 18 — дешевле 30.000 €",
       "«Цена от» — самая низкая цена импортёра, как правило с НДС, местами акционная"
     ],
     "keys": [
-      {"value": "83", "label": "модели с публичной ценой", "icon": "car"},
+      {"value": "85", "label": "моделей с публичной ценой", "icon": "car"},
       {"value": "18", "label": "моделей дешевле 30.000 €", "icon": "coins"}
     ],
     "bars": {

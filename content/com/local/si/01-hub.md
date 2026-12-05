@@ -13,7 +13,7 @@ card: Zemljevid polnilnic, ceniki mrež, kalkulator za polnjenje doma, Borzenove
 ---
 {{ w.stats([(num(C.acea.y2026_9m), pl(C.acea.y2026_9m, 'nov baterijski električni avto', 'nova baterijska električna avtomobila', 'novi baterijski električni avtomobili', 'novih baterijskih električnih avtomobilov') ~ ' od januarja do septembra 2026 — ' ~ C.acea.share ~ ' vseh novih (ACEA)'),
             (num(M.n), pl(M.n, 'javna polnilnica', 'javni polnilnici', 'javne polnilnice', 'javnih polnilnic') ~ ' na zemljevidu, od tega ' ~ num(M.dc50) ~ ' s hitrim DC-polnjenjem od 50 kW naprej'),
-            ('do 7.800 €', 'Borzenova subvencija za nov električni avto v letu 2026 — zaprošeni zneski že presegajo sredstva')]) }}
+            ('do 7.800 €', 'Borzenova subvencija za nov električni avto v letu 2026 — poziv je zaključen 5. 11. 2026')]) }}
 
 ## Koliko stane 100 km
 
@@ -35,9 +35,9 @@ Doma stane 100 km približno trikrat manj kot z bencinom, vendar ima ocena cene 
 
 **[Polnilnice po krajih](/si/kraji/)**: seznam krajev s številom polnilnic in povezavo na zemljevid.
 
-## Na kratko, oktober 2026
+## Na kratko, december 2026
 
-- **Subvencija za avto.** Borzenov poziv JP SUB-EV26 (do 7.800 €) je še na seznamu odprtih pozivov, vendar zaprošeni zneski že presegajo sredstva; ministrstvo jih ne bo povečalo. [Subvencije]({{ PAGES.subsidies.path }})
+- **Subvencija za avto.** Borzen je poziv JP SUB-EV26 (do 7.800 €) zaključil 5. 11. 2026, nove vloge niso več mogoče. Nadaljnji pozivi so odvisni od nove uredbe o Podnebnem skladu. [Subvencije]({{ PAGES.subsidies.path }})
 - **Subvencija za domačo polnilnico.** 55 % stroškov, do 1.000 € na polnilno mesto; poziv je odprt do porabe sredstev, stanje preverite pri Borzenu.
 - **Prodaja.** Od januarja do septembra 2026 je bil skoraj vsak peti nov avto baterijski električni. [Statistika]({{ PAGES.stats.path }})
 - **Cene.** Gremo na elektriko, Petrol in IONITY objavljajo cenik; Tesla in MOONcharge cene kWh na preverjenih straneh ne prikazujeta. [Cene]({{ PAGES.prices.path }})

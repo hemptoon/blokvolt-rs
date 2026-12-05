@@ -3,15 +3,15 @@
  "name": "NIS Petrol / Gazprom — punjači na benzinskim stanicama",
  "kind": "host",
  "order": 7,
- "short": "Domaćin: na delu NIS Petrol i Gazprom stanica rade punjači mreža Charge&GO i Orion eMobility. Tačan broj stanica sa punjačima NIS ne objavljuje.",
+ "short": "Domaćin: na 8 NIS Petrol i Gazprom stanica rade punjači mreža Charge&GO (4) i Orion eMobility (4) — spisak je na sajtu NIS-a.",
  "website": "https://www.nisgazprom.rs/",
  "domain": "nisgazprom.rs",
  "app": "Charge&GO ili Orion eMobility — zavisi od stanice",
  "city": "Novi Sad",
  "coverage": "izabrane NIS Petrol / Gazprom stanice (E75, Beograd, Novi Sad…)",
- "network": "Broj lokacija nije objavljen. Na spiskovima mreža (09–10.2026): Charge&GO — BS Gazprom Novi Sad 16, Stari Banovci, Velika Plana, Sokolići 1; Orion eMobility — NIS Zmaj 1, Sokolići 2, Bački Vinogradi 1, Krnješevci.",
+ "network": "8 stanica na stranici NIS-a o električnim punjačima (provereno 05.12.2026): Charge&GO — BS Novi Sad 16, Stari Banovci, Velika Plana, Sokolići 1; Orion eMobility — BS Zmaj 1, Sokolići 2, Bački Vinogradi 1, Krnješevci. Iste stanice su i na spiskovima mreža Charge&GO i Orion eMobility (16.11.2026).",
  "power": "DC 50–75 kW, AC 22 kW (prema zabeleženim lokacijama)",
- "billing": "Cene i uslovi mreže koja vodi punjač: Charge&GO (po minutu, u aplikaciji) ili Orion eMobility (po minutu + naknada za priključenje). NIS na sajtu objavljuje samo Charge&GO FAQ (decembar 2023).",
+ "billing": "Cene i uslovi mreže koja vodi punjač: Charge&GO (po minutu, u aplikaciji) ili Orion eMobility (po minutu + naknada za priključenje). NIS na sajtu navodi samo načine plaćanja: Charge&GO — karticom bez registracije, u aplikaciji posle registracije ili RFID karticom; Orion eMobility — u aplikaciji posle registracije ili RFID karticom. Cene ne objavljuje.",
  "verdicts": {
   "cenovnik": "Kod operatera",
   "naplata": "Po minutu (operater)",
@@ -42,35 +42,30 @@
   {
    "url": "https://www.nisgazprom.rs/wp-content/uploads/2023/12/Chargego.pdf",
    "label": "nisgazprom.rs — Charge&GO FAQ (12.2023)",
-   "date": "22.09.2026"
-  },
-  {
-   "url": "https://www.electromaps.com/en/charging-stations/serbia",
-   "label": "Electromaps — NIS Zmaj 1 (08.2025)",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://energijabalkana.net/u-srbiji-besplatno-punjenje-auta-na-struju-ali-malo-punjaca/",
    "label": "energijabalkana.net — prve 4 NIS lokacije (01.2022)",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://www.nisgazprom.rs/benzinske-stanice/goriva/elektropunjaci/",
-   "label": "nisgazprom.rs — električni punjači na stanicama",
-   "date": "06.10.2026"
+   "label": "nisgazprom.rs — električni punjači na stanicama: spisak 8 stanica, načini plaćanja",
+   "date": "05.12.2026"
   }
  ],
- "verified": "06.10.2026",
- "confidence": "srednja — broj lokacija nije objavljen",
+ "verified": "05.12.2026",
+ "confidence": "visoka za spisak stanica (sajt NIS-a) · cene kod operatera",
  "notes": "",
- "card": "broj lokacija nije objavljen",
+ "card": "8 stanica (spisak NIS-a)",
  "kind_label": "Domaćin (benzinske stanice)",
  "publish": true,
  "short_name": "NIS Petrol i Gazprom",
  "seo_title": "Punjači na NIS Petrol i Gazprom stanicama: mreže i cene",
  "h1": "Punjači na NIS Petrol i Gazprom stanicama",
- "lead": "Na delu NIS Petrol i Gazprom stanica rade punjači mreža Charge&GO i Orion eMobility, po njihovim cenama.",
- "network_short": "broj nije objavljen",
+ "lead": "Na 8 NIS Petrol i Gazprom stanica rade punjači mreža Charge&GO i Orion eMobility, po njihovim cenama.",
+ "network_short": "8 stanica",
  "power_short": "DC 50–75 kW, AC 22 kW",
  "billing_short": "Po cenama Charge&GO ili Orion eMobility.",
  "payment_short": "Aplikacija Charge&GO ili Orion eMobility"

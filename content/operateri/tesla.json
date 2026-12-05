@@ -50,32 +50,32 @@
   {
    "url": "https://www.tesla.com/findus/list/superchargers/Serbia",
    "label": "tesla.com — lista Supercharger lokacija u Srbiji",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://www.tesla.com/findus/location/supercharger/belgradeavasupercharger",
    "label": "tesla.com — Beograd AVA: 8 mesta, do 250 kW",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://www.tesla.com/en_NZ/findus/list/chargers/Serbia",
    "label": "tesla.com — Destination Charging lokacije",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://www.tesla.com/support/charging/supercharger/fees",
    "label": "tesla.com — naknade (idle/congestion fee)",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://avashoppingpark.rs/en/ava-shopping-park-part-of-the-tesla-supercharger-network/",
    "label": "avashoppingpark.rs — planirano proširenje",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   }
  ],
- "verified": "22.09.2026",
+ "verified": "05.12.2026",
  "confidence": "visoka za lokacije · cene nepoznate",
- "notes": "AVA Shopping Park najavljuje još 10 Supercharger mesta i „nekoliko generičkih“ punjača za druge marke (bez datuma). Tesla u Srbiji nema uvoznika, salon ni servis; kako se automobil kupuje: <a class=\"lnk\" href=\"/elektricni-automobili/tesla/\">Tesla u Srbiji</a>.",
+ "notes": "AVA Shopping Park je 28.10.2022. najavio još 10 Supercharger mesta i „nekoliko generičkih“ punjača za druge marke; na tesla.com lokacija 05.12.2026. i dalje ima 8 mesta. Tesla u Srbiji nema uvoznika, salon ni servis; kako se automobil kupuje: <a class=\"lnk\" href=\"/elektricni-automobili/tesla/\">Tesla u Srbiji</a>.",
  "card": "2 Supercharger lokacije · do 250 kW",
  "kind_label": "Operator mreže + aplikacija",
  "publish": true,
@@ -88,7 +88,7 @@
  "billing_short": "Kroz Tesla nalog; cena za Srbiju nije objavljena.",
  "payment_short": "Tesla aplikacija",
  "kako": {
-  "checked": "06.10.2026",
+  "checked": "05.12.2026",
   "steps": [
    {
     "i": "car",

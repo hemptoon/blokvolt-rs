@@ -3,15 +3,15 @@
  "name": "JKP „Parking servis“ Beograd — punjači u garažama",
  "kind": "besplatno",
  "order": 11,
- "short": "AC punjači u javnim garažama u Beogradu: punjenje se ne naplaćuje, plaća se parkiranje. Podaci o tarifi su iz 2021. godine.",
+ "short": "AC punjači u garažama i na parkiralištu Parking servisa u Beogradu: punjenje se ne naplaćuje, plaća se parkiranje. Podatak da je punjenje bez naknade je iz 2021. godine.",
  "website": "https://www.parking-servis.co.rs/eng/garaza-obilicev-venac",
  "domain": "parking-servis.co.rs",
- "app": "— (kabl kod obezbeđenja garaže)",
+ "app": "—",
  "city": "Beograd",
- "coverage": "garaža Obilićev venac (6 mesta), Pionirski park (2), Međunarodni carinski terminal (2 + 6 za teretna)",
- "network": "Obilićev venac: 6 mesta sa punjačem (sajt garaže); Schneider EVlink 22 kW AC, Type 2 — 2 mesta na nivou 1 i 4 na nivou 5 (PlugShare)",
+ "coverage": "garaže Obilićev venac (6 mesta), Pinki (2), Pionirski park (2) i parkiralište Bežanijska kosa (2)",
+ "network": "Obilićev venac: 6 parking-mesta sa punjačem (sajt garaže, 05.12.2026), šest AC punjača od po 22 kW (balkangreenenergynews.com, 2017). Pinki, Pionirski park i Bežanijska kosa: po 2 mesta sa punjačem (stranice na sajtu Parking servisa, 16.11.2026). Godine 2021. pominjao se i Međunarodni carinski terminal (2 mesta + 6 za teretna vozila).",
  "power": "AC 22 kW",
- "billing": "Punjenje bez naknade; naplaćuje se parkiranje — 2021: 100 RSD po započetom satu za električne automobile (120 RSD za ostale). Aktuelni cenovnik garaža za 2026. nismo mogli da proverimo (sajt blokira automatsko čitanje).",
+ "billing": "Punjenje bez naknade, plaća se parkiranje (Parking servis, 2021). Od 01.01.2025. sat parkiranja u garaži Obilićev venac košta 150 RSD po započetom satu (N1 i Kurir, decembar 2024); posebna cena za električne automobile u tim tekstovima se ne pominje. Godine 2021. bila je 100 RSD po započetom satu (120 RSD za ostale). Stranica garaže iznos ne navodi (05.12.2026).",
  "verdicts": {
   "cenovnik": "Plaća se samo parking",
   "naplata": "Kroz parking",
@@ -25,6 +25,14 @@
   "idle": "no"
  },
  "prices": [
+  {
+   "what": "Parkiranje u garaži Obilićev venac (opšta cena; posebna cena za električne automobile se ne pominje)",
+   "value": "150 RSD po započetom satu",
+   "date": "od 01.01.2025",
+   "source": "N1 (25.12.2024), Kurir (26.12.2024)",
+   "url": "https://n1info.rs/biznis/parking-servis-konacno-objavio-kompletan-cenovnik-pojedina-poskupljenja-i-118-odsto/",
+   "confidence": "medij"
+  },
   {
    "what": "Parkiranje EV u garaži Obilićev venac",
    "value": "100 RSD/započeti sat (punjenje uključeno)",
@@ -42,31 +50,56 @@
   {
    "url": "https://www.parking-servis.co.rs/eng/garaza-obilicev-venac",
    "label": "parking-servis.co.rs — garaža Obilićev venac (6 mesta sa punjačem)",
-   "date": "22.09.2026"
-  },
-  {
-   "url": "https://www.plugshare.com/location/121438",
-   "label": "PlugShare — oprema i raspored mesta (korisnici)",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://24sedam.rs/beograd/vesti/85803/besplatna-voznja-ali-samo-uz-automobil-na-struju-gde-u-beogradu-naci-punjace-za-elektricna-vozila/vest",
    "label": "24sedam.rs — garaže sa punjačima i cena parkinga za EV (29.10.2021)",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
+  },
+  {
+   "url": "https://balkangreenenergynews.com/rs/otvorena-prva-pametna-parking-garaza-u-beogradu-punjaci-za-elektricna-vozila-deo-nove-infrastrukture/",
+   "label": "balkangreenenergynews.com — Obilićev venac: šest AC punjača od po 22 kW (02.07.2017)",
+   "date": "05.12.2026"
+  },
+  {
+   "url": "https://n1info.rs/biznis/parking-servis-konacno-objavio-kompletan-cenovnik-pojedina-poskupljenja-i-118-odsto/",
+   "label": "N1 — cenovnik garaža od 01.01.2025: Obilićev venac 150 RSD po započetom satu (25.12.2024)",
+   "date": "05.12.2026"
+  },
+  {
+   "url": "https://biznis.kurir.rs/nekretnine/4397572/nova-podzemna-garaza-u-ovom-delu-beograda-pustena-u-rad-evo-koliko-parking-mesta-poseduje-odredjena-i-cena-satnice-za-vozace",
+   "label": "Kurir — garaža Pinki: 2 mesta sa punjačem (31.05.2024)",
+   "date": "05.12.2026"
+  },
+  {
+   "url": "https://www.parking-servis.co.rs/garaza-pinki",
+   "label": "parking-servis.co.rs — garaža Pinki (2 mesta sa punjačem)",
+   "date": "16.11.2026"
+  },
+  {
+   "url": "https://www.parking-servis.co.rs/garaza-pionirski-park",
+   "label": "parking-servis.co.rs — garaža Pionirski park (2 mesta sa punjačem)",
+   "date": "16.11.2026"
+  },
+  {
+   "url": "https://www.parking-servis.co.rs/parkiraliste-bezanijska-kosa",
+   "label": "parking-servis.co.rs — parkiralište Bežanijska kosa (2 mesta sa punjačem)",
+   "date": "16.11.2026"
   }
  ],
  "verified": "22.09.2026",
- "confidence": "srednja za postojanje · niska za tarifu (2021)",
- "notes": "Planirane lokacije iz 2021 (Masarikova, Zeleni venac, Belvil) nismo proverili.",
- "card": "3 garaže · plaća se samo parking",
+ "confidence": "srednja — mesta sa punjačem sa sajta Parking servisa; cena parkinga iz medija (2025); podatak da je punjenje bez naknade je iz 2021",
+ "notes": "Planirane lokacije iz 2021 (Masarikova, Zeleni venac, Belvil) nisu proverene.",
+ "card": "4 lokacije · plaća se samo parking",
  "kind_label": "Besplatno punjenje",
  "publish": true,
  "short_name": "Parking servis Beograd",
  "seo_title": "Punjači u garažama Parking servisa Beograd",
  "h1": "Punjači u garažama Parking servisa Beograd",
  "lead": "Punjači u javnim garažama u Beogradu: struja se ne naplaćuje, plaća se parking.",
- "network_short": "garaža Obilićev venac, 6 mesta",
+ "network_short": "4 lokacije, 12 mesta sa punjačem",
  "power_short": "AC 22 kW",
- "billing_short": "Plaća se samo parking (2021: 100 RSD po satu).",
+ "billing_short": "Plaća se samo parking (Obilićev venac: 150 RSD po satu od 2025).",
  "payment_short": "Naplata parkinga u garaži"
 }

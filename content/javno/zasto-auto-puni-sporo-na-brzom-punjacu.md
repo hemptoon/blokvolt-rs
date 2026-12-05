@@ -4,20 +4,20 @@ h1: Zašto auto puni sporo na brzom punjaču
 description: Hladna baterija, drugi auto na istom stubu, napon auta i softver usporavaju DC punjenje. Šta proveriti pre punjenja i tokom njega.
 lead: Na stubu piše najveća snaga punjača, a koliko ćete dobiti određuju baterija, auto i drugi priključak.
 kicker: Vodič
-updated: 20.10.2026
-next_check: 19.11.2026
+updated: 05.12.2026
+next_check: 05.01.2027
 path: /javno-punjenje/zasto-auto-puni-sporo-na-brzom-punjacu/
 published: 2026-10-20
-modified: 2026-10-20
+modified: 2026-12-05
 priority: 0.7
 image: dc-punjenje-zimi-inje
 image_alt: Električni auto sa injem na krovu puni na DC punjaču pored autoputa zimi
-sources: ADAC, 07.08.2025 — saveti za brzo punjenje: temperatura baterije 20–40 °C, leto, deljenje snage, provera ekrana :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-tipps-zum-schnellladen/ | ADAC — deljenje snage na pola, predgrevanje pre dolaska, temperatura baterije se ne prikazuje :: https://www.presseportal.de/pm/7849/6092045 | ADAC, 18.03.2026 — krive brzog punjenja, test na −7 °C :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC — 400 ili 800 V, CCS 500 A trajno i 600 A kratko :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektroauto/elektroauto-400-oder-800-volt/ | Edison, 17.11.2025 — auto od 800 V na punjaču od 400 V :: https://edison.media/verkehr/mit-800-volt-sind-wir-nahe-an-dem-was-moeglich-ist/25263208/ | Fastned — brzinu određuje auto, temperatura, vožnja i baterija :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | Energetski portal, 02.01.2023 — Charge&GO Unity 180, 2 × 90 kW :: https://energetskiportal.rs/chargego-siri-mrezu-elektropunjaca/ | Energetski portal, 19.04.2023 — Charge&GO OMV Kruševac, 2 × 65 kW :: https://energetskiportal.rs/brzo-i-lako-do-najblizeg-punjaca-u-mrezi/ | Hyundai — IONIQ 5, punjenje na 50 i 350 kW, 400 i 800 V :: https://www.hyundai.com/eu/en/models/ioniq5/performance.html | electrive, 21.10.2022 — Kia EV6, predgrevanje ažuriranjem :: https://www.electrive.net/2022/10/21/kia-bringt-batterie-vorkonditionierung-in-aeltere-ev6/
+sources: ADAC, 07.08.2025 — saveti za brzo punjenje: temperatura baterije 20–40 °C, leto, deljenje snage, provera ekrana :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-tipps-zum-schnellladen/ | ADAC — deljenje snage na pola, predgrevanje pre dolaska, temperatura baterije se ne prikazuje :: https://www.presseportal.de/pm/7849/6092045 | ADAC, 12.11.2026 — krive brzog punjenja, test na −7 °C :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC — 400 ili 800 V, CCS 500 A trajno i 600 A kratko :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/elektroauto/elektroauto-400-oder-800-volt/ | Edison, 17.11.2025 — auto od 800 V na punjaču od 400 V :: https://edison.media/verkehr/mit-800-volt-sind-wir-nahe-an-dem-was-moeglich-ist/25263208/ | Fastned — brzinu određuje auto, temperatura, vožnja i baterija :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | Energetski portal, 02.01.2023 — Charge&GO Unity 180, 2 × 90 kW :: https://energetskiportal.rs/chargego-siri-mrezu-elektropunjaca/ | Energetski portal, 19.04.2023 — Charge&GO OMV Kruševac, 2 × 65 kW :: https://energetskiportal.rs/brzo-i-lako-do-najblizeg-punjaca-u-mrezi/ | Hyundai — IONIQ 5, punjenje na 50 i 350 kW, 400 i 800 V :: https://www.hyundai.com/eu/en/models/ioniq5/performance.html | electrive, 21.10.2022 — Kia EV6, predgrevanje ažuriranjem :: https://www.electrive.net/2022/10/21/kia-bringt-batterie-vorkonditionierung-in-aeltere-ev6/
 ---
 <div class="sum" markdown="1">
 - Na stubu piše **najveća** moguća snaga, a ne snaga koju ćete sigurno dobiti. Brzinu određuje auto.
 - Baterija puni najbrže na oko **20–40 °C**. Kad je hladnija ili toplija, prima manju snagu.
-- Na **−7 °C**, bez predgrevanja, brzo punjenje je u ADAC testu trajalo **40–70 %** duže.
+- Na **−7 °C**, bez predgrevanja, brzo punjenje je u ADAC testu trajalo **50–70 %** duže.
 - Kad dva auta pune na istom stubu, snaga se obično deli **na pola**, na primer **2 × 90 kW** umesto 180 kW.
 - Auto od **400 V** preko CCS kabla prima najviše oko **200–240 kW**, ma koliko jak bio punjač.
 </div>
@@ -33,7 +33,7 @@ Rešenje je predgrevanje baterije. Uključuje se preko navigacije do punjača il
 <details markdown="1">
 <summary>Detalji: zimski test i leto</summary>
 
-- **ADAC, −7 °C, baterija nije predgrejana:** Tesla Model Y je oko 18 minuta grejala bateriju pre nego što je počela da puni. Na punjaču je stajala 56 minuta umesto 33, odnosno 70 % duže. VW ID.3 je punio 50 % duže, a Renault Zoe i VW e-Up po 40 % duže.
+- **ADAC, −7 °C, baterija nije predgrejana:** Tesla Model Y je oko 18 minuta grejala bateriju pre nego što je počela da puni. Na punjaču je stajala 56 minuta umesto 33, odnosno 70 % duže. VW ID.3 je punio oko 50 % duže.
 - **Vožnja i temperatura:** po Fastnedu, vožnja ne greje bateriju kao što greje motor sa unutrašnjim sagorevanjem. Baterija je obično blizu spoljne temperature.
 - **Temperatura se ne vidi:** auto obično ne prikazuje temperaturu baterije.
 - **Leto:** na vrućini se toplota nastala pri brzom punjenju ne odvodi dovoljno brzo, pa sistem upravljanja baterijom smanjuje snagu.

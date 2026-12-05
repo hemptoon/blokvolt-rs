@@ -9,8 +9,8 @@
  "app": "Charge&GO (iOS/Android) · veb-klijent client.chargego.rs",
  "city": "Beograd",
  "coverage": "cela Srbija (koridori E75/E70, Beograd, Novi Sad, Niš, Kragujevac, Čačak, Subotica); Severna Makedonija, BiH",
- "network": "87 lokacija u Srbiji na javnoj mapi mreže (client.chargego.rs, 24.09.2026) i 3 u Skoplju; brojači na chargego.rs pokazuju stariji podatak: 79 punjača, 68 lokacija, stanje 31.07.2025",
- "power": "AC 22 kW – DC 240 kW (tipično DC 50–150 kW); domaćini: OMV (18 lokacija), NIS/Gazprom, Stop Shop, BIG, Promenada, Airport City",
+ "network": "87 lokacija u Srbiji na javnoj mapi mreže (client.chargego.rs, 24.09.2026) i 3 u Skoplju; brojači na chargego.rs (05.12.2026, bez datuma stanja): 117 punjača, 101 lokacija, 233 konektora",
+ "power": "AC 22 kW – DC 240 kW (tipično DC 50–150 kW); domaćini: OMV (21 lokacija po spisku OMV-a, 05.12.2026), NIS/Gazprom, Stop Shop, BIG, Promenada, Airport City",
  "billing": "Po minutu punjenja, PDV uračunat. Cena zavisi od snage punjača: u aplikaciji 05.10.2026 od 16,67 RSD/min (AC 22 kW) do 126,67 RSD/min (DC 240 kW); cena svakog priključka je na mapi. Na računu u aplikaciji stoje trajanje, isporučeni kWh, neto iznos i PDV. Registrovani korisnici plaćaju 20 % manje nego bez registracije (opšti uslovi platforme, tačka 4); cene na ovom sajtu su cene za registrovane.",
  "verdicts": {
   "cenovnik": "Nije objavljen — samo u aplikaciji",
@@ -28,112 +28,112 @@
   {
    "what": "AC 22 kW — HIT Auto (Staro Sajmište), MT-Komex, Termovent, TC Promenada NS, Mokrin",
    "value": "16,67 RSD/min (1.000 RSD/sat)",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 22 kW — Stop Shop Požarevac, Stop Shop Smederevo, Stop Shop Lazarevac",
    "value": "33,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 30 kW — NCR, Španskih boraca 75, Beograd",
    "value": "33,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 24–30 kW — Aerodrom Niš, Airport City Beograd, Intertrans Lučani",
    "value": "33,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 50 kW — OMV Ada Ciganlija, Beograd",
    "value": "33,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 45–50 kW — BS Gazprom Novi Sad 16, Stari Banovci, Sokolići i Velika Plana, BIG Pazova, Autočačak",
    "value": "58,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 60 kW — BIG Novi Sad, BIG Pančevo, Stop Shop Borča, Stop Shop Šabac, Penta Park Prokuplje",
    "value": "58,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 70–75 kW — OMV Kraljevo 2, Bela Palanka, DeLasol Lapovo (DeLasol Lapovo i na DC 50 kW)",
    "value": "80,83 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 90–100 kW — Milkop Raška, OMV Požarevac",
    "value": "98,33 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 110–120 kW — OMV Kneževac, BIG Karaburma, OMV Vranje, OMV Palić, Stop Shop Sombor, OMV Lapovo sever",
    "value": "101,67 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 130 kW — OMV Kruševac, OMV Obilaznica Surčin 2",
    "value": "101,67 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 130–140 kW — OMV Čačak 1, OMV Čačak 2, OMV Doljevac",
    "value": "114,17 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 150–180 kW — Super Vero Novi Sad, BIG Zrenjanin, OMV Bačka Topola",
    "value": "114,17 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
   {
    "what": "DC 240 kW — OMV Zemun park, Beograd",
    "value": "126,67 RSD/min",
-   "date": "05.10.2026",
-   "source": "aplikacija Charge&GO — cena svakog priključka",
+   "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
   },
@@ -215,7 +215,7 @@
   {
    "url": "https://chargego.rs/",
    "label": "chargego.rs — brojači mreže",
-   "date": "22.09.2026"
+   "date": "05.12.2026"
   },
   {
    "url": "https://chargego.rs/opsti-uslovi/",

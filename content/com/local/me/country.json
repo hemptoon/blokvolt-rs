@@ -1,7 +1,7 @@
 {
  "cc": "ME",
- "checked": "27.10.2026.",
- "checked_iso": "2026-10-27",
+ "checked": "05.12.2026.",
+ "checked_iso": "2026-12-05",
  "slugs": {
   "prices": "cijene/"
  },
@@ -284,11 +284,11 @@
   ]
  },
  "fuel": {
-  "petrol": 1.83,
-  "diesel": 1.97,
-  "date": "20.10.2026.",
-  "src": "https://nafta.hr/sr/nove-zvanicne-cene-goriva-u-crnoj-gori-od-20-oktobra-2026/",
-  "src_label": "Nafta.hr — maksimalne cijene goriva od 20.10.2026."
+  "petrol": 1.6,
+  "diesel": 1.89,
+  "date": "24.11.2026.",
+  "src": "https://nafta.hr/crna-gora-eurosuper-95-jeftiniji-3-centa-eurodizel-3-centa/",
+  "src_label": "Nafta.hr — maksimalne cijene goriva od 24.11.2026."
  },
  "calc": {
   "km": 1200,
@@ -309,7 +309,7 @@
    "who": "fizička lica, privredna društva, preduzetnici i javni sektor",
    "amount": "u dva konkursa 2025. subvencionisana su 53 nova električna vozila (ukupno 300.000 €); iznosi u konkursima 2026. nisu potvrđeni iz zvaničnog izvora",
    "cond": "nova električna vozila; hibridi nisu obuhvaćeni",
-   "dates": "konkursi objavljeni 27.02.2026. i 15.05.2026. su zatvoreni; posljednja odluka o odabiru 03.06.2026.; otvorenog konkursa ni za vozila ni za punjače nema (27.10.2026.)",
+   "dates": "konkursi objavljeni 27.02.2026. i 15.05.2026. su zatvoreni; posljednja odluka o odabiru 03.06.2026.; otvorenog konkursa ni za vozila ni za punjače nema (05.12.2026.)",
    "src": "https://www.eko-fond.co.me/konkursi",
    "src_label": "Eko-fond — konkursi"
   },

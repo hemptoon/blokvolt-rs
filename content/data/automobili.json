@@ -96,13 +96,13 @@
    ],
    "verified": "22.09.2026",
    "notes": [
-    "Cene su iz cenovnika od 01.07.2026; plaćanje u dinarima po srednjem kursu NBS."
+    "Cene su iz cenovnika od 01.11.2026; plaćanje u dinarima po srednjem kursu NBS."
    ],
    "sources": [
     {
      "label": "BMW — cenovnik",
      "url": "https://www.bmw.rs/sr/topics/offers-and-services/bmw-cenovnik.html",
-     "date": "22.09.2026"
+     "date": "05.12.2026"
     },
     {
      "label": "BMW — dileri",
@@ -129,7 +129,7 @@
    ],
    "since": "od marta 2025.",
    "notes": [
-    "Na stranicama modela nisu navedeni PDV ni da li je subvencija uračunata.",
+    "Cene na stranicama modela su sa PDV-om, bez troškova registracije; subvencija se ne pominje.",
     "BYD prodaje i plug-in hibride (oznaka DM-i); subvencija važi samo za potpuno električne modele."
    ],
    "sources": [
@@ -141,7 +141,7 @@
     {
      "label": "BYD Srbija — modeli",
      "url": "https://byd-auto.rs/modeli/",
-     "date": "24.10.2026"
+     "date": "05.12.2026"
     },
     {
      "label": "Auto Motor Revija, 18.03.2025 — BYD zvanično u Srbiji",
@@ -1117,7 +1117,7 @@
     {
      "label": "Škoda — cenovnici",
      "url": "https://www.skoda-auto.rs/kontakti/cenovnik",
-     "date": "24.10.2026"
+     "date": "05.12.2026"
     }
    ],
    "status": "zvanicno",
@@ -1172,7 +1172,7 @@
     {
      "label": "Toyota — cenovnici i katalozi",
      "url": "https://www.toyota.rs/new-cars/pricelists-catalogues",
-     "date": "24.10.2026"
+     "date": "05.12.2026"
     }
    ],
    "status": "zvanicno",
@@ -1201,14 +1201,14 @@
     "VW"
    ],
    "notes": [
-    "ID. Polo je u pretprodaji, po posebnoj ponudi. Cena ID.3 Neo je iz provere 22.09.2026; 24.10. na sajtu nije prikazana.",
+    "ID. Polo je u pretprodaji, po posebnoj ponudi.",
     "ID. Buzz je na sajtu privrednih vozila, a ID.7 Tourer nije prikazan."
    ],
    "sources": [
     {
      "label": "Volkswagen — modeli i cene od",
-     "url": "https://www.volkswagen.rs/",
-     "date": "24.10.2026"
+     "url": "https://www.volkswagen.rs/modeli-i-konfigurator/svi-modeli",
+     "date": "05.12.2026"
     },
     {
      "label": "Volkswagen — ID. Polo, pretprodaja",

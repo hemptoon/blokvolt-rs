@@ -5,7 +5,7 @@ order: 5
 nav: Çmimi i rrymës
 icon: bolt
 priority: 0.85
-title: Çmimi i rrymës në Kosovë 2026 – kWh ditën dhe natën (ZRRE, KESCO) | BlokVolt
+title: Çmimi i rrymës në Kosovë 2026 – kWh ditën dhe natën | BlokVolt
 description: Kilovat-ora për familjet me TVSH 8 %: natën 4,2 centë dhe ditën 9,8 centë deri në 800 kWh në muaj, më shtrenjtë mbi 800 kWh. Orët e tarifës së ulët dhe karikimi i veturës.
 kicker: Rryma për familjet
 h1: Çmimi i rrymës në Kosovë në vitin 2026 për familjet

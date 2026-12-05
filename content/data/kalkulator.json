@@ -1,8 +1,8 @@
 {
- "checked": "23.09.2026",
+ "checked": "05.12.2026",
  "eps": {
   "valid_from": "01.10.2025",
-  "note": "Regulisana cena za garantovano snabdevanje domaćinstava, bez akcize i PDV-a; cena sadrži i pristup mreži. Plava zona važi do 1.200 kWh mesečno do kraja 2026.",
+  "note": "Regulisana cena za garantovano snabdevanje domaćinstava, bez akcize i PDV-a; cena sadrži i pristup mreži. Plava zona važi do 1.200 kWh mesečno.",
   "zones": [
    {
     "id": "zelena",
@@ -35,7 +35,7 @@
    {
     "label": "EPS — cene električne energije za garantovano snabdevanje (odluka od 01.10.2025, bez akcize i PDV-a)",
     "url": "https://www.eps.rs/cir/snabdevanje/Pages/cene.aspx",
-    "date": "23.09.2026"
+    "date": "05.12.2026"
    },
    {
     "label": "EPS, 01.09.2025 — nova cena od 01.10.2025, rast zbog cene pristupa prenosnom i distributivnom sistemu",
@@ -50,12 +50,12 @@
    {
     "label": "021.rs — naknada za podsticaj povlašćenih proizvođača u 2026. ista kao u 2025 (0,801 RSD/kWh)",
     "url": "https://www.021.rs/info/srbija/433015/vlada-srbije-naknada-za-podsticaj-povlascenih-proizvodjaca-elektricne-energije-kao-i-u-2025",
-    "date": "23.09.2026"
+    "date": "05.12.2026"
    },
    {
     "label": "EPS — objašnjenje računa (obračunska snaga 60,8947 RSD/kW, naknada za energetsku efikasnost 0,015 RSD/kWh)",
     "url": "https://www.eps.rs/lat/snabdevanje/Stranice/objasnjenje-racuna-kp.aspx",
-    "date": "23.09.2026"
+    "date": "05.12.2026"
    },
    {
     "label": "Nova.rs, 13.08.2026 — Elektrodistribucija Srbije: sati niže tarife po regionima (Beograd 24–8, Vojvodina 23–7, centralna Srbija 22–6)",
@@ -138,5 +138,5 @@
   "l100_dizel": 5.5,
   "extra_kw": 0
  },
- "tarife_next_check": "15.11.2026"
+ "tarife_next_check": "05.01.2027"
 }

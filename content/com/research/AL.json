@@ -151,12 +151,12 @@
    "confidence": "medium"
   },
   {
-   "what": "Fuel for comparison (maximum prices from 14.10.2026)",
-   "price": "diesel 213 lek/l, petrol 190 lek/l",
-   "note": "Maximum retail prices set by the Transparency Board, in force from 14.10.2026 14:00 until its next decision; the report does not say whether VAT is included or which petrol grade is meant.",
-   "source": "https://www.balkanweb.com/bordi-i-transparences-vendos-cmimet-e-reja-te-naftes-dhe-benzines-ja-sa-do-te-shiten-nga-sot/",
-   "source_title": "BalkanWeb – Transparency Board sets new diesel and petrol prices",
-   "source_date": "14.10.2026",
+   "what": "Fuel for comparison (maximum prices from 19.11.2026)",
+   "price": "diesel 201 lek/l, petrol 160 lek/l",
+   "note": "Maximum retail prices set by the Transparency Board, in force from 19.11.2026 14:00 until its next decision; the report does not say whether VAT is included or which petrol grade is meant. Previous figures (14.10.2026): diesel 213, petrol 190 lek/l.",
+   "source": "https://www.balkanweb.com/?p=3082298",
+   "source_title": "BalkanWeb – Transparency Board decision on new fuel prices",
+   "source_date": "19.11.2026",
    "confidence": "medium"
   }
  ],

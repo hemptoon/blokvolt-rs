@@ -59,7 +59,7 @@
   }
  ],
  "fees": "Naknada za pokretanje punjenja: 199 RSD (DC i roming), 99 RSD (AC u Smederevu). Naknada za zauzeće u aplikaciji nije navedena (05.10.2026).",
- "payment": "Aplikacija, platna kartica na nalogu (obavezno); naplata posle sesije",
+ "payment": "Aplikacija; platna kartica na nalogu potrebna je za punjače koji se plaćaju; naplata posle sesije",
  "roaming": "Hubject: u aplikaciji su punjači Charge&GO i Orion eMobility, uz oznaku „Roaming“ i napomenu da važe cene partnera — skuplje nego u aplikaciji te mreže (npr. BIG Novi Sad DC 60 kW: 199 RSD + 83,33 RSD/min, a u aplikaciji Charge&GO 58,33 RSD/min).",
  "support": "064 064 0000 · support@edrive.rs (iz aplikacije)",
  "sources": [
@@ -104,11 +104,11 @@
  "billing_short": "48 RSD/kWh + 199 RSD po punjenju (DC).",
  "payment_short": "Kartica u aplikaciji",
  "kako": {
-  "checked": "06.10.2026",
+  "checked": "05.12.2026",
   "steps": [
    {
     "i": "app",
-    "t": "Nalog i kartica u eDrive"
+    "t": "Nalog u aplikaciji eDrive"
    },
    {
     "i": "qr",
@@ -125,8 +125,8 @@
   ],
   "facts": [
    {
-    "i": "noacc",
-    "t": "Bez naloga ne može"
+    "i": "card",
+    "t": "Kartica je potrebna samo za punjače koji se plaćaju"
    },
    {
     "i": "info",
@@ -134,12 +134,12 @@
    }
   ],
   "start": [
-   "Napravite nalog u aplikaciji eDrive i dodajte platnu karticu — bez toga punjenje ne može da se pokrene.",
+   "Napravite nalog u aplikaciji eDrive. Na besplatnim punjačima punjenje može bez dodatnih koraka; za punjače koji se plaćaju dodajte platnu karticu na profil.",
    "Skenirajte QR kod priključka u aplikaciji („Scan connector QR“) ili ga izaberite na mapi, pa prevucite za start.",
    "Posle punjenja iznos se skida sa kartice, a faktura i fiskalni račun stižu na e-mail."
   ],
   "pay": "Na punjačima eDrive: 199 RSD za pokretanje + 48 RSD po kWh („token“) na DC; 99 RSD + 11 RSD/min na AC punjaču u Smederevu.",
-  "guest": "Bez naloga ne može.",
+  "guest": "Bez naloga u aplikaciji ne može.",
   "after": "Punjači drugih mreža u aplikaciji su u romingu: tamo važi cena partnera, uz 199 RSD po punjenju — skuplje nego u aplikaciji te mreže.",
   "apps": [
    {
@@ -166,6 +166,10 @@
    },
    {
     "l": "edrive.co.rs — linkovi za aplikacije (28.10.2026)",
+    "u": "https://www.edrive.co.rs/edrive"
+   },
+   {
+    "l": "edrive.co.rs — besplatni punjači i kartica (05.12.2026)",
     "u": "https://www.edrive.co.rs/edrive"
    }
   ]

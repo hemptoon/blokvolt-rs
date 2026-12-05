@@ -8,11 +8,11 @@ updated: 13.10.2026
 next_check: 12.11.2026
 path: /javno-punjenje/prvo-punjenje-na-javnom-punjacu/
 published: 2026-10-13
-modified: 2026-10-13
+modified: 2026-12-05
 priority: 0.7
 image: dc-punjac-ccs2-prikljucivanje
 image_alt: Ruka priključuje CCS2 kabl sa brzog DC punjača u električni auto na punionici pored autoputa
-sources: Charge&GO — česta pitanja (redosled, zaustavljanje, RFID nije obavezna, podrška), izmenjeno 22.11.2024 :: https://chargego.rs/podrska-cesta-pitanja/ | Charge&GO — opšti uslovi od 26.06.2024 (QR kod i ID punjača, 1 minut za početak, fiskalni račun na e-adresu, zauzeće posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Charge&GO — aplikacija (niža cena za registrovane, istorija punjenja, tip priključka na mapi) :: https://chargego.rs/en/chargegoapp/ | Orion eMobility — korisničko uputstvo (prvo kabl, „Započni punjenje“, rezervacija 2.000/4.000 RSD, račun na e-adresu) :: https://oriontelekom.rs/emobility/korisnicko-uputstvo/ | Orion eMobility — platforma za naplatu (platne kartice, RFID) :: https://oriontelekom.rs/emobility/platforma-za-naplatu/ | Orion eMobility — opšti uslovi (RFID kod partnera, istorija transakcija, najduže 120 minuta) :: https://oriontelekom.rs/emobility/opsti-uslovi-koriscenja/ | EV fix — tipovi konektora :: https://evfix.rs/opste-informacije/tipovi-punjaca-i-konektora-za-elektricna-vozila/ | EV Expert — CCS i CHAdeMO nisu kompatibilni :: https://www.evexpert.eu/eshop1/knowledge-center/connector-types-for-ev-charging-around-the-world | Postani vozač (HR) — kablovi na AC i DC punjačima :: https://postanivozac.com/blog/punjenje-i-punjaci-za-elektricna-vozila | Petrol (HR) — kabl ostao zaključan :: https://www.petrol.hr/mobilnost/upute-za-punjenje
+sources: Charge&GO — česta pitanja (redosled, zaustavljanje, RFID nije obavezna, podrška), izmenjeno 22.11.2024 :: https://chargego.rs/podrska-cesta-pitanja/ | Charge&GO — opšti uslovi od 26.06.2024 (QR kod i ID punjača, 1 minut za početak, fiskalni račun na e-adresu, zauzeće posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Charge&GO — aplikacija (niža cena za registrovane, istorija punjenja, tip priključka na mapi) :: https://chargego.rs/en/chargegoapp/ | Orion eMobility — korisničko uputstvo (prvo kabl, „Započni punjenje“, rezervacija 2.000/4.000 RSD, račun na e-adresu) :: https://oriontelekom.rs/emobility/korisnicko-uputstvo/ | Orion eMobility — platforma za naplatu (platne kartice, RFID) :: https://oriontelekom.rs/emobility/platforma-za-naplatu/ | Orion eMobility — opšti uslovi (RFID kod partnera, istorija transakcija, najduže 120 minuta) :: https://oriontelekom.rs/emobility/opsti-uslovi-koriscenja/ | Orion eMobility — aplikacija (zauzeće 5 RSD/min posle 15 minuta), 04.12.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | EV fix — tipovi konektora :: https://evfix.rs/opste-informacije/tipovi-punjaca-i-konektora-za-elektricna-vozila/ | EV Expert — CCS i CHAdeMO nisu kompatibilni :: https://www.evexpert.eu/eshop1/knowledge-center/connector-types-for-ev-charging-around-the-world | Postani vozač (HR) — kablovi na AC i DC punjačima :: https://postanivozac.com/blog/punjenje-i-punjaci-za-elektricna-vozila | Petrol (HR) — kabl ostao zaključan :: https://www.petrol.hr/mobilnost/upute-za-punjenje
 ---
 <div class="sum" markdown="1">
 - Za prvo punjenje **RFID kartica nije potrebna**: dovoljni su aplikacija ili QR kod na punjaču
@@ -98,7 +98,7 @@ Zatim otključajte auto, izvadite kabl i oslobodite mesto. Charge&GO posle kraja
 <summary>Detalji: kabl ne izlazi, Orion i istorija</summary>
 
 - **Kabl zaključan u autu:** otključajte auto, po potrebi ga zaključajte i ponovo otključajte. Proverite da je punjenje zaustavljeno. Ako kabl i dalje ne izlazi, javite se podršci mreže.
-- **Orion:** jedno punjenje traje najduže 120 minuta, a posle punjenja mesto treba osloboditi. Ime i adresu za račun unosite pri registraciji, ako želite. Istorija transakcija je u aplikaciji.
+- **Orion:** jedno punjenje traje najduže 120 minuta, a posle punjenja mesto treba osloboditi. Posle 15 minuta Orion naplaćuje zauzeće 5 RSD po minutu. Ime i adresu za račun unosite pri registraciji, ako želite. Istorija transakcija je u aplikaciji.
 - Kako da platite manje: [jeftinije javno punjenje](/javno-punjenje/kako-jeftinije-puniti/).
 
 </details>

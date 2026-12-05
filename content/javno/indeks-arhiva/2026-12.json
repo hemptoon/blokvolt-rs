@@ -1,0 +1,874 @@
+{
+ "month": "2026-12",
+ "captured": "05.12.2026",
+ "rows": [
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "HIT Auto (Staro Sajmište), MT-Komex, Termovent, TC Promenada NS, Mokrin",
+   "charger": "AC 22 kW",
+   "rsd_min": [
+    16.67
+   ],
+   "label": "16,67 RSD/min",
+   "who": "1.000 RSD/sat",
+   "assume_kw": [
+    11,
+    22
+   ],
+   "sum": "AC 22 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Stop Shop Požarevac, Stop Shop Smederevo, Stop Shop Lazarevac",
+   "charger": "DC 22 kW",
+   "rsd_min": [
+    33.33
+   ],
+   "label": "33,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    20,
+    15
+   ],
+   "sum": "DC 22–30 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "NCR, Španskih boraca 75, Beograd",
+   "charger": "DC 30 kW",
+   "rsd_min": [
+    33.33
+   ],
+   "label": "33,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    30,
+    20
+   ]
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Aerodrom Niš, Airport City Beograd, Intertrans Lučani",
+   "charger": "DC 24–30 kW",
+   "rsd_min": [
+    33.33
+   ],
+   "label": "33,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    25,
+    20
+   ]
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "OMV Ada Ciganlija, Beograd",
+   "charger": "DC 50 kW",
+   "rsd_min": [
+    33.33
+   ],
+   "label": "33,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    45,
+    30
+   ],
+   "exc": "OMV Ada Ciganlija (DC 50 kW) 33,33 RSD/min"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "BS Gazprom Novi Sad 16, Stari Banovci, Sokolići i Velika Plana, BIG Pazova, Autočačak",
+   "charger": "DC 45–50 kW",
+   "rsd_min": [
+    58.33
+   ],
+   "label": "58,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    40,
+    30
+   ]
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "BIG Novi Sad, BIG Pančevo, Stop Shop Borča, Stop Shop Šabac, Penta Park Prokuplje",
+   "charger": "DC 60 kW",
+   "rsd_min": [
+    58.33
+   ],
+   "label": "58,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    50,
+    35
+   ],
+   "sum": "DC 45–60 kW",
+   "key": "BIG Rakovica, Stop Shop Borča, OMV Dragoslava Srejovića|DC 60 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "OMV Kraljevo 2, Bela Palanka, DeLasol Lapovo",
+   "charger": "DC 70–75 kW",
+   "rsd_min": [
+    80.83
+   ],
+   "label": "80,83 RSD/min",
+   "who": "DeLasol Lapovo i na DC 50 kW",
+   "assume_kw": [
+    55,
+    40
+   ],
+   "sum": "DC 70–75 kW",
+   "exc": "DeLasol Lapovo (DC 50 kW) 80,83 RSD/min"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Milkop Raška, OMV Požarevac",
+   "charger": "DC 90–100 kW",
+   "rsd_min": [
+    98.33
+   ],
+   "label": "98,33 RSD/min",
+   "who": "",
+   "assume_kw": [
+    75,
+    50
+   ],
+   "sum": "DC 90–100 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "OMV Kneževac, BIG Karaburma, OMV Vranje, OMV Palić, Stop Shop Sombor, OMV Lapovo sever",
+   "charger": "DC 110–120 kW",
+   "rsd_min": [
+    101.67
+   ],
+   "label": "101,67 RSD/min",
+   "who": "",
+   "assume_kw": [
+    90,
+    50
+   ],
+   "sum": "DC 110–130 kW",
+   "key": "OMV Kneževac, OMV Borska, BIG Karaburma, OMV Vranje, OMV Palić, Stop Shop Sombor|DC 110–120 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "OMV Kruševac, OMV Obilaznica Surčin 2",
+   "charger": "DC 130 kW",
+   "rsd_min": [
+    101.67
+   ],
+   "label": "101,67 RSD/min",
+   "who": "",
+   "assume_kw": [
+    95,
+    50
+   ]
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "OMV Čačak 1, OMV Čačak 2, OMV Doljevac",
+   "charger": "DC 130–140 kW",
+   "rsd_min": [
+    114.17
+   ],
+   "label": "114,17 RSD/min",
+   "who": "",
+   "assume_kw": [
+    95,
+    50
+   ],
+   "exc": "OMV Čačak 2 (DC 130 kW) 114,17 RSD/min"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Super Vero Novi Sad, BIG Zrenjanin, OMV Bačka Topola",
+   "charger": "DC 150–180 kW",
+   "rsd_min": [
+    114.17
+   ],
+   "label": "114,17 RSD/min",
+   "who": "",
+   "assume_kw": [
+    100,
+    50
+   ],
+   "sum": "DC 140–180 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO",
+   "date": "16.11.2026",
+   "source": "Charge&GO (veb-klijent client.chargego.rs)",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "OMV Zemun park, Beograd",
+   "charger": "DC 240 kW",
+   "rsd_min": [
+    126.67
+   ],
+   "label": "126,67 RSD/min",
+   "who": "",
+   "assume_kw": [
+    130,
+    80
+   ],
+   "sum": "DC 240 kW"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO — račun",
+   "source": "račun u aplikaciji Charge&GO",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (račun redakcije)",
+   "where": "OMV Zemun park, Beograd",
+   "charger": "DC 240 kW",
+   "rsd_total": 760.02,
+   "kwh": 12.742,
+   "label": "760,02 RSD za 12,74 kWh",
+   "who": "",
+   "date": "septembar 2026"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO — račun",
+   "source": "račun u aplikaciji Charge&GO",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (račun redakcije)",
+   "where": "OMV Zemun park, Beograd",
+   "charger": "DC 240 kW",
+   "rsd_total": 1013.36,
+   "kwh": 17.963,
+   "label": "1.013,36 RSD za 17,96 kWh",
+   "who": "neto 844,47 RSD + PDV 20 %",
+   "date": "septembar 2026"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO — račun",
+   "source": "račun u aplikaciji Charge&GO",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (račun redakcije)",
+   "where": "Super Vero Novi Beograd",
+   "charger": "DC",
+   "rsd_total": 1198.85,
+   "kwh": 27.888,
+   "label": "1.198,85 RSD za 27,89 kWh",
+   "who": "",
+   "date": "septembar 2026"
+  },
+  {
+   "op": "chargego",
+   "op_name": "Charge&GO — račun",
+   "source": "račun u aplikaciji Charge&GO",
+   "url": "https://chargego.rs/",
+   "conf": "primarni izvor (račun redakcije)",
+   "where": "BS Gazprom Stari Banovci, autoput Beograd–Novi Sad",
+   "charger": "DC (tarifa 58,33 RSD/min)",
+   "rsd_total": 349.98,
+   "kwh": 4.43,
+   "label": "349,98 RSD za 4,43 kWh",
+   "who": "",
+   "date": "avgust 2026"
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.12.2026",
+   "where": "OMV Novi Sad",
+   "charger": "DC 50 kW (CHAdeMO)",
+   "who": "+ 50 RSD priključenje",
+   "assume_kw": [
+    45,
+    30
+   ],
+   "start_rsd": 50,
+   "rsd_min": [
+    50
+   ],
+   "label": "50 RSD/min",
+   "place_only": true
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.12.2026",
+   "where": "OMV Novi Sad",
+   "charger": "DC 75 kW (CCS)",
+   "who": "+ 50 RSD priključenje",
+   "assume_kw": [
+    55,
+    40
+   ],
+   "start_rsd": 50,
+   "rsd_min": [
+    70
+   ],
+   "label": "70 RSD/min",
+   "place_only": true
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.12.2026",
+   "where": "OMV Novi Sad",
+   "charger": "AC 22 kW",
+   "who": "+ 50 RSD priključenje",
+   "assume_kw": [
+    11,
+    22
+   ],
+   "start_rsd": 50,
+   "rsd_hour": 700,
+   "label": "700 RSD za 60 min",
+   "place_only": true
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "22.09.2026",
+   "where": "SIRIUS eksterno",
+   "charger": "DC 75 kW (CCS)",
+   "who": "+ 50 RSD priključenje",
+   "assume_kw": [
+    55,
+    40
+   ],
+   "start_rsd": 50,
+   "rsd_min": [
+    70
+   ],
+   "label": "70 RSD/min",
+   "place_only": true
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "22.09.2026",
+   "where": "Škoda Auto Čačak",
+   "charger": "DC 50 kW (CCS)",
+   "who": "+ 50 RSD priključenje",
+   "assume_kw": [
+    45,
+    30
+   ],
+   "start_rsd": 50,
+   "rsd_min": [
+    70
+   ],
+   "label": "70 RSD/min",
+   "place_only": true
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.10.2026",
+   "where": "Auto kuća Mikom",
+   "charger": "AC 22 kW",
+   "who": "+ 50 RSD priključenje",
+   "assume_kw": [
+    11,
+    22
+   ],
+   "start_rsd": 50,
+   "rsd_min": [
+    30
+   ],
+   "label": "30 RSD/min",
+   "place_only": true
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility · roming",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.12.2026",
+   "where": "punjač Charge&GO: Super Vero Novi Sad",
+   "charger": "DC 150 kW",
+   "who": "+ 140 RSD priključenje",
+   "assume_kw": [
+    100,
+    50
+   ],
+   "start_rsd": 140,
+   "rsd_min": [
+    197
+   ],
+   "label": "197 RSD/min"
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility · roming",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.10.2026",
+   "where": "punjač Charge&GO: BIG Novi Sad (Sentandrejski put 11)",
+   "charger": "DC 60 kW",
+   "who": "+ 140 RSD priključenje",
+   "assume_kw": [
+    50,
+    35
+   ],
+   "start_rsd": 140,
+   "rsd_min": [
+    100
+   ],
+   "label": "100 RSD/min"
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility · roming",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "04.10.2026",
+   "where": "punjač Charge&GO: TC Promenada (BIG Fashion), Novi Sad",
+   "charger": "AC 22 kW",
+   "who": "+ 80 RSD priključenje",
+   "assume_kw": [
+    11,
+    22
+   ],
+   "start_rsd": 80,
+   "rsd_min": [
+    30
+   ],
+   "label": "30 RSD/min"
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility · roming",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "22.09.2026",
+   "where": "punjač Charge&GO: OMV Borska, Beograd",
+   "charger": "DC 120 kW",
+   "who": "+ 140 RSD priključenje",
+   "assume_kw": [
+    90,
+    50
+   ],
+   "start_rsd": 140,
+   "rsd_min": [
+    176
+   ],
+   "label": "176 RSD/min"
+  },
+  {
+   "op": "orion-emobility",
+   "op_name": "Orion eMobility · roming",
+   "source": "aplikacija Orion eMobility",
+   "url": "https://oriontelekom.rs/emobility/aplikacija/",
+   "conf": "primarni izvor (aplikacija)",
+   "date": "22.09.2026",
+   "where": "punjač Charge&GO: Staro Sajmište 29, Beograd",
+   "charger": "AC 22 kW",
+   "who": "+ 80 RSD priključenje",
+   "assume_kw": [
+    11,
+    22
+   ],
+   "start_rsd": 80,
+   "rsd_min": [
+    30
+   ],
+   "label": "30 RSD/min"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Battery Magic, Valjevo",
+   "charger": "DC 120 kW (CCS)",
+   "unit_rsd": 60,
+   "rsd_per_min": 1.2,
+   "label": "60 RSD po „jedinici“ + 1,20 RSD/min",
+   "who": "",
+   "key": "Battery Magic|DC 120 kW (CCS, GB/T)"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "GIORGIO Luxury, Beograd",
+   "charger": "AC 11 kW",
+   "unit_rsd": 54,
+   "rsd_per_min": 1.2,
+   "label": "54 RSD po „jedinici“ + 1,20 RSD/min",
+   "who": "",
+   "key": "GIORGIO Luxury|AC 11 kW"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "CITY TAXI, Novi Sad",
+   "charger": "DC 180 kW (CCS)",
+   "unit_rsd": 45,
+   "rsd_per_min": 1.2,
+   "label": "45 RSD po „jedinici“ + 1,20 RSD/min",
+   "who": "ECO tarifa; zauzeće posle 10 min: 10,20 RSD/min"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "JMEV CUBI, Novi Sad",
+   "charger": "DC 90 kW (CCS)",
+   "unit_rsd": 45,
+   "rsd_per_min": 1.2,
+   "label": "45 RSD po „jedinici“ + 1,20 RSD/min",
+   "who": "ECO tarifa; zauzeće posle 10 min: 10,20 RSD/min"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Hotel Zenit, Novi Sad",
+   "charger": "AC 13,8 kW",
+   "unit_rsd": 45,
+   "rsd_per_min": 1.2,
+   "label": "45 RSD po „jedinici“ + 1,20 RSD/min",
+   "who": "ECO tarifa; zauzeće posle 10 min: 10,20 RSD/min"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Salaš 265 (Čenej)",
+   "charger": "AC 17,2 kW",
+   "unit_rsd": 45,
+   "rsd_per_min": 1.2,
+   "label": "45 RSD po „jedinici“ + 1,20 RSD/min",
+   "who": "ECO tarifa; zauzeće posle 10 min: 10,20 RSD/min"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "AK Tasić, Subotica",
+   "charger": "DC 30 kW",
+   "free": true,
+   "free_where": true,
+   "label": "besplatno",
+   "who": "u aplikaciji: „Free of charge“"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "AK Tasić, Kragujevac",
+   "charger": "DC 25 kW",
+   "free": true,
+   "free_where": true,
+   "label": "besplatno",
+   "who": "u aplikaciji: „Free of charge“"
+  },
+  {
+   "op": "emobility-spectra",
+   "op_name": "Emobility Spectra",
+   "date": "04.12.2026",
+   "source": "aplikacija Emobility Spectra",
+   "url": "https://emobility.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Salaš 137 (Čenej)",
+   "charger": "AC 17,2 kW",
+   "free": true,
+   "free_where": true,
+   "label": "besplatno",
+   "who": "u aplikaciji: „Free of charge“"
+  },
+  {
+   "op": "edrive",
+   "op_name": "eDrive",
+   "source": "aplikacija eDrive",
+   "url": "https://www.edrive.co.rs/edrive",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "BEX Konjarnik, West End, Monogramlux Inđija, Ingrap-Omni Remont, OLIMP Zrenjanin",
+   "charger": "DC 50–90 kW",
+   "date": "05.10.2026",
+   "rsd_kwh": [
+    48
+   ],
+   "start_rsd": 199,
+   "label": "48 RSD/kWh",
+   "who": "+ 199 RSD po punjenju; u aplikaciji „token“ ≈ 1 kWh"
+  },
+  {
+   "op": "edrive",
+   "op_name": "eDrive",
+   "source": "aplikacija eDrive",
+   "url": "https://www.edrive.co.rs/edrive",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "Dragović Petrol, Smederevo",
+   "charger": "AC 22 kW",
+   "date": "05.10.2026",
+   "rsd_min": [
+    11
+   ],
+   "start_rsd": 99,
+   "label": "11 RSD/min",
+   "who": "+ 99 RSD po punjenju",
+   "assume_kw": [
+    11,
+    22
+   ]
+  },
+  {
+   "op": "edrive",
+   "op_name": "eDrive · roming",
+   "source": "aplikacija eDrive",
+   "url": "https://www.edrive.co.rs/edrive",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "punjač Charge&GO: BIG Novi Sad (Sentandrejski put 11)",
+   "charger": "DC 60 kW",
+   "date": "06.10.2026",
+   "rsd_min": [
+    83.33
+   ],
+   "start_rsd": 199,
+   "label": "83,33 RSD/min",
+   "who": "+ 199 RSD po punjenju; u aplikaciji Charge&GO 58,33 RSD/min",
+   "assume_kw": [
+    50,
+    35
+   ]
+  },
+  {
+   "op": "edrive",
+   "op_name": "eDrive · roming",
+   "source": "aplikacija eDrive",
+   "url": "https://www.edrive.co.rs/edrive",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "punjač Charge&GO: TC Promenada (BIG Fashion), Novi Sad",
+   "charger": "AC 22 kW",
+   "date": "04.10.2026",
+   "rsd_min": [
+    22
+   ],
+   "start_rsd": 199,
+   "label": "22 RSD/min",
+   "who": "+ 199 RSD po punjenju; u aplikaciji Charge&GO 16,67 RSD/min",
+   "assume_kw": [
+    11,
+    22
+   ]
+  },
+  {
+   "op": "yesla",
+   "op_name": "Yesla",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla",
+   "url": "https://yesla.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "ZELEZNIK-01, Stevana Filipovića 1V, Železnik (Beograd)",
+   "charger": "DC 160 kW",
+   "rsd_kwh": [
+    48
+   ],
+   "label": "48 RSD/kWh",
+   "who": ""
+  },
+  {
+   "op": "yesla",
+   "op_name": "Yesla",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla",
+   "url": "https://yesla.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "YESLA-BANJICA (ranije SC Voždovac), Crnotravska 4, Beograd",
+   "charger": "DC 50 kW / AC 43 kW",
+   "rsd_kwh": [
+    78
+   ],
+   "label": "78 RSD/kWh",
+   "who": "",
+   "key": "SC Voždovac, Crnotravska 4, Beograd|DC 50 kW / AC 43 kW"
+  },
+  {
+   "op": "yesla",
+   "op_name": "Yesla",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla",
+   "url": "https://yesla.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "YESLA-MONETA (Aleksandra Ace Simovića 92B, Obrenovac), GOLD PARK 01 i 02 (Crvene armije 65, Smederevo), YESLA-NOVA (Sremskog fronta 1, Šid)",
+   "charger": "DC 120–160 kW",
+   "rsd_kwh": [
+    78
+   ],
+   "label": "78 RSD/kWh",
+   "who": "",
+   "key": "YESLA-MONETA (Aleksandra Ace Simovića 92B), GOLD PARK 02 (Crvene armije 65, Smederevo), YESLA-NOVA (Sremskog fronta 1)|DC 120–160 kW"
+  },
+  {
+   "op": "yesla",
+   "op_name": "Yesla",
+   "date": "04.12.2026",
+   "source": "aplikacija Yesla",
+   "url": "https://yesla.rs/",
+   "conf": "primarni izvor (aplikacija)",
+   "where": "YESLA-PIRKE-01 (Rucovićeva 5), YESLA-ZAVICAJ-01 i 02 (Oblakovska 59), Beograd",
+   "charger": "AC 11–22 kW",
+   "rsd_kwh": [
+    78
+   ],
+   "label": "78 RSD/kWh",
+   "who": ""
+  },
+  {
+   "op": "putevi-srbije",
+   "op_name": "JP „Putevi Srbije“",
+   "where": "autoputevi, radi 27 od 37 punjača",
+   "charger": "DC 40–120 kW",
+   "free": true,
+   "label": "besplatno",
+   "who": "",
+   "date": "03.12.2026",
+   "source": "putevi-srbije.rs",
+   "url": "https://www.putevi-srbije.rs/index.php/en/electric-chargers",
+   "conf": "primarni izvor"
+  },
+  {
+   "op": "lidl-echarge",
+   "op_name": "Lidl eCharge",
+   "where": "Liman, Novi Sad",
+   "charger": "DC 20 kW / AC 11 kW",
+   "free": true,
+   "label": "besplatno",
+   "who": "do 60 min dnevno, 08–22",
+   "date": "2022 / 2024",
+   "source": "lidl.rs, evfix.rs",
+   "url": "https://evfix.rs/stanice-za-punjenje-ev/besplatno-punjenje/lidl-echarge/",
+   "conf": "saopštenje + korisnik"
+  },
+  {
+   "op": "parking-servis-beograd",
+   "op_name": "Parking servis Beograd",
+   "where": "garaža Obilićev venac",
+   "charger": "AC 22 kW",
+   "rsd_hour": 150,
+   "label": "150 RSD/sat parkinga",
+   "who": "punjenje bez naknade (2021); 150 RSD je opšta cena sata u garaži, posebna cena za električne automobile se ne pominje",
+   "assume_kw": [
+    11,
+    22
+   ],
+   "date": "januar 2025",
+   "source": "N1, Kurir (decembar 2024)",
+   "url": "https://n1info.rs/biznis/parking-servis-konacno-objavio-kompletan-cenovnik-pojedina-poskupljenja-i-118-odsto/",
+   "conf": "medij"
+  }
+ ]
+}

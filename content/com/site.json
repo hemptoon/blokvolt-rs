@@ -13,7 +13,7 @@
    "facts": [
     "7,155 electric cars (Ministry of Interior, April 2026); 1,166 new ones registered in January–September 2026",
     "{map_n} public chargers on the map ({map_ok} confirmed); state motorway chargers are free, {ps_ok} of {ps_n} working",
-    "€5,000 purchase subsidy, applications until 1 December 2026",
+    "€5,000 purchase subsidy: applications closed on 1 December 2026; no 2027 decree by 4 December",
     "{firms} companies in the register of installers and sellers"
    ]
   },
@@ -35,11 +35,11 @@
    "slug": "bosnia-and-herzegovina",
    "name": "Bosnia and Herzegovina",
    "group": "Western Balkans",
-   "nav_desc": "704 EVs; FBiH EV grant reopens 30 October",
+   "nav_desc": "704 EVs; FBiH EV grant paused again",
    "facts": [
     "704 battery-electric cars at the end of 2025 (Eurostat)",
     "No official count of public chargers: published figures range from 78 to about 500",
-    "Federation of BiH grant of up to 12,000 KM per car: 16 approved, applications reopen on 30 October 2026",
+    "Federation of BiH grant of up to 12,000 KM per car: applications paused again on 1 December 2026, funds reserved",
     "3 home-charger sellers found, 1 with published prices"
    ]
   },
@@ -61,11 +61,11 @@
    "slug": "croatia",
    "name": "Croatia",
    "group": "EU neighbours",
-   "nav_desc": "Grant up to €9,000 from 28 Oct; Croatian guide",
+   "nav_desc": "€9,000 car grant paused 5 Nov; Croatian guide",
    "facts": [
     "12,616 battery-electric cars on the road at the end of 2025 (Eurostat); 2,457 new in January–September 2026",
     "715 stations in the national registry; about 300 ultra-fast connectors",
-    "Citizens' grant open from 28 October 2026: up to €9,000 per electric car, €20 million",
+    "Citizens' grant (up to €9,000 per car, €20 million) paused on 5 November 2026 after 17,759 applications",
     "14 home-charger sellers and installers listed; no home-charger grant"
    ]
   },
@@ -74,11 +74,11 @@
    "slug": "slovenia",
    "name": "Slovenia",
    "group": "EU neighbours",
-   "nav_desc": "4,600+ public points; car grants oversubscribed",
+   "nav_desc": "4,600+ public points; car grants closed",
    "facts": [
     "10,457 new battery-electric cars in January–September 2026 (19.8% of new cars)",
     "Just over 4,600 public charging points at almost 1,500 locations",
-    "Car grants up to €7,800 oversubscribed, no top-up planned; home chargers 55% (max. €1,000)",
+    "Car grants (up to €7,800) closed on 5 November 2026; home chargers 55% (max. €1,000)",
     "15 home-charger sellers and installers listed"
    ]
   },
@@ -127,7 +127,7 @@
   "facts": [
    [
     "Subsidy 2026",
-    "€5,000 for a new battery-electric car (categories M1 and N1), €500 for a motorcycle, €250 for a moped; applications through eUprava until 1 December 2026. Budget 170 million RSD; about 600 vehicles funded by early August."
+    "€5,000 for a new battery-electric car (categories M1 and N1), €500 for a motorcycle, €250 for a moped; applications through eUprava closed on 1 December 2026, and no decree for 2027 had been published by 4 December. Budget 170 million RSD; about 600 vehicles funded by early August."
    ],
    [
     "Electricity at home",

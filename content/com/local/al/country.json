@@ -372,11 +372,11 @@
     ]
   },
   "fuel": {
-    "petrol": 190,
-    "diesel": 213,
-    "date": "14.10.2026",
-    "src": "https://www.balkanweb.com/bordi-i-transparences-vendos-cmimet-e-reja-te-naftes-dhe-benzines-ja-sa-do-te-shiten-nga-sot/",
-    "src_label": "BalkanWeb, 14.10.2026"
+    "petrol": 160,
+    "diesel": 201,
+    "date": "19.11.2026",
+    "src": "https://www.balkanweb.com/?p=3082298",
+    "src_label": "BalkanWeb, 19.11.2026"
   },
   "calc": {
     "km": 1200,

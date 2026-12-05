@@ -4,7 +4,7 @@
     "hero": {"value": "303 RSD", "label": "kWh za hibrid od 3,3 kW na Charge&GO AC"},
     "brief": [
       "Javni AC punjač naplaćuje vreme: Charge&GO AC 22 kW košta 1.000 RSD na sat",
-      "To je više od litra benzina (207 RSD); kod kuće noću kWh je okvirno 4–7 RSD",
+      "To je više od litra benzina (198 RSD); kod kuće noću kWh je okvirno 4–7 RSD",
       "Isplati se hibrid koji prima 11 kW AC ili ima DC priključak, i besplatni punjači"
     ],
     "bars": {
@@ -23,7 +23,7 @@
     "hero": {"value": "303 RSD", "label": "per kWh, 3,3 kW hybrid on Charge&GO AC"},
     "brief": [
       "A public AC charger bills time: Charge&GO AC 22 kW costs 1.000 RSD per hour",
-      "That is more than a litre of petrol (207 RSD); at home at night a kWh is roughly 4–7 RSD",
+      "That is more than a litre of petrol (198 RSD); at home at night a kWh is roughly 4–7 RSD",
       "It pays off for a hybrid that takes 11 kW AC or has a DC inlet, and at free chargers"
     ],
     "bars": {
@@ -42,7 +42,7 @@
     "hero": {"value": "303 RSD", "label": "за кВт·ч, гибрид на 3,3 кВт на Charge&GO AC"},
     "brief": [
       "Публичная AC-зарядка берёт плату за время: Charge&GO AC 22 кВт стоит 1.000 RSD в час",
-      "Это больше, чем литр бензина (207 RSD); дома ночью кВт·ч стоит примерно 4–7 RSD",
+      "Это больше, чем литр бензина (198 RSD); дома ночью кВт·ч стоит примерно 4–7 RSD",
       "Выгодно, если гибрид принимает 11 кВт AC или у него есть разъём DC, и на бесплатных"
     ],
     "bars": {

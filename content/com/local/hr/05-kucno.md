@@ -43,6 +43,6 @@ Cijena automobila i [poticaji]({{ PAGES.subsidies.path }}), osiguranje, održava
 
 ## Kućna punionica
 
-Za redovito punjenje kod kuće najsigurnija je zidna punionica (wallbox) na zasebnom strujnom krugu, koju ugrađuje ovlašteni električar. Obična utičnica na produžnom kabelu nije za svakodnevno punjenje: satima radi na granici opterećenja. U stambenoj zgradi o postavljanju mjesta za punjenje odlučuju suvlasnici — [što kaže zakon]({{ PAGES.buildings.path }}). Poziv FZOEU-a za građane EnU-2/26 (prijave od 28. 10. 2026.) sufinancira samo kupnju novog vozila; kućne punionice nisu predmet poziva.
+Za redovito punjenje kod kuće najsigurnija je zidna punionica (wallbox) na zasebnom strujnom krugu, koju ugrađuje ovlašteni električar. Obična utičnica na produžnom kabelu nije za svakodnevno punjenje: satima radi na granici opterećenja. U stambenoj zgradi o postavljanju mjesta za punjenje odlučuju suvlasnici — [što kaže zakon]({{ PAGES.buildings.path }}). Poziv FZOEU-a za građane EnU-2/26 (privremeno zatvoren od 5. 11. 2026.) sufinancira samo kupnju novog vozila; kućne punionice nisu predmet poziva.
 
-{{ w.sources(C.power.sources + [{'label': C.fuel.src_label, 'url': C.fuel.src, 'date': '26. 10. 2026.'}]) }}
+{{ w.sources(C.power.sources + [{'label': C.fuel.src_label, 'url': C.fuel.src, 'date': '23. 11. 2026.'}]) }}

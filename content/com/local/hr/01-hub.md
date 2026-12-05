@@ -28,7 +28,7 @@ Električni automobil troši oko 17 kWh na 100 km. Uz cijene provjerene {{ C.che
 | Ultrabrza punionica (IONITY bez pretplate) | 0,74 € | 12,58 € |
 | Benzin, 6,5 l na 100 km po {{ money(C.fuel.petrol) }} | — | {{ money(6.5 * C.fuel.petrol) }} |
 
-Kod kuće noću 100 km stoji otprilike šest puta manje nego benzinom, a na ultrabrzoj punionici bez pretplate nešto više nego benzinom. Za punjenje kod kuće uračunato je 10 % gubitaka pri punjenju. Svoj izračun napravite u [kalkulatoru]({{ PAGES.home.path }}).
+Kod kuće noću 100 km stoji otprilike pet puta manje nego benzinom, a na ultrabrzoj punionici bez pretplate nešto više nego benzinom. Za punjenje kod kuće uračunato je 10 % gubitaka pri punjenju. Svoj izračun napravite u [kalkulatoru]({{ PAGES.home.path }}).
 
 ## Što ovdje nalazite
 
@@ -36,9 +36,9 @@ Kod kuće noću 100 km stoji otprilike šest puta manje nego benzinom, a na ultr
 
 **[Punionice po gradovima](/hr/gradovi/)**: popis gradova s brojem punionica i poveznicom na kartu.
 
-## Ukratko, listopad 2026.
+## Ukratko, prosinac 2026.
 
-- **Poticaji za građane.** FZOEU je 9. 10. 2026. objavio poziv EnU-2/26 od 20 milijuna eura: do 9.000 € za novi električni automobil, prijave od 28. 10. 2026. u 9 sati kroz sustav eFZOEU. Kućne punionice nisu predmet poziva, a plug-in hibridi nisu obuhvaćeni. Pozivi za tvrtke su zatvoreni. [Svi poticaji]({{ PAGES.subsidies.path }})
+- **Poticaji za građane.** Poziv FZOEU-a EnU-2/26 od 20 milijuna eura (do 9.000 € za novi električni automobil) otvoren je 5. 11. 2026. i istoga dana privremeno zatvoren, nakon 17.759 prijava; datum ponovnog otvaranja nije objavljen. Kućne punionice nisu predmet poziva, a plug-in hibridi nisu obuhvaćeni. Pozivi za tvrtke su zatvoreni. [Svi poticaji]({{ PAGES.subsidies.path }})
 - **Zgrade.** Od 1. 1. 2025. o postavljanju mjesta za punjenje u zgradi odlučuje natpolovična većina suvlasnika — ne jednoglasno i ne 80 %. [Što kaže zakon]({{ PAGES.buildings.path }})
 - **Autoceste.** Na A1 punionicu ima 15 odmorišta, ali južno od Raščana gornjih nijedno. Na A5, A10 i A11 nema nijedne. [Put na more]({{ PAGES.road.path }})
 - **Trajekti.** Električni automobil smije na Jadrolinijin trajekt, ali pri kupnji karte morate navesti da je vozilo električno.
