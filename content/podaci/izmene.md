@@ -14,6 +14,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ## 5. decembar 2026
 
 - [Subvencije 2026](/podaci/subvencije-2026/): prijem zahteva po uredbi za 2026. završen je 1. decembra, a uredba za 2027. do 4. decembra nije objavljena. Ispravljeno je i po kom kursu se subvencija preračunava u dinare: po srednjem kursu NBS na dan uplate kupoprodajne cene, a ne na dan isplate.
+- [Subvencije 2026](/podaci/subvencije-2026/): prijem zahteva po uredbi za 2026. završen je 1. decembra, a uredba za 2027. do 4. decembra nije objavljena. Ispravljeno je i po kom kursu se subvencija preračunava u dinare: po srednjem kursu NBS na dan uplate kupoprodajne cene, a ne na dan isplate.
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 4. decembra — evrodizel 233 RSD, benzin BMB 95 198 RSD (nedelju ranije 233 i 201 RSD).
 
 ## 4. decembar 2026
