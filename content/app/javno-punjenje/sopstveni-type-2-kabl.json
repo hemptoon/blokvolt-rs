@@ -1,0 +1,104 @@
+{
+ "sr": {
+  "hero": {
+   "value": "16.900 RSD",
+   "label": "kabl od 5 m sa PDV-om, najniža cena"
+  },
+  "brief": [
+   "Na mnogim javnim AC punjačima nema kabla, pa vam treba sopstveni Type 2 – Type 2",
+   "Brzinu na AC punjaču određuje punjač ugrađen u auto, ne kabl",
+   "Trofazni kabl od 32 A odgovara autima od 3,6, 7,2–7,4, 11 i 22 kW"
+  ],
+  "keys": [
+   {
+    "value": "16 A",
+    "label": "kabl za auto od 3,6 ili 11 kW",
+    "icon": "plug"
+   },
+   {
+    "value": "32 A",
+    "label": "kabl za auto od 7,2–7,4 ili 22 kW",
+    "icon": "plug"
+   },
+   {
+    "value": "38.400 RSD",
+    "label": "kabl od 5 m, gornja cena sa PDV-om",
+    "icon": "coins"
+   },
+   {
+    "value": "15 minuta",
+    "label": "posle punjenja bez naplate (Charge&GO)",
+    "icon": "clock"
+   }
+  ],
+  "important": "Kabl za kućnu utičnicu iz kompleta auta nije za javni AC punjač"
+ },
+ "en": {
+  "hero": {
+   "value": "16.900 RSD",
+   "label": "5 m cable incl. VAT, lowest price"
+  },
+  "brief": [
+   "Many public AC chargers have no cable, so you need your own Type 2 – Type 2",
+   "The speed on an AC charger is set by the charger built into the car, not by the cable",
+   "A three-phase 32 A cable fits cars of 3,6, 7,2–7,4, 11 and 22 kW"
+  ],
+  "keys": [
+   {
+    "value": "16 A",
+    "label": "cable for a 3,6 or 11 kW car",
+    "icon": "plug"
+   },
+   {
+    "value": "32 A",
+    "label": "cable for a 7,2–7,4 or 22 kW car",
+    "icon": "plug"
+   },
+   {
+    "value": "38.400 RSD",
+    "label": "5 m cable, top price incl. VAT",
+    "icon": "coins"
+   },
+   {
+    "value": "15 minutes",
+    "label": "free after charging (Charge&GO)",
+    "icon": "clock"
+   }
+  ],
+  "important": "The household-socket cable from the car's kit is not for a public AC charger"
+ },
+ "ru": {
+  "hero": {
+   "value": "16.900 RSD",
+   "label": "кабель 5 м с НДС, самая низкая цена"
+  },
+  "brief": [
+   "На многих публичных AC-зарядках нет кабеля, нужен свой Type 2 – Type 2",
+   "Скорость на AC-зарядке определяет встроенное в машину зарядное устройство, а не кабель",
+   "Трёхфазный кабель на 32 A подходит машинам на 3,6, 7,2–7,4, 11 и 22 кВт"
+  ],
+  "keys": [
+   {
+    "value": "16 A",
+    "label": "кабель для машины на 3,6 или 11 кВт",
+    "icon": "plug"
+   },
+   {
+    "value": "32 A",
+    "label": "кабель для машины на 7,2–7,4 или 22 кВт",
+    "icon": "plug"
+   },
+   {
+    "value": "38.400 RSD",
+    "label": "кабель 5 м, верхняя цена с НДС",
+    "icon": "coins"
+   },
+   {
+    "value": "15 минут",
+    "label": "после зарядки бесплатно (Charge&GO)",
+    "icon": "clock"
+   }
+  ],
+  "important": "Кабель для бытовой розетки из комплекта машины не подходит для публичной AC-зарядки"
+ }
+}

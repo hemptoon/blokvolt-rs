@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 05.12.2026
+updated: 06.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-05
+modified: 2026-12-06
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 6. decembar 2026
+
+- Novi vodič [Sopstveni Type 2 kabl za javni AC punjač](/javno-punjenje/sopstveni-type-2-kabl/): kada treba sopstveni kabl, koji kabl odgovara snazi punjača u autu, cene u prodavnicama u Srbiji i redosled na punjaču.
+
 ## 5. decembar 2026
 
 - [Cene javnog punjenja](/javno-punjenje/#cene): decembarski snimak cena iz aplikacija (4. decembar) — Orion eMobility, Yesla i Emobility Spectra na ranije zabeleženim punjačima bez promene cene; cene Charge&GO iste su kao u veb-klijentu mreže 16. novembra, a cene eDrive u decembru nisu ponovo proverene. Poređenje po mesecima je na stranici [Istorija cena](/javno-punjenje/cene/).
