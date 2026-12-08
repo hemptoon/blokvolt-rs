@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 06.12.2026
+updated: 08.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-06
+modified: 2026-12-08
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 8. decembar 2026
+
+- Novi vodič [Bonton na javnom punjaču](/javno-punjenje/bonton-na-punjacu/): koliko je mesto besplatno posle punjenja i kada počinje naknada za zauzeće po mrežama, kazna za parkiranje na rezervisanom mestu i gradski parking sa punjačem u Novom Sadu.
+
 ## 6. decembar 2026
 
 - Novi vodič [Sopstveni Type 2 kabl za javni AC punjač](/javno-punjenje/sopstveni-type-2-kabl/): kada treba sopstveni kabl, koji kabl odgovara snazi punjača u autu, cene u prodavnicama u Srbiji i redosled na punjaču.

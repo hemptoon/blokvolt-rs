@@ -1,0 +1,104 @@
+{
+ "sr": {
+  "hero": {
+   "value": "15 minuta",
+   "label": "bez naknade posle punjenja (Charge&GO, Orion)"
+  },
+  "brief": [
+   "Naknada za zauzeće računa se od kraja punjenja, a ne od trenutka kad odete",
+   "Odvežite se čim punjenje završi, i dok traje vreme bez naknade",
+   "Ne parkirajte bez punjenja na mesto sa punjačem, ni sa električnim autom"
+  ],
+  "keys": [
+   {
+    "value": "5 RSD",
+    "label": "po minutu zauzeća (Charge&GO, Orion)",
+    "icon": "coins"
+   },
+   {
+    "value": "10,20 RSD",
+    "label": "po minutu posle 10 minuta (Spectra ECO)",
+    "icon": "coins"
+   },
+   {
+    "value": "pet minuta",
+    "label": "Tesla Supercharger, kad je zauzet",
+    "icon": "clock"
+   },
+   {
+    "value": "5.000 dinara",
+    "label": "kazna za rezervisano mesto",
+    "icon": "alert"
+   }
+  ],
+  "important": "Tabla ispod znaka i oznake na kolovozu određuju ko sme da stane na mesto za punjenje"
+ },
+ "en": {
+  "hero": {
+   "value": "15 minutes",
+   "label": "free after charging (Charge&GO, Orion)"
+  },
+  "brief": [
+   "The idle fee counts from the end of charging, not from when you leave",
+   "Drive off as soon as charging ends, even while the free time is still running",
+   "Do not park without charging in a spot with a charger, even with an electric car"
+  ],
+  "keys": [
+   {
+    "value": "5 RSD",
+    "label": "per idle minute (Charge&GO, Orion)",
+    "icon": "coins"
+   },
+   {
+    "value": "10,20 RSD",
+    "label": "per minute after 10 min (Spectra ECO)",
+    "icon": "coins"
+   },
+   {
+    "value": "five minutes",
+    "label": "Tesla Supercharger, when busy",
+    "icon": "clock"
+   },
+   {
+    "value": "5.000 dinars",
+    "label": "fine for a reserved spot",
+    "icon": "alert"
+   }
+  ],
+  "important": "The plate under the sign and the road markings decide who may use a charging spot"
+ },
+ "ru": {
+  "hero": {
+   "value": "15 минут",
+   "label": "бесплатно после зарядки (Charge&GO, Orion)"
+  },
+  "brief": [
+   "Плата за простой считается с окончания зарядки, а не с момента, когда вы уезжаете",
+   "Уезжайте, как только зарядка закончилась, даже пока идёт бесплатное время",
+   "Не паркуйтесь без зарядки на месте с зарядкой, даже на электромобиле"
+  ],
+  "keys": [
+   {
+    "value": "5 RSD",
+    "label": "за минуту простоя (Charge&GO, Orion)",
+    "icon": "coins"
+   },
+   {
+    "value": "10,20 RSD",
+    "label": "в минуту после 10 минут (Spectra ECO)",
+    "icon": "coins"
+   },
+   {
+    "value": "пять минут",
+    "label": "Tesla Supercharger, когда загружена",
+    "icon": "clock"
+   },
+   {
+    "value": "5.000",
+    "label": "динаров штрафа за резервное место",
+    "icon": "alert"
+   }
+  ],
+  "important": "Табличка под знаком и разметка определяют, кто может встать на место для зарядки"
+ }
+}

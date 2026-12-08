@@ -100,7 +100,7 @@
    "topics": "vreme punjenja, noćna tarifa, koliko traje",
    "frame": "20261028_0231",
    "same_frame_as": "vd-tarife",
-   "used_by": null
+   "used_by": "/javno-punjenje/bonton-na-punjacu/"
   },
   {
    "id": "vd-pool-12",
