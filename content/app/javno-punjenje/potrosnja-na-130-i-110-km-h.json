@@ -1,0 +1,77 @@
+{
+ "sr": {
+  "hero": {"value": "21 %", "label": "više struje na 129 nego na 113 km/h (Model Y)"},
+  "brief": [
+   "Na 130 km/h auto troši oko petinu do četvrtinu više struje nego na 110 km/h",
+   "Na 110 km/h svakih 100 km traje oko 8 minuta duže nego na 130 km/h",
+   "Razlike između modela su veće od razlike između 110 i 130 km/h"
+  ],
+  "keys": [
+   {"value": "22,8 kWh", "label": "Model Y na 129 km/h, na 100 km", "icon": "road"},
+   {"value": "18,8 kWh", "label": "Model Y na 113 km/h, na 100 km", "icon": "road"},
+   {"value": "26 %", "label": "više, Volvo C40 na 130 km/h", "icon": "car"},
+   {"value": "822 RSD", "label": "razlika na 300 km, brzi punjač", "icon": "coins"}
+  ],
+  "bars": {
+   "title": "Tesla Model Y, kWh na 100 km",
+   "note": "Stalna brzina, ista deonica u oba smera",
+   "items": [
+    {"label": "81 km/h", "value": 14, "display": "14"},
+    {"label": "96 km/h", "value": 15.5, "display": "15,5"},
+    {"label": "113 km/h", "value": 18.8, "display": "18,8"},
+    {"label": "129 km/h", "value": 22.8, "display": "22,8", "accent": true}
+   ]
+  },
+  "important": "Na 130 km/h stižete oko 26 minuta ranije na 300 km, ali dodatnih 12 kWh puni se oko 7 minuta, plus zaustavljanje"
+ },
+ "en": {
+  "hero": {"value": "21 %", "label": "more power at 129 than at 113 km/h (Model Y)"},
+  "brief": [
+   "At 130 km/h a car uses about a fifth to a quarter more electricity than at 110 km/h",
+   "At 110 km/h every 100 km takes about 8 minutes longer than at 130 km/h",
+   "The differences between models are larger than between 110 and 130 km/h"
+  ],
+  "keys": [
+   {"value": "22,8 kWh", "label": "Model Y at 129 km/h, per 100 km", "icon": "road"},
+   {"value": "18,8 kWh", "label": "Model Y at 113 km/h, per 100 km", "icon": "road"},
+   {"value": "26 %", "label": "more, Volvo C40 at 130 km/h", "icon": "car"},
+   {"value": "822 RSD", "label": "difference over 300 km, fast charger", "icon": "coins"}
+  ],
+  "bars": {
+   "title": "Tesla Model Y, kWh per 100 km",
+   "note": "Constant speed, same stretch in both directions",
+   "items": [
+    {"label": "81 km/h", "value": 14, "display": "14"},
+    {"label": "96 km/h", "value": 15.5, "display": "15,5"},
+    {"label": "113 km/h", "value": 18.8, "display": "18,8"},
+    {"label": "129 km/h", "value": 22.8, "display": "22,8", "accent": true}
+   ]
+  },
+  "important": "At 130 km/h you arrive about 26 minutes earlier over 300 km, but the extra 12 kWh take about 7 minutes to charge, plus the stop"
+ },
+ "ru": {
+  "hero": {"value": "21 %", "label": "больше расход на 129, чем на 113 км/ч (Model Y)"},
+  "brief": [
+   "На 130 км/ч машина тратит примерно на пятую–четвёртую часть больше, чем на 110 км/ч",
+   "На 110 км/ч каждые 100 км занимают примерно на 8 минут больше, чем на 130 км/ч",
+   "Разница между моделями больше, чем разница между 110 и 130 км/ч"
+  ],
+  "keys": [
+   {"value": "22,8 кВт·ч", "label": "Model Y на 129 км/ч, на 100 км", "icon": "road"},
+   {"value": "18,8 кВт·ч", "label": "Model Y на 113 км/ч, на 100 км", "icon": "road"},
+   {"value": "26 %", "label": "больше, Volvo C40 на 130 км/ч", "icon": "car"},
+   {"value": "822 RSD", "label": "разница на 300 км, быстрая зарядка", "icon": "coins"}
+  ],
+  "bars": {
+   "title": "Tesla Model Y, кВт·ч на 100 км",
+   "note": "Постоянная скорость, один участок в обе стороны",
+   "items": [
+    {"label": "81 км/ч", "value": 14, "display": "14"},
+    {"label": "96 км/ч", "value": 15.5, "display": "15,5"},
+    {"label": "113 км/ч", "value": 18.8, "display": "18,8"},
+    {"label": "129 км/ч", "value": 22.8, "display": "22,8", "accent": true}
+   ]
+  },
+  "important": "На 130 км/ч вы приедете на 300 км примерно на 26 минут раньше, но лишние 12 кВт·ч заряжаются около 7 минут, плюс остановка"
+ }
+}

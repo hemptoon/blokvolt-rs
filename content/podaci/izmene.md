@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 08.12.2026
+updated: 11.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-08
+modified: 2026-12-11
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 11. decembar 2026
+
+- Novi vodič [Potrošnja na 130 i na 110 km/h](/javno-punjenje/potrosnja-na-130-i-110-km-h/): koliko električni auto troši više na 130 nego na 110 km/h po testovima, šta to znači za domet, vreme i cenu brzog punjenja i kako da proverite svoj model.
+
 ## 8. decembar 2026
 
 - Novi vodič [Bonton na javnom punjaču](/javno-punjenje/bonton-na-punjacu/): koliko je mesto besplatno posle punjenja i kada počinje naknada za zauzeće po mrežama, kazna za parkiranje na rezervisanom mestu i gradski parking sa punjačem u Novom Sadu.
