@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "54.500 €", "label": "početna cena u cenovniku uvoznika, sa PDV-om"},
+    "brief": [
+      "Sportline sa baterijom 63 kWh 54.500 €, sa 91 kWh 61.500 €, verzija 4x4 64.000 €",
+      "Do sedam sedišta, prema pisanju B92; prijem zahteva za subvenciju 2026. je završen"
+    ]
+  },
+  "en": {
+    "hero": {"value": "54.500 €", "label": "starting price in the importer's list, incl. VAT"},
+    "brief": [
+      "Sportline with a 63 kWh battery 54.500 €, with 91 kWh 61.500 €, 4x4 version 64.000 €",
+      "Up to seven seats, according to B92; applications for the 2026 subsidy have closed"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "54.500 €", "label": "стартовая цена в прайс-листе импортёра, с НДС"},
+    "brief": [
+      "Sportline с батареей 63 кВт·ч — 54.500 €, с 91 кВт·ч — 61.500 €, версия 4x4 — 64.000 €",
+      "До семи мест, по данным B92; приём заявок на субсидию 2026 года закончен"
+    ]
+  }
+}
