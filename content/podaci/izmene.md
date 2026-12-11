@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 11. decembar 2026
 
+- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 11. decembra 2026 — evrodizel 232 RSD, benzin BMB 95 195 RSD (nedelju ranije 233 i 198 RSD).
 - Novi vodič [Potrošnja na 130 i na 110 km/h](/javno-punjenje/potrosnja-na-130-i-110-km-h/): koliko električni auto troši više na 130 nego na 110 km/h po testovima, šta to znači za domet, vreme i cenu brzog punjenja i kako da proverite svoj model.
 
 ## 8. decembar 2026
