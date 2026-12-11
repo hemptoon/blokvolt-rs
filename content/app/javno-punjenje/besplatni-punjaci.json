@@ -1,7 +1,7 @@
 {
   "cover": {"image": "besplatni-punjaci", "alt": {"sr": "Porodica puni auto na punjaču ispred prodavnice", "en": "A family charging their car at a charger outside a shop", "ru": "Семья заряжает машину у зарядки перед магазином"}},
   "sr": {
-    "hero": {"value": "27 od 37", "label": "državnih punjača na autoputevima radi, besplatno"},
+    "hero": {"value": "28 od 37", "label": "državnih punjača na autoputevima radi, besplatno"},
     "brief": [
       "Državni punjači se pokreću uz aplikaciju Orion eMobility",
       "IKEA Beograd: 2 punjača AC 22 kW, besplatno, kartica na info pultu od 10 do 21",
@@ -14,7 +14,7 @@
     "important": "Naplata na autoputevima nije zakonski uređena; propisi su u pripremi"
   },
   "en": {
-    "hero": {"value": "27 of 37", "label": "state chargers on motorways work, free"},
+    "hero": {"value": "28 of 37", "label": "state chargers on motorways work, free"},
     "brief": [
       "State-owned chargers are started with the Orion eMobility app",
       "IKEA Belgrade: 2 AC 22 kW chargers, free, card at the information desk from 10 to 21",
@@ -27,7 +27,7 @@
     "important": "Charging fees on motorways are not regulated by law; rules are being prepared"
   },
   "ru": {
-    "hero": {"value": "27 из 37", "label": "госзарядок на автомагистралях работают бесплатно"},
+    "hero": {"value": "28 из 37", "label": "госзарядок на автомагистралях работают бесплатно"},
     "brief": [
       "Государственные зарядки запускаются через приложение Orion eMobility",
       "IKEA в Белграде: 2 зарядки AC 22 кВт, бесплатно, карта на стойке информации с 10 до 21",

@@ -37,7 +37,7 @@
 <section class="app-sec">
 <h2 class="sr-only">Šta aplikacija radi</h2>
 <div class="app-feat">
-<div class="af">{{ ic('map') }}<h3>Mapa sa cenama</h3><p>{{ n_map }} javnih punjača, cena po mreži i snazi i navigacija do punjača.</p></div>
+<div class="af">{{ ic('map') }}<h3>Mapa sa cenama</h3><p>{{ n_map|plural('javni punjač', 'javna punjača', 'javnih punjača') }}, cena po mreži i snazi i navigacija do punjača.</p></div>
 <div class="af">{{ ic('bolt') }}<h3>Radi i bez interneta</h3><p>Stranice koje ste nedavno otvorili ostaju u telefonu i otvaraju se i kad nema signala.</p></div>
 <div class="af">{{ ic('shield') }}<h3>Bez dozvola i reklama</h3><p>Ne traži lokaciju, kontakte ni obaveštenja. Lokaciju za „Blizu mene“ telefon pita tek kad pritisnete to dugme.</p></div>
 <div class="af">{{ ic('news') }}<h3>Uvek sveži podaci</h3><p>Aplikacija prikazuje sajt, pa se nove cene i vesti vide odmah, bez ažuriranja aplikacije.</p></div>

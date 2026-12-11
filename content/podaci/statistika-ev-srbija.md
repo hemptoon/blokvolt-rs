@@ -8,7 +8,7 @@ lead: U Srbiji je registrovano 7.155 električnih automobila, a u prodaji novih 
 updated: 09.10.2026
 next_check: 15.01.2027 (podaci SAUVD za 2026)
 published: 2026-09-22
-modified: 2026-10-09
+modified: 2026-12-11
 priority: 0.9
 sources: SAUVD, 08.10.2026 — prve registracije januar–septembar 2026: 1.166 BEV, 3,95 % :: https://www.uvoznicivozila.rs/novosti/vesti-i-saopstenja/prodaja-novih-vozila-u-srbiji-nastavlja-da-raste.html | RTS, 03.04.2026 — podaci MUP-a: 7.155 električnih i 55.184 hibridna vozila :: https://www.rts.rs/lat/vesti/ekonomija/5916187/srbija-elektricna-vozila-.html | 021.rs, 03.09.2026 — 7.237 e-automobila na kraju 2025, 220 punjača :: https://www.021.rs/info/biznis-i-ekonomija/454118/elektricna-vozila-daleko-od-vozaca-u-srbiji | Auto-moto revija, 26.07.2026 — SAUVD: tržište u prvoj polovini 2026 :: https://www.automotorevija.rs/rubrike/veliki-rast-prodaje-novih-vozila-u-srbiji | Bloomberg Adria, 12.02.2026 — SAUVD: rezultati 2025 :: https://rs.bloombergadria.com/ekonomija/srbija/97083/rekord-prodaje-novih-automobila-a-polovni-dominiraju/news | Biznis.rs, 06.04.2026 — NALED: jedan punjač na 35.000 stanovnika :: https://biznis.rs/vesti/srbija/jedan-punjac-na-35-000-stanovnika-zasto-srbija-kaska-u-razvoju-infrastrukture-za-elektricna-vozila/ | JP Putevi Srbije — električni punjači na autoputevima :: https://www.putevi-srbije.rs/index.php/en/electric-chargers | Charge&GO — brojač mreže (79 punjača, 68 lokacija) :: https://chargego.rs/ | Electromaps — stanice u Srbiji :: https://www.electromaps.com/en/charging-stations/serbia | BYD Srbija, 23.07.2026 — udeo u EV segmentu :: https://byd-auto.rs/vesti/byd-u-top-10-brendova-u-srbiji-i-apsolutni-lider-ev-segmenta/ | bif.rs / CUBE, 22.07.2026 — uvoz polovnih vozila H1 2026 :: https://bif.rs/2026/07/kupce-u-srbiji-ne-zanimaju-elektricni-polovnjaci-i-hibridi/
 ---
@@ -69,7 +69,7 @@ U EU je udeo električnih u prodaji novih automobila 18,8 %.
 
 ## Javni punjači
 
-Većina je na autoputevima i prometnijim pumpama. Srbija ima 3–4 punjača na 100.000 stanovnika, a cilj struke je 10–15. Na državnim punjačima na autoputevima (37 postavljeno, radi 27) punjenje je besplatno. Ostali naplaćuju uglavnom po minutu, a cene objavljuju samo u aplikacijama — [indeks cena](/javno-punjenje/#cene).
+Većina je na autoputevima i prometnijim pumpama. Srbija ima 3–4 punjača na 100.000 stanovnika, a cilj struke je 10–15. Na državnim punjačima na autoputevima (37 postavljeno, radi 28) punjenje je besplatno. Ostali naplaćuju uglavnom po minutu, a cene objavljuju samo u aplikacijama — [indeks cena](/javno-punjenje/#cene).
 
 <details markdown="1">
 <summary>Detalji: kako se broj menjao</summary>

@@ -68,7 +68,7 @@ credentials) — commits go through the owner's browser (section 6).
 | Wallbox model prices | `content/data/wallbox-modeli.json` | The model-level view of the firm register: re-derive it from `content/firme/*.json` at the quarterly revision, then run `python3 scripts/gen_wallbox.py`. |
 | Site search: synonyms, ignored words, „Popularno“ | `content/data/pretraga.json` | See 3.8. A query in the search log (/admin/ → Pretraga) that found nothing although a page answers it → a synonym; `popular` refreshed monthly. |
 | Building-billing calculator | `content/data/kalkulator-zgrada.json` | Defaults and the MID meter price range (taken from the register); the page `/alati/racun-u-zgradi/` is a template, no generator. |
-| New EV prices | `content/data/ev-modeli.json` | Then run `python3 scripts/gen_ev_modeli.py` (regenerates `/podaci/cene-elektricnih-automobila/`). Update `checked` and `next_check` in the JSON. `subsidy_eur` drives the "after subsidy" column. |
+| New EV prices | `content/data/ev-modeli.json` | Then run `python3 scripts/gen_ev_modeli.py` (regenerates `/podaci/cene-elektricnih-automobila/`). Update `checked` and `next_check` in the JSON. `subsidy_eur` drives the "after subsidy" column; while no call for applications is open, `subsidy_open: false` hides every price after the subsidy (table, cards, model pages, FAQ, meta descriptions, apps) and shows `subsidy_closed` instead (since 11.12.2026; set it back to true with a new decree). |
 | EV brands, importers, showrooms | `content/data/automobili.json` (+ models and prices in `ev-modeli.json`) | `/elektricni-automobili/` and one page per brand, built by `build.py`; the used/import page is `content/podaci/polovni-elektricni-automobili.md`. See 3.32. |
 | Rentals, regional charging | `content/data/rent-carsharing.json`, `content/data/region.json` + the pages `content/podaci/rent-a-car-i-car-sharing.md`, `content/javno/region.md` | The pages are hand-written from the JSON; edit both. |
 | All other data pages | `content/podaci/*.md`, `content/javno/*.md` | Front matter: `updated`, `next_check`, `modified` (ISO), `sources` (`Label :: URL | Label :: URL`). |
@@ -2452,6 +2452,11 @@ runs the checks (here: build, i18n todo 0, links, images, app layer, news linter
 `GITHUB_TOKEN`, starts Deploy + Site checks (evolako-web: Site preview or Deploy) by `workflow_dispatch` — a push made with
 `GITHUB_TOKEN` does not start workflows — and reports to `POST /api/outbox/done`. A failed check means no commit, status
 `failed`, the log in `result`; the next item goes on. An item stuck in `taken` comes back after two hours.
+The OIDC token lives about 5 minutes and one item takes about as long, so `outbox.py` takes a fresh token for every call
+(retrying a 404/5xx a few times). Before applying an item it looks for its commit on the branch (message ends
+„outbox item N, RUNBOOK 3.39“): if it is there, the item is reported `published` with that commit and not applied again,
+and an `izmene` line already on /izmene/ is not added twice (fix of 11.12.2026: outbox 39, 41 and 42 were committed twice
+because the token had expired before `/done`).
 
 **Cadence** is set by `publish_after`: a task takes the next free slot of its kind (guides at least 2 days apart per site — three a week,
 B2B guides 7 days, news, fuel prices, the index and letters at once). Before enqueueing, a task checks the queue for the

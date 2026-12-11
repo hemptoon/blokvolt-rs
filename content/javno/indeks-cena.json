@@ -830,12 +830,12 @@
   {
    "op": "putevi-srbije",
    "op_name": "JP „Putevi Srbije“",
-   "where": "autoputevi, radi 27 od 37 punjača",
+   "where": "autoputevi, radi 28 od 37 punjača",
    "charger": "DC 40–120 kW",
    "free": true,
    "label": "besplatno",
    "who": "",
-   "date": "03.12.2026",
+   "date": "11.12.2026",
    "source": "putevi-srbije.rs",
    "url": "https://www.putevi-srbije.rs/index.php/en/electric-chargers",
    "conf": "primarni izvor"

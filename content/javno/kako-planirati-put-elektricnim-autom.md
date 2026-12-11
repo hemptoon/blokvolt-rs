@@ -8,7 +8,7 @@ updated: 04.12.2026
 next_check: 03.01.2027
 path: /javno-punjenje/kako-planirati-put-elektricnim-autom/
 published: 2026-12-04
-modified: 2026-12-04
+modified: 2026-12-11
 priority: 0.7
 image: odmoriste-brzi-punjaci
 image_alt: Brzi punjači na odmorištu uz autoput
@@ -101,7 +101,7 @@ Ako je plan računat za 100 km/h, a vozite 120 km/h, rezerva od 20 % nestaje pre
 
 ## Pre puta po Srbiji
 
-Na autoputevima je 37 državnih punjača, a radi 27 (provereno 03.12.2026). Punjenje je besplatno, preko aplikacije Orion eMobility, u kojoj se vidi i da li je punjač slobodan ili u kvaru. Spisak sa snagom i stanjem: [državni punjači na autoputevima](/javno-punjenje/putevi-srbije/).
+Na autoputevima je 37 državnih punjača, a radi 28 (provereno 11.12.2026). Punjenje je besplatno, preko aplikacije Orion eMobility, u kojoj se vidi i da li je punjač slobodan ili u kvaru. Spisak sa snagom i stanjem: [državni punjači na autoputevima](/javno-punjenje/putevi-srbije/).
 
 Za ostale punjače na ruti proverite lokaciju, snagu i cenu na [mapi punjača](/mapa/).
 

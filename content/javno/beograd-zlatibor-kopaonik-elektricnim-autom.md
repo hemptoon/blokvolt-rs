@@ -8,7 +8,7 @@ updated: 29.11.2026
 next_check: 29.12.2026
 path: /javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/
 published: 2026-11-29
-modified: 2026-11-29
+modified: 2026-12-11
 priority: 0.7
 image: dc-punjenje-zimi-inje
 image_alt: Električni auto sa injem na krovu puni na DC punjaču pored autoputa zimi
@@ -46,6 +46,7 @@ Na usponu auto troši više struje, a na spustu deo vraća kočenjem motorom.
 |---|---|---|
 | Odmorište Boljkovci, smer ka Čačku | DC 40 kW | besplatno, Orion eMobility |
 | Odmorište Lalinci, smer ka Beogradu | DC 75 kW, AC 22 kW | besplatno, Orion eMobility |
+| Naplatna stanica Prilipac, smer ka Požegi | DC 120 kW, za sada do 60 kW | besplatno, Orion eMobility |
 | Stop Shop Čačak | DC 120 kW | Charge&GO, 101,67 RSD/min |
 | OMV Čačak 1 i OMV Čačak 2 | DC 140 i 130 kW | Charge&GO, 114,17 RSD/min |
 | OMV Kraljevo 2 | DC 70 kW | Charge&GO, 80,83 RSD/min |

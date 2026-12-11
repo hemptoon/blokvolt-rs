@@ -1,7 +1,7 @@
 {
  "about": "Official list of the state chargers on motorways (JP Putevi Srbije), copied by hand from the three tables (images) on the source page. status: 1 = U funkciji, 0 = (trenutno) nije u funkciji, -1 = u postupku priključenja. ids = stations of punjaci-ocm/osm that are this site (their status is taken from here); lat/lon/pos only for working sites that have no station in the open data: position of the toll plaza or rest area in OpenStreetMap (pos = that OSM element; the charger is somewhere on it). Refresh with the monthly update.",
  "source": "https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di",
- "checked": "03.12.2026",
+ "checked": "11.12.2026",
  "planned": 5,
  "sites": [
   {
@@ -153,12 +153,16 @@
    "ids": [],
    "chargers": [
     {
-     "dir": "",
+     "dir": "Preljina–Požega",
      "power": "DC 120 kW",
-     "status": -1,
-     "when": "do kraja godine"
+     "status": 1,
+     "note": "kw60"
     }
-   ]
+   ],
+   "lat": 43.8205,
+   "lon": 20.0909,
+   "place": "Prilipac",
+   "pos": "https://www.openstreetmap.org/node/12957447628"
   },
   {
    "name": "Naplatna stanica Šid",

@@ -23,7 +23,7 @@ Placeholders in 'write' bodies, replaced with the publish day (Belgrade): @PUBIS
 Usage: python3 scripts/outbox.py run [--max N]      (in GitHub Actions only: needs the OIDC request variables)
        python3 scripts/outbox.py selftest           (offline: path rules, placeholders, the /izmene/ heading)
 """
-import base64, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile, urllib.request
+import base64, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -89,11 +89,42 @@ def oidc():
     return json.load(urllib.request.urlopen(r, timeout=30))['value']
 
 
-def call(path, token, body=None):
+def call(path, body=None, tries=4):
+    """POST to the queue API with a fresh OIDC token on every call: GitHub's token lives about 5 minutes, and one item's
+    build and checks take about as long — a token taken at the start of the run made /done fail with 404 after a
+    successful push, the item came back two hours later and was committed a second time (outbox 39, 41, 42; 11.12.2026).
+    Network errors and 5xx/404 answers are retried (a deploy can be switching the site)."""
     data = json.dumps(body or {}).encode()
-    r = urllib.request.Request(API + path, data=data, method='POST', headers={
-        'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json', 'User-Agent': 'blokvolt-outbox'})
-    return json.load(urllib.request.urlopen(r, timeout=60))
+    for attempt in range(1, tries + 1):
+        try:
+            r = urllib.request.Request(API + path, data=data, method='POST', headers={
+                'Authorization': 'Bearer ' + oidc(), 'Content-Type': 'application/json', 'User-Agent': 'blokvolt-outbox'})
+            return json.load(urllib.request.urlopen(r, timeout=60))
+        except Exception as e:  # noqa: BLE001
+            code = getattr(e, 'code', None)
+            if attempt == tries or (code is not None and code not in (404, 429) and code < 500):
+                raise
+            print(f'{path}: {e} — retry {attempt}/{tries - 1} in {20 * attempt} s', flush=True)
+            time.sleep(20 * attempt)
+
+
+class AlreadyPublished(Exception):
+    """The item's commit is already on the branch: report it as published and go on."""
+
+
+def published_sha(item_id, branch):
+    """The commit that already carries this item (its message ends with "outbox item <id>, RUNBOOK 3.39"), or None."""
+    out = subprocess.run(['git', 'log', f'origin/{branch}', '-n', '300', '--format=%H%x1f%B%x1e'],
+                         text=True, capture_output=True).stdout
+    return find_item(out, item_id)
+
+
+def find_item(log, item_id):
+    for rec in log.split('\x1e'):
+        sha, _, body = rec.strip().partition('\x1f')
+        if re.search(rf'\(outbox item {int(item_id)}, RUNBOOK 3\.39\)', body):
+            return sha
+    return None
 
 
 def pub_day(tz='Europe/Belgrade'):
@@ -121,6 +152,8 @@ def izmene_add(root, line, d):
     line = line.strip()
     if not line.startswith('- '):
         line = '- ' + line
+    if line in s.splitlines():      # already on the page (a repeated run of the same item): add nothing
+        return {}
     fm_end = s.index('\n---\n', 4) + 5
     if head + '\n' in s:
         i = s.index(head + '\n') + len(head) + 1
@@ -194,10 +227,9 @@ def apply_item(root, repo, item, d):
 def run(max_items):
     repo = os.environ['GITHUB_REPOSITORY']
     root = Path.cwd()
-    token = oidc()
     done = 0
     while done < max_items:
-        res = call('/next', token)
+        res = call('/next')
         item = res.get('item')
         if not item:
             print('nothing due')
@@ -208,6 +240,11 @@ def run(max_items):
         log, sha, ok = '', None, False
         try:
             sh(f'git fetch -q origin {branch}')
+            prev = published_sha(item['id'], branch)
+            if prev:    # the push went through but the report did not: never commit the same item twice
+                sha, ok = prev, True
+                log += f'\nalready on {branch} as {prev} (an earlier run could not report it); not committed again'
+                raise AlreadyPublished
             sh(f'git checkout -q -B outbox-work origin/{branch}')
             sh('git clean -fdq -e node_modules -e .fonts')
             pending = apply_item(root, repo, item, pub_day())
@@ -246,12 +283,14 @@ def run(max_items):
                 sh(f'gh workflow run {wf} --ref {branch}', check=False)
             ok = True
             log += f'\npushed {sha} to {branch}; started: ' + ', '.join(CONFIG[repo][branch]['dispatch'])
+        except AlreadyPublished:
+            print(log[-500:], flush=True)
         except Exception as e:  # noqa: BLE001 — every failure goes back to the queue with its text
             log += f'\nFAILED: {e}'
             print(log[-3000:], flush=True)
             sh('git reset -q --hard && git clean -fdq -e node_modules -e .fonts', check=False)
         try:
-            call('/done', token, {'id': item['id'], 'ok': ok, 'sha': sha, 'log': log[-3800:]})
+            call('/done', {'id': item['id'], 'ok': ok, 'sha': sha, 'log': log[-3800:]})
         except Exception as e:  # noqa: BLE001
             print('could not report:', e)
     return 0
@@ -291,6 +330,11 @@ def selftest():
         assert s.index('## 11. novembar 2026\n\n- Novi vodič B\n- Novi vodič A\n') < s.index('## 1. novembar 2026'), s
         assert 'updated: 11.11.2026' in s and 'modified: 2026-11-11' in s
         assert '"updated": "11.11.2026"' in (r / 'content/data/site.json').read_text()
+        assert izmene_add(r, 'Novi vodič A', d) == {}       # the same line again: nothing added
+        assert (r / 'content/podaci/izmene.md').read_text(encoding='utf-8').count('- Novi vodič A') == 1
+    log = ('aaa\x1fNews: X\n\nPublished from the queue (outbox item 42, RUNBOOK 3.39).\n\x1e'
+           'bbb\x1fGuide\n\nPublished from the queue (outbox item 4, RUNBOOK 3.39).\n\x1e')
+    assert find_item(log, 42) == 'aaa' and find_item(log, 4) == 'bbb' and find_item(log, 2) is None
     print('outbox selftest: ok')
     return 0
 
