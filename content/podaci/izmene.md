@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 11.12.2026
+updated: 13.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-11
+modified: 2026-12-13
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 13. decembar 2026
+
+- Novi vodič [Gubici pri punjenju](/javno-punjenje/gubici-pri-punjenju/): koliko struje ne stigne u bateriju na AC i na brzom DC punjaču, zašto zimi više i šta to znači za cenu punjenja po kWh i po minutu.
+
 ## 11. decembar 2026
 
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 11. decembra 2026 — evrodizel 232 RSD, benzin BMB 95 195 RSD (nedelju ranije 233 i 198 RSD).

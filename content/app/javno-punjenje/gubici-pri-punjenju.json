@@ -1,0 +1,74 @@
+{
+ "sr": {
+  "hero": {"value": "5–15 %", "label": "ukupni gubici na brzom DC punjaču"},
+  "brief": [
+   "Na AC punjaču na punoj snazi auta u bateriju ne stigne 5,1–7,0 % struje",
+   "Struju za grejanje hladne baterije uzima punjač, a plaćate je vi",
+   "Putni računar pokazuje potrošnju za vožnju, bez gubitaka pri punjenju"
+  ],
+  "keys": [
+   {"value": "5,1–7,0 %", "label": "AC na punoj snazi auta", "icon": "plug"},
+   {"value": "1–4 %", "label": "u autu, topla baterija, DC", "icon": "battery"},
+   {"value": "6–10 %", "label": "u autu, hladna baterija, DC", "icon": "battery"},
+   {"value": "12,7–24,2 %", "label": "obična utičnica, 2,3 kW", "icon": "plug"}
+  ],
+  "bars": {
+   "title": "Tesla Model Y, gubitak pri AC punjenju",
+   "note": "Punjenje od 10 do 90 %",
+   "items": [
+    {"label": "2,3 kW", "value": 12.7, "display": "12,7 %"},
+    {"label": "4,1 kW", "value": 9.4, "display": "9,4 %"},
+    {"label": "11 kW", "value": 6.1, "display": "6,1 %", "accent": true}
+   ]
+  },
+  "important": "Gde se plaća po kWh, za 40 kWh u bateriju Model Y sa hladnom baterijom uzme oko 44,4 kWh, a sa toplom oko 41,2 kWh"
+ },
+ "en": {
+  "hero": {"value": "5–15 %", "label": "total losses at a DC fast charger"},
+  "brief": [
+   "At an AC charger at the car's full power, 5,1–7,0 % of the energy never reaches the battery",
+   "The energy to heat a cold battery comes from the charger, and you pay for it",
+   "The trip computer shows consumption for driving, without charging losses"
+  ],
+  "keys": [
+   {"value": "5,1–7,0 %", "label": "AC at the car's full power", "icon": "plug"},
+   {"value": "1–4 %", "label": "in the car, warm battery, DC", "icon": "battery"},
+   {"value": "6–10 %", "label": "in the car, cold battery, DC", "icon": "battery"},
+   {"value": "12,7–24,2 %", "label": "household socket, 2,3 kW", "icon": "plug"}
+  ],
+  "bars": {
+   "title": "Tesla Model Y, AC charging loss",
+   "note": "Charging from 10 to 90 %",
+   "items": [
+    {"label": "2,3 kW", "value": 12.7, "display": "12,7 %"},
+    {"label": "4,1 kW", "value": 9.4, "display": "9,4 %"},
+    {"label": "11 kW", "value": 6.1, "display": "6,1 %", "accent": true}
+   ]
+  },
+  "important": "Where you pay per kWh, a Model Y with a cold battery draws about 44,4 kWh for 40 kWh in the battery, with a warm one about 41,2 kWh"
+ },
+ "ru": {
+  "hero": {"value": "5–15 %", "label": "общие потери на быстрой DC-зарядке"},
+  "brief": [
+   "На AC-зарядке на полной мощности машины до батареи не доходит 5,1–7,0 % энергии",
+   "Энергию на подогрев холодной батареи берёт зарядка, а платите за неё вы",
+   "Бортовой компьютер показывает расход на движение, без потерь при зарядке"
+  ],
+  "keys": [
+   {"value": "5,1–7,0 %", "label": "AC на полной мощности машины", "icon": "plug"},
+   {"value": "1–4 %", "label": "в машине, тёплая батарея, DC", "icon": "battery"},
+   {"value": "6–10 %", "label": "в машине, холодная батарея, DC", "icon": "battery"},
+   {"value": "12,7–24,2 %", "label": "обычная розетка, 2,3 кВт", "icon": "plug"}
+  ],
+  "bars": {
+   "title": "Tesla Model Y, потери при AC-зарядке",
+   "note": "Зарядка от 10 до 90 %",
+   "items": [
+    {"label": "2,3 кВт", "value": 12.7, "display": "12,7 %"},
+    {"label": "4,1 кВт", "value": 9.4, "display": "9,4 %"},
+    {"label": "11 кВт", "value": 6.1, "display": "6,1 %", "accent": true}
+   ]
+  },
+  "important": "Где платят за кВт·ч, Model Y с холодной батареей на 40 кВт·ч в батарее берёт около 44,4 кВт·ч, с тёплой — около 41,2 кВт·ч"
+ }
+}
