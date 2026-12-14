@@ -2993,6 +2993,8 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   places through the same geocoder as the routes), the points themselves (PMTiles and cards on R2, read directly), the
   texts of the long pages (methodology, terms — the app opens the site).
 
+**Routes for the apps' navigation (`manifest.route`, since 14.12.2026; owner 14.12.2026: «не пишем, опираемся на опубликованные правила и включаем навигацию без вопроса»).** `content/world/config.json` `app_route` names the routing server the apps use for turn-by-turn directions: today `https://valhalla1.openstreetmap.de`, the public Valhalla of FOSSGIS e.V., free, under its terms (https://www.fossgis.de/arbeitsgruppen/osm-server/nutzungsbedingungen/ — read 03.12.2026: one request per second at most, a User-Agent naming the app, OpenStreetMap attribution with the fixthemap link, a contact e-mail on the app's site and store pages, no heavy or substantially commercial use, no guarantee, permission may be withdrawn at any time). The apps take the address only from this field. **To switch navigation off for every installed app, remove `app_route` and release** (the apps then open routes in another app, as 2.0 did); to move to another server, change the object. Nothing is paid for and no key is involved; a server of our own is the step for the day the traffic grows.
+
 ## 4. Build and check
 
 ```bash

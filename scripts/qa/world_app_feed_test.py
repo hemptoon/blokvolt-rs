@@ -64,6 +64,29 @@ def main(dist, pages=None):
     chk(m['profiles']['default'] == {'kind': 'world'} and m['profiles']['RS'].get('kind') == 'full' and 'tabs' not in m['profiles']['RS'],
         'profiles carry data only: the kind, the feed, languages, currency, mask (no tabs, no functions)')
     chk(set(m['map']['view']) == {'lat', 'lon', 'zoom'}, 'map.view is {lat, lon, zoom}')
+    # manifest.route: the routing server of the apps' navigation — present exactly when the config names it, never a key or a secret
+    cfg_route = json.load(open(ROOT / 'content' / 'world' / 'config.json', encoding='utf-8')).get('app_route')
+    chk(('route' in m) == (cfg_route is not None), 'manifest.route is there exactly when content/world/config.json has app_route')
+    if 'route' in m:
+        r = m['route']
+        chk(set(r) <= {'url', 'provider', 'terms', 'coverage', 'min_interval_s', 'max_km', 'langs'} and {'url', 'provider', 'terms', 'coverage'} <= set(r),
+            'route carries url, provider, terms, coverage (+ min_interval_s, max_km, langs) and nothing else')
+        chk(str(r['url']).startswith('https://') and not str(r['url']).endswith('/') and '?' not in r['url'] and '@' not in r['url'],
+            'route.url is a bare https address (no slash at the end, no query, no credentials)')
+        chk(r['coverage'] == 'world' or all(len(b) == 4 for b in r['coverage']), 'route.coverage is "world" or frames [w, s, e, n]')
+        chk(r.get('min_interval_s', 2) >= 1, 'route.min_interval_s keeps the one-request-per-second rule of the public server')
+    chk(F.route_source({'app_route': None}) is None and F.route_source({}) is None, 'no app_route in the config → no route in the manifest')
+    bad = 0
+    for broken in ({'url': 'http://x.example', 'provider': 'p', 'terms': 'https://t', 'coverage': 'world'},
+                   {'url': 'https://x.example/', 'provider': 'p', 'terms': 'https://t', 'coverage': 'world'},
+                   {'url': 'https://x.example', 'provider': 'p', 'terms': 'https://t', 'coverage': [[1, 2, 3]]},
+                   {'url': 'https://x.example', 'provider': '', 'terms': 'https://t', 'coverage': 'world'},
+                   {'url': 'https://x.example', 'provider': 'p', 'terms': 'https://t', 'coverage': 'world', 'min_interval_s': 0.2}):
+        try:
+            F.route_source({'app_route': broken})
+        except SystemExit:
+            bad += 1
+    chk(bad == 5, 'a malformed app_route stops the feed (five broken samples)')
     langs = m['langs']
     chk(langs[:1] == ['en'] and len(langs) == len(set(langs)), 'langs start with en, no repeats')
     reg = {x['code']: x for x in m['languages']}
