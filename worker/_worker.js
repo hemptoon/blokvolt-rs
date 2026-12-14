@@ -572,6 +572,14 @@ const lpre = lang => (lang === 'en' || lang === 'ru' ? '/' + lang : '');
 const siteOf = env => String(env.SITE || 'https://www.blokvolt.rs').replace(/\/+$/, '');
 const mailOn = env => env.MAIL_MODE === 'log' || !!env.RESEND_API_KEY;
 const devMode = env => env.MAIL_MODE === 'log';
+// The sign-in address of app-store reviewers (App Review, Google Play): REVIEW_EMAIL and REVIEW_CODE, both Secrets, both
+// needed. This one address gets the fixed six-digit code instead of a random one and never gets mail (it has no
+// mailbox). Everything else — nonce, expiry, attempts, limits — is the same as for any address. null = switched off.
+function reviewLogin(env) {
+  const email = normEmail(env.REVIEW_EMAIL), code = String(env.REVIEW_CODE || '');
+  return email && /^\d{6}$/.test(code) ? { email, code } : null;
+}
+const isReviewAddr = (env, addr) => { const rv = reviewLogin(env); return !!rv && same(String(addr || '').trim().toLowerCase(), rv.email); };
 const replyTo = env => env.MAIL_REPLY_TO || MAIL_REPLY_TO;
 const TOK32 = /^[0-9a-f]{32}$/, TOK64 = /^[0-9a-f]{64}$/;
 // a short key for the rate limits of one address (the address itself is not written to rl)
@@ -794,6 +802,7 @@ async function sendMail(env, m) {
 // or a timeout is tried once more with the same Idempotency-Key, unless `once` (the issues: their loop waits for the next
 // tick instead).
 async function deliver(env, m, once) {
+  if (isReviewAddr(env, m.to)) return { ok: true, status: 200, id: 'review' };          // no mailbox behind it: nothing is sent
   const hdr = m.unsub ? { 'List-Unsubscribe': '<' + m.unsub + '>, <mailto:' + replyTo(env) + '?subject=odjava>', 'List-Unsubscribe-Post': 'List-Unsubscribe=One-Click' } : null;
   if (devMode(env)) {
     const r = await env.DB.prepare('INSERT INTO mail_log (at, to_addr, subject, html, text, kind, hdr) VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7)')
@@ -981,7 +990,8 @@ async function nalogKod(request, env, b, ctx) {
   if (typeof b.t === 'number' && b.t < 1500) return bad('too fast', 429);
   const email = normEmail(b.email);
   if (!email) return bad('email');
-  if (!mailOn(env)) return bad('mail_off', 503);
+  const rv = reviewLogin(env), review = !!rv && same(email, rv.email);   // the reviewers' address: fixed code, no mail
+  if (!review && !mailOn(env)) return bad('mail_off', 503);
   await ensureSchema(env);
   const ip = await ipHash(request, env), mk = await mailKey(email), hour = new Date().toISOString().slice(0, 13);
   if (!(await allow(env, 'nk:' + ip, LIMIT.codeIp)) || !(await allow(env, 'nh:' + mk + ':' + ip + ':' + hour, LIMIT.codeHour)) ||
@@ -990,14 +1000,16 @@ async function nalogKod(request, env, b, ctx) {
   const app = b.app === true, given = app ? String(b.nonce || '') : cookieOf(request, 'bv_n');
   const nonce = TOK32.test(given) ? given : randHex(16);
   // only hashes are stored
-  const lang = langOf(b.lang), code = sixDigits(), link = randHex(32), salt = randHex(16), t = now();
+  const lang = langOf(b.lang), code = review ? rv.code : sixDigits(), link = randHex(32), salt = randHex(16), t = now();
   await env.DB.prepare(`INSERT INTO auth_codes (email, nonce, code_hash, link_hash, salt, exp, tries, at, lang, opt_in)
     VALUES (?1, ?2, ?3, ?4, ?5, ?6, 0, ?7, ?8, ?9)
     ON CONFLICT (email, nonce) DO UPDATE SET code_hash = ?3, link_hash = ?4, salt = ?5, exp = ?6, tries = 0, at = ?7, lang = ?8, opt_in = ?9`)
-    .bind(email, nonce, await sha256(salt + code), await sha256(link), salt, t + CODE_S, t, lang, b.opt_in === true ? 1 : 0).run();
-  // after the answer: the page cannot learn about a failed send (logged; the reader has "Pošaljite ponovo")
-  const m = mailCode(env, lang, email, code, link, 'code-' + (await sha256(salt + link)).slice(0, 40));
-  background(ctx, sendMail(env, m).then(sent => { if (!sent) console.log('mail not sent: code'); }));
+    .bind(email, nonce, await sha256(salt + code), await sha256(link), salt, t + CODE_S, t, lang, b.opt_in === true && !review ? 1 : 0).run();
+  if (!review) {
+    // after the answer: the page cannot learn about a failed send (logged; the reader has "Pošaljite ponovo")
+    const m = mailCode(env, lang, email, code, link, 'code-' + (await sha256(salt + link)).slice(0, 40));
+    background(ctx, sendMail(env, m).then(sent => { if (!sent) console.log('mail not sent: code'); }));
+  }
   return app ? json({ ok: true, nonce }) : jsonC({ ok: true }, [nonceCookie(env, nonce)]);
 }
 

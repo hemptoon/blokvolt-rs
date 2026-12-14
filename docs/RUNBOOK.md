@@ -1739,6 +1739,13 @@ browser.
   clock difference) and answers 401 to anything else; without the secret it answers 503, and Resend retries later.
   A suppression is lifted by hand in the D1 console: `DELETE FROM suppressions WHERE email_hash = '<hex>';` where the
   hex is `printf '%s' 'adresa@example.com' | sha256sum` (the address trimmed and in lower case).
+- `REVIEW_EMAIL` and `REVIEW_CODE` — both **Secrets**, both optional, both needed together: the sign-in address for
+  the reviewers of App Store and Google Play (`appreview@blokvolt.rs`; it has no mailbox and none is needed) and its
+  fixed six-digit code. For this one address `/api/nalog/kod` stores the fixed code instead of a random one and sends
+  nothing; the worker never mails this address (code, welcome, newsletter). Nonce, expiry, five attempts per code and
+  all rate limits stay as for any address. The code is written only in Cloudflare and in the review notes of the two
+  stores, never in the repository. To switch it off remove either secret and redeploy; to change the code, change the
+  secret and the store notes together. Tests: `scripts/qa/nalog_worker_test.mjs`, block "the reviewers' address".
 - Optional: `MAIL_FROM` (default `BlokVolt <obavestenja@mail.blokvolt.com>`), `MAIL_REPLY_TO` (default
   `hello@blokvolt.com`; also the only address the previews and the sender's notices go to), `SITE` (default
   `https://www.blokvolt.rs`), `PREGLED_DAILY_CAP` (newsletter mails per UTC day, default 30; `0` pauses the sending). Never
