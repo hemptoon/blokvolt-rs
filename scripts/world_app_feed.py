@@ -35,6 +35,7 @@ import csv
 import hashlib
 import json
 import os
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -108,6 +109,29 @@ def strict():
     """Previews and CI (BV_WORLD_PREVIEW=1 or BV_APP_FEED_STRICT=1): a fault of the feed stops the build; production goes on
     without the feed (gen_com.py) and the apps keep what they have."""
     return os.environ.get('BV_WORLD_PREVIEW') == '1' or os.environ.get('BV_APP_FEED_STRICT') == '1'
+
+
+def route_source(cfg):
+    """`manifest.route` — where the apps ask for driving routes (navigation on their own map, RUNBOOK 3.52). Data only:
+    the address of a Valhalla-compatible server and its limits, from content/world/config.json `app_route`. No key in the
+    config → no key in the manifest, and the apps open routes in another app as before. The address is never written into
+    the apps (the terms of FOSSGIS recommend exactly that), so changing or removing it here needs no app release."""
+    r = cfg.get('app_route')
+    if r is None:
+        return None
+    cov = r.get('coverage') if isinstance(r, dict) else None
+    ok = (isinstance(r, dict) and re.fullmatch(r'https://[a-z0-9.-]+(/[A-Za-z0-9._/-]*)?', str(r.get('url') or '')) is not None
+          and not str(r.get('url')).endswith('/')
+          and (cov == 'world' or (isinstance(cov, list) and len(cov) > 0 and all(
+              isinstance(b, list) and len(b) == 4 and all(isinstance(v, (int, float)) and not isinstance(v, bool) for v in b)
+              and -180 <= b[0] < b[2] <= 180 and -90 <= b[1] < b[3] <= 90 for b in cov)))
+          and isinstance(r.get('min_interval_s', 2), (int, float)) and r.get('min_interval_s', 2) >= 1
+          and (r.get('max_km') is None or (isinstance(r['max_km'], (int, float)) and r['max_km'] > 0))
+          and isinstance(r.get('langs', []), list) and all(re.fullmatch(r'[a-z]{2}-[A-Z]{2}', str(x)) for x in r.get('langs', []))
+          and str(r.get('provider') or '').strip() != '' and str(r.get('terms') or '').startswith('https://'))
+    if not ok:
+        raise SystemExit('world_app_feed: content/world/config.json app_route is malformed (url, coverage, min_interval_s, max_km, langs, provider, terms)')
+    return {k: r[k] for k in ('url', 'provider', 'terms', 'coverage', 'min_interval_s', 'max_km', 'langs') if r.get(k) is not None}
 
 
 def prune(x):
@@ -489,6 +513,7 @@ def build(G, wc):
             'profiles': {'default': {'kind': 'world'}, 'RS': dict(FULL['RS'], kind='full', bbox=mbbox)},
             'guides': {x['code']: (G.SITE + x['url'] if str(x.get('url', '')).startswith('/') else x.get('url')) for x in G.countries if x.get('url')},
             'counts': {'countries': len(items), 'country_files': len(files['country']), 'routes': len(routes), 'languages': len(langs)},
+            'route': route_source(cfg),
             'files': files, 'links': links(G, langs)}
         manifest = prune(manifest)
         # no clock time anywhere: `build` names the content (every file hash and every field of the manifest), so two

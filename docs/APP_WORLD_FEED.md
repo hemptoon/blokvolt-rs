@@ -52,6 +52,7 @@ east, north]`.
 | `guides` | `{CC: URL}` — web guides of the Balkan countries on blokvolt.com (open in the browser) |
 | `counts` | sizes for a quick look |
 | `files` | `countries, prices, pay, routes, sources, mask_rs, card_prices` → `{path, sha256, bytes}`; `country.<CC>`, `names.<lang>`, `strings.<lang>` → the same per key |
+| `route` | where the apps ask for driving routes (navigation on their own map, since 14.12.2026): `{url, provider, terms, coverage, min_interval_s, max_km, langs}` — a Valhalla-compatible server (`POST {url}/route`, `format: "osrm"`), today the public server of FOSSGIS e.V. under its terms of use (one request per second at most, a User-Agent that names the app, OpenStreetMap attribution with the fixthemap link). `coverage` is `"world"` or frames `[west, south, east, north]`; `langs` — locales the server writes instructions in. From `content/world/config.json` `app_route`; **no key → no navigation in the apps** (routes open in another app). Data only, no secrets |
 | `links` | see §8 |
 
 ## 3. The map (`manifest.map`)

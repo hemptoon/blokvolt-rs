@@ -1328,5 +1328,6 @@
   }
  },
  "widget_api": "https://www.blokvolt.rs/api/svet/vidzet",
- "requests_api": "https://www.blokvolt.rs/api/svet/zahtev"
+ "requests_api": "https://www.blokvolt.rs/api/svet/zahtev",
+ "app_route": {"url": "https://valhalla1.openstreetmap.de", "provider": "FOSSGIS e.V.", "terms": "https://www.fossgis.de/arbeitsgruppen/osm-server/nutzungsbedingungen/", "coverage": "world", "min_interval_s": 2, "max_km": 3000, "langs": ["ar-SA", "bg-BG", "ca-ES", "cs-CZ", "da-DK", "de-DE", "el-GR", "en-AU", "en-GB", "en-US", "es-ES", "et-EE", "fi-FI", "fr-FR", "he-IL", "hi-IN", "hu-HU", "it-IT", "ja-JP", "ko-KR", "mn-MN", "nb-NO", "nl-NL", "pl-PL", "pt-BR", "pt-PT", "ro-RO", "ru-RU", "sk-SK", "sl-SI", "sv-SE", "tr-TR", "uk-UA", "vi-VN", "zh-CN"]}
 }
