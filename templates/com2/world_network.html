@@ -3,6 +3,7 @@
 {% block content %}
 {{ m.tiles(b) }}
 {{ m.paras(b) }}
+{% if cov_part %}<p class="note">{{ cov_part.text }} <a class="lnk" href="{{ cov_part.url }}" rel="nofollow noopener" target="_blank">{{ cov_part.link }}</a></p>{% endif %}
 {% if gnet_link %}<p class="note"><a class="lnk" href="{{ gnet_link }}">{{ S.t_gnet.format(net=net) }}</a></p>{% endif %}
 {{ m.minimap(mini, map_link) }}
 <div class="sec"><div class="sec-head"><h2 id="cities">{{ S.h_cities }}</h2></div>

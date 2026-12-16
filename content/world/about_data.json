@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Base score by the best source type",
-    "Official registry or government open data 70; BlokVolt's own check 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (from All The Places) 40; other 25"
+    "Official registry or government open data 70; BlokVolt's own check 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (from All The Places) 45; a network's own location list in Overture (Denmark so far) 45; other 35"
    ],
    [
     "Independent check",
@@ -22,15 +22,15 @@
    ],
    [
     "Agreement between sources",
-    "+10 when two or more sources agree on the place; +5 more with three or more"
+    "+10 when two or more sources agree on the place; +10 more with three or more"
    ],
    [
     "Freshness",
-    "+10 when the last confirmation is within the last 12 months; −15 when it is older than 3 years"
+    "−15 when the last confirmation is older than 3 years"
    ],
    [
     "Country conflict",
-    "−10 when sources disagree about the country"
+    "At most 20"
    ],
    [
     "Not operational or suspicious coordinates",
@@ -110,7 +110,7 @@
   "conf_rows": [
    [
     "Osnovna ocena prema najboljem tipu izvora",
-    "Zvanični registar ili otvoreni podaci države 70; provera BlokVolt-a 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iz All The Places) 40; ostalo 25"
+    "Zvanični registar ili otvoreni podaci države 70; provera BlokVolt-a 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iz All The Places) 45; lista lokacija same mreže u Overture (zasad Danska) 45; ostalo 35"
    ],
    [
     "Nezavisna provera",
@@ -118,15 +118,15 @@
    ],
    [
     "Slaganje izvora",
-    "+10 kada se dva ili više izvora slažu oko mesta; još +5 kod tri ili više"
+    "+10 kada se dva ili više izvora slažu oko mesta; još +10 kod tri ili više"
    ],
    [
     "Svežina",
-    "+10 kada je poslednja potvrda u poslednjih 12 meseci; −15 kada je starija od 3 godine"
+    "−15 kada je poslednja potvrda starija od 3 godine"
    ],
    [
     "Neslaganje oko države",
-    "−10 kada se izvori ne slažu oko države"
+    "Najviše 20"
    ],
    [
     "Ne radi ili sumnjive koordinate",
@@ -206,7 +206,7 @@
   "conf_rows": [
    [
     "Базовая оценка по лучшему типу источника",
-    "Официальный реестр или государственные открытые данные 70; собственная проверка BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (из All The Places) 40; прочее 25"
+    "Официальный реестр или государственные открытые данные 70; собственная проверка BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (из All The Places) 45; список мест самой сети в Overture (пока Дания) 45; прочее 35"
    ],
    [
     "Независимая проверка",
@@ -214,15 +214,15 @@
    ],
    [
     "Согласие источников",
-    "+10, если два или больше источников сходятся в месте; ещё +5 при трёх и более"
+    "+10, если два или больше источников сходятся в месте; ещё +10 при трёх и более"
    ],
    [
     "Свежесть",
-    "+10, если последнее подтверждение было в последние 12 месяцев; −15, если оно старше 3 лет"
+    "−15, если последнее подтверждение старше 3 лет"
    ],
    [
     "Расхождение по стране",
-    "−10, если источники расходятся в стране"
+    "Не больше 20"
    ],
    [
     "Не работает или подозрительные координаты",

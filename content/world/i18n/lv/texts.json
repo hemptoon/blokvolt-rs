@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Bāzes vērtējums pēc labākā avota veida",
-    "Oficiālais reģistrs vai valsts atvērtie dati 70; BlokVolt pārbaude 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (no All The Places) 40; citi 25"
+    "Oficiālais reģistrs vai valsts atvērtie dati 70; BlokVolt pārbaude 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (no All The Places) 45; paša tīkla vietu saraksts Overture (pagaidām Dānija) 45; citi 35"
    ],
    [
     "Neatkarīga pārbaude",
@@ -22,15 +22,15 @@
    ],
    [
     "Avotu saskaņa",
-    "+10, ja divi vai vairāki avoti sakrīt par vietu; vēl +5, ja sakrīt trīs vai vairāk"
+    "+10, ja divi vai vairāki avoti sakrīt par vietu; vēl +10, ja sakrīt trīs vai vairāk"
    ],
    [
     "Aktualitāte",
-    "+10, ja pēdējais apstiprinājums ir pēdējo 12 mēnešu laikā; −15, ja tas ir vecāks par 3 gadiem"
+    "−15, ja pēdējais apstiprinājums ir vecāks par 3 gadiem"
    ],
    [
     "Valsts neatbilstība",
-    "−10, ja avoti nesakrīt par valsti"
+    "Ne vairāk kā 20"
    ],
    [
     "Nedarbojas vai aizdomīgas koordinātas",

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Grundscore efter den bedste kildetype",
-    "Officielt register eller myndigheders åbne data 70; BlokVolts egen kontrol 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (fra All The Places) 40; andet 25"
+    "Officielt register eller myndigheders åbne data 70; BlokVolts egen kontrol 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (fra All The Places) 45; ladenetværkets egen liste over ladesteder i Overture (indtil videre Danmark) 45; andet 35"
    ],
    [
     "Uafhængig kontrol",
@@ -22,15 +22,15 @@
    ],
    [
     "Enighed mellem kilder",
-    "+10, når to eller flere kilder er enige om stedet; yderligere +5 ved tre eller flere"
+    "+10, når to eller flere kilder er enige om stedet; yderligere +10 ved tre eller flere"
    ],
    [
     "Aktualitet",
-    "+10, når den seneste bekræftelse er fra de sidste 12 måneder; −15, når den er ældre end 3 år"
+    "−15, når den seneste bekræftelse er ældre end 3 år"
    ],
    [
     "Uenighed om land",
-    "−10, når kilderne er uenige om landet"
+    "Højst 20"
    ],
    [
     "Ikke i drift eller tvivlsomme koordinater",

@@ -14,7 +14,7 @@
     "conf_rows": [
       [
         "Základní skóre podle nejlepšího typu zdroje",
-        "Oficiální registr nebo otevřená data státní správy 70; vlastní kontrola BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (z All The Places) 40; ostatní 25"
+        "Oficiální registr nebo otevřená data státní správy 70; vlastní kontrola BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (z All The Places) 45; vlastní seznam míst sítě v Overture (zatím Dánsko) 45; ostatní 35"
       ],
       [
         "Nezávislá kontrola",
@@ -22,15 +22,15 @@
       ],
       [
         "Shoda zdrojů",
-        "+10, pokud se na místě shodují dva nebo více zdrojů; dalších +5 při třech a více"
+        "+10, pokud se na místě shodují dva nebo více zdrojů; dalších +10 při třech a více"
       ],
       [
         "Aktuálnost",
-        "+10, pokud je poslední potvrzení z posledních 12 měsíců; −15, pokud je starší než 3 roky"
+        "−15, pokud je poslední potvrzení starší než 3 roky"
       ],
       [
         "Rozpor v zemi",
-        "−10, pokud se zdroje neshodují v tom, o kterou zemi jde"
+        "Nejvýše 20"
       ],
       [
         "Mimo provoz nebo podezřelé souřadnice",

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Basiswert nach dem besten Quelltyp",
-    "Amtliches Register oder offene Verwaltungsdaten 70; eigene Prüfung von BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (aus All The Places) 40; sonstige 25"
+    "Amtliches Register oder offene Verwaltungsdaten 70; eigene Prüfung von BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (aus All The Places) 45; eigene Standortliste des Ladenetzes in Overture (bisher Dänemark) 45; sonstige 35"
    ],
    [
     "Externe Prüfung",
@@ -22,15 +22,15 @@
    ],
    [
     "Übereinstimmung der Quellen",
-    "+10, wenn zwei oder mehr Quellen beim Standort übereinstimmen; weitere +5 bei drei oder mehr"
+    "+10, wenn zwei oder mehr Quellen beim Standort übereinstimmen; weitere +10 bei drei oder mehr"
    ],
    [
     "Aktualität",
-    "+10, wenn die letzte Bestätigung in den letzten 12 Monaten liegt; −15, wenn sie älter als 3 Jahre ist"
+    "−15, wenn die letzte Bestätigung älter als 3 Jahre ist"
    ],
    [
     "Länderkonflikt",
-    "−10, wenn die Quellen beim Land voneinander abweichen"
+    "Höchstens 20"
    ],
    [
     "Außer Betrieb oder verdächtige Koordinaten",

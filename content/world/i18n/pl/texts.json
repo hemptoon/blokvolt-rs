@@ -14,7 +14,7 @@
     "conf_rows": [
       [
         "Ocena bazowa według najlepszego typu źródła",
-        "Rejestr urzędowy lub otwarte dane publiczne 70; własna weryfikacja BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (z All The Places) 40; inne 25"
+        "Rejestr urzędowy lub otwarte dane publiczne 70; własna weryfikacja BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (z All The Places) 45; lista lokalizacji samej sieci w Overture (na razie Dania) 45; inne 35"
       ],
       [
         "Niezależna weryfikacja",
@@ -22,15 +22,15 @@
       ],
       [
         "Zgodność źródeł",
-        "+10, gdy co najmniej dwa źródła są zgodne co do miejsca; dodatkowo +5 przy trzech lub więcej"
+        "+10, gdy co najmniej dwa źródła są zgodne co do miejsca; dodatkowo +10 przy trzech lub więcej"
       ],
       [
         "Aktualność",
-        "+10, gdy ostatnie potwierdzenie pochodzi z ostatnich 12 miesięcy; −15, gdy jest starsze niż 3 lata"
+        "−15, gdy ostatnie potwierdzenie jest starsze niż 3 lata"
       ],
       [
         "Rozbieżność co do kraju",
-        "−10, gdy źródła podają różne kraje"
+        "Maksymalnie 20"
       ],
       [
         "Punkt nieczynny lub podejrzane współrzędne",

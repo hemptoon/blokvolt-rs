@@ -14,7 +14,7 @@
     "conf_rows": [
       [
         "Bazinis balas pagal geriausią šaltinio tipą",
-        "Oficialus registras arba valstybės atvirieji duomenys 70; BlokVolt patikrinimas 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iš All The Places) 40; kiti 25"
+        "Oficialus registras arba valstybės atvirieji duomenys 70; BlokVolt patikrinimas 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iš All The Places) 45; paties tinklo vietų sąrašas „Overture“ (kol kas Danija) 45; kiti 35"
       ],
       [
         "Nepriklausomas patikrinimas",
@@ -22,15 +22,15 @@
       ],
       [
         "Šaltinių sutapimas",
-        "+10, kai du ar daugiau šaltinių sutampa dėl vietos; dar +5, kai sutampa trys ar daugiau"
+        "+10, kai du ar daugiau šaltinių sutampa dėl vietos; dar +10, kai sutampa trys ar daugiau"
       ],
       [
         "Naujumas",
-        "+10, kai paskutinis patvirtinimas gautas per pastaruosius 12 mėnesių; −15, kai jis senesnis nei 3 metai"
+        "−15, kai paskutinis patvirtinimas senesnis nei 3 metai"
       ],
       [
         "Šalies neatitikimas",
-        "−10, kai šaltiniai nurodo skirtingas šalis"
+        "Ne daugiau kaip 20"
       ],
       [
         "Neveikiantis taškas arba įtartinos koordinatės",

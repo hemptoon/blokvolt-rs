@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Basisscore volgens het beste brontype",
-    "Officieel register of open overheidsdata 70; eigen controle van BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (uit All The Places) 40; overige 25"
+    "Officieel register of open overheidsdata 70; eigen controle van BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (uit All The Places) 45; eigen locatielijst van het netwerk in Overture (voorlopig Denemarken) 45; overige 35"
    ],
    [
     "Onafhankelijke controle",
@@ -22,15 +22,15 @@
    ],
    [
     "Overeenstemming tussen bronnen",
-    "+10 als twee of meer bronnen het over de locatie eens zijn; nog eens +5 bij drie of meer"
+    "+10 als twee of meer bronnen het over de locatie eens zijn; nog eens +10 bij drie of meer"
    ],
    [
     "Actualiteit",
-    "+10 als de laatste bevestiging binnen de afgelopen 12 maanden ligt; −15 als die ouder is dan 3 jaar"
+    "−15 als de laatste bevestiging ouder is dan 3 jaar"
    ],
    [
     "Conflict over het land",
-    "−10 als bronnen het niet eens zijn over het land"
+    "Hoogstens 20"
    ],
    [
     "Niet in bedrijf of verdachte coördinaten",

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Osnovna ocena glede na najboljšo vrsto vira",
-    "Uradni register ali odprti podatki državnih organov 70; lastno preverjanje BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iz All The Places) 40; drugo 25"
+    "Uradni register ali odprti podatki državnih organov 70; lastno preverjanje BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iz All The Places) 45; lastni seznam lokacij omrežja v Overture (za zdaj Danska) 45; drugo 35"
    ],
    [
     "Neodvisno preverjanje",
@@ -22,15 +22,15 @@
    ],
    [
     "Ujemanje virov",
-    "+10, če se dva ali več virov ujemata glede lokacije; še +5 pri treh ali več"
+    "+10, če se dva ali več virov ujemata glede lokacije; še +10 pri treh ali več"
    ],
    [
     "Ažurnost",
-    "+10, če je bila zadnja potrditev v zadnjih 12 mesecih; −15, če je starejša od 3 let"
+    "−15, če je zadnja potrditev starejša od 3 let"
    ],
    [
     "Neskladje glede države",
-    "−10, če se viri ne ujemajo glede države"
+    "Največ 20"
    ],
    [
     "Ne deluje ali sumljive koordinate",

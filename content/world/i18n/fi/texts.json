@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Peruspisteet parhaan lähdetyypin mukaan",
-    "Virallinen rekisteri tai viranomaisten avoin data 70; BlokVoltin oma tarkistus 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (All The Placesista) 40; muut 25"
+    "Virallinen rekisteri tai viranomaisten avoin data 70; BlokVoltin oma tarkistus 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (All The Placesista) 45; latausverkon oma paikkaluettelo Overturessa (toistaiseksi Tanska) 45; muut 35"
    ],
    [
     "Riippumaton tarkistus",
@@ -22,15 +22,15 @@
    ],
    [
     "Lähteiden yhtäpitävyys",
-    "+10, kun kaksi tai useampi lähde on yhtä mieltä latauspaikasta; lisäksi +5, kun lähteitä on kolme tai enemmän"
+    "+10, kun kaksi tai useampi lähde on yhtä mieltä latauspaikasta; lisäksi +10, kun lähteitä on kolme tai enemmän"
    ],
    [
     "Tuoreus",
-    "+10, kun viimeisin vahvistus on viimeisten 12 kuukauden ajalta; −15, kun se on yli 3 vuotta vanha"
+    "−15, kun viimeisin vahvistus on yli 3 vuotta vanha"
    ],
    [
     "Ristiriita maasta",
-    "−10, kun lähteet ovat eri mieltä maasta"
+    "Enintään 20"
    ],
    [
     "Ei käytössä tai epäilyttävät koordinaatit",

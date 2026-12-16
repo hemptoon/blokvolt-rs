@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Puntuación base según el mejor tipo de fuente",
-    "Registro oficial o datos abiertos de la administración 70; comprobación propia de BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (a partir de All The Places) 40; otras 25"
+    "Registro oficial o datos abiertos de la administración 70; comprobación propia de BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (a partir de All The Places) 45; lista de ubicaciones de la propia red en Overture (por ahora Dinamarca) 45; otras 35"
    ],
    [
     "Comprobación independiente",
@@ -22,15 +22,15 @@
    ],
    [
     "Coincidencia entre fuentes",
-    "+10 cuando dos o más fuentes coinciden en la ubicación; +5 más con tres o más"
+    "+10 cuando dos o más fuentes coinciden en la ubicación; +10 más con tres o más"
    ],
    [
     "Actualidad",
-    "+10 cuando la última confirmación es de los últimos 12 meses; −15 cuando tiene más de 3 años"
+    "−15 cuando la última confirmación tiene más de 3 años"
    ],
    [
     "Conflicto de país",
-    "−10 cuando las fuentes no coinciden en el país"
+    "Como máximo 20"
    ],
    [
     "Fuera de servicio o coordenadas dudosas",
