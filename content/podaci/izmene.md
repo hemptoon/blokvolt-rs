@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 13.12.2026
+updated: 16.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-13
+modified: 2026-12-16
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 16. decembar 2026
+
+- Novi vodič [Električni auto za taksi i dostavu](/elektricni-auto-za-taksi-i-dostavu.html): od koje cene kilovat-sata je struja jeftinija od dizela, koliko košta 100 km po vrsti punjenja, domet kombija zimi i ko odbija PDV.
+
 ## 13. decembar 2026
 
 - Novi vodič [Gubici pri punjenju](/javno-punjenje/gubici-pri-punjenju/): koliko struje ne stigne u bateriju na AC i na brzom DC punjaču, zašto zimi više i šta to znači za cenu punjenja po kWh i po minutu.

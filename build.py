@@ -1312,7 +1312,7 @@ VODICI_GROUPS = [
         A('/podaci/osiguranje-elektricnog-automobila/', icon='shield'), A('/podaci/krediti-i-lizing/', icon='coins'),
         A('/podaci/provera-baterije-polovnog-elektricnog-auta/', icon='bolt'),
         A('/podaci/servisi-za-elektricne-automobile/', icon='car'), A('/podaci/rent-a-car-i-car-sharing/', icon='car'),
-        A('/najam-elektricnog-automobila.html', icon='car')]),
+        A('/najam-elektricnog-automobila.html', icon='car'), A('/elektricni-auto-za-taksi-i-dostavu.html', icon='coins')]),
     ('Na putu', [
         A('/javno-punjenje/prvo-punjenje-na-javnom-punjacu/', icon='phone'), A('/javno-punjenje/drzavni-punjaci-orion-aplikacija/', icon='road'), A('/javno-punjenje/punjac-ne-radi-sta-proveriti/', icon='phone'), A('/javno-punjenje/beograd-nis-elektricnim-autom/', icon='road'), A('/javno-punjenje/beograd-novi-sad-subotica-punjaci/', icon='road'), A('/javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/', icon='road'), A('/javno-punjenje/tranzit-madjarska-rumunija-bugarska/', icon='globe2'), A('/javno-punjenje/kako-planirati-put-elektricnim-autom/', icon='road'), A('/javno-punjenje/potrosnja-na-130-i-110-km-h/', icon='car'), A('/javno-punjenje/gubici-pri-punjenju/', icon='bolt'), A('/javno-punjenje/ccs2-type2-chademo-gbt/', icon='plug'), A('/javno-punjenje/sopstveni-type-2-kabl/', icon='plug'), A('/javno-punjenje/zasto-auto-puni-sporo-na-brzom-punjacu/', icon='bolt'), A('/domet-elektricnog-auta-zimi.html', icon='car'), A('/javno-punjenje/predgrevanje-baterije-pred-brzo-punjenje/', icon='bolt'), A('/javno-punjenje/da-li-brzo-punjenje-unistava-bateriju/', icon='bolt'), A('/javno-punjenje/kako-jeftinije-puniti/', icon='coins'), A('/javno-punjenje/punjenje-u-trznim-centrima-i-garazama/', icon='coins'), A('/javno-punjenje/bonton-na-punjacu/', icon='coins'), A('/javno-punjenje/plug-in-hibrid-na-javnom-punjacu/', icon='bolt'), A('/javno-punjenje/cena-punjenja-po-modelu/', icon='car'), A('/podaci/putarina-i-parking/', icon='road'), A('/javno-punjenje/besplatni-punjaci/', icon='gift'),
         A('/javno-punjenje/aplikacije-i-kartice/', icon='phone'), A('/javno-punjenje/region/', icon='globe2'),
@@ -1376,7 +1376,8 @@ CARD_IMG = {
     "/javno-punjenje/sopstveni-type-2-kabl/": "vd-pool-04",
     "/javno-punjenje/bonton-na-punjacu/": "vd-pool-11",
     "/javno-punjenje/potrosnja-na-130-i-110-km-h/": "vd-pool-12",
-    "/javno-punjenje/gubici-pri-punjenju/": "vd-pool-07"
+    "/javno-punjenje/gubici-pri-punjenju/": "vd-pool-07",
+    "/elektricni-auto-za-taksi-i-dostavu": "vd-pool-14"
 }
 
 
