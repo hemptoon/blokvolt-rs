@@ -2590,7 +2590,7 @@ to `main`:
 
 - **Networks from the operators' own listings (DK1, 16.12.2026).** Norlys (Denmark) wrote that its page showed 239 places and 49
   public ones. The base held 1,462 places that Norlys itself publishes in Overture (PinMeTo feed, website norlys.dk), but the
-  Overture records carry no brand, so 230 of them stood on the map without a network and 924 stayed under the threshold 40.
+  Overture records carry no brand, so 229 of them stood on the map without a network and 934 stayed under the threshold 40.
   evdb `scripts/load_overture_networks.py` + `scripts/overture_networks.csv` (country, domain → network) give such a record its
   network; from a feed the company manages itself (PinMeTo, Uberall) it counts like the operator's locator (base 45, access
   public). One rule for every network of a country in the CSV; so far only DK. Denmark: 4,343 → 5,903 places, Norlys 239 →
