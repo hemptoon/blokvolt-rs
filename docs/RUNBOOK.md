@@ -2588,6 +2588,17 @@ to `main`:
   - **No automatic deletion** (only the default rule that aborts unfinished multipart uploads) as long as the weekly upload is
     not automated: old weeks stay in the bucket; Andrei deletes them by hand when he decides.
 
+- **Networks from the operators' own listings (DK1, 16.12.2026).** Norlys (Denmark) wrote that its page showed 239 places and 49
+  public ones. The base held 1,462 places that Norlys itself publishes in Overture (PinMeTo feed, website norlys.dk), but the
+  Overture records carry no brand, so 230 of them stood on the map without a network and 924 stayed under the threshold 40.
+  evdb `scripts/load_overture_networks.py` + `scripts/overture_networks.csv` (country, domain → network) give such a record its
+  network; from a feed the company manages itself (PinMeTo, Uberall) it counts like the operator's locator (base 45, access
+  public). One rule for every network of a country in the CSV; so far only DK. Denmark: 4,343 → 5,903 places, Norlys 239 →
+  1,457, E.ON 276 → 870; no other country changed. A new country = its rows in the CSV after its networks are checked.
+- **Share of a network.** Where the country page says "Open data cover only part of the chargers here", a network page gives no
+  percentage of the country (`world_pages.first_clause`), only the same line with its source: the share of what we show is not
+  a market share there.
+
 ### 3.42 World charging prices of blokvolt.com: index, price pages, map card (G3, since 09.11.2026)
 
 The price layer of the world .com (task G3 of the pool `claude/bvcom_tasks/`): the "European EV Charging Price Index",

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Grundvärde efter bästa källtyp",
-    "Officiellt register eller myndigheters öppna data 70; BlokVolts egen kontroll 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (från All The Places) 40; övriga 25"
+    "Officiellt register eller myndigheters öppna data 70; BlokVolts egen kontroll 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (från All The Places) 45; nätverkets egen platslista i Overture (hittills Danmark) 45; övriga 35"
    ],
    [
     "Oberoende kontroll",
@@ -22,15 +22,15 @@
    ],
    [
     "Överensstämmelse mellan källor",
-    "+10 när två eller fler källor stämmer överens om platsen; ytterligare +5 vid tre eller fler"
+    "+10 när två eller fler källor stämmer överens om platsen; ytterligare +10 vid tre eller fler"
    ],
    [
     "Aktualitet",
-    "+10 när den senaste bekräftelsen ligger inom de senaste 12 månaderna; −15 när den är äldre än 3 år"
+    "−15 när den senaste bekräftelsen är äldre än 3 år"
    ],
    [
     "Landskonflikt",
-    "−10 när källorna inte är överens om landet"
+    "Högst 20"
    ],
    [
     "Ur drift eller misstänkta koordinater",

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Scor de bază după cel mai bun tip de sursă",
-    "Registru oficial sau date deschise guvernamentale 70; verificare proprie BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (din All The Places) 40; altele 25"
+    "Registru oficial sau date deschise guvernamentale 70; verificare proprie BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (din All The Places) 45; lista proprie de locații a rețelei în Overture (deocamdată Danemarca) 45; altele 35"
    ],
    [
     "Verificare independentă",
@@ -22,15 +22,15 @@
    ],
    [
     "Concordanța între surse",
-    "+10 când două sau mai multe surse concordă asupra locului; încă +5 la trei sau mai multe"
+    "+10 când două sau mai multe surse concordă asupra locului; încă +10 la trei sau mai multe"
    ],
    [
     "Actualitate",
-    "+10 când ultima confirmare este din ultimele 12 luni; −15 când este mai veche de 3 ani"
+    "−15 când ultima confirmare este mai veche de 3 ani"
    ],
    [
     "Conflict privind țara",
-    "−10 când sursele indică țări diferite"
+    "Cel mult 20"
    ],
    [
     "Nefuncțional sau coordonate suspecte",

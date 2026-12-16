@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Algne hinne parima allikatüübi järgi",
-    "Ametlik register või riigiasutuse avaandmed 70; BlokVolti enda kontroll 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (All The Placesist) 40; muu 25"
+    "Ametlik register või riigiasutuse avaandmed 70; BlokVolti enda kontroll 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (All The Placesist) 45; laadimisvõrgu enda asukohtade loend Overture'is (praegu Taani) 45; muu 35"
    ],
    [
     "Sõltumatu kontroll",
@@ -22,15 +22,15 @@
    ],
    [
     "Allikate kokkulangevus",
-    "+10, kui kaks või enam allikat on koha osas ühel meelel; kolme või enama allika korral veel +5"
+    "+10, kui kaks või enam allikat on koha osas ühel meelel; kolme või enama allika korral veel +10"
    ],
    [
     "Värskus",
-    "+10, kui viimane kinnitus on viimase 12 kuu jooksul; −15, kui see on vanem kui 3 aastat"
+    "−15, kui viimane kinnitus on vanem kui 3 aastat"
    ],
    [
     "Vastuolu riigi osas",
-    "−10, kui allikad ei ole riigi osas ühel meelel"
+    "Kõige rohkem 20"
    ],
    [
     "Ei tööta või kahtlased koordinaadid",

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Alapérték a legjobb forrástípus szerint",
-    "Hivatalos nyilvántartás vagy kormányzati nyílt adat 70; a BlokVolt saját ellenőrzése 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (az All The Places alapján) 40; egyéb 25"
+    "Hivatalos nyilvántartás vagy kormányzati nyílt adat 70; a BlokVolt saját ellenőrzése 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (az All The Places alapján) 45; a hálózat saját helyszínlistája az Overture-ben (egyelőre Dánia) 45; egyéb 35"
    ],
    [
     "Független ellenőrzés",
@@ -22,15 +22,15 @@
    ],
    [
     "Források egyezése",
-    "+10, ha két vagy több forrás egyezik a helyszínt illetően; további +5 három vagy több forrás esetén"
+    "+10, ha két vagy több forrás egyezik a helyszínt illetően; további +10 három vagy több forrás esetén"
    ],
    [
     "Frissesség",
-    "+10, ha az utolsó megerősítés az elmúlt 12 hónapon belül történt; −15, ha 3 évnél régebbi"
+    "−15, ha az utolsó megerősítés 3 évnél régebbi"
    ],
    [
     "Országeltérés",
-    "−10, ha a források nem egyeznek az ország tekintetében"
+    "Legfeljebb 20"
    ],
    [
     "Nem működik, vagy gyanúsak a koordináták",

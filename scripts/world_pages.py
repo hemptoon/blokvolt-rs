@@ -756,6 +756,21 @@ def net_share(c, l, d, cc):
     return c.pct(l, '<1' if x == 0 and d['stats']['n'] else x)
 
 
+def S_all_net_share():
+    """(language, p_net_share) of the base languages and of every content/world/i18n/<lang>/ — for the selftest."""
+    yield from json.load(open(WORLD / 'strings_pages.json', encoding='utf-8'))['p_net_share'].items()
+    for f in sorted((WORLD / 'i18n').glob('*/strings_pages.json')):
+        v = json.load(open(f, encoding='utf-8')).get('p_net_share')
+        if v:
+            yield f.parent.name, v
+
+
+def first_clause(text):
+    """p_net_share without its second half ("; it is 5% of the public locations …"): every language joins the two halves with
+    a semicolon (Greek: ano teleia); checked in selftest()."""
+    return re.split(r'\s*[;\u00b7\u0387]\s*', text, maxsplit=1)[0] + '.'
+
+
 def render_network(c, p, urls, l):
     d, cc, S, site, N = p['data'], p['cc'], c.S[l], c.site, c.N
     cname, net = N.country(cc, l), N.net_name(p['net'], l)
@@ -765,8 +780,12 @@ def render_network(c, p, urls, l):
     b = common_blocks(c, l, d)
     if d.get('n_all'):   # WORLD2 P4
         totals_first(c, l, b, d['stats'], d['n_all'], nets=True)
-    b['paras'].insert(1, c.t(l, 'p_net_share', n_cities=c.pn(l, d['n_cities'], 'pl_city_in'), share=net_share(c, l, d, cc),
-                             country_u=kw['country_u']))
+    # DK1 (16.12.2026, Norlys): where the open data hold only part of the country's chargers (the "part" line of the country
+    # page) a network's share of what we show is not its share of the country — no percentage there, the "part" line instead
+    cov = city_cov_part(c, l, cc)
+    where = c.t(l, 'p_net_share', n_cities=c.pn(l, d['n_cities'], 'pl_city_in'), share=net_share(c, l, d, cc),
+                country_u=kw['country_u'])
+    b['paras'].insert(1, first_clause(where) if cov else where)
     cities = [dict(name=N.city_name(d['city_info'][str(g)], l),
                    url=site.city(cc, g, l) if site.has_city(cc, g, l) else c.map_url(l, {'grad': g, 'mreza': N.net_slug(p['net'])}),
                    page=site.has_city(cc, g, l), n=c.n(l, n)) for g, n in d['cities']]
@@ -778,7 +797,7 @@ def render_network(c, p, urls, l):
         title=title, h1=title, description=c.t(l, 'd_network', **kw), kick=S['k_network'], cname=cname, net=net,
         crumbs=[(S['nav_hub'], site.hub(l)), (cname, site.country(cc, l))], jsonld=ld(graph), b=b, cities=cities,
         map_link=c.map_url(l, {'zemlja': cc, 'mreza': N.net_slug(p['net'])}, d['center'], d['zoom']), gnet_link=gl,
-        mini=mini(c, p), d=d, data_date=fmt_date(c.lastmod(urls[l]))), 'network',
+        mini=mini(c, p), d=d, cov_part=cov, data_date=fmt_date(c.lastmod(urls[l]))), 'network',
         ups=[{x: site.country(cc, x) for x in LANGS if site.has(cc, x)}])
 
 
@@ -1234,6 +1253,11 @@ def selftest():
     chk(set(S['en']) == set(S['sr']) == set(S['ru']), 'strings: same keys in en/sr/ru')
     bad = [k for k, v in S['sr'].items() if re.search(r'\b(mi|naš|naša|naše|naši|odmah|redakcija)\b|24/7|[А-Яа-я]', re.sub(r'<[^>]+>', '', v), re.I)]
     chk(not bad, f'sr strings: no mi/odmah/24-7/Cyrillic {bad}')
+    # DK1: the first half of p_net_share stands alone in every language, without the share and without a second sentence
+    ns = dict(S_all_net_share())
+    cut = {l: first_clause(v) for l, v in ns.items()}
+    chk(not [l for l, v in cut.items() if '{share}' in v or '{n_cities}' not in v or len(v) < 25 or len(v) > len(ns[l]) - 15],
+        f'p_net_share: the first clause stands alone in {len(cut)} languages')
     chk(not [k for k in S['en'] if k.startswith('t_') and re.search(r'\d', S['en'][k] + S['sr'][k] + S['ru'][k])], 'titles have no digits')
     # state rules on a tiny synthetic bundle
     import tempfile

@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Vlerësimi bazë sipas llojit më të mirë të burimit",
-    "Regjistër zyrtar ose të dhëna të hapura qeveritare 70; kontroll i vetë BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (nga All The Places) 40; të tjera 25"
+    "Regjistër zyrtar ose të dhëna të hapura qeveritare 70; kontroll i vetë BlokVolt 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (nga All The Places) 45; lista e vendeve e vetë rrjetit në Overture (për momentin Danimarka) 45; të tjera 35"
    ],
    [
     "Kontroll i pavarur",
@@ -22,15 +22,15 @@
    ],
    [
     "Përputhja mes burimeve",
-    "+10 kur dy ose më shumë burime përputhen për vendin; +5 të tjera me tre ose më shumë"
+    "+10 kur dy ose më shumë burime përputhen për vendin; +10 të tjera me tre ose më shumë"
    ],
    [
     "Aktualiteti",
-    "+10 kur konfirmimi i fundit është brenda 12 muajve të fundit; −15 kur është më i vjetër se 3 vjet"
+    "−15 kur konfirmimi i fundit është më i vjetër se 3 vjet"
    ],
    [
     "Mospërputhje për vendin",
-    "−10 kur burimet nuk përputhen për vendin"
+    "Më së shumti 20"
    ],
    [
     "Jo funksional ose koordinata të dyshimta",

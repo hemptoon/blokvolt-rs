@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "En iyi kaynak türüne göre temel puan",
-    "Resmi sicil veya kamu açık verisi 70; BlokVolt'un kendi kontrolü 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (All The Places kaynaklı) 40; diğer 25"
+    "Resmi sicil veya kamu açık verisi 70; BlokVolt'un kendi kontrolü 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (All The Places kaynaklı) 45; ağın kendi lokasyon listesi, Overture üzerinden (şimdilik Danimarka) 45; diğer 35"
    ],
    [
     "Bağımsız kontrol",
@@ -22,15 +22,15 @@
    ],
    [
     "Kaynaklar arası uyum",
-    "İki veya daha fazla kaynak lokasyon konusunda uyuşursa +10; üç veya daha fazla kaynakta ek +5"
+    "İki veya daha fazla kaynak lokasyon konusunda uyuşursa +10; üç veya daha fazla kaynakta ek +10"
    ],
    [
     "Güncellik",
-    "Son doğrulama son 12 ay içindeyse +10; 3 yıldan eskiyse −15"
+    "Son doğrulama 3 yıldan eskiyse −15"
    ],
    [
     "Ülke uyuşmazlığı",
-    "Kaynaklar ülke konusunda uyuşmazsa −10"
+    "En fazla 20"
    ],
    [
     "Çalışmıyor veya şüpheli koordinatlar",

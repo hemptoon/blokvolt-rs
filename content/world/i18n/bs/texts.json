@@ -14,7 +14,7 @@
   "conf_rows": [
    [
     "Osnovna ocjena prema najboljem tipu izvora",
-    "Zvanični registar ili otvoreni podaci javnih institucija 70; vlastita provjera BlokVolta 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iz All The Places) 40; ostalo 25"
+    "Zvanični registar ili otvoreni podaci javnih institucija 70; vlastita provjera BlokVolta 65; OpenStreetMap 50; All The Places 45; Open Charge Map 40; Overture (iz All The Places) 45; vlastiti spisak lokacija mreže u Overture (zasad Danska) 45; ostalo 35"
    ],
    [
     "Nezavisna provjera",
@@ -22,15 +22,15 @@
    ],
    [
     "Slaganje izvora",
-    "+10 kada se dva ili više izvora slažu oko lokacije; još +5 kod tri ili više"
+    "+10 kada se dva ili više izvora slažu oko lokacije; još +10 kod tri ili više"
    ],
    [
     "Svježina",
-    "+10 kada je posljednja potvrda iz posljednjih 12 mjeseci; −15 kada je starija od 3 godine"
+    "−15 kada je posljednja potvrda starija od 3 godine"
    ],
    [
     "Neslaganje oko zemlje",
-    "−10 kada se izvori ne slažu oko zemlje"
+    "Najviše 20"
    ],
    [
     "Ne radi ili sumnjive koordinate",

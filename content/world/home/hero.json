@@ -1,7 +1,7 @@
 {
  "about": "Pictures of the first screen of the world home (scripts/world_hero.py, HOME2). Views: centre [lon, lat], MapLibre zoom at 512 px tiles for the picture size w×h; n = places inside the picture.",
- "date": "2026-11-11",
- "places": 383339,
+ "date": "2026-12-16",
+ "places": 384970,
  "formats": [
   "avif",
   "webp"
@@ -16,7 +16,7 @@
     "z": 3.8,
     "w": 1920,
     "h": 1080,
-    "n": 273467
+    "n": 275098
    },
    "t": {
     "c": [
@@ -26,7 +26,7 @@
     "z": 3.08,
     "w": 720,
     "h": 1000,
-    "n": 273896
+    "n": 275527
    }
   },
   "na": {
@@ -60,7 +60,7 @@
     "z": 2.75,
     "w": 1920,
     "h": 1080,
-    "n": 244294
+    "n": 245517
    },
    "t": {
     "c": [
@@ -76,44 +76,44 @@
  },
  "files": {
   "hero-eu-w.avif": {
-   "bytes": 85729,
+   "bytes": 85765,
    "q": 60,
-   "v": "7ae5b1db5d"
+   "v": "1bc7dc691f"
   },
   "hero-eu-w.webp": {
-   "bytes": 118366,
+   "bytes": 118376,
    "q": 82,
-   "v": "da56c61ee6"
+   "v": "75bba8af8c"
   },
   "hero-eu-w-light.avif": {
-   "bytes": 83298,
+   "bytes": 83498,
    "q": 60,
-   "v": "41d9cffa43"
+   "v": "dc870f7935"
   },
   "hero-eu-w-light.webp": {
-   "bytes": 97990,
+   "bytes": 98134,
    "q": 82,
-   "v": "c8c6e9ad44"
+   "v": "1aa4000341"
   },
   "hero-eu-t.avif": {
-   "bytes": 46815,
+   "bytes": 46801,
    "q": 60,
-   "v": "7aef6b468d"
+   "v": "c5b59ddf31"
   },
   "hero-eu-t.webp": {
-   "bytes": 66642,
+   "bytes": 66672,
    "q": 82,
-   "v": "c9f3e665e7"
+   "v": "f4db426771"
   },
   "hero-eu-t-light.avif": {
-   "bytes": 45342,
+   "bytes": 45177,
    "q": 60,
-   "v": "a74c3aca2a"
+   "v": "23b7112ed9"
   },
   "hero-eu-t-light.webp": {
-   "bytes": 54972,
+   "bytes": 54936,
    "q": 82,
-   "v": "ea0e67bb8b"
+   "v": "ad1f5fa117"
   },
   "hero-na-w.avif": {
    "bytes": 43504,
@@ -156,24 +156,24 @@
    "v": "9903d5ee07"
   },
   "hero-ap-w.avif": {
-   "bytes": 55226,
+   "bytes": 55203,
    "q": 60,
-   "v": "00846d56c7"
+   "v": "d361e5b36e"
   },
   "hero-ap-w.webp": {
-   "bytes": 68128,
+   "bytes": 68090,
    "q": 82,
-   "v": "f8663ac4b8"
+   "v": "556d19a9cf"
   },
   "hero-ap-w-light.avif": {
-   "bytes": 58368,
+   "bytes": 58208,
    "q": 60,
-   "v": "3b6c784112"
+   "v": "47aa25f3ba"
   },
   "hero-ap-w-light.webp": {
-   "bytes": 62924,
+   "bytes": 62978,
    "q": 82,
-   "v": "c998af7b8b"
+   "v": "a6ff9dd815"
   },
   "hero-ap-t.avif": {
    "bytes": 17729,
@@ -202,7 +202,7 @@
  },
  "regions": {
   "na": 79217,
-  "eu": 272895,
+  "eu": 274526,
   "ap": 24364,
   "other": 6863
  },
@@ -249,12 +249,12 @@
   "BE": 9773,
   "IT": 9634,
   "SE": 8190,
+  "DK": 5894,
   "AT": 5505,
   "KR": 5319,
   "PT": 5316,
   "FI": 4932,
   "NO": 4453,
-  "DK": 4335,
   "GR": 3909,
   "CN": 3789,
   "AU": 3360,
@@ -278,8 +278,8 @@
   "RO": 929,
   "MY": 794,
   "NZ": 747,
+  "HR": 715,
   "BY": 661,
-  "HR": 659,
   "LU": 603,
   "SI": 476,
   "EG": 453,
@@ -291,7 +291,7 @@
   "LV": 355,
   "VN": 347,
   "KZ": 311,
-  "RS": 301,
+  "RS": 311,
   "ZA": 290,
   "AZ": 284,
   "TH": 276,
@@ -299,7 +299,7 @@
   "GE": 239,
   "IL": 230,
   "CO": 191,
-  "BA": 170,
+  "BA": 172,
   "MX": 167,
   "UY": 165,
   "IR": 161,
@@ -322,8 +322,8 @@
   "PY": 54,
   "ME": 46,
   "JO": 43,
+  "MK": 38,
   "NP": 36,
-  "MK": 34,
   "OM": 29,
   "MT": 26,
   "TN": 25,
@@ -384,8 +384,8 @@
   "WS": 1
  },
  "counts": {
-  "sites": 383339,
-  "public": 317554,
+  "sites": 384970,
+  "public": 319745,
   "countries": 143
  }
 }
