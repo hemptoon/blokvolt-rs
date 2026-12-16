@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 16. decembar 2026
 
+- [Putarina i parking](/podaci/putarina-i-parking/): cene putarine ispravljene prema cenovniku od 1. jula 2026. (Beograd–Niš 1.170 umesto 1.180 RSD) i dodato poskupljenje od oko 4 % od 1. januara 2027.
 - Novi vodič [Električni auto za taksi i dostavu](/elektricni-auto-za-taksi-i-dostavu.html): od koje cene kilovat-sata je struja jeftinija od dizela, koliko košta 100 km po vrsti punjenja, domet kombija zimi i ko odbija PDV.
 
 ## 13. decembar 2026

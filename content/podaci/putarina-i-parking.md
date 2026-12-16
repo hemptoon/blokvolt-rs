@@ -5,12 +5,12 @@ h1: Putarina i parking
 description: Električni automobil ima 10 % popusta na putarinu uz ENP i ne plaća porez na upotrebu. Besplatnog parkinga nema; Novi Sad naplaćuje 500 RSD/h kod punjača.
 kicker: Putarina, parking
 lead: Električni automobil ima popust na putarinu, ali besplatnog parkinga u Beogradu, Novom Sadu i Nišu nema.
-updated: 05.12.2026
+updated: 16.12.2026
 next_check: 05.01.2027
 published: 2026-09-22
-modified: 2026-12-05
+modified: 2026-12-16
 priority: 0.8
-sources: Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | JP Putevi Srbije — ENP (elektronska naplata putarine) :: https://www.putevi-srbije.rs/index.php/sr/enp-elektronska-naplata-putarine | B92, 03.01.2026 — cene putarina 2026 :: https://www.b92.net/biz/srbija/vesti/195630/cena-putarina-srbija-2026-novi-cenovnik/vest | JKP Parking servis Novi Sad — cenovnik usluga (Sl. list Grada Novog Sada 35/26) :: https://parkingns.rs/nacini-placanja/cenovnik-usluga/ | Moj Novi Sad, 29.01.2026 — 500 dinara na sat za električne automobile :: https://www.mojnovisad.com/parking-servis-naplacivace-parkiranje-za-elektricne-automobile-500-dinara-na-sat/ | JKP Parking servis Beograd — zonski sistem :: https://www.parking-servis.co.rs/eng/zonski-sistem-parkiranja | Parking servis Niš — cenovnik :: https://www.nisparking.rs/sr/плаћање/остало/ценовник | Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Grin Auto — cenovnik premije AO po snazi motora (25.04.2024) :: https://www.grinauto.net/cenovnik-premije-osiguranja/
+sources: Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | JP Putevi Srbije — ENP (elektronska naplata putarine) :: https://www.putevi-srbije.rs/index.php/sr/enp-elektronska-naplata-putarine | Novosti (Tanjug), 28.11.2026 — važeće cene i procena cena od 1. januara 2027 :: https://www.novosti.rs/ekonomija/vesti/1675675/nove-cene-putarina-2027-godine-stize-poskupljenje-oko-cetiri-odsto | JP Putevi Srbije — cenovnik putarine (važi od 1. jula 2026) :: https://www.putevi-srbije.rs/index.php/sr/kategorizacija-vozila-cenovnik-putarine | JKP Parking servis Novi Sad — cenovnik usluga (Sl. list Grada Novog Sada 35/26) :: https://parkingns.rs/nacini-placanja/cenovnik-usluga/ | Moj Novi Sad, 29.01.2026 — 500 dinara na sat za električne automobile :: https://www.mojnovisad.com/parking-servis-naplacivace-parkiranje-za-elektricne-automobile-500-dinara-na-sat/ | JKP Parking servis Beograd — zonski sistem :: https://www.parking-servis.co.rs/eng/zonski-sistem-parkiranja | Parking servis Niš — cenovnik :: https://www.nisparking.rs/sr/плаћање/остало/ценовник | Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Grin Auto — cenovnik premije AO po snazi motora (25.04.2024) :: https://www.grinauto.net/cenovnik-premije-osiguranja/
 ---
 <div class="sum" markdown="1">
 - Putarina: **10 %** popusta za električna vozila uz ENP, povrh **6 %** za elektronsku naplatu
@@ -29,7 +29,9 @@ Popust važi za kategorije I–IV i računa se na iznos posle 6 %. Uslov je ugov
 
 Popusti su u Odluci o visini posebne naknade za upotrebu javnog puta (Sl. glasnik 57/2026, na snazi od 1. jula 2026). Popust za električna vozila postoji od 1. januara 2024.
 
-Orijentacione cene za I kategoriju od 1. januara 2026: Beograd–Niš 1.180 RSD, Beograd–Subotica 850, Beograd–Šid 520, Beograd–Preševo 2.060. Posle izmene iz jula 2026. proverite cenovnik Puteva Srbije.
+Cene za I kategoriju po cenovniku od 1. jula 2026: Beograd–Niš 1.170 RSD, Beograd–Novi Sad 340, Beograd–Subotica 850, Beograd–Šid 520, Beograd–Preševo 2.060.
+
+Od 1. januara 2027. putarina poskupljuje za oko 4 %, a naknada za I kategoriju na autoputu je 5,6065 RSD po kilometru. Očekivane cene su oko 1.220 RSD do Niša, 350 do Novog Sada, 880 do Subotice, 540 do Šida i 2.140 do Preševa. To su procene iz medija: cenovnik po naplatnim stanicama do 16. decembra nije objavljen.
 
 </details>
 

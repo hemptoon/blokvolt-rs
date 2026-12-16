@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "43 %", "label": "izbegavanje sudara, Euro NCAP, Renault Twingo"},
+    "brief": [
+      "Dve od pet zvezdica: Renault ugrađuje samo sisteme pomoći koje propisi zahtevaju",
+      "Volkswagen ID. Cross ima četiri zvezdice, a sa dodatnim paketom opreme pet"
+    ]
+  },
+  "en": {
+    "hero": {"value": "43 %", "label": "crash avoidance, Euro NCAP, Renault Twingo"},
+    "brief": [
+      "Two out of five stars: Renault fits only the assistance systems required by law",
+      "The Volkswagen ID. Cross has four stars, or five with an optional equipment package"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "43 %", "label": "предотвращение столкновений, Euro NCAP"},
+    "brief": [
+      "Две звезды из пяти: Renault ставит только системы помощи, которых требует закон",
+      "У Volkswagen ID. Cross четыре звезды, с дополнительным пакетом оборудования — пять"
+    ]
+  }
+}
