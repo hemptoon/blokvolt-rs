@@ -4,14 +4,14 @@ h1: Kako platiti manje na javnom punjaču
 description: Većina javnih punjača u Srbiji naplaćuje minut, a ne kWh. Zašto je najjeftinije puniti od 10–20 % do oko 80 % i birati punjač po snazi auta.
 lead: Kad se plaća minut, kilovat-sat je najjeftiniji dok auto puni najbrže, a to je u donjoj polovini baterije.
 kicker: Vodič
-updated: 05.12.2026
+updated: 17.12.2026
 next_check: 05.01.2027
 path: /javno-punjenje/kako-jeftinije-puniti/
 published: 2026-09-30
-modified: 2026-12-05
+modified: 2026-12-17
 priority: 0.7
 image: vest-punjenje-utikac
-sources: Charge&GO — cene po minutu u aplikaciji, 22.09.2026 :: https://chargego.rs/ | Charge&GO — opšti uslovi od 26.06.2024 (zauzeće: 5 RSD po započetom minutu posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Orion eMobility — aplikacija (cene po minutu, naknada za priključenje, roming), 22.09.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | ADAC, 12.11.2026 — krive brzog punjenja, leto i zima :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC, 07.08.2025 — saveti za brzo punjenje: prazna baterija, deljenje snage, predgrevanje :: https://www.presseportal.de/pm/7849/6092045 | ADAC — kako da baterija duže traje :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-akku-schonen/ | Fastned — brzina punjenja i stanje baterije :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | EVKX.net — kriva punjenja VW ID.3 Pro (MY24–26) :: https://evkx.net/models/volkswagen/id.3/id.3_pro/chargingcurve/ | EV Database — VW ID.3 Pro (MY24–26) :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro | EV Database — Dacia Spring Electric 65 :: https://ev-database.org/car/2127/Dacia-Spring-Electric-65 | InsideEVs — Tesla: LFP baterije puniti do 100 % :: https://insideevs.com/news/557527/tesla-model3-lfp-charging-recommendations/
+sources: Charge&GO — cene po minutu u aplikaciji, 22.09.2026 :: https://chargego.rs/ | Charge&GO — opšti uslovi od 26.06.2024 (zauzeće: 5 RSD po započetom minutu posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Orion eMobility — aplikacija (cene po minutu, naknada za priključenje, roming), 22.09.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | ADAC, 12.11.2026 — krive brzog punjenja, leto i zima :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC, 07.08.2025 — saveti za brzo punjenje: prazna baterija, deljenje snage, predgrevanje :: https://www.presseportal.de/pm/7849/6092045 | ADAC — kako da baterija duže traje :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-akku-schonen/ | Fastned — brzina punjenja i stanje baterije :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | EVKX.net — kriva punjenja VW ID.3 Pro (MY24–26) :: https://evkx.net/models/volkswagen/id.3/id.3_pro/chargingcurve/ | EV Database — VW ID.3 Pro (MY24–26) :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro | EV Database — Dacia Spring Electric 65 :: https://ev-database.org/car/2127/Dacia-Spring-Electric-65 | Volkswagen — saveti za NMC i LFP baterije, garancija :: https://www.volkswagen.de/de/elektromobilitaet/batterie/garantie-lebensdauer.html | BYD Seal — uputstvo za upotrebu, str. 94 i 95 :: https://www.manualslib.com/manual/3362633/Byd-Seal-2023.html?page=95
 ---
 <div class="sum" markdown="1">
 - Charge&GO i Orion naplaćuju **vreme**: minut košta isto i kad auto prima 100 kW i kad prima 20 kW
@@ -80,7 +80,7 @@ Poslednjih 20 % košta više od prvih 40 %.
 <summary>Detalji: 80 % i baterija</summary>
 
 - ADAC savetuje da se auto puni do kraja samo kad je potrebno, a za svakodnevnu vožnju do 80 %. Često brzo punjenje može da skrati vek baterije, pa se za svaki dan preporučuje sporije AC punjenje.
-- Izuzetak su LFP baterije, na primer u Tesli Model 3 RWD. Tesla za njih preporučuje punjenje do 100 % i bar jednom nedeljno do kraja. To se odnosi na punjenje kod kuće, ne na brzi punjač.
+- Izuzetak su LFP baterije, koje se redovno pune do 100 %: BYD to traži bar jednom nedeljno, a Volkswagen savetuje oko svake dve nedelje. Tesla preporučeni limit prikazuje na ekranu auta. To se odnosi na AC punjenje, ne na brzi punjač: [kako da baterija duže traje](/kako-da-baterija-traje.html).
 - Početak punjenja na 50 % može da da slabiju snagu nego prolazak kroz 50 % u jednom punjenju: ID.3 je u ADAC testu tako dobio oko 60 kW umesto oko 100 kW.
 
 </details>

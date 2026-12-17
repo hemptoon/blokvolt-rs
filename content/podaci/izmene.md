@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 16.12.2026
+updated: 17.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-16
+modified: 2026-12-17
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 17. decembar 2026
+
+- Novi vodič [Kako da baterija duže traje](/kako-da-baterija-traje.html): koji modeli imaju LFP, a koji NMC bateriju, do koliko procenata ih puniti i na koliko ostaviti auto koji stoji. U vodiču [Kako platiti manje na javnom punjaču](/javno-punjenje/kako-jeftinije-puniti/) ispravljen je savet za LFP baterije: Tesla preporučeni limit danas prikazuje na ekranu auta.
+
 ## 16. decembar 2026
 
 - [Putarina i parking](/podaci/putarina-i-parking/): cene putarine ispravljene prema cenovniku od 1. jula 2026. (Beograd–Niš 1.170 umesto 1.180 RSD) i dodato poskupljenje od oko 4 % od 1. januara 2027.
