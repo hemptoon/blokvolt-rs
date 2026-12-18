@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 17.12.2026
+updated: 18.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-17
+modified: 2026-12-18
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 18. decembar 2026
+
+- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 18. decembra 2026 — evrodizel 227 RSD, benzin BMB 95 190 RSD (nedelju ranije 232 i 195 RSD).
+
 ## 17. decembar 2026
 
 - Novi vodič [Kako da baterija duže traje](/kako-da-baterija-traje.html): koji modeli imaju LFP, a koji NMC bateriju, do koliko procenata ih puniti i na koliko ostaviti auto koji stoji. U vodiču [Kako platiti manje na javnom punjaču](/javno-punjenje/kako-jeftinije-puniti/) ispravljen je savet za LFP baterije: Tesla preporučeni limit danas prikazuje na ekranu auta.

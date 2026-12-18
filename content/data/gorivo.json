@@ -9,6 +9,7 @@
   "url": "https://www.paragraf.rs/dnevne-vesti/191026/191026-vest7.html"
  },
  "weeks": [
+  {"from": "18.12.2026", "to": "25.12.2026", "dizel": 227, "benzin": 190, "source": "Moj Novi Sad, 18.12.2026", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-25-decembra/"},
   {"from": "11.12.2026", "to": "18.12.2026", "dizel": 232, "benzin": 195, "source": "Moj Novi Sad, 11.12.2026", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-18-decembra/"},
   {"from": "04.12.2026", "to": "11.12.2026", "dizel": 233, "benzin": 198, "source": "Insajder, 04.12.2026 — saopštenje Ministarstva unutrašnje i spoljne trgovine", "url": "https://insajder.net/prenosimo/ministarstvo-unutrasnje-i-spoljne-trgovine-objavilo-nove-cene-goriva-koje-ce-vaziti-do-11-decembra"},
   {"from": "27.11.2026", "to": "04.12.2026", "dizel": 233, "benzin": 201, "source": "Moj Novi Sad, 27.11.2026 — saopštenje Ministarstva unutrašnje i spoljne trgovine", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-4-decembra/"},
