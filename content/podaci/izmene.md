@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 18.12.2026
+updated: 19.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-18
+modified: 2026-12-19
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 19. decembar 2026
+
+- Novi vodič [Garancija na bateriju po markama](/garancija-na-bateriju-po-markama.html): koliko godina i kilometara važi garancija na bateriju kod osam marki, šta znači prag od 70 % i šta proveriti kod polovnog auta. Na stranici [Provera baterije polovnog auta](/podaci/provera-baterije-polovnog-elektricnog-auta/) ispravljena je garancija Hyundaija (8 godina ili 160.000 km umesto 5 godina bez ograničenja kilometraže) i Kie (prag 70 %), a dodati su BYD i MG.
+
 ## 18. decembar 2026
 
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 18. decembra 2026 — evrodizel 227 RSD, benzin BMB 95 190 RSD (nedelju ranije 232 i 195 RSD).
