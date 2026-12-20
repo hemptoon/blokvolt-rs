@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 19.12.2026
+updated: 20.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-19
+modified: 2026-12-20
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 20. decembar 2026
+
+- [Cena struje za domaćinstva](/podaci/tarife-eps/): dodat zahtev EPS-a od 30. novembra za poskupljenje od 21,8 %. Agencija za energetiku još nije odlučila, važe cene od 1. oktobra 2025.
+
 ## 19. decembar 2026
 
 - Novi vodič [Garancija na bateriju po markama](/garancija-na-bateriju-po-markama.html): koliko godina i kilometara važi garancija na bateriju kod osam marki, šta znači prag od 70 % i šta proveriti kod polovnog auta. Na stranici [Provera baterije polovnog auta](/podaci/provera-baterije-polovnog-elektricnog-auta/) ispravljena je garancija Hyundaija (8 godina ili 160.000 km umesto 5 godina bez ograničenja kilometraže) i Kie (prag 70 %), a dodati su BYD i MG.
