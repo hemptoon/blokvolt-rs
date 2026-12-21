@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "68.452 €", "label": "BMW i3 40 xDrive, sa PDV-om"},
+    "brief": [
+      "i3 50 xDrive (469 KS) košta 75.180 € sa PDV-om, po cenovniku od 1. decembra",
+      "Domet do 912 km po WLTP ciklusu važi samo za verziju 50 xDrive"
+    ]
+  },
+  "en": {
+    "hero": {"value": "68.452 €", "label": "BMW i3 40 xDrive, including VAT"},
+    "brief": [
+      "The i3 50 xDrive (469 hp) costs 75.180 € including VAT, price list valid from 1 December",
+      "The range of up to 912 km on the WLTP cycle applies only to the 50 xDrive"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "68.452 €", "label": "BMW i3 40 xDrive, с НДС"},
+    "brief": [
+      "i3 50 xDrive (469 л. с.) стоит 75.180 € с НДС, по прайс-листу от 1 декабря",
+      "Запас хода до 912 км по циклу WLTP относится только к версии 50 xDrive"
+    ]
+  }
+}

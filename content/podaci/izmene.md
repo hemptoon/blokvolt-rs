@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 20.12.2026
+updated: 21.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-20
+modified: 2026-12-21
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 21. decembar 2026
+
+- [Punjenje u regionu](/javno-punjenje/region/): dodato pravilo EU po kome od 1. januara 2027. i stariji javni punjači od 50 kW uz glavne evropske puteve moraju da primaju platnu karticu.
+
 ## 20. decembar 2026
 
 - [Cena struje za domaćinstva](/podaci/tarife-eps/): dodat zahtev EPS-a od 30. novembra za poskupljenje od 21,8 %. Agencija za energetiku još nije odlučila, važe cene od 1. oktobra 2025.

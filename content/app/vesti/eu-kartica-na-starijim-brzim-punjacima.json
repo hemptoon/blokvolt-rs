@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "50 kW", "label": "i više: javni punjači uz glavne evropske puteve"},
+    "brief": [
+      "Od 1. januara 2027. platnu karticu moraju da prime i punjači postavljeni pre aprila 2024",
+      "Pravilo važi u EU, na primer u Hrvatskoj i Mađarskoj; u Srbiji ne važi"
+    ]
+  },
+  "en": {
+    "hero": {"value": "50 kW", "label": "and above: public chargers along main EU roads"},
+    "brief": [
+      "From 1 January 2027 chargers installed before April 2024 must accept a payment card too",
+      "The rule applies in the EU, for example in Croatia and Hungary, but not in Serbia"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "50 кВт", "label": "и выше: публичные зарядки на главных дорогах"},
+    "brief": [
+      "С 1 января 2027 года карту обязаны принимать и зарядки, установленные до апреля 2024 года",
+      "Правило действует в ЕС, например в Хорватии и Венгрии, но не в Сербии"
+    ]
+  }
+}
