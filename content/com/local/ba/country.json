@@ -43,6 +43,7 @@
             "src": "https://www.automobili.ba/mreza-stanica-za-punjenje-elektricnih-automobila-u-bih/", "src_label": "automobili.ba, 03.04.2026."},
  "other_sites": [
   ["Mostar, iza Gradske vijećnice", "2 × 22 kW, Unis telekomunikacije; na otvaranju 2021. besplatno"],
+  ["Banja Luka, TC Delta Planet", "2 × DC 60 kW: 1,50 KM po kWh; 6 × AC 11 kW: 0,70 KM po kWh (stranica tržnog centra, 22.12.2026.)"],
   ["Banja Luka, Banja Luka College", "solarni punjač, dva mjesta; na otvaranju 2023. besplatno"],
   ["Tesla", "prema Teslinom spisku u BiH nema Supercharger lokacija"],
   ["EP HZ HB i Elektroprivreda RS", "javne mreže punjača nisu pronađene"]
@@ -141,12 +142,16 @@
   ["Sarajevo, ulica Kralja Tvrtka", "MOON HYC 50"],
   ["Uz koridor Vc (AC)", "EPBiH: Konjic, Jablanica, Mostar, Visoko, Kakanj, Zenica, Sarajevo"],
   ["Mostar i Međugorje", "EPBiH AC u Mostaru (Adema Buća 34), punjač 2 × 22 kW iza Gradske vijećnice; DC punjač u Međugorju nije pronađen"],
-  ["Neum, Banja Luka – Gradiška, M17 prema moru", "brzi punjač s izvorom nije pronađen"]
+  ["Banja Luka, TC Emporium (Jovana Dučića 25)", "PowerGo (VMR Energy): DC 150 kW, aplikacija PowerGo; cijena nije objavljena"],
+  ["Banja Luka, TC Delta Planet (Bulevar srpske vojske 8), garaža", "2 × DC 60 kW, 1,50 KM po kWh, i 6 × AC 11 kW, 0,70 KM po kWh; aplikacija preko QR koda na licu mjesta. Tržni centar radi od 9 do 21 h"],
+  ["Neum, Gradiška, M17 prema moru", "brzi punjač s izvorom nije pronađen"]
  ],
  "road_srcs": [
   {"label": "Autoceste FBiH i Elektroprivreda BiH — prva DC punionica na A1 (18.02.2022.)", "url": "https://www.jpautoceste.ba/autoceste-fbih-i-elektroprivreda-bih-prva-dc-punionica-za-elektricna-vozila-na-autocesti-a1/", "date": "18.02.2022."},
   {"label": "automobili.ba — MOON otvorio punionicu na koridoru Vc", "url": "https://www.automobili.ba/revolucija-na-koridoru-vc-moon-otvorio-stratesku-punionicu-koja-rjesava-najveci-strah-vozaca-elektricnih-vozila/", "date": "03.06.2026."},
-  {"label": "Porsche Sarajevo — MOON DC 150 kW, Blažuj", "url": "https://www.porschesarajevo.ba/novosti/obavijest-korisnicima-moon-dc-150kw-punjaca", "date": "23.08.2024."}
+  {"label": "Porsche Sarajevo — MOON DC 150 kW, Blažuj", "url": "https://www.porschesarajevo.ba/novosti/obavijest-korisnicima-moon-dc-150kw-punjaca", "date": "23.08.2024."},
+  {"label": "Delta Planet Banja Luka — električni punjači", "url": "https://deltaplanet.ba/info/elektricni-punjaci/", "date": "22.12.2026."},
+  {"label": "VMR Energy — PowerGo punjač 150 kW u TC Emporium, Banja Luka", "url": "https://vmrenergy.com/buducnost-elektricne-mobilnosti-je-stigla-u-banju-luku/", "date": "22.12.2026."}
  ],
  "csv": {"file": "elektricni-automobili-bih.csv", "head": ["godina", "elektricni_putnicki_automobili_eurostat"],
          "rows": [[2021, 75], [2022, 138], [2023, 331], [2024, 509], [2025, 704]]}

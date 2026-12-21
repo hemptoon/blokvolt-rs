@@ -12,7 +12,7 @@ lead: Brzi punjači na koridoru Vc, u Sarajevu i kod Mostara, i dionice na kojim
 card: Brzi punjači na A1 i u Sarajevu, i dionice bez njih.
 related: map, prices, home
 ---
-Brzih punjača u BiH je malo, pa putovanje treba planirati. Na autoputu A1 (koridor Vc) postoje dva DC punjača; u Sarajevu MOON ima brze punjače, a duž koridora Elektroprivreda BiH ima AC punjače u gradovima.
+Brzih punjača u BiH je malo, pa putovanje treba planirati. Na autoputu A1 (koridor Vc) postoje dva DC punjača; u Sarajevu MOON ima brze punjače, u Banjoj Luci su brzi punjači u dva tržna centra, a duž koridora Elektroprivreda BiH ima AC punjače u gradovima.
 
 {{ w.pairs(C.road, 'Gdje', 'Punjač') }}
 

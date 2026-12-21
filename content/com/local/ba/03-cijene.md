@@ -18,7 +18,7 @@ Javno punjenje u BiH tek dobija cijene. Dvije najveće mreže — **Elektroprivr
 
 ## Raspon cijena na tržištu
 
-{{ C.market.text }} Izvor: [{{ C.market.src_label }}]({{ C.market.src }}).
+{{ C.market.text }} Izvor: [{{ C.market.src_label }}]({{ C.market.src }}). Iznad tog raspona je TC Delta Planet u Banjoj Luci: 1,50 KM po kWh na DC i 0,70 KM na AC punjačima ([stranica tržnog centra](https://deltaplanet.ba/info/elektricni-punjaci/), 22.12.2026.).
 
 ## Mreže
 
