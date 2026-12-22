@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 22. decembar 2026
 
+- Novi vodič [Prazan 12V akumulator](/12v-akumulator-elektricni-auto.html): zašto električni auto sa punom baterijom ne kreće, šta za pokretanje kablovima dozvoljavaju BYD, Dacia, Tesla, Volkswagen, Volvo, BMW i Mercedes i koliko u Srbiji košta nov akumulator.
 - [Punjenje u regionu](/javno-punjenje/region/): dodato pravilo EU po kome od 1. januara 2027. i stariji javni punjači od 50 kW uz glavne evropske puteve moraju da primaju platnu karticu.
 
 ## 21. decembar 2026
