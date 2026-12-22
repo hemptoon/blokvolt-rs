@@ -3,7 +3,7 @@ title: U EU od 1. januara kartica i na starijim brzim punjačima
 lead: Od 1. januara 2027. i stariji javni punjači od 50 kW uz glavne evropske puteve moraju da prime platnu karticu, bez registracije.
 description: Od 1. januara 2027. u EU i stariji javni punjači od 50 kW uz mrežu TEN-T moraju da prime platnu karticu. Šta to menja na putu kroz Hrvatsku i Mađarsku.
 date: 21.12.2026
-published: 2026-12-21
+published: 2026-12-22
 tag: region
 image: vest-brza-punionica-austrija
 sources: EUR-Lex — Uredba (EU) 2023/1804 (AFIR), član 5 — rok 1. januar 2027. za punjače od 50 kW i više uz TEN-T mrežu, i za one postavljene pre 13. aprila 2024. :: https://eur-lex.europa.eu/eli/reg/2023/1804/oj/eng | tportal, 06.12.2026 — pravilo važi i u Hrvatskoj, aplikacije i povoljnije tarife ostaju :: https://www.tportal.hr/autozona/clanak/od-1-sijecnja-stize-ogromna-promjena-za-vlasnike-vozila-na-struju-vrijedit-ce-i-u-hrvatskoj-20261206 | Urban City, 23.11.2026 — nacrt zakona u Srbiji predviđa plaćanje bez obavezne registracije :: https://urbancityradio.org/srbija-planira-nova-pravila-za-elektricne-automobile/
