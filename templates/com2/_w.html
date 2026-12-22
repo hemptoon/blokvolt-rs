@@ -50,7 +50,7 @@
 <dt>{{ S.roaming }}</dt><dd>{{ n.roaming }}</dd>
 </dl>
 {% if n.note %}<p class="note">{{ n.note }}</p>{% endif %}
-<p class="src1">{{ S.price_list }}: <a href="{{ n.src }}" rel="noopener nofollow">{{ n.src_label }}</a>{% if n.valid_from %} · {{ S.valid_from }} {{ n.valid_from }}{% endif %} · {{ S.checked|lower }} {{ C.checked }}</p>{{ conf(n) }}
+<p class="src1">{{ S.price_list }}: <a href="{{ n.src }}" rel="noopener nofollow">{{ n.src_label }}</a>{% if n.valid_from %} · {{ S.valid_from }} {{ n.valid_from }}{% endif %} · {{ S.checked|lower }} {{ n.checked or C.checked }}</p>{{ conf(n) }}
 </section>{% endfor %}</div>
 {%- endmacro %}
 

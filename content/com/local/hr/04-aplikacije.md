@@ -30,7 +30,7 @@ Od 13. 4. 2024. u Hrvatskoj, kao i u cijeloj EU, vrijedi Uredba (EU) 2023/1804 o
 
 {{ w.bullets(C.afir) }}
 
-U praksi: na novim brzim punionicama tražite čitač kartica, a na sporijim QR kod. Petrol ima terminale na punionicama, ELEN i Lidl nude plaćanje preko QR koda i weba, a Kaufland preko web-platforme has.to.be. Izvor: [Uredba (EU) 2023/1804]({{ C.afir_src }}).
+U praksi: na novim brzim punionicama tražite čitač kartica, a na sporijim QR kod. Petrol ima terminale na punionicama, kod ELEN-a se može platiti karticom bez registracije (zaseban cjenik od 30. 11. 2026.), Lidl nudi plaćanje preko QR koda i weba, a Kaufland preko web-platforme has.to.be. Izvor: [Uredba (EU) 2023/1804]({{ C.afir_src }}).
 
 ## Prije puta
 

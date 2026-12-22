@@ -45,6 +45,7 @@
  "f_home": "A nyilvános DC töltés és a háztartási áram árának aránya {lo_r} ({lo}) és {hi_r} ({hi}) között volt.",
  "f_mom": "Az előző kiadáshoz ({prev}) képest az európai DC-átlag {d} értékkel változott ({p}).",
  "f_mom_n": "A DC-érték legnagyobb változása ezekben az országokban volt: {list}.",
+ "f_like": "A változás összehasonlítható alapon készült: mindkét hónapban ugyanazok a hálózatok szerepelnek. Az indexbe először bekerült hálózatok és a javított sorok nem számítanak.",
  "f_first": "Ez az első kiadás; a havi változások a következő kiadástól jelennek meg.",
  "f_checkins": "Ebben a hónapban a sofőrök {n} töltőnél fizetett árat erősítettek meg (egy ár akkor számít, ha két egyező bejelentés érkezik).",
  "th_country": "Ország",

@@ -23,7 +23,7 @@ Električni automobil troši oko 17 kWh na 100 km. Uz cijene provjerene {{ C.che
 |---|---|---|
 | Kod kuće noću, HEP tarifni model Bijeli | {{ money(C.power.tariffs[0].allin, 3) }} | oko {{ money(C.power.tariffs[0].allin * 17 * 1.1) }} |
 | Kod kuće, jedinstvena tarifa (Plavi) | {{ money(C.power.tariffs[1].allin, 3) }} | oko {{ money(C.power.tariffs[1].allin * 17 * 1.1) }} |
-| Javna AC punionica (ELEN, izvan autocesta) | 0,35 € | 5,95 € |
+| Javna AC punionica (ELEN izvan autocesta, u aplikaciji) | 0,35 € | 5,95 € |
 | Brza DC punionica do 50 kW (Petrol, registrirani) | 0,47 € | 7,99 € |
 | Ultrabrza punionica (IONITY bez pretplate) | 0,74 € | 12,58 € |
 | Benzin, 6,5 l na 100 km po {{ money(C.fuel.petrol) }} | — | {{ money(6.5 * C.fuel.petrol) }} |

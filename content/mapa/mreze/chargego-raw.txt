@@ -89,3 +89,4 @@
 134|41.99713|21.40559|VERO TAFTALIDZE|bul. M. Teodosij Gologanov br. 76, Skopje,|Skopje|P|ava|CCSd150a,CCSd150a
 135|42.00805|21.36520|Opstina Gjorche Petrov 1|ул. Ѓорче Петров бр.22, 1000, Скопје|Skopje|P|out|T2a11o
 137|42.00816|21.36480|Opstina Gjorche Petrov 2|ул. Ѓорче Петров бр.22, 1000, Скопје|Skopje|P|out|T2a11o
+138|44.75891|19.64504|Spa centar Protić|Obilazni put 43|Šabac|P|ava|T2a22a

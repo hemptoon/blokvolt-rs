@@ -45,6 +45,7 @@
  "f_home": "Publiskā DC uzlāde bija no {lo_r} ({lo}) līdz {hi_r} ({hi}) reizes dārgāka par mājsaimniecību elektroenerģiju.",
  "f_mom": "Salīdzinot ar iepriekšējo izdevumu ({prev}), Eiropas DC vidējā cena mainījās par {d} ({p}).",
  "f_mom_n": "Valstis ar lielāko DC vērtības izmaiņu: {list}.",
+ "f_like": "Izmaiņas ir salīdzināmas: abos mēnešos tie paši tīkli. Pirmo reizi indeksā iekļautie tīkli un labotās rindas netiek ņemtas vērā.",
  "f_first": "Šis ir pirmais izdevums; izmaiņas salīdzinājumā ar iepriekšējo mēnesi būs redzamas no nākamā izdevuma.",
  "f_checkins": "Šomēnes autovadītāji apstiprināja uzlādes stacijās samaksātās cenas: {n} (lai cena tiktu ieskaitīta, vajadzīgi divi sakrītoši ziņojumi).",
  "th_country": "Valsts",

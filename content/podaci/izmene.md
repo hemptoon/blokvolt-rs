@@ -4,13 +4,20 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 24.12.2026
+updated: 25.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-24
+modified: 2026-12-25
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 25. decembar 2026
+
+- [Cene javnog punjenja](/javno-punjenje/): cene mreže Charge&GO ponovo proverene na svim priključcima. OMV Ada Ciganlija poskupela je sa 33,33 na 58,33 RSD/min, a punjači Forma Ideale u Mladenovcu pojeftinili sa 114,17 na 101,67 RSD/min. Na mapi su i novi punjači mreže: OMV Kikinda (DC 60 kW, 58,33 RSD/min), OMV Gornji Milanovac (DC 120 kW, 101,67 RSD/min) i Spa centar Protić u Šapcu (AC 22 kW). Zbog ovih promena je ispravljena računica na stranicama [Kako platiti manje](/javno-punjenje/kako-jeftinije-puniti/) i [Plug-in hibrid na javnom punjaču](/javno-punjenje/plug-in-hibrid-na-javnom-punjacu/).
+- [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): proradio je punjač na naplatnoj stanici Prilipac (A2, smer Preljina–Požega, DC 120 kW, za sada do 60 kW). Radi 28 od 37 punjača, 5 trenutno ne radi, a 4 se priključuju.
+- [Punjenje u regionu](/javno-punjenje/region/) i [Tranzit: Mađarska, Rumunija, Bugarska](/javno-punjenje/tranzit-madjarska-rumunija-bugarska/): dodate cene mreže ELEN u Hrvatskoj za plaćanje karticom bez naloga (od 30. novembra 2026), cene MOL Plugee i Mobiliti u Mađarskoj preuzete su sa sajtova operatora, a za Crnu Goru je dodat spisak stanica Jugopetrola sa punjačem.
+- [Putarina i parking](/podaci/putarina-i-parking/): dodata opšta cena garaže „Obilićev venac“, 150 RSD po započetom satu.
+
 ## 24. decembar 2026
 
 - [Registracija i porezi](/podaci/registracija-i-porezi/): dodati iznosi komunalne takse za Beograd od 1. januara 2027, prema nacrtu gradske odluke (najniži razred 860 umesto 830 RSD). Električni automobil i dalje ne plaća porez na upotrebu vozila.

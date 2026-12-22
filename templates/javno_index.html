@@ -12,7 +12,7 @@
 {% block pagehead %}{% call pagehead('Javno punjenje: cene i mreže', 'Koliko košta punjenje na javnim punjačima u Srbiji i gde je besplatno.') %}<div class="ph-actions"><a class="btn dark" href="/mapa/">{{ ic('map') }}Mapa punjača</a><a class="btn" href="/alati/kalkulator-troskova/">{{ ic('calc') }}Kalkulator troškova</a></div>{% endcall %}{% endblock %}
 {% block content %}
 <div class="stats">
-<div class="stat"><b>{{ n_map }}</b><span>javnih punjača na mapi</span></div>
+<div class="stat"><b>{{ n_map }}</b><span>{{ n_map|pword('javni punjač', 'javna punjača', 'javnih punjača') }} na mapi</span></div>
 {% if kwh_range %}<div class="stat"><b>{{ (kwh_range ~ ' RSD')|fx }}</b><span>po kWh na brzim punjačima, po stvarnim računima</span></div>{% endif %}
 <div class="stat"><b>{{ putevi_run }} od {{ putevi_n }}</b><span>državnih punjača na autoputevima {{ putevi_verb }}, besplatno</span></div>
 </div>

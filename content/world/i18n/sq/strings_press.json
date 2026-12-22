@@ -45,6 +45,7 @@
  "f_home": "Një karikues publik DC kushtoi nga {lo_r} herë ({lo}) deri në {hi_r} herë ({hi}) sa çmimi i energjisë elektrike për familjet.",
  "f_mom": "Krahasuar me botimin e {prev}, mesatarja evropiane DC ndryshoi me {d} ({p}).",
  "f_mom_n": "Vendet me ndryshimin më të madh të vlerës DC: {list}.",
+ "f_like": "Ndryshimi është i krahasueshëm: të njëjtat rrjete në të dy muajt. Rrjetet e përfshira për herë të parë në indeks dhe rreshtat e korrigjuar nuk llogariten.",
  "f_first": "Ky është botimi i parë; ndryshimet nga muaji në muaj fillojnë me botimin e radhës.",
  "f_checkins": "Këtë muaj shoferët konfirmuan çmime të paguara te karikuesit: {n} (që një çmim të llogaritet, nevojiten dy raportime që përputhen).",
  "th_country": "Vendi",

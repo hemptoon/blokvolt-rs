@@ -4,14 +4,14 @@ h1: Kako platiti manje na javnom punjaču
 description: Većina javnih punjača u Srbiji naplaćuje minut, a ne kWh. Zašto je najjeftinije puniti od 10–20 % do oko 80 % i birati punjač po snazi auta.
 lead: Kad se plaća minut, kilovat-sat je najjeftiniji dok auto puni najbrže, a to je u donjoj polovini baterije.
 kicker: Vodič
-updated: 17.12.2026
-next_check: 05.01.2027
+updated: 22.12.2026
+next_check: 22.01.2027
 path: /javno-punjenje/kako-jeftinije-puniti/
 published: 2026-09-30
-modified: 2026-12-17
+modified: 2026-12-22
 priority: 0.7
 image: vest-punjenje-utikac
-sources: Charge&GO — cene po minutu u aplikaciji, 22.09.2026 :: https://chargego.rs/ | Charge&GO — opšti uslovi od 26.06.2024 (zauzeće: 5 RSD po započetom minutu posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Orion eMobility — aplikacija (cene po minutu, naknada za priključenje, roming), 22.09.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | ADAC, 12.11.2026 — krive brzog punjenja, leto i zima :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC, 07.08.2025 — saveti za brzo punjenje: prazna baterija, deljenje snage, predgrevanje :: https://www.presseportal.de/pm/7849/6092045 | ADAC — kako da baterija duže traje :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-akku-schonen/ | Fastned — brzina punjenja i stanje baterije :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | EVKX.net — kriva punjenja VW ID.3 Pro (MY24–26) :: https://evkx.net/models/volkswagen/id.3/id.3_pro/chargingcurve/ | EV Database — VW ID.3 Pro (MY24–26) :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro | EV Database — Dacia Spring Electric 65 :: https://ev-database.org/car/2127/Dacia-Spring-Electric-65 | Volkswagen — saveti za NMC i LFP baterije, garancija :: https://www.volkswagen.de/de/elektromobilitaet/batterie/garantie-lebensdauer.html | BYD Seal — uputstvo za upotrebu, str. 94 i 95 :: https://www.manualslib.com/manual/3362633/Byd-Seal-2023.html?page=95
+sources: Charge&GO — cene po minutu u veb-klijentu mreže, 22.12.2026 :: https://chargego.rs/ | Charge&GO — opšti uslovi od 26.06.2024 (zauzeće: 5 RSD po započetom minutu posle 15 minuta) :: https://chargego.rs/opsti-uslovi/ | Orion eMobility — aplikacija (cene po minutu, naknada za priključenje, roming), 22.09.2026 :: https://oriontelekom.rs/emobility/aplikacija/ | ADAC, 12.11.2026 — krive brzog punjenja, leto i zima :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/schnellladen-langstrecke-ladekurven-2026/ | ADAC, 07.08.2025 — saveti za brzo punjenje: prazna baterija, deljenje snage, predgrevanje :: https://www.presseportal.de/pm/7849/6092045 | ADAC — kako da baterija duže traje :: https://www.adac.de/rund-ums-fahrzeug/elektromobilitaet/laden/elektroauto-akku-schonen/ | Fastned — brzina punjenja i stanje baterije :: https://support.fastnedcharging.com/kb/guide/nl/alles-over-je-laadsnelheid-hINR9JWXDH/Steps/4458462 | EVKX.net — kriva punjenja VW ID.3 Pro (MY24–26) :: https://evkx.net/models/volkswagen/id.3/id.3_pro/chargingcurve/ | EV Database — VW ID.3 Pro (MY24–26) :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro | EV Database — Dacia Spring Electric 65 :: https://ev-database.org/car/2127/Dacia-Spring-Electric-65 | Volkswagen — saveti za NMC i LFP baterije, garancija :: https://www.volkswagen.de/de/elektromobilitaet/batterie/garantie-lebensdauer.html | BYD Seal — uputstvo za upotrebu, str. 94 i 95 :: https://www.manualslib.com/manual/3362633/Byd-Seal-2023.html?page=95
 ---
 <div class="sum" markdown="1">
 - Charge&GO i Orion naplaćuju **vreme**: minut košta isto i kad auto prima 100 kW i kad prima 20 kW
@@ -87,11 +87,11 @@ Poslednjih 20 % košta više od prvih 40 %.
 
 ## Punjač po meri auta
 
-Brži punjač košta više po minutu. Ako ga auto ne koristi, plaćate snagu koju ne dobijate.
+Brži punjač košta više po minutu. Ako auto ne koristi tu snagu, plaćate ono što ne dobijate; ako je koristi, brži punjač je jeftiniji.
 
-- **Auto do 50 kW:** na punjaču od 240 kW (126,67 RSD/min) kWh je oko **152 RSD**, a na DC 50 kW (33,33 RSD/min) oko **44 RSD**.
-- **Dacia Spring** (prosečno 29 kW): oko **262 RSD/kWh** na 240 kW, oko **69 RSD/kWh** na DC 30–50 kW.
-- **Brz auto na sporijem punjaču:** ID.3 od 10 do 80 % na DC 50 kW plaća oko 1.835 RSD za 55 minuta, a na 150 kW oko 2.770 RSD za 24 minuta.
+- **Auto do 50 kW:** na punjaču od 240 kW (126,67 RSD/min) kWh je oko **152 RSD**, a na DC 45–60 kW (58,33 RSD/min) oko **78 RSD**.
+- **Dacia Spring** (prosečno 29 kW): oko **262 RSD/kWh** na 240 kW, oko **80 RSD/kWh** na DC 22–30 kW (33,33 RSD/min).
+- **Brz auto na sporijem punjaču** plaća više i čeka duže: ID.3 od 10 do 80 % na DC 50 kW plaća oko 3.210 RSD za 55 minuta, a na 150 kW oko 2.770 RSD za 24 minuta.
 
 <details markdown="1">
 <summary>Detalji: AC punjač i snaga ugrađenog punjača</summary>

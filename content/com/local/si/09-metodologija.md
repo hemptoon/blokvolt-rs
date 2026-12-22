@@ -25,7 +25,7 @@ BlokVolt je vodnik za polnjenje električnih avtomobilov v Srbiji, v drugih drž
 
 ## Kaj ni bilo preverjeno
 
-Ob zadnjem preverjanju ({{ C.checked }}) se niso naložile strani Statističnega urada (podatki SURS so povzeti po medijih), Energije plus in MOL Plugee. Teh podatkov vodnik ne navaja kot preverjenih.
+Ob preverjanju 5. 12. 2026 se niso naložile strani Statističnega urada; podatki SURS so povzeti po medijih in jih vodnik ne navaja kot preverjene. Cenika MOL Plugee in Energije plus sta bila prebrana 22. 12. 2026.
 
 ## Zemljevid
 

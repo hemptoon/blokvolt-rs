@@ -4,11 +4,11 @@ h1: Najam električnog automobila
 description: Ko u Srbiji iznajmljuje električni automobil, koliko košta nedelja ili mesec, kako se puni auto iz najma i šta pitati pre potpisivanja ugovora.
 lead: Nekoliko dana sa električnim autom iz najma pokaže da li vam odgovara i gde biste ga punili, pre nego što ga kupite.
 kicker: Vodič
-updated: 06.10.2026
-next_check: 05.11.2026
+updated: 22.12.2026
+next_check: 22.01.2027
 path: /najam-elektricnog-automobila.html
 published: 2026-10-06
-modified: 2026-10-06
+modified: 2026-12-22
 priority: 0.7
 image: kljucevi-automobila
 image_alt: Ključevi automobila na stolu
@@ -52,7 +52,7 @@ Nedelja je dovoljna da vidite koliko kilometara stvarno vozite, gde biste punili
 
 ## Punjenje auta iz najma
 
-Javni punjači naplaćuju vreme. Na Charge&GO AC 22 kW sat košta 1.000 RSD, a DC 50 kW na OMV Ada Ciganlija 33,33 RSD po minutu. Kako da kWh bude jeftiniji: [jeftinije javno punjenje](/javno-punjenje/kako-jeftinije-puniti/).
+Javni punjači naplaćuju vreme. Na Charge&GO AC 22 kW sat košta 1.000 RSD, a DC 50 kW na OMV Ada Ciganlija 58,33 RSD po minutu. Kako da kWh bude jeftiniji: [jeftinije javno punjenje](/javno-punjenje/kako-jeftinije-puniti/).
 
 Tesla Supercharger postoji u Beogradu (AVA Shopping Park) i Aleksincu. Pokreće se preko Tesla naloga, pa pitajte čiji je nalog i ko plaća.
 

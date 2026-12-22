@@ -45,6 +45,7 @@
  "f_home": "Verejné DC nabíjanie stálo {lo_r}-násobok ({lo}) až {hi_r}-násobok ({hi}) ceny elektriny pre domácnosti.",
  "f_mom": "V porovnaní s vydaním „{prev}“ sa európsky priemer DC zmenil o {d} ({p}).",
  "f_mom_n": "Krajiny s najväčšou zmenou hodnoty DC: {list}.",
+ "f_like": "Zmena je porovnateľná: v oboch mesiacoch rovnaké siete. Siete zaradené do indexu prvýkrát a opravené riadky sa nepočítajú.",
  "f_first": "Toto je prvé vydanie; medzimesačné zmeny pribudnú od ďalšieho vydania.",
  "f_checkins": "Vodiči tento mesiac potvrdili zaplatené ceny na nabíjacích staniciach, počet: {n} (cena sa započíta až po dvoch zhodných hláseniach).",
  "th_country": "Krajina",

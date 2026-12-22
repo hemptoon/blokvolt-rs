@@ -11,6 +11,8 @@ h1: Električni automobili u Hrvatskoj u brojkama
 lead: Koliko električnih automobila vozi Hrvatskom, koliko se novih prodaje, koji su modeli najprodavaniji i koliko je javnih punionica — iz službenih izvora, s datumom.
 card: Broj vozila od 2021., nove registracije 2026., modeli, županije i punionice po operaterima; CSV za preuzimanje.
 schema: Dataset
+checked: 5. 12. 2026.
+checked_iso: 2026-12-05
 related: map, subsidies, prices
 ---
 {{ w.stats([(num(C.fleet.series[-1][1]), pl(C.fleet.series[-1][1], 'električni osobni automobil', 'električna osobna automobila', 'električnih osobnih automobila') ~ ' krajem 2025. (Eurostat)'),
@@ -56,7 +58,7 @@ Ukupno {{ num(C.counties_2024.total) }} {{ pl(C.counties_2024.total, 'električn
 - **Krajem 2023.** javnih mjesta za punjenje bilo je 1.074: 675 AC i 399 DC ([ACEA]({{ C.charging_stats.acea_2023.src }})).
 - **Ultrabrze punionice:** oko 300 priključaka od 150 kW naviše; Tesla ima {{ C.charging_stats.tesla.list }} {{ pl(C.charging_stats.tesla.list, 'lokaciju', 'lokacije', 'lokacija') }} na svom popisu i, prema Autonetu, {{ C.charging_stats.tesla.spots }} {{ pl(C.charging_stats.tesla.spots, 'mjesto', 'mjesta', 'mjesta') }} za punjenje ([energetika-net.com, {{ C.charging_stats.hpc_2026.date }}]({{ C.charging_stats.hpc_2026.src }}); [Autonet, {{ C.charging_stats.tesla.date }}]({{ C.charging_stats.tesla.src }})).
 
-Zapisi u Registru punionica po vlasniku ({{ C.checked }}):
+Zapisi u Registru punionica po vlasniku (5. 12. 2026.):
 
 {{ w.pairs(C.registry.owners, 'Vlasnik', 'Zapisa') }}
 

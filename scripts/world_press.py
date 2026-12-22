@@ -102,9 +102,50 @@ def load_history():
     return out
 
 
+def restate_prev(month):
+    """The previous month restated with this month's networks (like for like, since 22.12.2026). `index_history/changes.json`
+    {month: {prev, fx, rows: {id: {ac, dc, hpc}}}} names the rows whose price really changed, with the price of the month
+    before, and the exchange rates of that month. A network priced for the first time, a corrected row and a row that has no
+    price any more count as unchanged, so they do not show as a rise or a fall. None = no entry: the plain snapshots are compared."""
+    p = HIST / 'changes.json'
+    ch = json.load(open(p, encoding='utf-8')).get(month) if p.exists() else None
+    if not ch:
+        return None
+    M = WP.Model()
+    by = {r['id']: r for r in M.rows}
+    miss = [i for i in ch['rows'] if i not in by]
+    if miss:
+        raise SystemExit(f'world press: changes.json {month}: unknown rows {miss}')
+    for r in M.rows:
+        old = ch['rows'].get(r['id'])
+        if old:
+            r.update({k: old[k] for k in ('ac', 'dc', 'hpc')})
+        rate = 1 if r['currency'] == 'EUR' else ch['fx'][r['currency']]
+        for k in ('ac', 'dc', 'hpc'):
+            r[k + '_eur'] = None if r[k] is None else r[k] / rate
+        r['has_price'] = any(r[k] is not None for k in ('ac', 'dc', 'hpc'))
+        r['out'] = M.out_reason(r)
+    M.countries = M.compute()
+    r6 = lambda x: None if x is None else round(x, 6)
+    return dict(month=ch['prev'], europe={k: r6(M.europe[k]) for k in ('ac', 'dc', 'hpc')},
+                countries={cc: {'dc': r6(c['cls']['dc']['value'])} for cc, c in sorted(M.countries.items()) if c['indexed']})
+
+
+def compare_with(hist, month):
+    """(month before, its values to compare with): restated like for like when the snapshot has them, else the plain snapshot."""
+    pm = prev_month(hist, month)
+    if not pm:
+        return None, None
+    like = hist[month].get('prev_like')
+    return pm, (like if like and like['month'] == pm else hist[pm])
+
+
 def cmd_snapshot(force=False):
     M = WP.Model()
     s = snapshot_of(M)
+    like = restate_prev(s['month'])
+    if like:
+        s['prev_like'] = like
     HIST.mkdir(parents=True, exist_ok=True)
     p = HIST / f"{s['month']}.json"
     if p.exists() and not force:
@@ -135,7 +176,7 @@ def eur(x, l):
 
 def cents(x, l):
     v = x * 100
-    s = f'{v:+.1f}'
+    s = f'{v:+.1f}' if abs(v) >= 0.05 else '0.0'
     if l != 'en':
         s = s.replace('.', I.reg(l)['dec'] if l not in ('sr', 'ru') else ',')
     return {'en': f'{s} ct', 'sr': f'{s} c', 'ru': f'{s} ц.'}.get(l, f'{s} ct')   # euro cent: "ct" outside sr/ru
@@ -191,9 +232,8 @@ def facts(hist, month, l, names=None):
     rt = sorted(((c['ratio'], cc) for cc, c in s['countries'].items() if c['ratio']))
     if len(rt) >= 2:
         out.append(T('f_home', lo_r=num(rt[0][0], l), lo=names.name(rt[0][1], l), hi_r=num(rt[-1][0], l), hi=names.name(rt[-1][1], l)))
-    pm = prev_month(hist, month)
+    pm, P = compare_with(hist, month)
     if pm:
-        P = hist[pm]
         if E['dc'] and P['europe']['dc']:
             d = E['dc'] - P['europe']['dc']
             out.append(T('f_mom', prev=month_name(pm, l), d=cents(d, l), p=I.reg(l)['pct'].format(x=num(100 * d / P['europe']['dc'], l))))
@@ -204,7 +244,9 @@ def facts(hist, month, l, names=None):
                 ch.append((abs(c['dc'] - pc['dc']), cc, c['dc'] - pc['dc']))
         ch.sort(reverse=True)
         if ch:
-            out.append(T('f_mom_n', list=', '.join(f'{names.name(cc, l)} {cents(d, l)}' for _, cc, d in ch[:3])))
+            out.append(T('f_mom_n', list=', '.join(f'{names.name(cc, l)} {cents(d, l)}' for _, cc, d in ch[:3])).replace('..', '.'))   # "ц." + the full stop
+        if P is not hist[pm]:
+            out.append(T('f_like'))
     else:
         out.append(T('f_first'))
     n = checkins_of(month)
@@ -378,8 +420,7 @@ class Press(WP.R):
 
     def page_issue(self, hist, month):
         s = hist[month]
-        pm = prev_month(hist, month)
-        prev = hist[pm] if pm else None
+        prev = compare_with(hist, month)[1]
         urls = {x: self.issue_url(month, x) for x in LANGS}
         for l in LANGS:
             S = self.S[l]
@@ -485,7 +526,7 @@ def selftest():
         M = WP.Model()
         cur = snapshot_of(M)
         if cur['month'] in hist:
-            a = {k: v for k, v in hist[cur['month']].items() if k != 'frozen'}
+            a = {k: v for k, v in hist[cur['month']].items() if k not in ('frozen', 'prev_like')}
             b = {k: v for k, v in cur.items() if k != 'frozen'}
             if a != b:
                 print(f"NOTE: tariffs.json differs from the frozen {cur['month']} snapshot — the issue keeps the frozen numbers "

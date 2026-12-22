@@ -45,6 +45,7 @@
  "f_home": "En offentlig DC-lader kostede fra {lo_r} gange ({lo}) til {hi_r} gange ({hi}) husstandens elpris.",
  "f_mom": "Sammenlignet med {prev} ændrede det europæiske DC-gennemsnit sig med {d} ({p}).",
  "f_mom_n": "Lande med den største ændring i DC-værdien: {list}.",
+ "f_like": "Ændringen er sammenlignelig: de samme netværk i begge måneder. Netværk, der er nye i indekset, og rettede rækker tæller ikke med.",
  "f_first": "Dette er den første udgave; ændringer fra måned til måned vises fra næste udgave.",
  "f_checkins": "Bilister bekræftede {n} betalte priser ved ladestandere denne måned (en pris tæller først med to ens meldinger).",
  "th_country": "Land",

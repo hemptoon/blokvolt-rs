@@ -45,6 +45,7 @@
  "f_home": "Javni polnilnik DC je stal od {lo_r}-kratnika ({lo}) do {hi_r}-kratnika ({hi}) cene elektrike za gospodinjstva.",
  "f_mom": "V primerjavi z obdobjem {prev} se je evropsko povprečje DC spremenilo za {d} ({p}).",
  "f_mom_n": "Države z največjo spremembo vrednosti DC: {list}.",
+ "f_like": "Sprememba je primerljiva: ista omrežja v obeh mesecih. Omrežja, ki so prvič vključena v indeks, in popravljene vrstice se ne štejejo.",
  "f_first": "To je prva izdaja; mesečne spremembe bodo prikazane od naslednje dalje.",
  "f_checkins": "Cene, ki so jih vozniki ta mesec potrdili na polnilnikih: {n} (da cena šteje, sta potrebni dve ujemajoči se prijavi).",
  "th_country": "Država",

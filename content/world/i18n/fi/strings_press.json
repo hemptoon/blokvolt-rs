@@ -45,6 +45,7 @@
  "f_home": "Julkisen DC-latauksen hinta oli {lo_r}-kertainen ({lo}) – {hi_r}-kertainen ({hi}) kotitalouksien sähköön verrattuna.",
  "f_mom": "Euroopan DC-keskiarvon muutos edelliseen katsaukseen ({prev}) verrattuna: {d} ({p}).",
  "f_mom_n": "Maat, joissa DC-arvo muuttui eniten: {list}.",
+ "f_like": "Muutos on vertailukelpoinen: samat verkostot molempina kuukausina. Ensimmäistä kertaa mukana olevia verkostoja ja korjattuja rivejä ei lasketa.",
  "f_first": "Tämä on ensimmäinen katsaus; kuukausimuutokset alkavat seuraavasta.",
  "f_checkins": "Kuljettajien tässä kuussa vahvistamia latureilla maksettuja hintoja: {n} (hinta lasketaan mukaan vasta kahden yhtäpitävän ilmoituksen jälkeen).",
  "th_country": "Maa",

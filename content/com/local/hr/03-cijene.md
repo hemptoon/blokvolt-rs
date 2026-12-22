@@ -13,16 +13,16 @@ card: Cijene po kWh svih mreža u jednoj tablici, naknade za zauzeće i kako pla
 schema: Article
 related: apps, home, map
 ---
-Sve mreže u Hrvatskoj naplaćuju po kilovatsatu (kWh). Cijene su s PDV-om, osim gdje je naznačeno drukčije. Kod mnogih mreža cijena ovisi o tome jeste li registrirani u njihovoj aplikaciji; ELEN ima posebne, više cijene na autocestama. Tablica je provjerena {{ C.checked }}
+Sve mreže u Hrvatskoj naplaćuju po kilovatsatu (kWh). Cijene su s PDV-om, osim gdje je naznačeno drukčije. Kod mnogih mreža cijena ovisi o tome jeste li registrirani u njihovoj aplikaciji; ELEN ima posebne, više cijene na autocestama i zaseban cjenik za plaćanje karticom bez registracije. Tablica je provjerena {{ C.checked }}
 
 {{ w.price_table() }}
 
 ## Ukratko
 
-- **Najniža objavljena cijena na AC punionici** je 0,33 € (Qelo bez mjesečne naknade), a zatim 0,35 € — ELEN izvan autocesta i Lidl s aplikacijom Lidl Plus.
-- **Brzo DC punjenje do 50 kW** stoji 0,45–0,51 € kod ELEN-a izvan autocesta, Petrola i Kauflanda te 0,45 € kod Lidla s aplikacijom (0,60 € bez nje). Na autocestama ELEN naplaćuje 0,57 €.
-- **Brzo punjenje** (od 50 kW) stoji 0,62 € (Electrip), 0,66–0,73 € (Petrol) i 0,78 € (ELEN na autocestama). IONITY bez pretplate naplaćuje 0,74 €, a s pretplatom Power od 11,99 € mjesečno 0,44 €.
-- **Registracija se isplati**: kod Petrola štedi 4–7 centi po kWh, kod Lidla 5–15 centi, kod MOL-a 10 centi.
+- **Najniža objavljena cijena na AC punionici** je 0,33 € (Qelo bez mjesečne naknade), a zatim 0,35 € — ELEN izvan autocesta (u aplikaciji) i Lidl s aplikacijom Lidl Plus.
+- **Brzo DC punjenje do 50 kW** stoji 0,45–0,51 € kod ELEN-a izvan autocesta, Petrola i Kauflanda te 0,45 € kod Lidla s aplikacijom (0,60 € bez nje). Na autocestama ELEN naplaćuje 0,57 € u aplikaciji i 0,60 € bez registracije.
+- **Brzo punjenje** (od 50 kW) stoji 0,62 € (Electrip), 0,66–0,73 € (Petrol) i 0,78–0,82 € (ELEN na autocestama). IONITY bez pretplate naplaćuje 0,74 €, a s pretplatom Power od 11,99 € mjesečno 0,42 €.
+- **Registracija se isplati**: kod ELEN-a štedi 2–4 centa po kWh, kod Petrola 4–7, kod Lidla 5–15, kod MOL-a 10, a kod Qela 7–19 centi.
 - **Naknada za zauzeće**: ELEN i Petrol naplaćuju svaku minutu nakon isteka slobodnog vremena (40–180 minuta, ovisno o snazi). Auto maknite čim se napuni.
 
 ## Mreže jedna po jedna
@@ -33,7 +33,7 @@ Sve mreže u Hrvatskoj naplaćuju po kilovatsatu (kWh). Cijene su s PDV-om, osim
 
 ## Zašto se ista punionica plaća različito
 
-- **Registracija ili ad hoc.** Bez registracije (terminal za kartice, QR kod, web) mreže naplaćuju više. Od 2024. propisi EU traže da se na svakoj javnoj punionici može platiti bez ugovora — vidi [Aplikacije i kartice]({{ PAGES.apps.path }}).
+- **Registracija ili ad hoc.** Bez registracije (terminal za kartice, QR kod, web) mreže naplaćuju više. ELEN od 30. 11. 2026. ima [cjenik za direktno plaćanje](https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf): karticom, bez korisničkog računa. Od 2024. propisi EU traže da se na svakoj javnoj punionici može platiti bez ugovora — vidi [Aplikacije i kartice]({{ PAGES.apps.path }}).
 - **Autocesta.** ELEN na odmorištima naplaćuje 0,07–0,12 € više po kWh nego u gradu.
 - **Tuđa aplikacija (roaming).** Ista punionica preko aplikacije druge mreže obično je skuplja: ELEN preko Petrolove aplikacije OneCharge stoji 0,56–1,06 €, preko HT-ove espoTs 0,74–1,29 € po kWh.
 - **Snaga.** Brzo punjenje (od 50 kW) je najskuplje. Ako ne žurite, AC punjenje je upola jeftinije, a DC do 50 kW za trećinu.

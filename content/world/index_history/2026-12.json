@@ -1,0 +1,203 @@
+{
+ "v": 1,
+ "month": "2026-12",
+ "tariffs_updated": "2026-12-22",
+ "weights_layer": "2026-11-09",
+ "fx_date": "2026-12-18",
+ "home_period": "2026-S1",
+ "europe": {
+  "ac": 0.500599,
+  "dc": 0.702778,
+  "hpc": 0.776413
+ },
+ "europe_n": {
+  "ac": 24,
+  "dc": 33,
+  "hpc": 19
+ },
+ "networks_indexed": 58,
+ "countries": {
+  "DE": {
+   "ac": 0.494773,
+   "dc": 0.660041,
+   "hpc": 0.748386,
+   "m": {
+    "ac": "w",
+    "dc": "w",
+    "hpc": "w"
+   },
+   "home": 0.362,
+   "home_src": "eurostat",
+   "ratio": 1.823319,
+   "nets": 14,
+   "cover_dc": 0.3451,
+   "n_dc": 8
+  },
+  "ES": {
+   "ac": 0.36,
+   "dc": 0.518749,
+   "hpc": 0.652375,
+   "m": {
+    "ac": "m",
+    "dc": "w",
+    "hpc": "w"
+   },
+   "home": 0.251,
+   "home_src": "eurostat",
+   "ratio": 2.06673,
+   "nets": 7,
+   "cover_dc": 0.2822,
+   "n_dc": 4
+  },
+  "FR": {
+   "ac": 0.433,
+   "dc": 0.527321,
+   "hpc": 0.55,
+   "m": {
+    "ac": "m",
+    "dc": "w",
+    "hpc": "m"
+   },
+   "home": 0.249,
+   "home_src": "eurostat",
+   "ratio": 2.117756,
+   "nets": 10,
+   "cover_dc": 0.1752,
+   "n_dc": 7
+  },
+  "GB": {
+   "ac": 0.753243,
+   "dc": 1.001207,
+   "hpc": 0.997128,
+   "m": {
+    "ac": "w",
+    "dc": "w",
+    "hpc": "w"
+   },
+   "home": 0.3155,
+   "home_src": "ofgem",
+   "ratio": 3.173398,
+   "nets": 10,
+   "cover_dc": 0.4403,
+   "n_dc": 7
+  },
+  "HR": {
+   "ac": 0.41,
+   "dc": 0.63,
+   "hpc": 0.7,
+   "m": {
+    "ac": "m",
+    "dc": "m",
+    "hpc": "m"
+   },
+   "home": 0.182,
+   "home_src": "eurostat",
+   "ratio": 3.461538,
+   "nets": 9,
+   "cover_dc": 0,
+   "n_dc": 8
+  },
+  "IE": {
+   "ac": 0.690986,
+   "dc": 0.811873,
+   "hpc": 0.828788,
+   "m": {
+    "ac": "w",
+    "dc": "w",
+    "hpc": "w"
+   },
+   "home": 0.387,
+   "home_src": "eurostat",
+   "ratio": 2.097863,
+   "nets": 3,
+   "cover_dc": 0.7153,
+   "n_dc": 3
+  },
+  "IT": {
+   "ac": 0.697059,
+   "dc": 0.809452,
+   "hpc": 0.86,
+   "m": {
+    "ac": "w",
+    "dc": "w",
+    "hpc": "m"
+   },
+   "home": 0.314,
+   "home_src": "eurostat",
+   "ratio": 2.577873,
+   "nets": 4,
+   "cover_dc": 0.271,
+   "n_dc": 2
+  },
+  "NL": {
+   "ac": 0.454746,
+   "dc": 0.695829,
+   "hpc": 0.7822,
+   "m": {
+    "ac": "w",
+    "dc": "w",
+    "hpc": "m"
+   },
+   "home": 0.244,
+   "home_src": "eurostat",
+   "ratio": 2.851757,
+   "nets": 2,
+   "cover_dc": 0.1762,
+   "n_dc": 2
+  },
+  "SI": {
+   "ac": 0.419231,
+   "dc": 0.65,
+   "hpc": null,
+   "m": {
+    "ac": "w",
+    "dc": "m",
+    "hpc": null
+   },
+   "home": 0.212,
+   "home_src": "eurostat",
+   "ratio": 3.066038,
+   "nets": 9,
+   "cover_dc": 0.0556,
+   "n_dc": 5
+  }
+ },
+ "frozen": "2026-12-22",
+ "prev_like": {
+  "month": "2026-11",
+  "europe": {
+   "ac": 0.495696,
+   "dc": 0.695282,
+   "hpc": 0.773782
+  },
+  "countries": {
+   "DE": {
+    "dc": 0.660041
+   },
+   "ES": {
+    "dc": 0.518749
+   },
+   "FR": {
+    "dc": 0.526591
+   },
+   "GB": {
+    "dc": 1.004011
+   },
+   "HR": {
+    "dc": 0.63
+   },
+   "IE": {
+    "dc": 0.678027
+   },
+   "IT": {
+    "dc": 0.789178
+   },
+   "NL": {
+    "dc": 0.695829
+   },
+   "SI": {
+    "dc": 0.55
+   }
+  }
+ }
+}

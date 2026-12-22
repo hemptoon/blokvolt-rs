@@ -45,6 +45,7 @@
  "f_home": "Una colonnina DC pubblica è costata da {lo_r} volte ({lo}) a {hi_r} volte ({hi}) il prezzo dell'elettricità domestica.",
  "f_mom": "Rispetto a {prev}, la media DC europea è variata di {d} ({p}).",
  "f_mom_n": "Paesi con la variazione maggiore del valore DC: {list}.",
+ "f_like": "La variazione è a parità di reti: le stesse reti in entrambi i mesi. Le reti inserite per la prima volta e le righe corrette non contano.",
  "f_first": "Questa è la prima edizione; le variazioni mensili partono dalla prossima.",
  "f_checkins": "Questo mese gli automobilisti hanno confermato {n} prezzi pagati alle colonnine (un prezzo conta solo con due segnalazioni coincidenti).",
  "th_country": "Paese",

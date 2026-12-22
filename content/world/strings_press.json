@@ -229,6 +229,11 @@
   "sr": "Zemlje sa najvećom promenom DC vrednosti: {list}.",
   "ru": "Страны с наибольшим изменением цены DC: {list}."
  },
+ "f_like": {
+  "en": "The change is like for like: the same networks in both months. Networks added to the index for the first time and corrected rows do not count.",
+  "sr": "Promena je uporediva: iste mreže u oba meseca. Mreže koje su prvi put ušle u indeks i ispravljeni redovi se ne računaju.",
+  "ru": "Изменение сопоставимое: одни и те же сети в обоих месяцах. Сети, впервые попавшие в индекс, и исправленные строки не учитываются."
+ },
  "f_first": {
   "en": "This is the first issue; month-on-month changes start with the next one.",
   "sr": "Ovo je prvo izdanje; promene iz meseca u mesec prikazuju se od sledećeg.",

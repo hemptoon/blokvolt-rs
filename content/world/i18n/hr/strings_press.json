@@ -45,6 +45,7 @@
  "f_home": "Javno DC punjenje bilo je od {lo_r} puta ({lo}) do {hi_r} puta ({hi}) skuplje od struje u kućanstvu.",
  "f_mom": "U usporedbi s izdanjem „{prev}” europski DC prosjek promijenio se za {d} ({p}).",
  "f_mom_n": "Zemlje s najvećom promjenom DC vrijednosti: {list}.",
+ "f_like": "Promjena je usporediva: iste mreže u oba mjeseca. Mreže koje su prvi put ušle u indeks i ispravljeni redci ne računaju se.",
  "f_first": "Ovo je prvo izdanje; promjene u odnosu na prethodni mjesec prikazuju se od sljedećeg.",
  "f_checkins": "Broj plaćenih cijena koje su vozači ovog mjeseca potvrdili na punjačima: {n} (cijena se uzima u obzir nakon dviju podudarnih prijava).",
  "th_country": "Zemlja",

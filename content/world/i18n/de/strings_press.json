@@ -45,6 +45,7 @@
  "f_home": "Öffentliches DC-Laden kostete das {lo_r}-Fache ({lo}) bis {hi_r}-Fache ({hi}) des Haushaltsstrompreises.",
  "f_mom": "Gegenüber {prev} veränderte sich der europäische DC-Durchschnitt um {d} ({p}).",
  "f_mom_n": "Länder mit der größten Veränderung beim DC-Wert: {list}.",
+ "f_like": "Die Veränderung ist vergleichbar berechnet: dieselben Netze in beiden Monaten. Erstmals aufgenommene Netze und korrigierte Zeilen zählen nicht.",
  "f_first": "Dies ist die erste Ausgabe; Veränderungen zum Vormonat folgen ab der nächsten.",
  "f_checkins": "Fahrende bestätigten in diesem Monat {n} bezahlte Preise an Ladesäulen (ein Preis zählt erst bei zwei übereinstimmenden Meldungen).",
  "th_country": "Land",

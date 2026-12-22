@@ -2322,7 +2322,7 @@ add_url('/javno-punjenje/', '0.9')
 
 render('mapa.html', '/mapa/', M=M, PRICE_SUMMARY=PRICE_SUMMARY, PRICE_DATE=PRICE_DATE, TOWN_GROUPS=TOWN_GROUPS,
        title='Mapa punjača za električne automobile u Srbiji, sa cenama | BlokVolt',
-       description=f"{MAP['n']} javnih punjača u Srbiji na mapi: mreža, snaga, priključci i cena punjenja. Charge&GO, Orion eMobility, besplatni punjači na autoputevima.")
+       description=f"{sr_plural(MAP['n'], 'javni punjač', 'javna punjača', 'javnih punjača')} u Srbiji na mapi: mreža, snaga, priključci i cena punjenja. Charge&GO, Orion eMobility, besplatni punjači na autoputevima.")
 add_url('/mapa/', '0.9')
 
 # ---------------------------------------------------------------- widgets for other sites, docs/RUNBOOK.md 3.40
@@ -2651,7 +2651,7 @@ HOME_GUIDES = [
 card_imgs(HOME_GUIDES)
 render('home.html', '/', HOME_GUIDES=HOME_GUIDES, NEWS_HOME=NEWS[:3], section='', n_auto=len(AUTO_OFFICIAL),
        title='BlokVolt: punjači, cene i firme za električne automobile u Srbiji',
-       description=f"Mapa sa {MAP['n']} javnih punjača i cenama, {sr_plural(len(published), 'firma', 'firme', 'firmi')} za kućni punjač, cene struje i javnog punjenja, subvencije i vodiči za električni auto u Srbiji.")
+       description=f"Mapa sa {sr_plural(MAP['n'], 'javni punjač', 'javna punjača', 'javnih punjača')} i cenama, {sr_plural(len(published), 'firma', 'firme', 'firmi')} za kućni punjač, cene struje i javnog punjenja, subvencije i vodiči za električni auto u Srbiji.")
 add_url('/', '1.0')
 # ---------------------------------------------------------------- advertising: the media kit page (RUNBOOK 3.26)
 # The PDFs (static/za-firme/blokvolt-medija-kit-sr.pdf, -en.pdf) are the printed page: scripts/medija_kit_pdf.py after a build.
@@ -2678,7 +2678,7 @@ render('article.html', '/404.html', crumbs=[], noindex=True, section='',
                                  f'Disallow: /app/\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
 # /llms.txt (llmstxt.org, SEO 26.10.2026): what the site is and its main pages, for AI assistants that read it. Plain facts, no
 # ranking of firms (the same neutrality as the pages, docs/RUNBOOK.md §0).
-_LL = [('Mapa punjača', '/mapa/', f"{MAP['n']} javnih punjača u Srbiji: mreža, snaga, priključci, cena i stanje"),
+_LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javna punjača', 'javnih punjača')} u Srbiji: mreža, snaga, priključci, cena i stanje"),
        ('Punjači po gradovima', '/gradovi/', f"spisak javnih punjača za {sr_plural(len(TOWN_PAGES), 'grad ili mesto', 'grada i mesta', 'gradova i mesta')}"),
        ('Javno punjenje', '/javno-punjenje/', 'cene po mrežama (po minutu i po kWh) i besplatni punjači'),
        ('Firme za kućni punjač', '/firme/', f"registar: {sr_plural(len(published), 'firma', 'firme', 'firmi')}, iste kolone za svaku, sa izvorom i datumom provere"),

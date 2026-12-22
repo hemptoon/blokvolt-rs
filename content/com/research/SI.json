@@ -3,7 +3,7 @@
   "name": "Slovenia",
   "checked": "27.10.2026",
   "currency": "EUR",
-  "summary": "Slovenia's electric car market grew quickly in 2025–2026: battery-electric cars were about 11% of new passenger cars in 2025 and almost 20% in January–September 2026, while Borzen's purchase subsidies of up to €7,800 were oversubscribed by August 2026 and the call was closed on 5 November 2026. Home wallboxes are sold by energy companies, car importers, electrical installers and online shops; several sellers quote prices with basic installation at the reduced 9.5% VAT rate, and a separate Borzen grant covers 55% of the cost up to €1,000 per charging point, with requests already above the 2026 budget. Public charging is led by Petrol and Elektro Ljubljana's Gremo na elektriko network, alongside IONITY, Tesla and MOONcharge; published prices run from €0.22–0.35/kWh for AC and €0.45/kWh for DC at Gremo na elektriko to €0.43–0.73/kWh at IONITY.",
+  "summary": "Slovenia's electric car market grew quickly in 2025–2026: battery-electric cars were about 11% of new passenger cars in 2025 and almost 20% in January–September 2026, while Borzen's purchase subsidies of up to €7,800 were oversubscribed by August 2026 and the call was closed on 5 November 2026. Home wallboxes are sold by energy companies, car importers, electrical installers and online shops; several sellers quote prices with basic installation at the reduced 9.5% VAT rate, and a separate Borzen grant covers 55% of the cost up to €1,000 per charging point, with requests already above the 2026 budget. Public charging is led by Petrol and Elektro Ljubljana's Gremo na elektriko network, alongside IONITY, Tesla and MOONcharge; published prices run from €0.19–0.45/kWh for AC and €0.35–0.70/kWh for DC at Gremo na elektriko, depending on the price zone and registration, to €0.41–0.73/kWh at IONITY.",
   "stats": [
     {
       "label": "New battery-electric cars registered, 2025",
@@ -371,30 +371,46 @@
       "name": "Gremo na elektriko",
       "operator": "Elektro Ljubljana d.d.",
       "app": "Gremo na elektriko (mobile app and web app)",
-      "size": "More than 1,200 charging points across Slovenia (operator site); about 1,000 (Forbes Slovenia, 18.07.2026). 'Eko' charging was available at 67 chargers (Elektro Ljubljana, 13.03.2024).",
+      "size": "More than 1,200 charging points across Slovenia (operator site); about 1,000 (Forbes Slovenia, 18.07.2026).",
       "prices": [
         {
-          "what": "AC up to 22 kW",
-          "price": "0,35 €/kWh",
+          "what": "Zone 1: AC up to 22 kW – registered / not registered",
+          "price": "0,35 €/kWh / 0,45 €/kWh",
           "vat": "incl.",
           "source": "https://www.gremonaelektriko.si/vozniki",
-          "source_date": "prices valid from 01.07.2023 (as shown)",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
           "confidence": "high"
         },
         {
-          "what": "AC 'eko' charging (power reduced at peak times)",
-          "price": "0,22 €/kWh",
+          "what": "Zone 1: DC up to 40 kW – registered / not registered",
+          "price": "0,45 €/kWh / 0,55 €/kWh",
           "vat": "incl.",
           "source": "https://www.gremonaelektriko.si/vozniki",
-          "source_date": "prices valid from 01.07.2023 (as shown)",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
           "confidence": "high"
         },
         {
-          "what": "DC",
-          "price": "0,45 €/kWh",
+          "what": "Zone 1: DC above 40 kW – registered / not registered",
+          "price": "0,55 €/kWh / 0,65 €/kWh",
           "vat": "incl.",
           "source": "https://www.gremonaelektriko.si/vozniki",
-          "source_date": "prices valid from 01.07.2023 (as shown)",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
+          "confidence": "high"
+        },
+        {
+          "what": "Zone 2 – registered / not registered",
+          "price": "AC 0,45 / 0,45; DC up to 40 kW 0,50 / 0,65; DC above 40 kW 0,65 / 0,70 €/kWh; AC 'optimised charging' 0,34 €/kWh for registered users only",
+          "vat": "incl.",
+          "source": "https://www.gremonaelektriko.si/vozniki",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
+          "confidence": "high"
+        },
+        {
+          "what": "Zone 3 – registered / not registered",
+          "price": "AC 0,19 / 0,19; DC up to 40 kW 0,35 / 0,45; DC above 40 kW 0,45 / 0,55 €/kWh",
+          "vat": "incl.",
+          "source": "https://www.gremonaelektriko.si/vozniki",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
           "confidence": "high"
         },
         {
@@ -402,15 +418,15 @@
           "price": "0,50 € (AC); 1,00 € (DC)",
           "vat": "incl.",
           "source": "https://www.gremonaelektriko.si/vozniki",
-          "source_date": "prices valid from 01.07.2023 (as shown)",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
           "confidence": "high"
         },
         {
           "what": "Time surcharge",
-          "price": "0,03 €/min for AC charging over 180 minutes (applied only 06:00–19:00); 0,03 €/min for DC over 60 minutes",
+          "price": "0,03 €/min for AC over 180 minutes (06:00–19:00); 0,03 €/min for DC up to 40 kW over 90 minutes; 0,06 €/min for DC above 40 kW over 60 minutes",
           "vat": "incl.",
           "source": "https://www.gremonaelektriko.si/vozniki",
-          "source_date": "prices valid from 01.07.2023 (as shown)",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
           "confidence": "high"
         }
       ],
@@ -424,28 +440,28 @@
       "size": "More than 100 locations in Slovenia (Petrol website); about 1,100 charging points (Forbes Slovenia, 18.07.2026). Regular, fast and ultra-fast chargers.",
       "prices": [
         {
-          "what": "AC up to 22 kW (registered card users)",
-          "price": "0,39 €/kWh",
-          "vat": "not stated",
-          "source": "https://www.primerjam.si/nasveti/elektricne-polnilnice/cena-polnjenja-elektricnega-avtomobila",
-          "source_date": "no date on page",
-          "confidence": "low"
+          "what": "AC up to 22 kW – registered / not registered",
+          "price": "0,37 €/kWh / 0,41 €/kWh",
+          "vat": "incl.",
+          "source": "https://petrol.si/mobilnost/zasebni-uporabniki/javne-elektricne-polnilnice/cenik-polnjenje-eng",
+          "source_date": "price list valid from 01.11.2025; checked 22.12.2026",
+          "confidence": "high"
         },
         {
-          "what": "DC 22–50 kW (registered card users)",
-          "price": "0,50 €/kWh",
-          "vat": "not stated",
-          "source": "https://www.primerjam.si/nasveti/elektricne-polnilnice/cena-polnjenja-elektricnega-avtomobila",
-          "source_date": "no date on page",
-          "confidence": "low"
+          "what": "DC 22–50 kW – registered / not registered",
+          "price": "0,47 €/kWh / 0,51 €/kWh",
+          "vat": "incl.",
+          "source": "https://petrol.si/mobilnost/zasebni-uporabniki/javne-elektricne-polnilnice/cenik-polnjenje-eng",
+          "source_date": "price list valid from 01.11.2025; checked 22.12.2026",
+          "confidence": "high"
         },
         {
-          "what": "HPC over 50 kW (registered card users)",
-          "price": "0,70 €/kWh",
-          "vat": "not stated",
-          "source": "https://www.primerjam.si/nasveti/elektricne-polnilnice/cena-polnjenja-elektricnega-avtomobila",
-          "source_date": "no date on page",
-          "confidence": "low"
+          "what": "Above 50 kW – registered / not registered",
+          "price": "0,66 €/kWh / 0,73 €/kWh",
+          "vat": "incl.",
+          "source": "https://petrol.si/mobilnost/zasebni-uporabniki/javne-elektricne-polnilnice/cenik-polnjenje-eng",
+          "source_date": "price list valid from 01.11.2025; checked 22.12.2026",
+          "confidence": "high"
         },
         {
           "what": "Offer for customers of Petrol home electricity",
@@ -470,7 +486,7 @@
           "price": "0.73 €/kWh",
           "vat": "incl.",
           "source": "https://www.ionity.eu/subscriptions",
-          "source_date": "no date on page; checked 23.09.2026",
+          "source_date": "no date on page; checked 22.12.2026",
           "confidence": "high"
         },
         {
@@ -478,23 +494,23 @@
           "price": "0.69 €/kWh",
           "vat": "incl.",
           "source": "https://www.ionity.eu/subscriptions",
-          "source_date": "no date on page; checked 23.09.2026",
+          "source_date": "no date on page; checked 22.12.2026",
           "confidence": "high"
         },
         {
-          "what": "'Motion' subscription (5.99 € per month)",
-          "price": "0.54 €/kWh",
+          "what": "'Motion' subscription: 5.99 € per month / yearly plan",
+          "price": "0.52 €/kWh / 0.54 €/kWh",
           "vat": "incl.",
           "source": "https://www.ionity.eu/subscriptions",
-          "source_date": "no date on page; checked 23.09.2026",
+          "source_date": "no date on page; checked 22.12.2026",
           "confidence": "high"
         },
         {
-          "what": "'Power' subscription (11.99 € per month)",
-          "price": "0.43 €/kWh",
+          "what": "'Power' subscription: 11.99 € per month / yearly plan",
+          "price": "0.41 €/kWh / 0.43 €/kWh",
           "vat": "incl.",
           "source": "https://www.ionity.eu/subscriptions",
-          "source_date": "no date on page; checked 23.09.2026",
+          "source_date": "no date on page; checked 22.12.2026",
           "confidence": "high"
         },
         {
@@ -502,7 +518,7 @@
           "price": "Motion 59.99 € per year (49.99 € discounted); Power 119.99 € per year (99.99 € discounted)",
           "vat": "incl.",
           "source": "https://www.ionity.eu/subscriptions",
-          "source_date": "no date on page; checked 23.09.2026",
+          "source_date": "no date on page; checked 22.12.2026",
           "confidence": "high"
         }
       ],
@@ -542,15 +558,39 @@
       "size": "Not stated; roaming access to Gremo na elektriko, MegaTel, Petrol, eFrend and IONITY Slovenija chargers",
       "prices": [
         {
-          "what": "Charging price",
-          "price": "Not shown on the page; billed per kWh with a base rate for the first 180 minutes (AC) or 60 minutes (DC), then additional fees",
-          "vat": "not stated",
-          "source": "https://www.moon-energija.si/podjetja/produkti/moon-charge",
-          "source_date": "no date on page (© 2026); checked 23.09.2026",
+          "what": "Own chargers, in the app: AC / DC up to 50 kW / above 50 kW",
+          "price": "0,35 / 0,45 / 0,65 €/kWh",
+          "vat": "incl.",
+          "source": "https://www.moon-energija.si/dam/files/760dc43fb16479c897c90180e041421651fba6d3/04677b1f280dc5e6bf7781ae911c78f7/7bd49d67-f82b-4ee9-a630-ddaabd713dcf/Cenik-polnjenja-MOON-charge-12-2026.pdf",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
+          "confidence": "high"
+        },
+        {
+          "what": "Own chargers, by card or QR code: AC / DC up to 50 kW / above 50 kW",
+          "price": "0,50 / 0,55 / 0,75 €/kWh",
+          "vat": "incl.",
+          "source": "https://www.moon-energija.si/dam/files/760dc43fb16479c897c90180e041421651fba6d3/04677b1f280dc5e6bf7781ae911c78f7/7bd49d67-f82b-4ee9-a630-ddaabd713dcf/Cenik-polnjenja-MOON-charge-12-2026.pdf",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
+          "confidence": "high"
+        },
+        {
+          "what": "Session fee in the app",
+          "price": "0,50 € (AC); 1,00 € (DC)",
+          "vat": "incl.",
+          "source": "https://www.moon-energija.si/dam/files/760dc43fb16479c897c90180e041421651fba6d3/04677b1f280dc5e6bf7781ae911c78f7/7bd49d67-f82b-4ee9-a630-ddaabd713dcf/Cenik-polnjenja-MOON-charge-12-2026.pdf",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
+          "confidence": "high"
+        },
+        {
+          "what": "Time surcharge",
+          "price": "0,025 €/min for AC over 180 minutes (06:00–22:00); 0,25 €/min for DC over 60 minutes",
+          "vat": "incl.",
+          "source": "https://www.moon-energija.si/dam/files/760dc43fb16479c897c90180e041421651fba6d3/04677b1f280dc5e6bf7781ae911c78f7/7bd49d67-f82b-4ee9-a630-ddaabd713dcf/Cenik-polnjenja-MOON-charge-12-2026.pdf",
+          "source_date": "price list valid from 01.12.2026; checked 22.12.2026",
           "confidence": "high"
         }
       ],
-      "payment": "Visa or Mastercard in the app; monthly invoice with the Porsche Group Card for businesses.",
+      "payment": "Visa or Mastercard in the app; by card or QR code at a higher price; monthly invoice with the Porsche Group Card for businesses.",
       "url": "https://www.moon-energija.si/podjetja/produkti/moon-charge"
     },
     {
@@ -846,12 +886,11 @@
     "No exact count of battery-electric cars on the road was found; only a rounded figure (about 24,000, source not named) and a 2% fleet share.",
     "2025 sales conflict: Forbes Slovenia (18.07.2026) says 2,700 new electric vehicles were sold in 2025, while AMZS, SURS-based and Eurostat-based reports give about 6,400 battery-electric cars; the Forbes figure was not used.",
     "Public charging counts differ by dataset: EAFO (about 2,545 in December 2025, over 3,000 by mid-2026) versus the official register as mapped by DeMS (over 4,600 points in August 2026).",
-    "Petrol's public-charging price list did not render; Petrol per-kWh prices come from an undated comparison site and are unverified.",
-    "The Gremo na elektriko PDF price list is blocked by robots.txt; prices were taken from the operator's 'Vozniki' page (valid from 1.7.2023).",
+    "The Gremo na elektriko PDF price list is blocked by robots.txt; prices were taken from the operator's 'Vozniki' page (valid from 1.12.2026).",
     "Energija plus (energijaplus.si and polnilnepostaje.energijaplus.si) returned server errors; its home-charger offer and public-charging prices were not verified (a copy on a third-party domain was not used).",
     "The MOL Plugee Slovenia site (molplugee.si) timed out; MOL's network size and prices in Slovenia are unverified.",
     "Eleport is named as an operator by Forbes Slovenia, but eleport.com shows no Slovenia-specific data.",
-    "Tesla Supercharger and MOONcharge per-kWh prices are not shown on the reachable pages; IONITY, Tesla and MOONcharge station counts in Slovenia were not found.",
+    "Tesla Supercharger per-kWh prices are not shown on the reachable pages; IONITY, Tesla and MOONcharge station counts in Slovenia were not found.",
     "Motorway (DARS / TEN-T) charging coverage and Slovenia's AFIR target attainment figures were not found on a reachable page.",
     "Borzen's call pages for JP SUB-EV26 and JP SZPI 2026 were read on 05.12.2026; the text of the conclusion notice of JP SUB-EV26 (05.11.2026) was not read, so its stated reason is not known.",
     "No official source was found confirming whether any household electricity price regulation applies in 2026 (the last decree ended on 28.2.2025).",

@@ -1,7 +1,7 @@
 {
  "cc": "HR",
- "checked": "5. 12. 2026.",
- "checked_iso": "2026-12-05",
+ "checked": "22. 12. 2026.",
+ "checked_iso": "2026-12-22",
  "slugs": {
   "prices": "cijene/"
  },
@@ -282,7 +282,7 @@
     "android": "https://play.google.com/store/apps/details?id=hr.hep.elen"
    },
    "card": "RFID kartice samo za tvrtke, uz ugovor.",
-   "adhoc": "Aplikacija ELEN ili web My ELEN: skenirate QR kod na priključku i platite bankovnom karticom. Banka privremeno rezervira 33 € (AC) ili 53 € (DC), a naplaćuje se samo potrošeno.",
+   "adhoc": "Direktno plaćanje bankovnom karticom, po zasebnom cjeniku od 30. 11. 2026. (2–4 centa po kWh skuplje nego u aplikaciji). U aplikaciji ELEN ili na webu My ELEN skenirate QR kod na priključku; banka privremeno rezervira 33 € (AC) ili 53 € (DC), a naplaćuje se samo potrošeno.",
    "roaming": "Roaming na ELEN punionicama uvodi se postupno. Preko Petrolove aplikacije OneCharge ELEN stoji 0,56 / 0,78 / 1,06 €/kWh, preko HT-ove aplikacije espoTs 0,74–1,29 €/kWh.",
    "prices": [
     {
@@ -291,7 +291,7 @@
      "hi": 22.1,
      "power": "do 22,1 kW",
      "v": 0.35,
-     "cond": "izvan autocesta"
+     "cond": "izvan autocesta, u aplikaciji"
     },
     {
      "seg": "DC",
@@ -299,7 +299,7 @@
      "hi": 50,
      "power": "22,2–50 kW",
      "v": 0.45,
-     "cond": "izvan autocesta"
+     "cond": "izvan autocesta, u aplikaciji"
     },
     {
      "seg": "AC",
@@ -307,7 +307,7 @@
      "hi": 22.1,
      "power": "do 22,1 kW",
      "v": 0.42,
-     "cond": "na autocestama"
+     "cond": "na autocestama, u aplikaciji"
     },
     {
      "seg": "DC",
@@ -315,7 +315,7 @@
      "hi": 50,
      "power": "22,2–50 kW",
      "v": 0.57,
-     "cond": "na autocestama"
+     "cond": "na autocestama, u aplikaciji"
     },
     {
      "seg": "HPC",
@@ -323,18 +323,58 @@
      "hi": 1000,
      "power": "iznad 50 kW",
      "v": 0.78,
-     "cond": "na autocestama"
+     "cond": "na autocestama, u aplikaciji"
+    },
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22.1,
+     "power": "do 22,1 kW",
+     "v": 0.37,
+     "cond": "izvan autocesta, bez registracije"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.2,
+     "hi": 50,
+     "power": "22,2–50 kW",
+     "v": 0.48,
+     "cond": "izvan autocesta, bez registracije"
+    },
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22.1,
+     "power": "do 22,1 kW",
+     "v": 0.44,
+     "cond": "na autocestama, bez registracije"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.2,
+     "hi": 50,
+     "power": "22,2–50 kW",
+     "v": 0.6,
+     "cond": "na autocestama, bez registracije"
+    },
+    {
+     "seg": "HPC",
+     "lo": 50.1,
+     "hi": 1000,
+     "power": "iznad 50 kW",
+     "v": 0.82,
+     "cond": "na autocestama, bez registracije"
     }
    ],
    "fees": [
     "Izvan autocesta 0,06 €/min nakon 180 min na AC i nakon 60 min na DC.",
     "Na autocestama 0,14 €/min nakon 180 min (AC), 60 min (DC do 50 kW) i 45 min (iznad 50 kW)."
    ],
-   "valid_from": "1. 4. 2025.",
+   "valid_from": "1. 4. 2025. (bez registracije od 30. 11. 2026.)",
    "src": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
    "src_label": "ELEN — cjenik od 1. 4. 2025. (PDF)",
    "conf": "high",
-   "note": "Sve cijene s PDV-om. Buco.com.hr je 19. 12. 2025. pisao o poskupljenju na autocestama, ali HEP na dan provjere i dalje objavljuje cjenik od 1. 4. 2025."
+   "note": "Sve cijene s PDV-om. Cijene u aplikaciji traže besplatan korisnički račun. Cijene bez registracije su iz HEP-ova cjenika za direktno plaćanje, koji vrijedi od 30. 11. 2026.; naknade za zauzeće su iste."
   },
   {
    "slug": "petrol",
@@ -531,28 +571,28 @@
      "lo": 50.01,
      "hi": 1000,
      "power": "do 350 kW",
-     "v": 0.55,
-     "cond": "pretplata Motion (5,99 €/mj.)"
+     "v": 0.53,
+     "cond": "pretplata Motion (5,99 €/mj.); s godišnjom pretplatom 0,55 €"
     },
     {
      "seg": "HPC",
      "lo": 50.01,
      "hi": 1000,
      "power": "do 350 kW",
-     "v": 0.44,
-     "cond": "pretplata Power (11,99 €/mj.)"
+     "v": 0.42,
+     "cond": "pretplata Power (11,99 €/mj.); s godišnjom pretplatom 0,44 €"
     }
    ],
    "fees": [],
    "valid_from": "",
-   "src": "https://www.ionity.eu/subscriptions",
+   "src": "https://www.ionity.eu/network/access-and-payments",
    "src_label": "IONITY — pretplate i cijene za Hrvatsku",
-   "conf": "medium",
+   "conf": "high",
    "note": "Cijene sa stranice IONITY za Hrvatsku; prema stranici sve cijene uključuju PDV, a IONITY ih može promijeniti u bilo kojem trenutku.",
-   "conf_note": "Cijene pretplata stranica učitava dinamički; točnu cijenu provjerite u aplikaciji."
+   "conf_note": ""
   },
   {
-   "slug": "tesla",
+   "slug": "tesla", "checked": "5. 12. 2026.",
    "name": "Tesla Supercharger",
    "owner": "Tesla Hrvatska d.o.o.",
    "site": "https://www.tesla.com/findus/list/superchargers/Croatia",
@@ -632,7 +672,7 @@
    "note": "Punionice rade u radno vrijeme trgovine; vremenskog ograničenja punjenja nema, ali vozilo nakon punjenja treba premjestiti."
   },
   {
-   "slug": "kaufland",
+   "slug": "kaufland", "checked": "5. 12. 2026.",
    "name": "Kaufland",
    "owner": "Kaufland Hrvatska k.d.",
    "site": "https://www.kaufland.hr/usluge/e-punionice.html",
@@ -735,14 +775,14 @@
     "android": "https://play.google.com/store/apps/details?id=com.hastobe.enasol"
    },
    "card": "Qelo RFID kartica.",
-   "adhoc": "Tarifa AD-HOC za goste.",
+   "adhoc": "Tarifa AD-HOC za goste: AC 0,40 €, DC 0,66 € po kWh.",
    "roaming": "Qelo je u zajednici be.ENERGISED; od svibnja 2024. radi i na Kaufland i Lidl punionicama.",
    "prices": [
     {
      "seg": "AC",
      "lo": 0,
      "hi": 22,
-     "power": "AC",
+     "power": "",
      "v": 0.33,
      "cond": "tarifa GO, bez pretplate"
     },
@@ -750,7 +790,7 @@
      "seg": "DC",
      "lo": 22.1,
      "hi": 1000,
-     "power": "DC",
+     "power": "",
      "v": 0.47,
      "cond": "tarifa GO, bez pretplate"
     },
@@ -758,7 +798,23 @@
      "seg": "AC",
      "lo": 0,
      "hi": 22,
-     "power": "AC",
+     "power": "",
+     "v": 0.4,
+     "cond": "tarifa AD-HOC, bez registracije"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.1,
+     "hi": 1000,
+     "power": "",
+     "v": 0.66,
+     "cond": "tarifa AD-HOC, bez registracije"
+    },
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22,
+     "power": "",
      "v": 0.3,
      "cond": "DRIVE, 4,99 €/mj."
     },
@@ -766,7 +822,7 @@
      "seg": "DC",
      "lo": 22.1,
      "hi": 1000,
-     "power": "DC",
+     "power": "",
      "v": 0.42,
      "cond": "DRIVE, 4,99 €/mj."
     },
@@ -774,7 +830,7 @@
      "seg": "AC",
      "lo": 0,
      "hi": 22,
-     "power": "AC",
+     "power": "",
      "v": 0.28,
      "cond": "FLY, 9,99 €/mj."
     },
@@ -782,20 +838,20 @@
      "seg": "DC",
      "lo": 22.1,
      "hi": 1000,
-     "power": "DC",
+     "power": "",
      "v": 0.4,
      "cond": "FLY, 9,99 €/mj."
     }
    ],
    "fees": [
-    "AC: nakon 180 minuta +0,05 €/min bez mjesečne naknade, +0,04 €/min uz 4,99 €/mj., +0,03 €/min uz 9,99 €/mj.",
-    "DC: nakon 40 minuta +0,15 €/min bez mjesečne naknade, +0,13 €/min uz 4,99 ili 9,99 €/mj."
+    "AC: nakon 180 minuta +0,05 €/min bez mjesečne naknade, +0,04 €/min uz 4,99 €/mj., +0,03 €/min uz 9,99 €/mj., +0,06 €/min u tarifi AD-HOC.",
+    "DC: nakon 40 minuta +0,15 €/min bez mjesečne naknade i u tarifi AD-HOC, +0,13 €/min uz 4,99 ili 9,99 €/mj."
    ],
    "valid_from": "",
-   "src": "https://qelo.eu/couch/uploads/file/ponuda/ac_cjenik_qelo.pdf",
-   "src_label": "Qelo — cjenici za AC i DC punionice (PDF, bez datuma)",
+   "src": "https://qelo.eu/hr/page/cjenik/",
+   "src_label": "Qelo — cjenik „ljeto 2026” (slika na stranici)",
    "conf": "high",
-   "note": "Cijene s PDV-om, prema Qelovim cjenicima za AC i DC punionice; datum cjenika nije naveden.",
+   "note": "Cijene s PDV-om, prema Qelovu cjeniku „ljeto 2026”.",
    "conf_note": ""
   },
   {
@@ -810,20 +866,54 @@
     "android": "https://play.google.com/store/apps/details?id=pl.greenway.evcharge"
    },
    "card": "GreenWay RFID kartica.",
-   "adhoc": "Nije potvrđeno.",
+   "adhoc": "Jednokratno punjenje: AC 0,41 €, DC 0,51 € po kWh.",
    "roaming": "Nije provjereno.",
-   "prices": [],
-   "price_text": "Tarife Energia Standard (povremeni korisnici), Energia Plus (60–260 kWh mjesečno) i Energia Max. Cjenik se učitava dinamički i nije ga bilo moguće pročitati.",
-   "fees": [],
-   "valid_from": "",
-   "src": "https://greenwaynetwork.com/hr/cjenik/",
-   "src_label": "GreenWay Hrvatska — cjenik",
-   "conf": "low",
-   "map_note": "Cijene su u aplikaciji GreenWay (tarife Energia).",
-   "conf_note": "Cjenik se učitava dinamički i nije ga bilo moguće pročitati."
+   "prices": [
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22,
+     "power": "",
+     "v": 0.39,
+     "cond": "tarifa Energia Standard, bez mjesečne naknade"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.1,
+     "hi": 1000,
+     "power": "",
+     "v": 0.49,
+     "cond": "tarifa Energia Standard, bez mjesečne naknade"
+    },
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22,
+     "power": "",
+     "v": 0.41,
+     "cond": "jednokratno punjenje"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.1,
+     "hi": 1000,
+     "power": "",
+     "v": 0.51,
+     "cond": "jednokratno punjenje"
+    }
+   ],
+   "fees": [
+    "0,10 €/min nakon 180 min na AC i nakon 90 min na DC."
+   ],
+   "valid_from": "1. 5. 2026.",
+   "src": "https://greenwaynetwork.com/wp-content/uploads/2026/04/GWHR_pricelist_ENG_01_05_2026-1.pdf",
+   "src_label": "GreenWay Hrvatska — cjenik od 1. 5. 2026. (PDF, na engleskom)",
+   "conf": "high",
+   "conf_note": "",
+   "note": "Cijene tarifa Energia Plus i Energia Max nisu bile čitljive. Je li PDV uključen, nije potvrđeno."
   },
   {
-   "slug": "moon",
+   "slug": "moon", "checked": "5. 12. 2026.",
    "name": "MOON (Porsche Croatia)",
    "owner": "Porsche Croatia d.o.o.",
    "site": "https://www.moon-power.hr/",

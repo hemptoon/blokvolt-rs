@@ -12,20 +12,20 @@
           "operator": "Jugopetrol AD (HELLENiQ ENERGY)",
           "app": "nije navedena",
           "website": "https://www.jugopetrol.co.me/",
-          "size": "7 DC punjača od 50 kW planirano do kraja 2024; „Punjači za električna vozila već su postavljeni na benzinskim stanicama u Podgorici na tri lokacije, i u Bijelom Polju i Tivtu”, planirani Žabljak i Herceg Novi (investitor.me, 11.12.2024). Pretraga stanica na sajtu (49 stanica) ne navodi punjače (provereno 22.09.2026).",
+          "size": "7 benzinskih stanica sa punjačem od 50 kW: tri u Podgorici, Tivat, Herceg Novi, Žabljak i Bijelo Polje (stranica „Električni punjači” na sajtu Jugopetrola, provereno 22.12.2026).",
           "prices": [
             {
               "what": "DC 50 kW",
               "price": "cenovnik nije javno objavljen",
               "vat": "—",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
-              "url": "https://www.jugopetrol.co.me/stanice/prona-i-stanicu/",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://www.jugopetrol.co.me/stanice/usluge/elektri-ni-punja-i/",
               "confidence": "visoka",
-              "note": "Sajt Jugopetrola nema odeljak o punjenju EV; cena nije navedena ni u vesti investitor.me."
+              "note": "Stranica „Električni punjači” navodi stanice, ali ne i cenu."
             }
           ],
           "payment": "Način plaćanja nije objavljen.",
-          "notes": "Podatak o broju i lokacijama je iz medija (investitor.me, 11.12.2024) – trenutni rad nije proveren kod operatera."
+          "notes": "Postavljanje punjača najavljeno je 11.12.2024 (investitor.me)."
         },
         {
           "name": "Brzi punjači na autoputu „Princeza Ksenija” (Bar–Boljare, deonica Smokovac–Mateševo)",
@@ -50,7 +50,7 @@
           "name": "EVC Montenegro (EVC Charge)",
           "operator": "EVC Montenegro d.o.o., Podgorica",
           "app": "EVC Charge (iOS/Android, izdavač EVC Montenegro)",
-          "website": "https://www.evcmontenegro.me/",
+          "website": "https://evc.me/",
           "size": "Ukupan broj nije objavljen. Primer: Kotor, parking Žičare Kotor–Lovćen, „Snaga punjenja dostiže do 100 kW” (ecoportal.me, 03.04.2026).",
           "prices": [
             {
@@ -58,13 +58,13 @@
               "price": "cenovnik nije javno objavljen",
               "vat": "—",
               "date": "bez datuma na stranici; provereno 22.09.2026",
-              "url": "https://www.evcmontenegro.me/",
+              "url": "https://evc.me/",
               "confidence": "visoka",
               "note": "Na sajtu: „Radimo na digitalnom rješenju koje će omogućiti naplatu usluge putem pametnog telefona”."
             }
           ],
           "payment": "Pokretanje i praćenje punjenja preko aplikacije EVC Charge (ecoportal.me, 03.04.2026).",
-          "notes": "Zvanični zastupnik Schneider Electric i Kempower u Crnoj Gori."
+          "notes": "Zvanični zastupnik Schneider Electric i Kempower u Crnoj Gori. Sajt je preseljen sa evcmontenegro.me na evc.me (provereno 22.12.2026)."
         },
         {
           "name": "Orion eMobility (Orion telekom Crna Gora)",
@@ -115,8 +115,8 @@
       "corridors": [
         {
           "route": "Beograd – Zlatibor – Bijelo Polje – Podgorica (– Budva)",
-          "facts": "Crnogorski deo: Jugopetrol DC 50 kW postavljen u Bijelom Polju i na tri lokacije u Podgorici (investitor.me, 11.12.2024). Autoput Princeza Ksenija: Pelev Brijeg 4 × 50 kW (izgrađeno), Gornje Mrke 4 × 60 kW (u instalaciji) (Portal Analitika 14.06.2026, prema nacrtu Nacionalnog okvira; RTCG 22.07.2026 potvrđuje 4 brza punjača na Pelevom Brijegu). Prodavac Gold-m u vodiču navodi punjače i u Kolašinu, Mojkovcu, Žabljaku i „Smokovac (DC)” bez snage (niska pouzdanost). U Crnoj Gori nema punjača iznad 150 kW i nijedna lokacija ne ispunjava AFIR zahtev (Portal Analitika 14.06.2026).",
-          "url": "https://investitor.me/2024/12/11/posvecenost-energetskoj-odrzivosti-jugopetrol-postavlja-sedam-novih-punjaca-za-elektricna-vozila-sirom-crne-gore/ ; https://www.portalanalitika.me/clanak/crna-gora-bez-ultrabrzih-punjaca-za-elektricna-vozila-potrebno-najmanje-14-novih-lokacija ; https://rtcg.me/vijesti/ekologija/866615/manje-od-200-javnih-punjaca-za-elektricna-vozila-ne-postoji-mapa-za-turiste.html ; https://www.goldmelectric.me/novosti/kako-puniti-elektricno-vozilo-crna-gora"
+          "facts": "Crnogorski deo: Jugopetrol DC 50 kW u Bijelom Polju i na tri lokacije u Podgorici (jugopetrol.co.me, 22.12.2026). Autoput Princeza Ksenija: Pelev Brijeg 4 × 50 kW (izgrađeno), Gornje Mrke 4 × 60 kW (u instalaciji) (Portal Analitika 14.06.2026, prema nacrtu Nacionalnog okvira; RTCG 22.07.2026 potvrđuje 4 brza punjača na Pelevom Brijegu). Prodavac Gold-m u vodiču navodi punjače i u Kolašinu, Mojkovcu, Žabljaku i „Smokovac (DC)” bez snage (niska pouzdanost). U Crnoj Gori nema punjača iznad 150 kW i nijedna lokacija ne ispunjava AFIR zahtev (Portal Analitika 14.06.2026).",
+          "url": "https://www.jugopetrol.co.me/stanice/usluge/elektri-ni-punja-i/ ; https://investitor.me/2024/12/11/posvecenost-energetskoj-odrzivosti-jugopetrol-postavlja-sedam-novih-punjaca-za-elektricna-vozila-sirom-crne-gore/ ; https://www.portalanalitika.me/clanak/crna-gora-bez-ultrabrzih-punjaca-za-elektricna-vozila-potrebno-najmanje-14-novih-lokacija ; https://rtcg.me/vijesti/ekologija/866615/manje-od-200-javnih-punjaca-za-elektricna-vozila-ne-postoji-mapa-za-turiste.html ; https://www.goldmelectric.me/novosti/kako-puniti-elektricno-vozilo-crna-gora"
         },
         {
           "route": "Beograd – Višegrad – Foča (BiH) – Plužine/Nikšić – Podgorica",
@@ -125,8 +125,8 @@
         },
         {
           "route": "Podgorica – Budva / primorje",
-          "facts": "Jugopetrol DC 50 kW u Tivtu (investitor.me, 11.12.2024); EVC Montenegro do 100 kW u Kotoru, parking Žičare Kotor–Lovćen (ecoportal.me, 03.04.2026); besplatna solarna punionica u Baru (sjevercg.me, 19.05.2026). Herceg Novi (Jugopetrol) bio je u planu (11.12.2024).",
-          "url": "https://investitor.me/2024/12/11/posvecenost-energetskoj-odrzivosti-jugopetrol-postavlja-sedam-novih-punjaca-za-elektricna-vozila-sirom-crne-gore/ ; https://www.ecoportal.me/kotor-dobio-pametnu-ev-punionicu-sa-solarnim-panelima-i-baterijskim-skladistenjem/ ; https://www.sjevercg.me/u-baru-pustena-u-funkciju-solarna-stanica-besplatno-napajanje-elektricnih-automobila/"
+          "facts": "Jugopetrol DC 50 kW u Tivtu i Herceg Novom (jugopetrol.co.me, 22.12.2026); EVC Montenegro do 100 kW u Kotoru, parking Žičare Kotor–Lovćen (ecoportal.me, 03.04.2026); besplatna solarna punionica u Baru (sjevercg.me, 19.05.2026).",
+          "url": "https://www.jugopetrol.co.me/stanice/usluge/elektri-ni-punja-i/ ; https://www.ecoportal.me/kotor-dobio-pametnu-ev-punionicu-sa-solarnim-panelima-i-baterijskim-skladistenjem/ ; https://www.sjevercg.me/u-baru-pustena-u-funkciju-solarna-stanica-besplatno-napajanje-elektricnih-automobila/"
         }
       ],
       "practical": [
@@ -538,52 +538,97 @@
           "size": "Broj punionica nije naveden na sajtu.",
           "prices": [
             {
-              "what": "AC do 22,1 kW – van autoputa",
+              "what": "AC do 22,1 kW – van autoputa (aplikacija ELEN)",
               "price": "0,35 €/kWh",
               "vat": "PDV uključen",
-              "date": "cjenik na snazi od 01.04.2025; provereno 22.09.2026",
+              "date": "cjenik na snazi od 01.04.2025; provereno 22.12.2026",
               "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
               "confidence": "visoka",
               "note": "Besplatno zauzeće 180 min, zatim 0,06 €/min."
             },
             {
-              "what": "22,2–50 kW – van autoputa",
+              "what": "22,2–50 kW – van autoputa (aplikacija ELEN)",
               "price": "0,45 €/kWh",
               "vat": "PDV uključen",
-              "date": "od 01.04.2025; provereno 22.09.2026",
+              "date": "od 01.04.2025; provereno 22.12.2026",
               "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
               "confidence": "visoka",
               "note": "Besplatno 60 min, zatim 0,06 €/min."
             },
             {
-              "what": "AC do 22,1 kW – autoput",
+              "what": "AC do 22,1 kW – autoput (aplikacija ELEN)",
               "price": "0,42 €/kWh",
               "vat": "PDV uključen",
-              "date": "od 01.04.2025; provereno 22.09.2026",
+              "date": "od 01.04.2025; provereno 22.12.2026",
               "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
               "confidence": "visoka",
               "note": "Besplatno 180 min, zatim 0,14 €/min."
             },
             {
-              "what": "22,2–50 kW – autoput",
+              "what": "22,2–50 kW – autoput (aplikacija ELEN)",
               "price": "0,57 €/kWh",
               "vat": "PDV uključen",
-              "date": "od 01.04.2025; provereno 22.09.2026",
+              "date": "od 01.04.2025; provereno 22.12.2026",
               "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
               "confidence": "visoka",
               "note": "Besplatno 60 min, zatim 0,14 €/min."
             },
             {
-              "what": "DC iznad 50 kW – autoput",
+              "what": "DC iznad 50 kW – autoput (aplikacija ELEN)",
               "price": "0,78 €/kWh",
               "vat": "PDV uključen",
-              "date": "od 01.04.2025; provereno 22.09.2026",
+              "date": "od 01.04.2025; provereno 22.12.2026",
               "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
+              "confidence": "visoka",
+              "note": "Besplatno 45 min, zatim 0,14 €/min."
+            },
+            {
+              "what": "AC do 22,1 kW – van autoputa (direktno karticom, bez naloga)",
+              "price": "0,37 €/kWh",
+              "vat": "PDV uključen",
+              "date": "cjenik za direktno plaćanje od 30.11.2026; provereno 22.12.2026",
+              "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+              "confidence": "visoka",
+              "note": "Besplatno zauzeće 180 min, zatim 0,06 €/min."
+            },
+            {
+              "what": "22,2–50 kW – van autoputa (direktno karticom, bez naloga)",
+              "price": "0,48 €/kWh",
+              "vat": "PDV uključen",
+              "date": "cjenik za direktno plaćanje od 30.11.2026; provereno 22.12.2026",
+              "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+              "confidence": "visoka",
+              "note": "Besplatno 60 min, zatim 0,06 €/min."
+            },
+            {
+              "what": "AC do 22,1 kW – autoput (direktno karticom, bez naloga)",
+              "price": "0,44 €/kWh",
+              "vat": "PDV uključen",
+              "date": "cjenik za direktno plaćanje od 30.11.2026; provereno 22.12.2026",
+              "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+              "confidence": "visoka",
+              "note": "Besplatno 180 min, zatim 0,14 €/min."
+            },
+            {
+              "what": "22,2–50 kW – autoput (direktno karticom, bez naloga)",
+              "price": "0,60 €/kWh",
+              "vat": "PDV uključen",
+              "date": "cjenik za direktno plaćanje od 30.11.2026; provereno 22.12.2026",
+              "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+              "confidence": "visoka",
+              "note": "Besplatno 60 min, zatim 0,14 €/min."
+            },
+            {
+              "what": "DC iznad 50 kW – autoput (direktno karticom, bez naloga)",
+              "price": "0,82 €/kWh",
+              "vat": "PDV uključen",
+              "date": "cjenik za direktno plaćanje od 30.11.2026; provereno 22.12.2026",
+              "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
               "confidence": "visoka",
               "note": "Besplatno 45 min, zatim 0,14 €/min."
             }
           ],
-          "payment": "Samo preko aplikacije ELEN (skeniranje QR koda ili izbor na mapi), registracija obavezna; predautorizacija na kartici 53,09 € (DC) / 33,18 € (AC), razlika se poništava posle obračuna. „U tijeku je proširenje usluge roaminga na sve ELEN punionice.”",
+          "payment": "Od 30.11.2026 i direktno karticom, bez naloga, po posebnom cenovniku. U aplikaciji ELEN (skeniranje QR koda ili izbor na mapi) registracija je obavezna; predautorizacija na kartici 53,09 € (DC) / 33,18 € (AC), razlika se poništava posle obračuna. „U tijeku je proširenje usluge roaminga na sve ELEN punionice.”",
           "notes": ""
         },
         {
@@ -597,7 +642,7 @@
               "what": "AC do 22 kW",
               "price": "0,37 €/kWh registrovani / 0,41 €/kWh ad hoc",
               "vat": "PDV uključen",
-              "date": "važi od 01.11.2025; provereno 22.09.2026",
+              "date": "važi od 01.11.2025; provereno 22.12.2026",
               "url": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
               "confidence": "visoka",
               "note": "Blokada 0,04 €/min posle 180 min (07–20 h)."
@@ -606,7 +651,7 @@
               "what": "DC 22–50 kW",
               "price": "0,47 €/kWh registrovani / 0,51 €/kWh ad hoc",
               "vat": "PDV uključen",
-              "date": "od 01.11.2025; provereno 22.09.2026",
+              "date": "od 01.11.2025; provereno 22.12.2026",
               "url": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
               "confidence": "visoka",
               "note": "Blokada 0,08 €/min posle 60 min."
@@ -615,7 +660,7 @@
               "what": "DC iznad 50 kW",
               "price": "0,66 €/kWh registrovani / 0,73 €/kWh ad hoc",
               "vat": "PDV uključen",
-              "date": "od 01.11.2025; provereno 22.09.2026",
+              "date": "od 01.11.2025; provereno 22.12.2026",
               "url": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
               "confidence": "visoka",
               "note": "Blokada 0,15 €/min posle 40 min."
@@ -635,18 +680,33 @@
               "what": "HPC do 350 kW – IONITY Direct (bez registracije, QR)",
               "price": "0,74 €/kWh",
               "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
-              "url": "https://www.ionity.eu/hr",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://www.ionity.eu/network/access-and-payments",
               "confidence": "visoka"
             },
             {
-              "what": "Pretplata IONITY Power 365",
-              "price": "11,99 €/mes. ili 99,99 €/god. + niža cena po kWh (na stranici očitano 0,39–0,44 €/kWh)",
-              "vat": "sa PDV-om",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
-              "url": "https://www.ionity.eu/hr",
-              "confidence": "srednja",
-              "note": "Cenovni modul na stranici nije jednoznačno očitan – proveriti u aplikaciji. Početna strana: „currently from 0,39 €/kWh plus 99,99 € per year”."
+              "what": "HPC do 350 kW – IONITY App (bez pretplate)",
+              "price": "0,70 €/kWh",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://www.ionity.eu/network/access-and-payments",
+              "confidence": "visoka"
+            },
+            {
+              "what": "Pretplata Power (mesečna) / Power 365 (godišnja)",
+              "price": "0,42 €/kWh + 11,99 €/mes. ili 0,44 €/kWh + 99,99 €/god.",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://www.ionity.eu/network/access-and-payments",
+              "confidence": "visoka"
+            },
+            {
+              "what": "Pretplata Motion (mesečna) / Motion 365 (godišnja)",
+              "price": "0,53 €/kWh + 5,99 €/mes. ili 0,55 €/kWh uz godišnju pretplatu",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://www.ionity.eu/network/access-and-payments",
+              "confidence": "visoka"
             }
           ],
           "payment": "IONITY aplikacija ili QR kod na stanici (Direct, bez registracije).",
@@ -680,13 +740,20 @@
           "size": "Aktuelan broj nije dostupan (sajt se nije učitao).",
           "prices": [
             {
-              "what": "AC / DC",
-              "price": "AC 0,45–0,55 €/kWh; DC 0,66–0,76 €/kWh",
+              "what": "AC / DC – registrovani",
+              "price": "AC 0,45 €/kWh; DC 0,66 €/kWh",
               "vat": "nije navedeno",
-              "date": "ažurirano 05.01.2026; provereno 22.09.2026",
-              "url": "https://postanivozac.com/blog/cijene-punjenja-elektricnih-vozila",
-              "confidence": "srednja",
-              "note": "Zvanični cenovnik nije dostupan (molplugee.hr se nije učitao); podatak samo iz medija (postanivozac.com)."
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://molplugee.hr/hr/cijene",
+              "confidence": "visoka"
+            },
+            {
+              "what": "AC / DC – bez registracije",
+              "price": "AC 0,55 €/kWh; DC 0,76 €/kWh",
+              "vat": "nije navedeno",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://molplugee.hr/hr/cijene",
+              "confidence": "visoka"
             }
           ],
           "payment": "Nije provereno kod operatera.",
@@ -703,7 +770,7 @@
               "what": "AC",
               "price": "0,35 €/kWh sa Lidl Plus / 0,40 €/kWh bez",
               "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
               "url": "https://www.lidl.hr/c/e-punionice/s10038053",
               "confidence": "visoka"
             },
@@ -711,7 +778,7 @@
               "what": "DC",
               "price": "0,45 €/kWh sa Lidl Plus / 0,60 €/kWh bez",
               "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
               "url": "https://www.lidl.hr/c/e-punionice/s10038053",
               "confidence": "visoka"
             }
@@ -762,12 +829,21 @@
       ],
       "price_overview": [
         {
-          "what": "Qelo (mediji)",
-          "price": "AC 0,28–0,33 €/kWh; DC 0,40–0,47 €/kWh",
-          "vat": "nije navedeno",
-          "date": "ažurirano 05.01.2026; provereno 22.09.2026",
-          "url": "https://postanivozac.com/blog/cijene-punjenja-elektricnih-vozila",
-          "confidence": "srednja"
+          "what": "Qelo (zvanični cenovnik „ljeto 2026”)",
+          "price": "bez registracije AC 0,40, DC 0,66 €/kWh; uz tarife GO, DRIVE i FLY AC 0,28–0,33, DC 0,40–0,47 €/kWh",
+          "vat": "PDV uključen",
+          "date": "provereno 22.12.2026",
+          "url": "https://qelo.eu/hr/page/cjenik/",
+          "confidence": "visoka"
+        },
+        {
+          "what": "GreenWay (zvanični cenovnik)",
+          "price": "jednokratno AC 0,41, DC 0,51 €/kWh; tarifa Energia Standard AC 0,39, DC 0,49 €/kWh",
+          "vat": "nije potvrđeno",
+          "date": "važi od 01.05.2026; provereno 22.12.2026",
+          "url": "https://greenwaynetwork.com/wp-content/uploads/2026/04/GWHR_pricelist_ENG_01_05_2026-1.pdf",
+          "confidence": "visoka",
+          "note": "0,10 €/min posle 180 min na AC i 90 min na DC. Cene tarifa Plus i Max nisu bile čitljive."
         },
         {
           "what": "Opšti raspon (mediji)",
@@ -787,7 +863,7 @@
       "corridors": [
         {
           "route": "Beograd – Batrovci/Bajakovo – Slavonski Brod – Zagreb (A3)",
-          "facts": "Tesla Supercharger Slavonski Brod (Gospodarska 11): 8 punjača do 250 kW, otvoren i za druga vozila sa CCS, 24/7. HAC odmorišta sa oznakom punionice na A3: Spačvanska šuma (oba smera), Rastovica (smer Bregana), Sava i Dragalić (smer Lipovac), Stari Grabovac, Novoselec, Gradna (oba smera). Kod Zagreba: Tesla Rugvica (Shell, 6 do 110 kW) i Zagreb istok. ELEN na autoputu: DC iznad 50 kW 0,78 €/kWh.",
+          "facts": "Tesla Supercharger Slavonski Brod (Gospodarska 11): 8 punjača do 250 kW, otvoren i za druga vozila sa CCS, 24/7. HAC odmorišta sa oznakom punionice na A3: Spačvanska šuma (oba smera), Rastovica (smer Bregana), Sava i Dragalić (smer Lipovac), Stari Grabovac, Novoselec, Gradna (oba smera). Kod Zagreba: Tesla Rugvica (Shell, 6 do 110 kW) i Zagreb istok. ELEN na autoputu: DC iznad 50 kW 0,78 €/kWh u aplikaciji, 0,82 €/kWh direktno karticom.",
           "url": "https://www.tesla.com/findus/location/supercharger/slavonskibrodsupercharger ; https://www.hac.hr/hr/servisne-informacije/informacije-o-odmoristima?rests=1 ; https://www.tesla.com/findus/location/supercharger/zagrebsupercharger ; https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf"
         },
         {
@@ -837,10 +913,18 @@
           "size": "„2000 töltő ponton” (stranica bez datuma, provereno 22.09.2026); mapa na toltopont.eu.",
           "prices": [
             {
+              "what": "AC i DC do 50 kW – registrovani korisnici",
+              "price": "225 Ft/kWh na većini punjača",
+              "vat": "sa PDV-om (bruttó)",
+              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 22.12.2026",
+              "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
+              "confidence": "visoka"
+            },
+            {
               "what": "DC 50–150 kW – registrovani korisnici",
               "price": "250 Ft/kWh na većini punjača; ostali 170–330 Ft/kWh („Töltők többsége: 250 Ft/kWh”)",
               "vat": "sa PDV-om (bruttó)",
-              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 03.12.2026",
+              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 22.12.2026",
               "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
               "confidence": "visoka",
               "note": "Cena se razlikuje po punjaču: „Az adott töltőre érvényes ár a Mobiliti appban ellenőrizhető!”"
@@ -849,17 +933,18 @@
               "what": "Ultrabrzi DC (od 150 kW) – registrovani korisnici",
               "price": "269 Ft/kWh na većini punjača; ostali 138–330 Ft/kWh",
               "vat": "sa PDV-om (bruttó)",
-              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 03.12.2026",
+              "date": "cenovnik od septembra 2026 (slika ažurirana 30.11.2026); provereno 22.12.2026",
               "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
               "confidence": "visoka"
             },
             {
-              "what": "Ad hoc preko start.mobiliti.hu",
-              "price": "cenovnik se prikazuje tek u web aplikaciji – nije dostupno; naknada za obradu 500 Ft; blokada 30.000 Ft na kartici",
+              "what": "Ad hoc preko start.mobiliti.hu – AC i DC",
+              "price": "298 Ft/kWh; naknada za obradu 500 Ft; blokada 30.000 Ft na kartici",
               "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
-              "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/eseti-toltes",
-              "confidence": "visoka"
+              "date": "cene važe od 02.09.2026; provereno 22.12.2026",
+              "url": "https://charging.mobiliti.hu/",
+              "confidence": "visoka",
+              "note": "Cena je pročitana u veb-aplikaciji operatera."
             }
           ],
           "payment": "Bez registracije: (1) na punjačima sa terminalom – prisloni karticu, iznos blokade se vidi na ekranu; strane kartice rade ako su omogućene međunarodne transakcije (procesor Threeforce B.V., Holandija); (2) web start.mobiliti.hu – izbor punjača po 5-cifrenom ID-u. Aplikacija traži registraciju sa adresom za račun i karticom.",
@@ -875,32 +960,32 @@
             {
               "what": "HPC – IONITY Direct (bez registracije, QR)",
               "price": "279 Ft/kWh",
-              "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
               "url": "https://www.ionity.eu/hu",
               "confidence": "visoka"
             },
             {
               "what": "HPC – IONITY App (bez pretplate)",
               "price": "265 Ft/kWh",
-              "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
               "url": "https://www.ionity.eu/hu",
               "confidence": "visoka"
             },
             {
               "what": "Pretplata Power 365",
               "price": "165 Ft/kWh + 39.000 Ft/god. ili 159 Ft/kWh + 4.720 Ft/mes.",
-              "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
               "url": "https://www.ionity.eu/hu",
               "confidence": "visoka"
             },
             {
               "what": "Pretplata Motion 365",
               "price": "207 Ft/kWh + 19.400 Ft/god. ili 199 Ft/kWh + 2.340 Ft/mes.",
-              "vat": "nije navedeno",
-              "date": "bez datuma na stranici; provereno 22.09.2026",
+              "vat": "cene sa lokalnim PDV-om (napomena na stranici)",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
               "url": "https://www.ionity.eu/hu",
               "confidence": "visoka"
             }
@@ -933,19 +1018,43 @@
           "operator": "MOL Nyrt.",
           "app": "MOL Plugee",
           "website": "https://molplugee.hu/",
-          "size": "nije dostupno (sajt se nije učitao)",
+          "size": "nije navedeno",
           "prices": [
             {
-              "what": "AC / DC",
-              "price": "AC 219 Ft/kWh; DC 269–289 Ft/kWh (zavisno od snage)",
+              "what": "Bez registracije",
+              "price": "AC 169 Ft/kWh; DC do 99 kW 289 Ft/kWh; od 100 kW 299 Ft/kWh",
               "vat": "nije navedeno",
-              "date": "ažurirano 03.01.2025; provereno 22.09.2026",
-              "url": "https://villanyautosok.hu/elektromos-auto-toltes-arak/",
-              "confidence": "srednja",
-              "note": "Zvanični cenovnik nije dostupan; medijski podatak iz januara 2025 – verovatno zastareo."
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://molplugee.hu/hu/araink",
+              "confidence": "visoka",
+              "note": "Posle 30 min naplaćuje se i 0,5 Ft/min."
+            },
+            {
+              "what": "Registrovani korisnici",
+              "price": "AC 159 Ft/kWh; DC do 99 kW 269 Ft/kWh; od 100 kW 289 Ft/kWh",
+              "vat": "nije navedeno",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://molplugee.hu/hu/araink",
+              "confidence": "visoka"
+            },
+            {
+              "what": "Uz MOL Move",
+              "price": "AC 149 Ft/kWh; DC do 99 kW 259 Ft/kWh; od 100 kW 279 Ft/kWh",
+              "vat": "nije navedeno",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://molplugee.hu/hu/araink",
+              "confidence": "visoka"
+            },
+            {
+              "what": "Kupljeno u prodavnici pumpe",
+              "price": "309 Ft/kWh",
+              "vat": "nije navedeno",
+              "date": "bez datuma na stranici; provereno 22.12.2026",
+              "url": "https://molplugee.hu/hu/araink",
+              "confidence": "visoka"
             }
           ],
-          "payment": "Nije provereno kod operatera.",
+          "payment": "Posebne cene za registrovane i neregistrovane korisnike; punjenje može da se kupi i u prodavnici pumpe (molplugee.hu, 22.12.2026).",
           "notes": ""
         },
         {
@@ -977,12 +1086,12 @@
           "prices": [
             {
               "what": "AC / DC",
-              "price": "AC 149 Ft/kWh; DC 179 Ft/kWh (preko aplikacije)",
+              "price": "AC 149 Ft/kWh; DC 179 Ft/kWh, garantovano do 31.10.2026",
               "vat": "nije navedeno",
-              "date": "ažurirano 03.01.2025; provereno 22.09.2026",
-              "url": "https://villanyautosok.hu/elektromos-auto-toltes-arak/",
+              "date": "garantovano do 31.10.2026 (tabela mreže Mobiliti); provereno 22.12.2026",
+              "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
               "confidence": "srednja",
-              "note": "Stranica o punjenju na lidl.hu nije pronađena; medijski podatak iz januara 2025."
+              "note": "Cena posle 31.10.2026 nije potvrđena; stranica o punjenju na lidl.hu nije pronađena."
             }
           ],
           "payment": "Nije provereno kod operatera.",
@@ -1133,9 +1242,9 @@
       "date": "04.05.2025"
     },
     {
-      "label": "Jugopetrol – pronađi stanicu",
-      "url": "https://www.jugopetrol.co.me/stanice/prona-i-stanicu/",
-      "date": "bez datuma na stranici; provereno 22.09.2026"
+      "label": "Jugopetrol – električni punjači",
+      "url": "https://www.jugopetrol.co.me/stanice/usluge/elektri-ni-punja-i/",
+      "date": "bez datuma na stranici; provereno 22.12.2026"
     },
     {
       "label": "ecoportal.me – Kotor, EVC punionica do 100 kW",
@@ -1144,8 +1253,8 @@
     },
     {
       "label": "EVC Montenegro",
-      "url": "https://www.evcmontenegro.me/",
-      "date": "bez datuma na stranici; provereno 22.09.2026"
+      "url": "https://evc.me/",
+      "date": "bez datuma na stranici; provereno 22.09.2026 (tada na evcmontenegro.me)"
     },
     {
       "label": "EVC Charge – App Store",
@@ -1333,6 +1442,11 @@
       "date": "na snazi od 01.04.2025"
     },
     {
+      "label": "ELEN – cjenik za direktno plaćanje (PDF)",
+      "url": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+      "date": "na snazi od 30.11.2026"
+    },
+    {
       "label": "Petrol HR – cjenik punjenja",
       "url": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
       "date": "važi od 01.11.2025"
@@ -1360,12 +1474,17 @@
     {
       "label": "IONITY – Mađarska",
       "url": "https://www.ionity.eu/hu",
-      "date": "bez datuma na stranici; provereno 22.09.2026"
+      "date": "bez datuma na stranici; provereno 22.12.2026"
+    },
+    {
+      "label": "IONITY – pristup i plaćanje (cene po zemljama)",
+      "url": "https://www.ionity.eu/network/access-and-payments",
+      "date": "bez datuma na stranici; provereno 22.12.2026"
     },
     {
       "label": "Lidl HR – e-punionice",
       "url": "https://www.lidl.hr/c/e-punionice/s10038053",
-      "date": "bez datuma na stranici; provereno 22.09.2026"
+      "date": "bez datuma na stranici; provereno 22.12.2026"
     },
     {
       "label": "Kaufland HR – e-punionice",
@@ -1438,6 +1557,11 @@
       "date": "13.07.2021"
     },
     {
+      "label": "MOL Plugee – cene (Hrvatska)",
+      "url": "https://molplugee.hr/hr/cijene",
+      "date": "bez datuma na stranici; provereno 22.12.2026"
+    },
+    {
       "label": "Mobiliti – hol tölthetek (2000 töltőpont)",
       "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/hol-tolthetek",
       "date": "bez datuma na stranici; provereno 22.09.2026"
@@ -1445,7 +1569,7 @@
     {
       "label": "Mobiliti – díjak",
       "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/mennyiert-tolthetek-regisztralt-ugyfelkent/dijak",
-      "date": "bez datuma na stranici; provereno 22.09.2026"
+      "date": "slika cenovnika ažurirana 30.11.2026; provereno 22.12.2026"
     },
     {
       "label": "Mobiliti – eseti töltés bankkártyával",
@@ -1458,6 +1582,11 @@
       "date": "bez datuma na stranici; provereno 22.09.2026"
     },
     {
+      "label": "Mobiliti – veb-aplikacija, cene bez registracije",
+      "url": "https://charging.mobiliti.hu/",
+      "date": "važi od 02.09.2026; provereno 22.12.2026"
+    },
+    {
       "label": "Mobiliti – app",
       "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/hogyan-tolthetek-maganszemelykent/app",
       "date": "bez datuma na stranici; provereno 22.09.2026"
@@ -1466,6 +1595,11 @@
       "label": "Mobiliti – roaming",
       "url": "https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/hol-tolthetek/roaming",
       "date": "bez datuma na stranici; provereno 22.09.2026"
+    },
+    {
+      "label": "MOL Plugee – cene (Mađarska)",
+      "url": "https://molplugee.hu/hu/araink",
+      "date": "bez datuma na stranici; provereno 22.12.2026"
     },
     {
       "label": "Tesla – Superchargers Hungary",
@@ -1499,10 +1633,10 @@
     }
   ],
   "not_found": [
-    "MOL Plugee (HR i HU) – zvanični cenovnici nisu dostupni: molplugee.hr, molplugee.hu i mol.hu se nisu učitali (robots.txt timeout); korišćeni samo medijski podaci (postanivozac.com 05.01.2026; villanyautosok.hu 03.01.2025).",
+    "MOL Plugee (HR i HU) – zvanični cenovnici su pročitani (molplugee.hr, molplugee.hu; 22.12.2026), ali ne navode datum ni da li je PDV uključen.",
     "E.ON Drive (HU) i Shell Recharge (HU) – aktuelne cene nisu pronađene; stranice eon.hu/shell.hu se učitavaju samo uz JavaScript (nije dostupno).",
     "Mađarska e-matrica za strana električna vozila – zvanična potvrda nije pronađena (nemzetiutdij.hu i ematrica.nemzetiutdij.hu rade samo uz JavaScript); EAFO pregled podsticaja ne navodi izuzeće.",
-    "Mobiliti – ad hoc cenovnik (prikazuje se samo u web aplikaciji start.mobiliti.hu → charging.mobiliti.hu, JavaScript).",
+    "Mobiliti – popust od 10 do 15 časova: stranica o popustima više nema cenu ni datum, pa posle 31.10.2026 nije potvrđen (22.12.2026).",
     "Crna Gora – cenovnici operatera (Jugopetrol, EVC Montenegro, punjači na Pelevom Brijegu) nisu javno objavljeni; operater punjača na autoputu Princeza Ksenija nije naveden ni u jednom izvoru.",
     "Crna Gora – plaćanje platnom karticom direktno na punjaču: nijedan izvor ne navodi.",
     "EPBiH – cenovnik još nije objavljen (najavljen na mojaenergija.epbih.ba/elektromobilnost/); da li je testni period besplatan – nije navedeno.",

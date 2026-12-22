@@ -45,6 +45,7 @@
  "f_home": "Încărcarea la o stație DC publică a fost de {lo_r} ori ({lo}) până la {hi_r} ori ({hi}) mai scumpă decât energia electrică pentru gospodării.",
  "f_mom": "Față de {prev}, media europeană DC s-a modificat cu {d} ({p}).",
  "f_mom_n": "Țările cu cea mai mare schimbare a valorii DC: {list}.",
+ "f_like": "Variația este comparabilă: aceleași rețele în ambele luni. Rețelele incluse prima dată în indice și rândurile corectate nu se iau în calcul.",
  "f_first": "Aceasta este prima ediție; variațiile față de luna anterioară încep cu ediția următoare.",
  "f_checkins": "Prețuri plătite la stații, confirmate de șoferi luna aceasta: {n} (un preț contează doar dacă două raportări coincid).",
  "th_country": "Țară",

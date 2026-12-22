@@ -11,6 +11,8 @@ h1: Električni avtomobili v Sloveniji v številkah
 lead: Koliko novih električnih avtomobilov je registriranih, kolikšen je njihov delež in koliko je javnih polnilnih točk — iz virov z datumom.
 card: Nove registracije, delež v voznem parku in polnilne točke; CSV.
 schema: Dataset
+checked: 5. 12. 2026
+checked_iso: 2026-12-05
 related: map, subsidies, prices
 ---
 {{ w.stats([(num(C.new_bev.y2025), pl(C.new_bev.y2025, 'nov baterijski električni avto', 'nova baterijska električna avtomobila', 'novi baterijski električni avtomobili', 'novih baterijskih električnih avtomobilov') ~ ' v letu 2025 — ' ~ C.new_bev.share ~ ' od ' ~ num(C.new_bev.y2025_total) ~ ' novih (AMZS)'),

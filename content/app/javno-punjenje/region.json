@@ -7,7 +7,7 @@
       "Roaming Charge&GO se uključuje na zahtev, mejlom pre puta"
     ],
     "keys": [
-      {"value": "0,35–0,78 €", "label": "po kWh u Hrvatskoj, sa PDV-om", "icon": "globe"},
+      {"value": "0,35–0,82 €", "label": "po kWh u Hrvatskoj, sa PDV-om", "icon": "globe"},
       {"value": "279 Ft", "label": "IONITY u Mađarskoj, po kWh", "icon": "globe"},
       {"value": "30 / 40 MKD", "label": "EVN u S. Makedoniji, kWh AC / DC", "icon": "globe"},
       {"value": "43–79 RSD", "label": "brzo punjenje u Srbiji, za poređenje", "icon": "bolt"}
@@ -21,7 +21,7 @@
       "Charge&GO roaming is activated on request, by email before the trip"
     ],
     "keys": [
-      {"value": "0,35–0,78 €", "label": "per kWh in Croatia, VAT included", "icon": "globe"},
+      {"value": "0,35–0,82 €", "label": "per kWh in Croatia, VAT included", "icon": "globe"},
       {"value": "279 Ft", "label": "IONITY in Hungary, per kWh", "icon": "globe"},
       {"value": "30 / 40 MKD", "label": "EVN in North Macedonia, kWh AC / DC", "icon": "globe"},
       {"value": "43–79 RSD", "label": "fast charging in Serbia, for comparison", "icon": "bolt"}
@@ -35,7 +35,7 @@
       "Роуминг Charge&GO подключается по запросу, письмом до поездки"
     ],
     "keys": [
-      {"value": "0,35–0,78 €", "label": "за кВт·ч в Хорватии, с НДС", "icon": "globe"},
+      {"value": "0,35–0,82 €", "label": "за кВт·ч в Хорватии, с НДС", "icon": "globe"},
       {"value": "279 Ft", "label": "IONITY в Венгрии, за кВт·ч", "icon": "globe"},
       {"value": "30 / 40 MKD", "label": "EVN в С. Македонии, кВт·ч AC / DC", "icon": "globe"},
       {"value": "43–79 RSD", "label": "быстрая зарядка в Сербии, для сравнения", "icon": "bolt"}

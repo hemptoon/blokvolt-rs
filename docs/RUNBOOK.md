@@ -668,6 +668,10 @@ DNS (Spaceship, blokvolt.com): four A records `@` → 185.199.108.153 / 109 / 11
 `google-site-verification=…` (Search Console, property `sc-domain:blokvolt.com`) — keep all of them; the Spacemail
 records (MX, SPF, DKIM, SRV, `_dmarc`) belong to the mailbox and are never touched.
 
+- **A network whose price was not seen again** in a monthly check keeps its own `"checked"` in `country.json` → `networks[]`
+  (the card prints it instead of the section date, since 22.12.2026); a page of the section that was not re-checked has
+  `checked` / `checked_iso` in its front matter. Delete both when the price or the page is checked again.
+
 ### 3.11 Map of public chargers (/mapa/) and the state motorway chargers (monthly)
 
 Stations: two open snapshots in `content/mapa/` — `punjaci-ocm.json` (Open Charge Map) and
@@ -2740,6 +2744,12 @@ Built by `gen_com.py` with the world layer, right after the price pages; noindex
 - Footer link "For media" in the whole world layer and a link from the price hub appear once a snapshot exists.
 
 **Monthly (after 3.42 steps 1–4, first days of the month):**
+0. **Like for like (since 22.12.2026).** Before the snapshot write `content/world/index_history/changes.json` →
+   `{"<YYYY-MM>": {"prev": "<YYYY-MM>", "fx_date", "fx": {<rates of the month before>}, "rows": {"<row id>": {ac, dc, hpc of
+   the month before}}}}`: only the rows whose price really changed at the operator, with the old price. A network priced for
+   the first time, a corrected row and a row without a price any more are NOT listed. The snapshot then stores `prev_like`
+   (the month before, restated with this month's networks), and the issue compares with it, so a new network in the index
+   never reads as a price rise. Without an entry for the month the plain snapshots are compared, as before.
 1. `python3 scripts/world_press.py snapshot` — freezes the month of `tariffs.json` `updated`. It refuses to overwrite a
    different existing snapshot; `--force` only before the issue is announced.
 2. `python3 scripts/world_press.py selftest`, build, look at `/press/` and the new issue at 390 and 1440 px.

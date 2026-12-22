@@ -45,6 +45,7 @@
  "f_home": "Um carregador DC público custou entre {lo_r} vezes ({lo}) e {hi_r} vezes ({hi}) o preço da eletricidade doméstica.",
  "f_mom": "Em relação a {prev}, a média europeia DC variou {d} ({p}).",
  "f_mom_n": "Países com a maior variação do valor DC: {list}.",
+ "f_like": "A variação é comparável: as mesmas redes nos dois meses. As redes incluídas pela primeira vez e as linhas corrigidas não contam.",
  "f_first": "Esta é a primeira edição; as variações mensais começam na próxima.",
  "f_checkins": "Este mês, os condutores confirmaram {n} preços pagos em carregadores (um preço só conta com duas indicações coincidentes).",
  "th_country": "País",

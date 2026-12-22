@@ -24,7 +24,7 @@
 </section>
 <div class="wrap main">
 <div class="tiles">
-<a class="tile big" href="/mapa/"><span class="ic">{{ ic('map') }}</span><h2>Mapa punjača</h2><p>{{ n_map }} javnih punjača u Srbiji, sa cenom po mreži i snagom.</p><span class="go">{{ ic('arrow') }}</span></a>
+<a class="tile big" href="/mapa/"><span class="ic">{{ ic('map') }}</span><h2>Mapa punjača</h2><p>{{ n_map }} {{ n_map|pword('javni punjač', 'javna punjača', 'javnih punjača') }} u Srbiji, sa cenom po mreži i snagom.</p><span class="go">{{ ic('arrow') }}</span></a>
 <a class="tile" href="/firme/"><span class="ic">{{ ic('firm') }}</span><h2>Firme za kućni punjač</h2><p>{{ n_firms|plural('firma', 'firme', 'firmi') }}: cena, ugradnja, gradovi.</p></a>
 <a class="tile" href="/javno-punjenje/"><span class="ic">{{ ic('bolt') }}</span><h2>Cene javnog punjenja</h2><p>Koliko se plaća na Charge&amp;GO, Orion i drugim mrežama, i gde je besplatno.</p></a>
 <a class="tile" href="/alati/kalkulator-troskova/"><span class="ic">{{ ic('calc') }}</span><h2>Kalkulator troškova</h2><p>Koliko košta 100 km: kuća, javni punjač, benzin.</p></a>

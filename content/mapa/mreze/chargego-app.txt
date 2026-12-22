@@ -1,4 +1,4 @@
-# Charge&GO: every connector as the Charge&GO web client shows it (client.chargego.rs, location-info of every site on the network's list), read 16.11.2026.
+# Charge&GO: every connector as the Charge&GO web client shows it (client.chargego.rs, location-info of every site on the network's list), read 22.12.2026 (before: 16.11.2026).
 # Before 16.11.2026 the robot read the same fields in the Android app (05.10.2026); the prices and names agree.
 # connector id | station name (with the network's own notes) | address | power | price (VAT included)
 11|Charge&GO - Autočačak, Konjevići|Konjevići BB|22 kW|16,67 RSD/min
@@ -82,9 +82,9 @@
 149|Charge&GO - NCR (ask for EV charging on the gate)|Španskih Boraca 75|30 kW|33,33 RSD/min
 150|Charge&GO - OMV Zaječar|Dobrivoja Radosavljevića Bobija 57|45 kW|58,33 RSD/min
 151|Charge&GO - OMV Zaječar|Dobrivoja Radosavljevića Bobija 57|45 kW|58,33 RSD/min
-155|Charge&GO - OMV Ada Ciganlija|Radnička 6|50 kW|33,33 RSD/min
-156|Charge&GO - OMV Ada Ciganlija|Radnička 6|50 kW|33,33 RSD/min
-157|Charge&GO - OMV Ada Ciganlija|Radnička 6|30 kW|33,33 RSD/min
+155|Charge&GO - OMV Ada Ciganlija|Radnička 6|50 kW|58,33 RSD/min
+156|Charge&GO - OMV Ada Ciganlija|Radnička 6|50 kW|58,33 RSD/min
+157|Charge&GO - OMV Ada Ciganlija|Radnička 6|30 kW|58,33 RSD/min
 158|Charge&GO - BIG Novi Sad|Sentandrejski put 11|60 kW|58,33 RSD/min
 159|Charge&GO - BIG Novi Sad|Sentandrejski put 11|60 kW|58,33 RSD/min
 160|Charge&GO - BIG Beograd Karaburma|Višnjička 84|120 kW|101,67 RSD/min
@@ -101,8 +101,8 @@
 173|Charge&GO - BIG Pazova|Vojački put 1a|50 kW|58,33 RSD/min
 176|Charge&GO - Kraljevi Čardaci Kopaonik (no cable)|Stefana Prvovenčanog 79|22 kW|16,67 RSD/min
 177|Charge&GO - Kraljevi Čardaci Kopaonik (no cable)|Stefana Prvovenčanog 79|22 kW|16,67 RSD/min
-178|Charge&GO - Glecher 021|Kralja Petra 1a|150 kW|114,17 RSD/min
-179|Charge&GO - Glecher 021|Kralja Petra 1a|150 kW|114,17 RSD/min
+178|Charge&GO - Glecher 021|Kralja Petra 1a|150 kW|101,67 RSD/min
+179|Charge&GO - Glecher 021|Kralja Petra 1a|150 kW|101,67 RSD/min
 180|Charge&GO - OMV Obilaznica Surčin 1|Beogradska obilaznica|110 kW|101,67 RSD/min
 181|Charge&GO - OMV Obilaznica Surčin 1|Beogradska obilaznica|110 kW|101,67 RSD/min
 182|Charge&GO - OMV Obilaznica Surčin 2|Dobanovci 251|130 kW|101,67 RSD/min
@@ -131,7 +131,7 @@
 213|Charge&GO - OMV Kraljevo 2|Magistralni put M-22|70 kW|80,83 RSD/min
 214|Charge&GO - Super Vero Novi Beograd - Restricted access 22:00-07:30h|Bulevar Milutina Milankovica 86a|150 kW|114,17 RSD/min
 215|Charge&GO - Super Vero Novi Beograd - Restricted access 22:00-07:30h|Bulevar Milutina Milankovica 86a|150 kW|114,17 RSD/min
-235|Charge&GO - OKTA Ržaničino|Ržaničino, Katlanovo-Skopje, Auto-put E-75|50 kW|50,74 RSD/min
+235|Charge&GO - OKTA Ržaničino|Ržaničino, Katlanovo-Skopje, Auto-put E-75|50 kW|50,48 RSD/min
 243|Charge&GO - Bela Palanka|Srpskih Vladara 101|75 kW|80,83 RSD/min
 244|Charge&GO - Bela Palanka|Srpskih Vladara 101|75 kW|80,83 RSD/min
 256|Charge&GO - Planet Residence|Blagoja Parovića 1P|60 kW|58,33 RSD/min
@@ -147,8 +147,8 @@
 272|Charge&GO - Aerodrom Niš 1|Aerodrom Konstantin Veliki|24 kW|33,33 RSD/min
 273|Charge&GO - Aerodrom Niš 2|Aerodrom Konstantin Veliki|24 kW|33,33 RSD/min
 274|Charge&GO - Aerodrom Niš 3|Aerodrom Konstantin Veliki|24 kW|33,33 RSD/min
-280|Charge&GO - OMV Kikinda - Restricted access 22:00-06:00h (uskoro na mreži)|Svetosavska|60 kW|58,33 RSD/min
-281|Charge&GO - OMV Kikinda - Restricted access 22:00-06:00h (uskoro na mreži)|Svetosavska|60 kW|58,33 RSD/min
+280|Charge&GO - OMV Kikinda - Restricted access 22:00-06:00h|Svetosavska|60 kW|58,33 RSD/min
+281|Charge&GO - OMV Kikinda - Restricted access 22:00-06:00h|Svetosavska|60 kW|58,33 RSD/min
 284|Charge&GO - OMV Niš 2 - Restricted access 22:00-06:00h|Bulevar 12. februara|110 kW|101,67 RSD/min
 285|Charge&GO - OMV Niš 2 - Restricted access 22:00-06:00h|Bulevar 12. februara|110 kW|101,67 RSD/min
 293|Charge&GO - OMV Palić - Restricted access 22:00-06:00h|Magistralni put M-22|110 kW|101,67 RSD/min
@@ -167,8 +167,8 @@
 306|Charge&GO - OMV Pančevo|Prvomajska bb|150 kW|114,17 RSD/min
 307|Charge&GO - OMV Dragoslava Srejovića (uskoro na mreži)|Dragoslava Srejovića 16-18|60 kW|58,33 RSD/min
 308|Charge&GO - OMV Dragoslava Srejovića (uskoro na mreži)|Dragoslava Srejovića 16-18|60 kW|58,33 RSD/min
-311|Charge&Go - VERO JUMBO - Restricted access 22:00-07:30h|Boulevard Kocho Racin|150 kW|114,16 RSD/min
-312|Charge&Go - VERO JUMBO - Restricted access 22:00-07:30h|Boulevard Kocho Racin|150 kW|114,16 RSD/min
+311|Charge&Go - VERO JUMBO - Restricted access 22:00-07:30h|Boulevard Kocho Racin|150 kW|113,59 RSD/min
+312|Charge&Go - VERO JUMBO - Restricted access 22:00-07:30h|Boulevard Kocho Racin|150 kW|113,59 RSD/min
 319|Charge&GO - HBIS Smederevo (unavailable 10:00-13:00 and 21:00-00:00)|Carigradska 55|60 kW|58,33 RSD/min
 320|Charge&GO - HBIS Smederevo (unavailable 10:00-13:00 and 21:00-00:00)|Carigradska 55|60 kW|58,33 RSD/min
 321|Charge&GO - HBIS Smederevo (unavailable 10:00-13:00 and 21:00-00:00)|Carigradska 55|22 kW|16,67 RSD/min
@@ -176,9 +176,10 @@
 323|Charge&GO - OMV Čačak 1 - Restricted access 22:00-06:00h|Bulevar oslobodilaca Čačka|140 kW|114,17 RSD/min
 324|Charge&GO - OMV Čačak 2 - Restricted access 22:00-06:00h|Vojvode Stepe 190|130 kW|114,17 RSD/min
 325|Charge&GO - OMV Čačak 2 - Restricted access 22:00-06:00h|Vojvode Stepe 190|130 kW|114,17 RSD/min
-326|Charge&GO - OMV Gornji Milanovac - Restricted access 22:00-06:00h (uskoro na mreži)|Magistralni put 22|120 kW|101,67 RSD/min
-327|Charge&GO - OMV Gornji Milanovac - Restricted access 22:00-06:00h (uskoro na mreži)|Magistralni put 22|120 kW|101,67 RSD/min
-350|Charge&Go - VERO TAFTALIDZE - Restricted access 22:00-07:30h|bul. M. Teodosij Gologanov br. 76, Skopje,|150 kW|114,16 RSD/min
-351|Charge&Go - VERO TAFTALIDZE - Restricted access 22:00-07:30h|bul. M. Teodosij Gologanov br. 76, Skopje,|150 kW|114,16 RSD/min
-352|Charge&GO - Opstina Gjorche Petrov 1|ул. Ѓорче Петров бр.22, 1000, Скопје|11 kW|7,13 RSD/min
-358|Charge&Go - Opstina Gjorche Petrov 2|ул. Ѓорче Петров бр.22, 1000, Скопје|11 kW|7,13 RSD/min
+326|Charge&GO - OMV Gornji Milanovac - Restricted access 22:00-06:00h|Magistralni put 22|120 kW|101,67 RSD/min
+327|Charge&GO - OMV Gornji Milanovac - Restricted access 22:00-06:00h|Magistralni put 22|120 kW|101,67 RSD/min
+350|Charge&Go - VERO TAFTALIDZE - Restricted access 22:00-07:30h|bul. M. Teodosij Gologanov br. 76, Skopje,|150 kW|113,59 RSD/min
+351|Charge&Go - VERO TAFTALIDZE - Restricted access 22:00-07:30h|bul. M. Teodosij Gologanov br. 76, Skopje,|150 kW|113,59 RSD/min
+352|Charge&GO - Opstina Gjorche Petrov 1|ул. Ѓорче Петров бр.22, 1000, Скопје|11 kW|7,10 RSD/min
+358|Charge&Go - Opstina Gjorche Petrov 2|ул. Ѓорче Петров бр.22, 1000, Скопје|11 kW|7,10 RSD/min
+359|Charge&GO - Spa centar Protić|Obilazni put 43|22 kW|16,67 RSD/min

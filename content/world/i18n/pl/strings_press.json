@@ -45,6 +45,7 @@
  "f_home": "Publiczna ładowarka DC była od {lo_r} raza ({lo}) do {hi_r} raza ({hi}) droższa od prądu dla gospodarstw domowych.",
  "f_mom": "W porównaniu z poprzednim wydaniem ({prev}) europejska średnia DC zmieniła się o {d} ({p}).",
  "f_mom_n": "Kraje z największą zmianą indeksu DC: {list}.",
+ "f_like": "Zmiana jest porównywalna: te same sieci w obu miesiącach. Sieci dodane do indeksu po raz pierwszy i poprawione wiersze nie są liczone.",
  "f_first": "To pierwsze wydanie; zmiany miesiąc do miesiąca pojawią się od następnego.",
  "f_checkins": "Ceny zapłacone przy ładowarkach, potwierdzone przez kierowców w tym miesiącu: {n} (cena liczy się dopiero po dwóch zgodnych zgłoszeniach).",
  "th_country": "Kraj",

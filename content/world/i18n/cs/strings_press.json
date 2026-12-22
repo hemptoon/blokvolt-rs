@@ -45,6 +45,7 @@
   "f_home": "Veřejná DC nabíječka stála {lo_r}× ({lo}) až {hi_r}× ({hi}) víc než elektřina pro domácnosti.",
   "f_mom": "Oproti předchozímu vydání ({prev}) se evropský průměr DC změnil o {d} ({p}).",
   "f_mom_n": "Země s největší změnou hodnoty DC: {list}.",
+  "f_like": "Změna je srovnatelná: v obou měsících stejné sítě. Sítě zařazené do indexu poprvé a opravené řádky se nepočítají.",
   "f_first": "Toto je první vydání; meziměsíční změny budou až od příštího.",
   "f_checkins": "Ceny zaplacené u nabíječek, které řidiči tento měsíc potvrdili: {n} (aby se cena započítala, jsou potřeba dvě shodná hlášení).",
   "th_country": "Země",

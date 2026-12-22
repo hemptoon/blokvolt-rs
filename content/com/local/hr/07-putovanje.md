@@ -14,7 +14,7 @@ related: map, apps, prices
 ---
 ## Autoceste
 
-Hrvatske autoceste (HAC) na popisu odmorišta označavaju ona s punionicom, ali ne navode snagu ni operatera. Na većini odmorišta punionice su ELEN-ove (HEP); ELEN na autocestama naplaćuje 0,42 € (AC), 0,57 € (DC do 50 kW) i 0,78 € (iznad 50 kW) po kWh.
+Hrvatske autoceste (HAC) na popisu odmorišta označavaju ona s punionicom, ali ne navode snagu ni operatera. Na većini odmorišta punionice su ELEN-ove (HEP); ELEN na autocestama u aplikaciji naplaćuje 0,42 € (AC), 0,57 € (DC do 50 kW) i 0,78 € (iznad 50 kW) po kWh, a karticom bez registracije 0,44 €, 0,60 € i 0,82 €.
 
 {{ w.motorways() }}
 
@@ -24,7 +24,7 @@ Najduži razmaci između odmorišta s punionicom, po kilometraži HAC-a: na A3 u
 
 {{ w.facts_list(C.near_motorway) }}
 
-Izvor: [HAC — informacije o odmorištima]({{ C.motorway_src }}), ELEN, Tesla i IONITY; provjereno {{ C.checked }}.
+Izvor: [HAC — informacije o odmorištima]({{ C.motorway_src }}), ELEN, Tesla i IONITY; provjereno 5. 12. 2026.
 
 ## Trajekti
 

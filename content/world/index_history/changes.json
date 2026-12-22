@@ -1,0 +1,66 @@
+{
+ "2026-12": {
+  "prev": "2026-11",
+  "fx_date": "2026-11-06",
+  "fx": {
+   "GBP": 0.83415,
+   "NOK": 10.526,
+   "SEK": 11.026,
+   "DKK": 7.4752,
+   "CZK": 24.35,
+   "PLN": 4.3925
+  },
+  "rows": {
+   "hr-elen-hep-adhoc": {
+    "ac": 0.35,
+    "dc": 0.45,
+    "hpc": null
+   },
+   "hr-elen-hep-adhoc-2": {
+    "ac": 0.42,
+    "dc": 0.57,
+    "hpc": 0.78
+   },
+   "si-gremo-na-elektriko-adhoc": {
+    "ac": 0.35,
+    "dc": 0.45,
+    "hpc": 0.45
+   },
+   "dk-e-on-drive-adhoc": {
+    "ac": 3.25,
+    "dc": 4.25,
+    "hpc": 4.25
+   },
+   "fr-electra-adhoc": {
+    "ac": 0.61,
+    "dc": 0.61,
+    "hpc": 0.61
+   },
+   "gb-char-gy-adhoc": {
+    "ac": 0.59,
+    "dc": null,
+    "hpc": null
+   },
+   "ie-ezo-adhoc": {
+    "ac": 0.45,
+    "dc": 0.5,
+    "hpc": 0.5
+   },
+   "it-enel-x-way-adhoc": {
+    "ac": 0.69,
+    "dc": 0.76,
+    "hpc": 0.82
+   },
+   "es-repsol-ibil-adhoc": {
+    "ac": 0.36,
+    "dc": 0.48,
+    "hpc": 0.56
+   },
+   "no-mer-adhoc": {
+    "ac": 6.49,
+    "dc": 7.99,
+    "hpc": 7.99
+   }
+  }
+ }
+}

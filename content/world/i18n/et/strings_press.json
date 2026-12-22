@@ -45,6 +45,7 @@
  "f_home": "Avalik DC-laadimine maksis {lo_r} ({lo}) kuni {hi_r} ({hi}) korda rohkem kui kodune elekter.",
  "f_mom": "Võrreldes eelmise kuuga ({prev}) muutus Euroopa DC keskmine {d} võrra ({p}).",
  "f_mom_n": "Suurima DC-väärtuse muutusega riigid: {list}.",
+ "f_like": "Muutus on võrreldav: mõlemal kuul samad võrgud. Esimest korda indeksisse lisatud võrgud ja parandatud read ei lähe arvesse.",
  "f_first": "See on esimene väljaanne; kuude võrdlus algab järgmisest.",
  "f_checkins": "Juhtide kinnitatud laadijatel makstud hindu sel kuul: {n} (hinna arvestamiseks on vaja kahte kattuvat teadet).",
  "th_country": "Riik",

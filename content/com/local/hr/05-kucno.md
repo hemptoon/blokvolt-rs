@@ -11,6 +11,8 @@ h1: Punjenje kod kuće ili na javnoj punionici
 lead: Koliko mjesečno stoji struja za električni auto kod kuće i na javnim punionicama i koliko je to u odnosu na benzin ili dizel — s HEP-ovim cijenama od 1. listopada 2026.
 card: Kalkulator s HEP-ovim tarifama od 1. 10. 2026., javnim punionicama i usporedbom s gorivom.
 schema: WebPage
+checked: 5. 12. 2026.
+checked_iso: 2026-12-05
 related: prices, subsidies, buildings
 ---
 {{ w.calc() }}

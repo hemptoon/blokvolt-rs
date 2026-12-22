@@ -45,6 +45,7 @@
  "f_home": "Viešojo DC įkroviklio ir buitinės elektros kainų santykis: nuo {lo_r} ({lo}) iki {hi_r} ({hi}).",
  "f_mom": "Palyginti su ankstesniu leidiniu ({prev}), Europos DC vidurkis pasikeitė {d} ({p}).",
  "f_mom_n": "Šalys, kuriose DC vertė pasikeitė labiausiai: {list}.",
+ "f_like": "Pokytis palyginamas: abu mėnesius tie patys tinklai. Pirmą kartą į indeksą įtraukti tinklai ir pataisytos eilutės neįskaičiuojami.",
  "f_first": "Tai pirmasis leidinys; pokyčiai, palyginti su ankstesniu mėnesiu, bus skelbiami nuo kito.",
  "f_checkins": "Šį mėnesį vairuotojai patvirtino prie įkroviklių sumokėtas kainas: {n} (kad kaina būtų įskaityta, reikia dviejų sutampančių pranešimų).",
  "th_country": "Šalis",

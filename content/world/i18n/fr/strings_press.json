@@ -45,6 +45,7 @@
  "f_home": "La recharge DC publique a coûté entre {lo_r} fois ({lo}) et {hi_r} fois ({hi}) le prix de l’électricité domestique.",
  "f_mom": "Par rapport à {prev}, la moyenne européenne DC a varié de {d} ({p}).",
  "f_mom_n": "Pays où l’indice DC a le plus varié : {list}.",
+ "f_like": "La variation est calculée à périmètre constant : les mêmes réseaux les deux mois. Les réseaux ajoutés pour la première fois et les lignes corrigées ne comptent pas.",
  "f_first": "C’est le premier numéro ; les variations d’un mois sur l’autre commencent avec le suivant.",
  "f_checkins": "Les conducteurs ont confirmé ce mois-ci {n} prix payés aux bornes (un prix ne compte qu’avec deux signalements concordants).",
  "th_country": "Pays",

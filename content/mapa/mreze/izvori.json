@@ -3,5 +3,5 @@
  "cg": {"file": "chargego-raw.txt", "date": "16.11.2026", "url": "https://client.chargego.rs/", "label": "Charge&GO"},
  "rm": {"file": "roaming-raw.txt", "date": "16.11.2026", "url": "https://client.chargego.rs/", "label": "Charge&GO — roming"},
  "te": {"file": "tesla.json", "date": "16.11.2026", "url": "https://www.tesla.com/findus/list/superchargers/Serbia", "label": "Tesla"},
- "cga": {"file": "chargego-app.txt", "date": "16.11.2026", "url": "https://client.chargego.rs/", "label": "aplikacija Charge&GO"}
+ "cga": {"file": "chargego-app.txt", "date": "22.12.2026", "url": "https://client.chargego.rs/", "label": "aplikacija Charge&GO"}
 }

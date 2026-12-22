@@ -1,7 +1,7 @@
 {
  "cc": "SI",
- "checked": "5. 12. 2026",
- "checked_iso": "2026-12-05",
+ "checked": "22. 12. 2026",
+ "checked_iso": "2026-12-22",
  "slugs": {
   "prices": "cene/"
  },
@@ -96,36 +96,63 @@
      "hi": 22,
      "power": "do 22 kW",
      "v": 0.35,
-     "cond": "z DDV"
+     "cond": "z DDV, 1. cona, registrirani uporabniki"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.1,
+     "hi": 40,
+     "power": "do 40 kW",
+     "v": 0.45,
+     "cond": "z DDV, 1. cona, registrirani uporabniki"
+    },
+    {
+     "seg": "HPC",
+     "lo": 40.1,
+     "hi": 1000,
+     "power": "nad 40 kW",
+     "v": 0.55,
+     "cond": "z DDV, 1. cona, registrirani uporabniki"
     },
     {
      "seg": "AC",
      "lo": 0,
      "hi": 22,
-     "power": "»eko« polnjenje",
-     "v": 0.22,
-     "cond": "z DDV; ob konicah z manjšo močjo"
+     "power": "do 22 kW",
+     "v": 0.45,
+     "cond": "z DDV, 1. cona, brez registracije"
     },
     {
      "seg": "DC",
      "lo": 22.1,
+     "hi": 40,
+     "power": "do 40 kW",
+     "v": 0.55,
+     "cond": "z DDV, 1. cona, brez registracije"
+    },
+    {
+     "seg": "HPC",
+     "lo": 40.1,
      "hi": 1000,
-     "power": "",
-     "v": 0.45,
-     "cond": "z DDV"
+     "power": "nad 40 kW",
+     "v": 0.65,
+     "cond": "z DDV, 1. cona, brez registracije"
     }
    ],
    "price_text": "",
    "fees": [
+    "2. cona (registrirani / brez registracije): AC 0,45 / 0,45 €, DC do 40 kW 0,50 / 0,65 €, DC nad 40 kW 0,65 / 0,70 € na kWh; optimizirano polnjenje AC 0,34 € na kWh, samo za registrirane.",
+    "3. cona (registrirani / brez registracije): AC 0,19 / 0,19 €, DC do 40 kW 0,35 / 0,45 €, DC nad 40 kW 0,45 / 0,55 € na kWh.",
     "Pristojbina za polnjenje: 0,50 € (AC), 1,00 € (DC).",
-    "Časovni dodatek: 0,03 € na minuto za AC po 180 minutah (samo od 6. do 19. ure) in za DC po 60 minutah.",
-    "V plačljivih conah se lahko plača še parkirnina."
+    "Časovni dodatek: AC 0,03 € na minuto po 180 minutah (samo od 6. do 19. ure), DC do 40 kW 0,03 € na minuto po 90 minutah, DC nad 40 kW 0,06 € na minuto po 60 minutah.",
+    "Kjer je parkiranje plačljivo, se lahko plača še parkirnina."
    ],
-   "valid_from": "1. 7. 2023",
+   "valid_from": "1. 12. 2026",
    "src": "https://www.gremonaelektriko.si/vozniki",
    "src_label": "Gremo na elektriko — vozniki",
    "conf": "high",
-   "map_note": "Gremo na elektriko: AC 0,35 €/kWh, DC 0,45 €/kWh, plus pristojbina za polnjenje (cenik od 1. 7. 2023)."
+   "map_note": "Gremo na elektriko, 1. cona, registrirani uporabniki: AC 0,35 €/kWh, DC do 40 kW 0,45 €/kWh, nad 40 kW 0,55 €/kWh, plus pristojbina za polnjenje. V 2. in 3. coni so cene drugačne (cenik od 1. 12. 2026).",
+   "note": "Cena je odvisna od cone, v kateri je polnilnica; operater na svoji strani objavlja seznam polnilnic za vsako cono."
   },
   {
    "slug": "petrol",
@@ -233,13 +260,13 @@
    ],
    "valid_from": "",
    "src": "https://www.ionity.eu/subscriptions",
-   "src_label": "IONITY — naročnine (preverjeno 12. 11. 2026)",
+   "src_label": "IONITY — naročnine (preverjeno 22. 12. 2026)",
    "conf": "high",
    "note": "IONITY opozarja, da se cene lahko razlikujejo po polnilnicah in so lahko višje od prikazane najnižje cene.",
    "map_note": "IONITY: brez naročnine od 0,73 €/kWh (najnižja prikazana cena)."
   },
   {
-   "slug": "tesla",
+   "slug": "tesla", "checked": "5. 12. 2026",
    "name": "Tesla Supercharger",
    "owner": "Tesla",
    "site": "https://www.tesla.com/sl_si/support/charging/supercharger/fees",
@@ -275,19 +302,72 @@
     "android": null
    },
    "card": "Za podjetja mesečni račun s Porsche Group Card.",
-   "adhoc": "Visa ali Mastercard v aplikaciji.",
+   "adhoc": "S kartico ali kodo QR, po višji ceni; v aplikaciji Visa ali Mastercard.",
    "roaming": "Dostop do polnilnic Gremo na elektriko, MegaTel, Petrol, eFrend in IONITY Slovenija.",
-   "prices": [],
-   "price_text": "Cena na strani ni prikazana. Obračun je po kWh z osnovno ceno za prvih 180 minut (AC) oziroma 60 minut (DC), nato se zaračunajo dodatne pristojbine.",
-   "fees": [],
-   "valid_from": "",
-   "src": "https://www.moon-energija.si/podjetja/produkti/moon-charge",
-   "src_label": "MOON — MOONcharge (preverjeno 23. 9. 2026)",
+   "prices": [
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22,
+     "power": "",
+     "v": 0.35,
+     "cond": "z DDV, v aplikaciji"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.1,
+     "hi": 50,
+     "power": "do 50 kW",
+     "v": 0.45,
+     "cond": "z DDV, v aplikaciji"
+    },
+    {
+     "seg": "HPC",
+     "lo": 50.1,
+     "hi": 1000,
+     "power": "nad 50 kW",
+     "v": 0.65,
+     "cond": "z DDV, v aplikaciji"
+    },
+    {
+     "seg": "AC",
+     "lo": 0,
+     "hi": 22,
+     "power": "",
+     "v": 0.5,
+     "cond": "z DDV, s kartico ali kodo QR"
+    },
+    {
+     "seg": "DC",
+     "lo": 22.1,
+     "hi": 50,
+     "power": "do 50 kW",
+     "v": 0.55,
+     "cond": "z DDV, s kartico ali kodo QR"
+    },
+    {
+     "seg": "HPC",
+     "lo": 50.1,
+     "hi": 1000,
+     "power": "nad 50 kW",
+     "v": 0.75,
+     "cond": "z DDV, s kartico ali kodo QR"
+    }
+   ],
+   "price_text": "",
+   "fees": [
+    "Pristojbina za polnjenje v aplikaciji: 0,50 € (AC), 1,00 € (DC).",
+    "Časovni dodatek: AC 0,025 € na minuto po 180 minutah (od 6. do 22. ure), DC 0,25 € na minuto po 60 minutah."
+   ],
+   "valid_from": "1. 12. 2026",
+   "src": "https://www.moon-energija.si/dam/files/760dc43fb16479c897c90180e041421651fba6d3/04677b1f280dc5e6bf7781ae911c78f7/7bd49d67-f82b-4ee9-a630-ddaabd713dcf/Cenik-polnjenja-MOON-charge-12-2026.pdf",
+   "src_label": "MOON — cenik polnjenja MOONcharge (PDF, velja od 1. 12. 2026)",
    "conf": "high",
-   "map_note": "MOONcharge cene ne objavlja na spletni strani; cena je v aplikaciji."
+   "map_note": "MOONcharge v aplikaciji: AC 0,35 €/kWh, DC do 50 kW 0,45 €/kWh, nad 50 kW 0,65 €/kWh, plus pristojbina za polnjenje (cenik od 1. 12. 2026).",
+   "note": "Cene veljajo za lastne polnilnice MOONcharge."
   },
   {
-   "slug": "geni",
+   "slug": "geni", "checked": "5. 12. 2026",
    "name": "GEN-I Charge",
    "owner": "GEN-I (ponudnik storitve, ne operater polnilnic)",
    "site": "https://gen-i.si/dom/trajnostne-resitve/e-mobilnost/",
@@ -313,18 +393,22 @@
  "other_sites": [
   [
    "MOL",
-   "Spletna stran molplugee.si se ob preverjanju ni odzvala; velikost mreže in cene v Sloveniji niso preverjene."
+   "Cenik na molplugee.si, brez datuma (registrirani / brez registracije): AC do 25 kW 0,35 / 0,45 €, DC do 99 kW 0,45 / 0,55 €, DC od 100 kW 0,70 / 0,80 € na kWh; po prvih 30 minutah še 0,01 € na minuto. Ali je DDV vključen, ni navedeno."
   ],
   [
    "Energija plus",
-   "Strani energijaplus.si so vračale napako strežnika; cene javnega polnjenja niso preverjene."
+   "Cenik na energijaplus.si, brez datuma, za polnjenje v aplikaciji EasyPark: AC 22 kW 0,25 € na kWh in 0,50 € na polnjenje, DC 50 kW 0,50 € na kWh. Ali je DDV vključen, ni navedeno."
   ],
   [
    "Eleport",
    "Forbes Slovenija ga navaja kot operaterja, eleport.com pa podatkov za Slovenijo ne prikazuje."
   ],
   [
-   "Lidl, MegaTel, eFrend",
+   "MegaTel",
+   "Cenik od 1. 12. 2026, z DDV (registrirani / brez registracije): AC 0,45 / 0,45 €, DC do 40 kW 0,50 / 0,65 €, DC nad 40 kW 0,65 / 0,70 € na kWh; pristojbina za polnjenje 0,50 € (AC) ali 1,00 € (DC)."
+  ],
+  [
+   "Lidl, eFrend",
    "Polnilnice so na zemljevidu iz odprtih podatkov; ceniki v tem preverjanju niso bili zbrani."
   ]
  ],
@@ -471,8 +555,12 @@
     0.35
    ],
    [
-    "Gremo DC",
+    "Gremo DC do 40 kW",
     0.45
+   ],
+   [
+    "Gremo DC nad 40 kW",
+    0.55
    ],
    [
     "IONITY",

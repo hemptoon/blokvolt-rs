@@ -4,15 +4,15 @@ h1: Tranzit: Mađarska, Rumunija, Bugarska
 description: Kako se plaća punjenje na putu kroz Mađarsku, Rumuniju i Bugarsku: kartica na punjaču, cene bez registracije, blokada iznosa i kada se isplati aplikacija.
 lead: Na brzim punjačima u EU po pravilu je dovoljna platna kartica, a aplikacija donosi nižu cenu i mapu.
 kicker: Vodič
-updated: 02.12.2026
-next_check: 01.01.2027
+updated: 22.12.2026
+next_check: 22.01.2027
 path: /javno-punjenje/tranzit-madjarska-rumunija-bugarska/
 published: 2026-12-02
-modified: 2026-12-02
+modified: 2026-12-22
 priority: 0.7
 image: vest-brza-punionica-austrija
 image_alt: Brza punionica uz autoput u Evropi
-sources: EUR-Lex — Uredba (EU) 2023/1804 (AFIR), član 5 :: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1804 | Jolt Energy, 03.07.2026 — AFIR: plaćanje karticom i rok 1.1.2027 :: https://jolt.energy/en/news/afir-explained-rules-for-charging-points | Villanyautósok, 03.09.2026 — Mobiliti bez registracije 298 Ft/kWh :: https://villanyautosok.hu/2026/09/03/mar-az-akcios-toltokre-is-szurhetunk-a-mobiliti-alkalmazasban/ | Villanyautósok, 02.07.2026 — Mobiliti od 10 do 15 časova :: https://villanyautosok.hu/2026/07/02/a-napsuteses-orakban-kinal-jelentos-kedvezmenyt-a-mobiliti/ | Mobiliti — punjenje bez registracije (naknada i blokada) :: https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/eseti-toltes | tolts.hu, 22.11.2026 — cene MOL Plugee :: https://tolts.hu/ | IONITY — cene u Mađarskoj, sa PDV-om :: https://www.ionity.eu/hu | Petrom — načini plaćanja na punjačima :: https://www.petrom.ro/ro/mobilitate/mobilitate-electrica | Autocritica, 06.08.2026 — tarife Petrom Electric i pretplata :: https://www.autocritica.ro/live-news/omv-emotion-si-petrom-electric-tarif-unic-de-incarcare-199-lei-kwh-in-afara-intervalului-1800-0000/ | pretcarburant.ro, 28.09.2026 — tarife punjenja u Rumuniji :: https://pretcarburant.ro/tarife-incarcare-electrica | EVmarket.ro — blokada iznosa Petrom i OMV :: https://evmarket.ro/statii-incarcare-vehicule-electrice/petrom-electric-si-omv-emotion-modifica-conditiile-de-incarcare-diminuand-valoarea-preautorizarii-54492/ | Eldrive Bugarska — cenovnik :: https://eldrive.eu/bg-bg/pricing | GoElectric.bg, 17.11.2026 — mreže i pretplate u Bugarskoj :: https://www.goelectric.bg/blog/zaryadni-stancii-bulgaria-mrezhi | CarApp.bg, 06.11.2026 — cene Fines Charging :: https://carapp.bg/novi-zaryadni-stancii-za-elektromobili-v-blgariya | eDrive — aplikacija :: https://www.edrive.co.rs/edrive
+sources: EUR-Lex — Uredba (EU) 2023/1804 (AFIR), član 5 :: https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R1804 | Jolt Energy, 03.07.2026 — AFIR: plaćanje karticom i rok 1.1.2027 :: https://jolt.energy/en/news/afir-explained-rules-for-charging-points | Villanyautósok, 03.09.2026 — Mobiliti bez registracije 298 Ft/kWh :: https://villanyautosok.hu/2026/09/03/mar-az-akcios-toltokre-is-szurhetunk-a-mobiliti-alkalmazasban/ | Mobiliti — veb-aplikacija, cene bez registracije od 02.09.2026 :: https://charging.mobiliti.hu/ | Mobiliti — punjenje bez registracije (naknada i blokada) :: https://www.mobiliti.hu/emobilitas/nyilvanos-toltes/eseti-toltes | MOL Plugee — cene :: https://molplugee.hu/hu/araink | IONITY — cene u Mađarskoj, sa PDV-om :: https://www.ionity.eu/hu | Petrom — načini plaćanja na punjačima :: https://www.petrom.ro/ro/mobilitate/mobilitate-electrica | Autocritica, 06.08.2026 — tarife Petrom Electric i pretplata :: https://www.autocritica.ro/live-news/omv-emotion-si-petrom-electric-tarif-unic-de-incarcare-199-lei-kwh-in-afara-intervalului-1800-0000/ | pretcarburant.ro, 28.09.2026 — tarife punjenja u Rumuniji :: https://pretcarburant.ro/tarife-incarcare-electrica | EVmarket.ro — blokada iznosa Petrom i OMV :: https://evmarket.ro/statii-incarcare-vehicule-electrice/petrom-electric-si-omv-emotion-modifica-conditiile-de-incarcare-diminuand-valoarea-preautorizarii-54492/ | Eldrive Bugarska — cenovnik :: https://eldrive.eu/bg-bg/pricing | GoElectric.bg, 17.11.2026 — mreže i pretplate u Bugarskoj :: https://www.goelectric.bg/blog/zaryadni-stancii-bulgaria-mrezhi | CarApp.bg, 09.12.2026 — cene Fines Charging :: https://carapp.bg/novi-zaryadni-stancii-za-elektromobili-v-blgariya | eDrive — aplikacija :: https://www.edrive.co.rs/edrive
 ---
 <div class="sum" markdown="1">
 - Novi javni punjači od **50 kW** u EU moraju da prime platnu karticu, bez registracije
@@ -47,7 +47,7 @@ Za starije punjače od najmanje 50 kW na TEN-T mreži rok je **1. januar 2027.**
 | Mađarska | IONITY | **279 Ft/kWh** (IONITY Direct) |
 | Rumunija | Petrom | do **2,94 lei/kWh** na terminalu |
 | Bugarska | Eldrive | DC **0,50 €/kWh**, AC **0,45 €/kWh** |
-| Bugarska | Fines Charging | **0,45 €/kWh** na 260 od 307 brzih lokacija |
+| Bugarska | Fines Charging | **0,45 €/kWh** na 267 od 317 brzih lokacija |
 
 Cene IONITY-ja i Eldrive-a su sa PDV-om. Ostali izvori ne navode da li su cene sa PDV-om. Cenu za svaki punjač proverite pre početka punjenja.
 
@@ -55,7 +55,7 @@ Cene IONITY-ja i Eldrive-a su sa PDV-om. Ostali izvori ne navode da li su cene s
 <summary>Detalji: Mađarska</summary>
 
 - **Mobiliti** bez registracije: naknada 500 Ft i blokada 30.000 Ft na kartici; naplaćuje se samo stvarno punjenje.
-- **Mobiliti** od 10 do 15 časova na 60 punjača: 160 Ft/kWh, samo uz aplikaciju ili RFID, ne i karticom na terminalu.
+- Punjači sa popustom su u aplikaciji **Mobiliti** označeni ikonom %.
 - **MOL Plugee** uz nalog: DC 269, ultrabrzi 289 Ft/kWh. Punjenje kupljeno u prodavnici pumpe: 309 Ft/kWh.
 - **IONITY:** u aplikaciji bez pretplate 265 Ft/kWh; uz pretplatu Power 159 Ft/kWh i 4.720 Ft mesečno.
 - Više o Mađarskoj i ostalim susednim zemljama: [punjenje u regionu](/javno-punjenje/region/).
@@ -75,7 +75,7 @@ Cene IONITY-ja i Eldrive-a su sa PDV-om. Ostali izvori ne navode da li su cene s
 <summary>Detalji: Bugarska</summary>
 
 - **Eldrive:** zauzeće se naplaćuje 0,10 € po minutu, posle 15 minuta besplatnog perioda.
-- **Fines Charging:** najniža cena u mreži je 0,15 €, a najviša 0,51 €/kWh. U septembru 2026. najčešća cena bila je 0,39 €/kWh.
+- **Fines Charging:** najviša cena u mreži je 0,55 €/kWh (09.12.2026). U septembru 2026. najčešća cena bila je 0,39 €/kWh.
 - Fines po sopstvenim podacima ima 445 aktivnih lokacija i 1.110 tačaka punjenja (novembar 2026).
 
 </details>

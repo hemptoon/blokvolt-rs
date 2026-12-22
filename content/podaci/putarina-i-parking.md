@@ -5,12 +5,12 @@ h1: Putarina i parking
 description: Električni automobil ima 10 % popusta na putarinu uz ENP i ne plaća porez na upotrebu. Besplatnog parkinga nema; Novi Sad naplaćuje 500 RSD/h kod punjača.
 kicker: Putarina, parking
 lead: Električni automobil ima popust na putarinu, ali besplatnog parkinga u Beogradu, Novom Sadu i Nišu nema.
-updated: 16.12.2026
+updated: 22.12.2026
 next_check: 05.01.2027
 published: 2026-09-22
-modified: 2026-12-16
+modified: 2026-12-22
 priority: 0.8
-sources: Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | JP Putevi Srbije — ENP (elektronska naplata putarine) :: https://www.putevi-srbije.rs/index.php/sr/enp-elektronska-naplata-putarine | Novosti (Tanjug), 28.11.2026 — važeće cene i procena cena od 1. januara 2027 :: https://www.novosti.rs/ekonomija/vesti/1675675/nove-cene-putarina-2027-godine-stize-poskupljenje-oko-cetiri-odsto | JP Putevi Srbije — cenovnik putarine (važi od 1. jula 2026) :: https://www.putevi-srbije.rs/index.php/sr/kategorizacija-vozila-cenovnik-putarine | JKP Parking servis Novi Sad — cenovnik usluga (Sl. list Grada Novog Sada 35/26) :: https://parkingns.rs/nacini-placanja/cenovnik-usluga/ | Moj Novi Sad, 29.01.2026 — 500 dinara na sat za električne automobile :: https://www.mojnovisad.com/parking-servis-naplacivace-parkiranje-za-elektricne-automobile-500-dinara-na-sat/ | JKP Parking servis Beograd — zonski sistem :: https://www.parking-servis.co.rs/eng/zonski-sistem-parkiranja | Parking servis Niš — cenovnik :: https://www.nisparking.rs/sr/плаћање/остало/ценовник | Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Grin Auto — cenovnik premije AO po snazi motora (25.04.2024) :: https://www.grinauto.net/cenovnik-premije-osiguranja/
+sources: Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | JP Putevi Srbije — ENP (elektronska naplata putarine) :: https://www.putevi-srbije.rs/index.php/sr/enp-elektronska-naplata-putarine | Novosti (Tanjug), 28.11.2026 — važeće cene i procena cena od 1. januara 2027 :: https://www.novosti.rs/ekonomija/vesti/1675675/nove-cene-putarina-2027-godine-stize-poskupljenje-oko-cetiri-odsto | JP Putevi Srbije — cenovnik putarine (važi od 1. jula 2026) :: https://www.putevi-srbije.rs/index.php/sr/kategorizacija-vozila-cenovnik-putarine | JKP Parking servis Novi Sad — cenovnik usluga (Sl. list Grada Novog Sada 35/26) :: https://parkingns.rs/nacini-placanja/cenovnik-usluga/ | Moj Novi Sad, 29.01.2026 — 500 dinara na sat za električne automobile :: https://www.mojnovisad.com/parking-servis-naplacivace-parkiranje-za-elektricne-automobile-500-dinara-na-sat/ | JKP Parking servis Beograd — zonski sistem :: https://www.parking-servis.co.rs/eng/zonski-sistem-parkiranja | Parking servis Niš — cenovnik :: https://www.nisparking.rs/sr/плаћање/остало/ценовник | Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Grin Auto — cenovnik premije AO po snazi motora (25.04.2024) :: https://www.grinauto.net/cenovnik-premije-osiguranja/ | N1 — cenovnik garaža od 01.01.2025: Obilićev venac 150 RSD po započetom satu (25.12.2024) :: https://n1info.rs/biznis/parking-servis-konacno-objavio-kompletan-cenovnik-pojedina-poskupljenja-i-118-odsto/
 ---
 <div class="sum" markdown="1">
 - Putarina: **10 %** popusta za električna vozila uz ENP, povrh **6 %** za elektronsku naplatu
@@ -48,7 +48,7 @@ Cena u Novom Sadu važi 0–24, cele godine, i obuhvata parking, amortizaciju i 
 <details markdown="1">
 <summary>Detalji: po gradovima</summary>
 
-- Beograd: u garaži „Obilićev venac“ (šest mesta uz punjač od 22 kW) električna vozila su po podacima iz 2021. plaćala 100 RSD/h umesto 120, uz besplatnu struju; stanje 2026. nije potvrđeno.
+- Beograd: u garaži „Obilićev venac“ (šest mesta uz punjač od 22 kW) električna vozila su po podacima iz 2021. plaćala 100 RSD/h umesto 120, uz besplatnu struju. Od 1. januara 2025. opšta cena te garaže je 150 RSD po započetom satu, a posebna cena za električna vozila se ne pominje.
 - Novi Sad (Sl. list Grada Novog Sada 35/26): e-karta za 24 časa košta 5.000 RSD. Struja uz najviše 11 kW vredi oko 264 RSD na sat po tarifi EPS-a. Obične zone: ekstra 100, I 60, II 50, III 30 RSD/h.
 
 </details>

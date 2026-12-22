@@ -45,6 +45,7 @@
  "f_home": "Een openbare DC-lader kostte van {lo_r} keer ({lo}) tot {hi_r} keer ({hi}) de stroomprijs voor huishoudens.",
  "f_mom": "Ten opzichte van {prev} veranderde het Europese DC-gemiddelde met {d} ({p}).",
  "f_mom_n": "Landen met de grootste verandering in de DC-waarde: {list}.",
+ "f_like": "De verandering is vergelijkbaar berekend: dezelfde netwerken in beide maanden. Netwerken die voor het eerst in de index staan en gecorrigeerde regels tellen niet mee.",
  "f_first": "Dit is de eerste editie; veranderingen ten opzichte van de vorige maand volgen vanaf de volgende.",
  "f_checkins": "EV-rijders bevestigden deze maand {n} prijzen die ze aan laadpalen betaalden (een prijs telt pas mee bij twee overeenkomende meldingen).",
  "th_country": "Land",

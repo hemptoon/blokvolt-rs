@@ -10,6 +10,8 @@ description: Koliko stane kilovatna ura doma v Sloveniji: cene energije GEN-I (V
 h1: Cena elektrike za polnjenje doma
 lead: Cene energije pri dobaviteljih, kako se sestavi račun in zakaj skupne cene kWh ni mogoče natančno navesti za vse.
 card: Cene energije GEN-I in drugih dobaviteljev, omrežnina, prispevki in DDV.
+checked: 5. 12. 2026
+checked_iso: 2026-12-05
 related: home, prices, subsidies
 ---
 {% set E = C.electricity %}{% set G = E.geni %}

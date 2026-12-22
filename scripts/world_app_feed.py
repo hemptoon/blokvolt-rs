@@ -392,7 +392,7 @@ def build(G, wc):
                 pc.append(row)
             hist = []
             hd = WORLD / 'index_history'
-            for f in sorted(hd.glob('*.json')) if hd.exists() else []:
+            for f in sorted(hd.glob('20??-??.json')) if hd.exists() else []:   # changes.json is not a month
                 h = json.load(open(f, encoding='utf-8'))
                 hist.append({'month': h['month'], 'europe': h.get('europe'), 'europe_n': h.get('europe_n'),
                              'countries': {cc: {k: v.get(k) for k in ('ac', 'dc', 'hpc', 'home') if v.get(k) is not None} for cc, v in (h.get('countries') or {}).items()}})

@@ -11,6 +11,8 @@ h1: Polnjenje doma ali na javni polnilnici
 lead: Koliko na mesec stane elektrika za električni avto doma in koliko je to v primerjavi z bencinom ali dizlom — s cenami energije, cenami goriv in pravili za večstanovanjske stavbe.
 card: Kalkulator s cenami elektrike, cene domačih polnilnic in polnilnica v bloku.
 schema: WebPage
+checked: 5. 12. 2026
+checked_iso: 2026-12-05
 related: electricity, prices, subsidies
 ---
 {{ w.calc() }}

@@ -28,7 +28,7 @@
    "roaming": "Nije navedeno. EPBiH punjači su na mapama PlugShare, Chargemap, BIHAMK, puni.hr i polni.si.",
    "prices": [],
    "price_text": "EPBiH cijenu punjenja ne objavljuje na svojoj stranici; plaćanje karticom je u testnom radu. Iznos rezervacije nije objavljen.",
-   "fees": [], "valid_from": "", "src": "https://www.epbih.ba/stranica/elektromobilnost", "src_label": "Elektroprivreda BiH — elektromobilnost", "conf": "medium",
+   "fees": ["Zadržavanje na punjaču naplaćuje se 15 minuta nakon završetka punjenja (česta pitanja EPBiH); iznos nije objavljen."], "valid_from": "", "src": "https://www.epbih.ba/stranica/elektromobilnost", "src_label": "Elektroprivreda BiH — elektromobilnost", "conf": "medium",
    "conf_note": "Cijena nije objavljena.", "map_note": "EPBiH cijenu ne objavljuje; plaćanje karticom kroz aplikaciju EPBiH Charge."},
   {"slug": "moon", "name": "MOON", "owner": "MOON POWER BiH (Porsche)", "site": "https://www.moon-power.ba/", "registry": 0, "sites_text": "18 brzih punjača (juni 2026.)",
    "app": {"name": "", "ios": null, "android": null},

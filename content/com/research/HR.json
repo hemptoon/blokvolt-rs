@@ -3,7 +3,7 @@
  "name": "Croatia",
  "checked": "27.10.2026",
  "currency": "EUR",
- "summary": "Croatia's electric-car market is small but grew quickly in 2026: Eurostat counts about 12,600 battery-electric passenger cars on the road at the end of 2025, and ACEA reports 2,457 new BEVs in January–September 2026, about three and a half times the same period of 2025. Public charging is run by 32 companies, led by HEP's ELEN network, Petrol and Hrvatski Telekom, with published prices of about €0.35–0.42/kWh for AC and €0.66–0.78/kWh for fast DC without a subscription. A €20 million FZOEU grant for private individuals (EnU-2/26: up to €9,000 per new electric car) opened on 5 November 2026 and was temporarily closed three hours later after 17,759 applications; it does not cover home chargers. Home wallboxes are sold by solar and electrical firms, the supplier E.ON, online shops and a DIY chain at roughly €475–1,500 for the unit; in apartment buildings, installing charging points is a co-owners' decision taken by a majority of ownership shares under the building-management law in force since 2025.",
+ "summary": "Croatia's electric-car market is small but grew quickly in 2026: Eurostat counts about 12,600 battery-electric passenger cars on the road at the end of 2025, and ACEA reports 2,457 new BEVs in January–September 2026, about three and a half times the same period of 2025. Public charging is run by 32 companies, led by HEP's ELEN network, Petrol and Hrvatski Telekom, with published prices of about €0.35–0.44/kWh for AC and €0.66–0.82/kWh for fast DC without a subscription. A €20 million FZOEU grant for private individuals (EnU-2/26: up to €9,000 per new electric car) opened on 5 November 2026 and was temporarily closed three hours later after 17,759 applications; it does not cover home chargers. Home wallboxes are sold by solar and electrical firms, the supplier E.ON, online shops and a DIY chain at roughly €475–1,500 for the unit; in apartment buildings, installing charging points is a co-owners' decision taken by a majority of ownership shares under the building-management law in force since 2025.",
  "stats": [
   {
    "label": "Battery-electric passenger cars on the road",
@@ -377,43 +377,59 @@
    "size": "More than 230 locations, most up to 50 kW; of six ultra-fast connectors, one was working (Lider, 24.03.2026, citing the CRO-IDRO registry). elen.hep.hr gives no total.",
    "prices": [
     {
-     "what": "AC up to 22,1 kW, off motorways",
+     "what": "AC up to 22,1 kW, off motorways – in the ELEN app, with a free account",
      "price": "0,35 €/kWh",
      "vat": "incl.",
      "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
-     "source_date": "price list in force from 01.04.2025 (still listed as current on elen.hep.hr, checked 27.10.2026)",
+     "source_date": "price list in force from 01.04.2025 (still current on elen.hep.hr, checked 22.12.2026)",
      "confidence": "high"
     },
     {
-     "what": "22,2–50 kW, off motorways",
+     "what": "22,2–50 kW, off motorways – in the ELEN app, with a free account",
      "price": "0,45 €/kWh",
      "vat": "incl.",
      "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
-     "source_date": "price list in force from 01.04.2025 (still listed as current on elen.hep.hr, checked 27.10.2026)",
+     "source_date": "price list in force from 01.04.2025 (still current on elen.hep.hr, checked 22.12.2026)",
      "confidence": "high"
     },
     {
-     "what": "AC up to 22,1 kW, motorways",
+     "what": "AC up to 22,1 kW, motorways – in the ELEN app, with a free account",
      "price": "0,42 €/kWh",
      "vat": "incl.",
      "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
-     "source_date": "price list in force from 01.04.2025 (still listed as current on elen.hep.hr, checked 27.10.2026)",
+     "source_date": "price list in force from 01.04.2025 (still current on elen.hep.hr, checked 22.12.2026)",
      "confidence": "high"
     },
     {
-     "what": "22,2–50 kW, motorways",
+     "what": "22,2–50 kW, motorways – in the ELEN app, with a free account",
      "price": "0,57 €/kWh",
      "vat": "incl.",
      "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
-     "source_date": "price list in force from 01.04.2025 (still listed as current on elen.hep.hr, checked 27.10.2026)",
+     "source_date": "price list in force from 01.04.2025 (still current on elen.hep.hr, checked 22.12.2026)",
      "confidence": "high"
     },
     {
-     "what": "DC above 50 kW, motorways",
+     "what": "DC above 50 kW, motorways – in the ELEN app, with a free account",
      "price": "0,78 €/kWh",
      "vat": "incl.",
      "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
-     "source_date": "price list in force from 01.04.2025 (still listed as current on elen.hep.hr, checked 27.10.2026)",
+     "source_date": "price list in force from 01.04.2025 (still current on elen.hep.hr, checked 22.12.2026)",
+     "confidence": "high"
+    },
+    {
+     "what": "Paying directly by card without an account, off motorways: AC up to 22,1 kW / 22,2–50 kW",
+     "price": "0,37 / 0,48 €/kWh",
+     "vat": "incl.",
+     "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+     "source_date": "price list 'za direktno plaćanje' in force from 30.11.2026; checked 22.12.2026",
+     "confidence": "high"
+    },
+    {
+     "what": "Paying directly by card without an account, motorways: AC up to 22,1 kW / 22,2–50 kW / DC above 50 kW",
+     "price": "0,44 / 0,60 / 0,82 €/kWh",
+     "vat": "incl.",
+     "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_Direktno_placanje.pdf",
+     "source_date": "price list 'za direktno plaćanje' in force from 30.11.2026; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -421,11 +437,11 @@
      "price": "0,06 €/min off motorways; 0,14 €/min on motorways",
      "vat": "incl.",
      "source": "https://elen.hep.hr/UserDocsImages/docs/elen_Cjenik_usluge_punjenja_EV_20250401.pdf",
-     "source_date": "price list in force from 01.04.2025 (still listed as current on elen.hep.hr, checked 27.10.2026)",
+     "source_date": "price list in force from 01.04.2025 (still current on elen.hep.hr, checked 22.12.2026)",
      "confidence": "high"
     }
    ],
-   "payment": "ELEN app (scan the QR code or pick the charger on the map); RFID cards for businesses under contract; roaming for other providers' users is being introduced (elen.hep.hr).",
+   "payment": "ELEN app (scan the QR code or pick the charger on the map), with a free account; directly by bank card without an account, at a separate price list from 30.11.2026; RFID cards for businesses under contract; roaming for other providers' users is being introduced (elen.hep.hr).",
    "url": "https://elen.hep.hr/"
   },
   {
@@ -439,7 +455,7 @@
      "price": "0,37 €/kWh / 0,41 €/kWh",
      "vat": "incl.",
      "source": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
-     "source_date": "valid from 01.11.2025 'do daljnjeg'",
+     "source_date": "valid from 01.11.2025 'do daljnjeg'; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -447,7 +463,7 @@
      "price": "0,47 €/kWh / 0,51 €/kWh",
      "vat": "incl.",
      "source": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
-     "source_date": "valid from 01.11.2025 'do daljnjeg'",
+     "source_date": "valid from 01.11.2025 'do daljnjeg'; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -455,7 +471,7 @@
      "price": "0,66 €/kWh / 0,73 €/kWh",
      "vat": "incl.",
      "source": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
-     "source_date": "valid from 01.11.2025 'do daljnjeg'",
+     "source_date": "valid from 01.11.2025 'do daljnjeg'; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -463,7 +479,7 @@
      "price": "0,04 €/min after 180 min (up to 22 kW); 0,08 €/min after 60 min (22–50 kW); 0,15 €/min after 40 min (above 50 kW)",
      "vat": "incl.",
      "source": "https://www.petrol.hr/mobilnost/privatni-korisnici/javne-elektricne-punionice/cjenik-punjenja",
-     "source_date": "valid from 01.11.2025 'do daljnjeg'",
+     "source_date": "valid from 01.11.2025 'do daljnjeg'; checked 22.12.2026",
      "confidence": "high"
     }
    ],
@@ -480,25 +496,33 @@
      "what": "IONITY Direct (ad hoc, no subscription)",
      "price": "0.74 €/kWh",
      "vat": "incl.",
-     "source": "https://www.ionity.eu/subscriptions",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source": "https://www.ionity.eu/network/access-and-payments",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
-     "what": "IONITY Power 365 subscription (€11.99/month or €99.99/year)",
-     "price": "0.42–0.44 €/kWh",
+     "what": "IONITY app (no subscription)",
+     "price": "0.70 €/kWh",
      "vat": "incl.",
-     "source": "https://www.ionity.eu/subscriptions",
-     "source_date": "no date on page; checked 27.10.2026",
-     "confidence": "medium"
+     "source": "https://www.ionity.eu/network/access-and-payments",
+     "source_date": "no date on page; checked 22.12.2026",
+     "confidence": "high"
     },
     {
-     "what": "IONITY Motion 365 subscription (€5.99/month or €49.99/year)",
-     "price": "0.53–0.55 €/kWh",
+     "what": "IONITY Power subscription: €11.99 per month / Power 365: €99.99 per year",
+     "price": "0.42 €/kWh / 0.44 €/kWh",
      "vat": "incl.",
-     "source": "https://www.ionity.eu/subscriptions",
-     "source_date": "no date on page; checked 27.10.2026",
-     "confidence": "medium"
+     "source": "https://www.ionity.eu/network/access-and-payments",
+     "source_date": "no date on page; checked 22.12.2026",
+     "confidence": "high"
+    },
+    {
+     "what": "IONITY Motion subscription: €5.99 per month / Motion 365: €49.99 per year",
+     "price": "0.53 €/kWh / 0.55 €/kWh",
+     "vat": "incl.",
+     "source": "https://www.ionity.eu/network/access-and-payments",
+     "source_date": "no date on page; checked 22.12.2026",
+     "confidence": "high"
     }
    ],
    "payment": "IONITY app, or scan the QR code at the station for Direct (ad hoc) charging.",
@@ -559,7 +583,7 @@
      "price": "0,45 €/kWh / 0,55 €/kWh",
      "vat": "not stated",
      "source": "https://molplugee.hr/hr/cijene",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -567,7 +591,7 @@
      "price": "0,66 €/kWh / 0,76 €/kWh",
      "vat": "not stated",
      "source": "https://molplugee.hr/hr/cijene",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -575,7 +599,7 @@
      "price": "0,01 €/min after the first 30 minutes",
      "vat": "not stated",
      "source": "https://molplugee.hr/hr/cijene",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -583,7 +607,7 @@
      "price": "10 kWh 6,50 €; 20 kWh 17,20 €; 40 kWh 34,40 €",
      "vat": "not stated",
      "source": "https://molplugee.hr/hr/cijene",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     }
    ],
@@ -601,7 +625,7 @@
      "price": "0,35 €/kWh",
      "vat": "incl.",
      "source": "https://www.lidl.hr/c/e-punionice/s10038053",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -609,7 +633,7 @@
      "price": "0,40 €/kWh",
      "vat": "not stated",
      "source": "https://www.lidl.hr/c/e-punionice/s10038053",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -617,7 +641,7 @@
      "price": "0,45 €/kWh",
      "vat": "incl.",
      "source": "https://www.lidl.hr/c/e-punionice/s10038053",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     },
     {
@@ -625,7 +649,7 @@
      "price": "0,60 €/kWh",
      "vat": "not stated",
      "source": "https://www.lidl.hr/c/e-punionice/s10038053",
-     "source_date": "no date on page; checked 27.10.2026",
+     "source_date": "no date on page; checked 22.12.2026",
      "confidence": "high"
     }
    ],
@@ -657,27 +681,27 @@
    "size": "46 ultra-fast connectors at 18 locations (Lider, 24.03.2026); chargers at STOP SHOP retail parks in 15 towns (qelo.eu).",
    "prices": [
     {
-     "what": "Tariff structure",
-     "price": "GO, DRIVE and FLY subscription tariffs plus an AD-HOC tariff; the summer 2026 table on the price-list page is an image",
-     "vat": "incl.",
-     "source": "https://qelo.eu/hr/page/cjenik/",
-     "source_date": "summer 2026 price list (image); checked 23.09.2026",
-     "confidence": "high"
-    },
-    {
-     "what": "AC: no monthly fee / €4.99 per month / €9.99 per month",
+     "what": "AC – GO (no monthly fee) / DRIVE (€4.99 per month) / FLY (€9.99 per month)",
      "price": "0,33 / 0,30 / 0,28 €/kWh; after 180 min +0,05 / +0,04 / +0,03 €/min",
      "vat": "incl.",
-     "source": "https://qelo.eu/couch/uploads/file/ponuda/ac_cjenik_qelo.pdf",
-     "source_date": "no date on price list; checked 27.10.2026",
+     "source": "https://qelo.eu/hr/page/cjenik/",
+     "source_date": "summer 2026 price list (image); checked 22.12.2026",
      "confidence": "high"
     },
     {
-     "what": "DC: no monthly fee / €4.99 per month / €9.99 per month",
+     "what": "DC – GO (no monthly fee) / DRIVE (€4.99 per month) / FLY (€9.99 per month)",
      "price": "0,47 / 0,42 / 0,40 €/kWh; after 40 min +0,15 / +0,13 / +0,13 €/min",
      "vat": "incl.",
-     "source": "https://qelo.eu/couch/uploads/file/ponuda/dc_cjenik_qelo.pdf",
-     "source_date": "no date on price list; checked 27.10.2026",
+     "source": "https://qelo.eu/hr/page/cjenik/",
+     "source_date": "summer 2026 price list (image); checked 22.12.2026",
+     "confidence": "high"
+    },
+    {
+     "what": "AD-HOC tariff for guests, without registration: AC / DC",
+     "price": "0,40 / 0,66 €/kWh; AC after 180 min +0,06 €/min, DC after 40 min +0,15 €/min",
+     "vat": "incl.",
+     "source": "https://qelo.eu/hr/page/cjenik/",
+     "source_date": "summer 2026 price list (image); checked 22.12.2026",
      "confidence": "high"
     }
    ],
@@ -707,7 +731,32 @@
    "operator": "GreenWay",
    "app": "Not checked",
    "size": "20 connectors at 7 locations (Lider, 24.03.2026).",
-   "prices": [],
+   "prices": [
+    {
+     "what": "Energia Standard tariff (no monthly fee): AC / DC",
+     "price": "0,39 / 0,49 €/kWh",
+     "vat": "not stated",
+     "source": "https://greenwaynetwork.com/wp-content/uploads/2026/04/GWHR_pricelist_ENG_01_05_2026-1.pdf",
+     "source_date": "price list valid from 01.05.2026; checked 22.12.2026",
+     "confidence": "high"
+    },
+    {
+     "what": "One-off charging: AC / DC",
+     "price": "0,41 / 0,51 €/kWh",
+     "vat": "not stated",
+     "source": "https://greenwaynetwork.com/wp-content/uploads/2026/04/GWHR_pricelist_ENG_01_05_2026-1.pdf",
+     "source_date": "price list valid from 01.05.2026; checked 22.12.2026",
+     "confidence": "high"
+    },
+    {
+     "what": "Per-minute fee",
+     "price": "0,10 €/min after 180 min on AC and 90 min on DC",
+     "vat": "not stated",
+     "source": "https://greenwaynetwork.com/wp-content/uploads/2026/04/GWHR_pricelist_ENG_01_05_2026-1.pdf",
+     "source_date": "price list valid from 01.05.2026; checked 22.12.2026",
+     "confidence": "high"
+    }
+   ],
    "payment": "Not checked",
    "url": ""
   },
@@ -946,9 +995,7 @@
   "Sites that did not load (robots.txt timeout or DNS error): aledo-tech.hr, ses-croatia.com (Soft Energy Systems, Zadar/Zagreb), re-charge.hr, chargingshop.hr, kralj.hr, ams.hr, evshop.com.hr, energycentar.hr, cee.hr, elektricna-vozila.com.hr, elektroinstalacije-sporcic.com, shop.autohrvatska.hr, zenerg.hr, tifon.hr; cvh.hr returned error 521; Petrol's home-charger page returned 404 (Petrol only mentions 'financiranje pri kupnji e-punionice').",
   "E.ON home-charger pages load via JavaScript; prices not visible. HGSPOT product pages returned no product data. No HEP home-charger offer was found on the HEP pages checked.",
   "Electricity: HEP Elektra's household price table (Table 1) is published only as an image labelled 'u primjeni od 01.11.2025.' and was not read (checked 27.10.2026); the energy prices used are those of the Uredba (NN 101/2026). The VAT rate on household electricity was not confirmed on HEP's pages.",
-  "ELEN: BUCO (19.12.2025) reported new motorway prices of 0,50/0,60 €/kWh, but elen.hep.hr still lists the price list of 01.04.2025 as current (checked 27.10.2026); the official list is used here.",
-  "IONITY: the page says all prices include local VAT, but its subscription per-kWh prices load dynamically and pair ambiguously with the plans (Power: 0.42–0.44 €/kWh; Motion: 0.53–0.55 €/kWh; checked 27.10.2026) – check in the app.",
-  "Prices not published by the operator or not readable: Tesla (for other EVs), Kaufland, Hrvatski Telekom eSpots (no official page found); GreenWay's pricing page shows no Croatian prices (loaded dynamically, 27.10.2026); Electrip's price page did not load on 27.10.2026; Eleport and MOON prices not checked.",
+  "Prices not published by the operator or not readable: Tesla (for other EVs), Kaufland, Hrvatski Telekom eSpots (no official page found); GreenWay's Energia Plus and Energia Max prices were not readable in its price list, and whether its prices include VAT was not confirmed (22.12.2026); Electrip's price page did not load on 27.10.2026; Eleport and MOON prices not checked.",
   "EV fleet: CVH/MUP statistics by fuel type were not found; the fleet figures are Eurostat's (road_eqs_carpda).",
   "2026 registrations: ACEA gives no country-level BEV share; the 4.2% share for January–September 2026 is calculated from ACEA's BEV and total figures.",
   "Subsidies: the EnU-4/26 deadline-extension decision (PDF) has no readable text; remaining budget not published. EnU-2/26 (citizens): FZOEU published only the number of applications (17,759 on 05.11.2026), not the amount requested or how many grants the €20 million will cover.",
