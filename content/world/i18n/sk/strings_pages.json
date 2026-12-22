@@ -176,6 +176,7 @@
   "other": "nabíjacích miest"
  },
  "p_shown2": "Na mape: {n} z otvorených zdrojov, z toho {m} verejných. Nie sú to všetky existujúce nabíjacie stanice; miesta so spoľahlivosťou pod 40 nie sú zahrnuté.",
+ "p_access": "Ako verejné sa počítajú len miesta, ktoré tak označuje niektorý zdroj; pri ostatných je prístup obmedzený alebo nie je uvedený.",
  "p_dc_pub": "Rýchle nabíjanie od 50 kW: {dc} ({pct_dc}); 150 kW a viac: {hpc} – iba verejné miesta.",
  "t_hub_world": "Nabíjacie stanice pre elektromobily podľa krajín",
  "d_hub2": "Nabíjacie miesta pre elektromobily v každej krajine z otvorených údajov: koľko ich je, rýchlonabíjačky, siete, zdroje a licencie.",

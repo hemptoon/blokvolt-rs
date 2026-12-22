@@ -634,6 +634,11 @@
   "sr": "Na mapi: {n} iz otvorenih izvora, od toga {m} javnih. Nije prikazan baš svaki punjač koji postoji; mesta sa pouzdanošću ispod 40 nisu uključena.",
   "ru": "На карте: {n} из открытых источников, из них публичных — {m}. Это не все существующие зарядки; места с надёжностью ниже 40 не включены."
  },
+ "p_access": {
+  "en": "Only places that a source marks as public are counted as public; for the others, access is restricted or not stated.",
+  "sr": "Kao javna se računaju samo mesta koja izvor tako označava; za ostala je pristup ograničen ili nije naveden.",
+  "ru": "Публичными считаются только места, у которых это указано в источнике; у остальных доступ ограничен или не указан."
+ },
  "p_dc_pub": {
   "en": "Fast charging from 50 kW: {dc} ({pct_dc}); 150 kW or more: {hpc} — public places only.",
   "sr": "Brzo punjenje od 50 kW: {dc} ({pct_dc}); 150 kW ili više: {hpc} — samo javna mesta.",

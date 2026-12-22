@@ -166,6 +166,7 @@
   "other": "uzlādes vietas"
  },
  "p_shown2": "Kartē: {n} no atvērtiem avotiem, no tām publiskas — {m}. Tie nav visi esošie lādētāji; vietas ar ticamību zem 40 nav iekļautas.",
+ "p_access": "Par publiskām tiek uzskatītas tikai vietas, kuras avots tā norāda; pārējām piekļuve ir ierobežota vai nav norādīta.",
  "p_dc_pub": "Ātrā uzlāde no 50 kW: {dc} ({pct_dc}); 150 kW vai vairāk: {hpc} — tikai publiskās vietas.",
  "t_hub_world": "Elektromobiļu uzlādes stacijas pa valstīm",
  "d_hub2": "Elektromobiļu uzlādes vietas katrā atvērto datu valstī: cik to ir, ātrie lādētāji, uzlādes tīkli, avoti un licences.",

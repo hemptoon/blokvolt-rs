@@ -559,6 +559,9 @@ def common_blocks(c, l, d):
     return dict(paras=paras, tiles=tiles, power=power, conn=conn, srcs=srcs)
 
 
+ACCESS_NOTE = 0.9   # below this share of public places a page says what "public" counts; one rule for countries, cities and networks
+
+
 def totals_first(c, l, b, st, n_all, nets=False):
     """HOME3 for countries, WORLD2 P4 for cities and networks: the first number is every charging place on the map, the
     next one the public ones; the other numbers stay public and say so. Cities and networks keep the networks tile in
@@ -567,6 +570,8 @@ def totals_first(c, l, b, st, n_all, nets=False):
     last = (c.n(l, st['n_nets']), S['st_nets']) if nets else (c.n(l, st['hpc']), S['st_hpc_pub'])
     b['tiles'] = [(c.n(l, n_all), S['st_places']), (c.n(l, st['n']), S['st_public']), (c.n(l, st['dc50']), S['st_dc50_pub']), last]
     b['paras'][0] = c.t(l, 'p_shown2', n=c.pn(l, n_all, 'pl_place2'), m=c.n(l, st['n']))
+    if st['n'] < ACCESS_NOTE * n_all:   # Clever (22.12.2026): 749 places, 149 public — most sources do not state the access
+        b['paras'][0] += ' ' + S['p_access']
 
 
 _OFFICIAL = None
@@ -756,13 +761,14 @@ def net_share(c, l, d, cc):
     return c.pct(l, '<1' if x == 0 and d['stats']['n'] else x)
 
 
-def S_all_net_share():
-    """(language, p_net_share) of the base languages and of every content/world/i18n/<lang>/ — for the selftest."""
-    yield from json.load(open(WORLD / 'strings_pages.json', encoding='utf-8'))['p_net_share'].items()
+def S_all(key):
+    """{language: string} of the base languages and of every content/world/i18n/<lang>/ — for the selftest."""
+    out = dict(json.load(open(WORLD / 'strings_pages.json', encoding='utf-8'))[key])
     for f in sorted((WORLD / 'i18n').glob('*/strings_pages.json')):
-        v = json.load(open(f, encoding='utf-8')).get('p_net_share')
+        v = json.load(open(f, encoding='utf-8')).get(key)
         if v:
-            yield f.parent.name, v
+            out[f.parent.name] = v
+    return out
 
 
 def first_clause(text):
@@ -1254,10 +1260,12 @@ def selftest():
     bad = [k for k, v in S['sr'].items() if re.search(r'\b(mi|naš|naša|naše|naši|odmah|redakcija)\b|24/7|[А-Яа-я]', re.sub(r'<[^>]+>', '', v), re.I)]
     chk(not bad, f'sr strings: no mi/odmah/24-7/Cyrillic {bad}')
     # DK1: the first half of p_net_share stands alone in every language, without the share and without a second sentence
-    ns = dict(S_all_net_share())
+    ns = S_all('p_net_share')
     cut = {l: first_clause(v) for l, v in ns.items()}
     chk(not [l for l, v in cut.items() if '{share}' in v or '{n_cities}' not in v or len(v) < 25 or len(v) > len(ns[l]) - 15],
         f'p_net_share: the first clause stands alone in {len(cut)} languages')
+    chk(not [l for l, v in S_all('p_access').items() if len(v) < 60 or '{' in v or not v.endswith('.')] and set(S_all('p_access')) == set(ns),
+        'p_access: every language has it')
     chk(not [k for k in S['en'] if k.startswith('t_') and re.search(r'\d', S['en'][k] + S['sr'][k] + S['ru'][k])], 'titles have no digits')
     # state rules on a tiny synthetic bundle
     import tempfile

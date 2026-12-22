@@ -166,6 +166,7 @@
   "other": "locais de carregamento"
  },
  "p_shown2": "No mapa: {n} de fontes abertas, dos quais {m} públicos. Não são todos os carregadores existentes; os locais com fiabilidade inferior a 40 não estão incluídos.",
+ "p_access": "Só contam como públicos os locais que uma fonte indica como tal; nos restantes, o acesso é restrito ou não está indicado.",
  "p_dc_pub": "Carregamento rápido a partir de 50 kW: {dc} ({pct_dc}); 150 kW ou mais: {hpc} — apenas locais públicos.",
  "t_hub_world": "Postos de carregamento para carros elétricos por país",
  "d_hub2": "Locais de carregamento para carros elétricos em cada país presente nos dados abertos: quantos são, carregadores rápidos, redes, fontes e licenças.",
