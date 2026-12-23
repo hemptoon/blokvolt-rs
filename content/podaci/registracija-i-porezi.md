@@ -5,12 +5,12 @@ h1: Registracija i porezi
 description: Električni automobil ne plaća porez na upotrebu vozila. Tehnički pregled, AO po kW, komunalna taksa, dozvola i tablice plaćaju se kao za svaki automobil.
 kicker: Registracija
 lead: Registracija električnog automobila ide istom procedurom kao za svaki automobil, samo bez poreza na upotrebu vozila.
-updated: 22.09.2026
+updated: 23.12.2026
 next_check: 15.01.2027
 published: 2026-09-22
-modified: 2026-09-22
+modified: 2026-12-23
 priority: 0.8
-sources: Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 st. 1 t. 6 — oslobođenje za električna i hibridna vozila :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | B92, 12.01.2026 — porez na upotrebu vozila 2026 po zapremini motora :: https://www.b92.net/automobili/aktuelno/197688/porez-na-upotrebu-motornih-vozila-2026-iznosi-oslobadjanja-i-pravila-obracuna-u-srbiji/vest | Super registracija vozila — komunalne takse Grada Beograda od 01.01.2026 (Sl. list grada Beograda 100/2025) :: https://www.super-registracija-vozila.rs/vesti/74/komunalne_takse_za_grad_beograd | yugo.rs, 21.09.2026 — orijentacione cene stavki registracije :: https://yugo.rs/cena-registracije/ | BYD Srbija, 20.05.2026 — registracija električnog automobila :: https://byd-auto.rs/blog/registracija-elektricnog-automobila-u-srbiji-sve-sto-treba-da-znate/ | registracija-vozila.rs, 02.09.2026 — registracija električnih i hibridnih vozila :: https://registracija-vozila.rs/registracija-elektricnih-i-hibridnih-vozila-u-srbiji-cena-i-procedure | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Biznis.rs, 28.08.2026 — registracija lakih električnih vozila (nalepnica, tehnički pregled) :: https://biznis.rs/vesti/srbija/pocinje-registracija-elektricnih-vozila-sa-pedalama-nalepnica-pa-tehnicki-pregled/
+sources: Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 st. 1 t. 6 — oslobođenje za električna i hibridna vozila :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | B92, 12.01.2026 — porez na upotrebu vozila 2026 po zapremini motora :: https://www.b92.net/automobili/aktuelno/197688/porez-na-upotrebu-motornih-vozila-2026-iznosi-oslobadjanja-i-pravila-obracuna-u-srbiji/vest | Super registracija vozila — komunalne takse Grada Beograda od 01.01.2026 (Sl. list grada Beograda 100/2025) :: https://www.super-registracija-vozila.rs/vesti/74/komunalne_takse_za_grad_beograd | Grad Beograd — nacrt odluke o lokalnim komunalnim taksama za 2027 (iznosi po zapremini motora, od 01.01.2027) :: https://static.beograd.rs/Binary/12106/Nacrt-odluke-o-izmeni-Odluke-o-lokalnim-komunalnim-taksama-za-teritoriju-grada-Beograda-za-2027.-godinu-.pdf | Tanjug, 20.12.2026 — Skupština grada Beograda usvojila izmene odluke o komunalnim taksama :: https://www.tanjug.rs/beograd/vesti/307948/zavrsena-sednica-skupstine-grada-usvojen-rebalans-i-budzet-grada-za-2027/vest | yugo.rs, 21.09.2026 — orijentacione cene stavki registracije :: https://yugo.rs/cena-registracije/ | BYD Srbija, 20.05.2026 — registracija električnog automobila :: https://byd-auto.rs/blog/registracija-elektricnog-automobila-u-srbiji-sve-sto-treba-da-znate/ | registracija-vozila.rs, 02.09.2026 — registracija električnih i hibridnih vozila :: https://registracija-vozila.rs/registracija-elektricnih-i-hibridnih-vozila-u-srbiji-cena-i-procedure | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Biznis.rs, 28.08.2026 — registracija lakih električnih vozila (nalepnica, tehnički pregled) :: https://biznis.rs/vesti/srbija/pocinje-registracija-elektricnih-vozila-sa-pedalama-nalepnica-pa-tehnicki-pregled/
 ---
 <div class="sum" markdown="1">
 - Porez na upotrebu vozila: **0 RSD**, i za hibride
@@ -38,22 +38,22 @@ Iznosi nisu iz zvaničnog cenovnika. Tačan račun dobijate na tehničkom pregle
 
 Porez na upotrebu je kod jačih automobila najveća stavka registracije, a električni automobil ga ne plaća.
 
-Komunalnu taksu gradovi računaju po zapremini motora. Za automobil bez „kubikaže“ odluka Beograda nema razred, a kalkulatori obično uzimaju najniži, 830 RSD.
+Komunalnu taksu gradovi računaju po zapremini motora. Za automobil bez „kubikaže“ odluka Beograda nema razred, a kalkulatori obično uzimaju najniži: 830 RSD u 2026. Od 1. januara 2027. najniži iznos je 860 RSD.
 
 <details markdown="1">
 <summary>Detalji: iznosi po zapremini motora</summary>
 
-| Zapremina motora | Porez na upotrebu 2026 (RSD) | Komunalna taksa, Beograd (RSD) |
-|---|---|---|
-| do 1.150 cm³ | 1.910 | 830 |
-| 1.150–1.300 cm³ | 3.740 | 1.670 |
-| 1.300–1.600 cm³ | 8.230 | 2.520 |
-| 1.600–2.000 cm³ | 16.890 | 3.370 |
-| 2.000–2.500 cm³ | 83.470 | 5.080 |
-| 2.500–3.000 cm³ | 169.120 | 5.080 |
-| preko 3.000 cm³ | 349.560 | 8.410 |
+| Zapremina motora | Porez na upotrebu 2026 (RSD) | Taksa, Beograd 2026 (RSD) | Taksa, Beograd 2027 (RSD) |
+|---|---|---|---|
+| do 1.150 cm³ | 1.910 | 830 | 860 |
+| 1.150–1.300 cm³ | 3.740 | 1.670 | 1.740 |
+| 1.300–1.600 cm³ | 8.230 | 2.520 | 2.620 |
+| 1.600–2.000 cm³ | 16.890 | 3.370 | 3.510 |
+| 2.000–2.500 cm³ | 83.470 | 5.080 | 5.290 |
+| 2.500–3.000 cm³ | 169.120 | 5.080 | 5.290 |
+| preko 3.000 cm³ | 349.560 | 8.410 | 8.750 |
 
-Porez: stope za automobile proizvedene 2021–2026; za starija vozila preko 2.000 cm³ umanjuje se po starosti. Oslobođenje je u čl. 5 st. 1 t. 6 Zakona o porezima na upotrebu, držanje i nošenje dobara. Taksa važi od 01.01.2026 (Sl. list grada Beograda 100/2025).
+Porez: stope za automobile proizvedene 2021–2026; za starija vozila preko 2.000 cm³ umanjuje se po starosti. Oslobođenje je u čl. 5 st. 1 t. 6 Zakona o porezima na upotrebu, držanje i nošenje dobara. Taksa za 2026. važi od 01.01.2026 (Sl. list grada Beograda 100/2025). Iznosi za 2027. su iz nacrta odluke, koji predviđa primenu od 01.01.2027; izmene takse gradska skupština usvojila je 20. decembra 2026.
 
 </details>
 

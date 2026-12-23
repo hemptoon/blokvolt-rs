@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 22.12.2026
+updated: 23.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-22
+modified: 2026-12-23
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 23. decembar 2026
+
+- [Registracija i porezi](/podaci/registracija-i-porezi/): dodati iznosi komunalne takse za Beograd od 1. januara 2027, prema nacrtu gradske odluke (najniži razred 860 umesto 830 RSD). Električni automobil i dalje ne plaća porez na upotrebu vozila.
+
 ## 22. decembar 2026
 
 - Novi vodič [Prazan 12V akumulator](/12v-akumulator-elektricni-auto.html): zašto električni auto sa punom baterijom ne kreće, šta za pokretanje kablovima dozvoljavaju BYD, Dacia, Tesla, Volkswagen, Volvo, BMW i Mercedes i koliko u Srbiji košta nov akumulator.
