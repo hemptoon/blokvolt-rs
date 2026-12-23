@@ -5,10 +5,10 @@ h1: Registracija i porezi
 description: Električni automobil ne plaća porez na upotrebu vozila. Tehnički pregled, AO po kW, komunalna taksa, dozvola i tablice plaćaju se kao za svaki automobil.
 kicker: Registracija
 lead: Registracija električnog automobila ide istom procedurom kao za svaki automobil, samo bez poreza na upotrebu vozila.
-updated: 23.12.2026
+updated: 24.12.2026
 next_check: 15.01.2027
 published: 2026-09-22
-modified: 2026-12-23
+modified: 2026-12-24
 priority: 0.8
 sources: Zakon o porezima na upotrebu, držanje i nošenje dobara, čl. 5 st. 1 t. 6 — oslobođenje za električna i hibridna vozila :: https://www.propisi.net/zakon-o-porezima-na-upotrebu-drzanje-i-nosenje-dobara/ | B92, 12.01.2026 — porez na upotrebu vozila 2026 po zapremini motora :: https://www.b92.net/automobili/aktuelno/197688/porez-na-upotrebu-motornih-vozila-2026-iznosi-oslobadjanja-i-pravila-obracuna-u-srbiji/vest | Super registracija vozila — komunalne takse Grada Beograda od 01.01.2026 (Sl. list grada Beograda 100/2025) :: https://www.super-registracija-vozila.rs/vesti/74/komunalne_takse_za_grad_beograd | Grad Beograd — nacrt odluke o lokalnim komunalnim taksama za 2027 (iznosi po zapremini motora, od 01.01.2027) :: https://static.beograd.rs/Binary/12106/Nacrt-odluke-o-izmeni-Odluke-o-lokalnim-komunalnim-taksama-za-teritoriju-grada-Beograda-za-2027.-godinu-.pdf | Tanjug, 20.12.2026 — Skupština grada Beograda usvojila izmene odluke o komunalnim taksama :: https://www.tanjug.rs/beograd/vesti/307948/zavrsena-sednica-skupstine-grada-usvojen-rebalans-i-budzet-grada-za-2027/vest | yugo.rs, 21.09.2026 — orijentacione cene stavki registracije :: https://yugo.rs/cena-registracije/ | BYD Srbija, 20.05.2026 — registracija električnog automobila :: https://byd-auto.rs/blog/registracija-elektricnog-automobila-u-srbiji-sve-sto-treba-da-znate/ | registracija-vozila.rs, 02.09.2026 — registracija električnih i hibridnih vozila :: https://registracija-vozila.rs/registracija-elektricnih-i-hibridnih-vozila-u-srbiji-cena-i-procedure | BizSrbija, 12.02.2026 — SAUVD predlaže zelene tablice :: https://www.bizsrbija.rs/vesti/u-prodaji-novih-automobila-kaskamo-za-regionom-sauv-trazi-zelene-tablice-za-elektromobile | Biznis.rs, 28.08.2026 — registracija lakih električnih vozila (nalepnica, tehnički pregled) :: https://biznis.rs/vesti/srbija/pocinje-registracija-elektricnih-vozila-sa-pedalama-nalepnica-pa-tehnicki-pregled/
 ---

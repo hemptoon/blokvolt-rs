@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 23.12.2026
+updated: 24.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-23
+modified: 2026-12-24
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 24. decembar 2026
+
+- [Registracija i porezi](/podaci/registracija-i-porezi/): dodati iznosi komunalne takse za Beograd od 1. januara 2027, prema nacrtu gradske odluke (najniži razred 860 umesto 830 RSD). Električni automobil i dalje ne plaća porez na upotrebu vozila.
+
 ## 23. decembar 2026
 
 - [Registracija i porezi](/podaci/registracija-i-porezi/): dodati iznosi komunalne takse za Beograd od 1. januara 2027, prema nacrtu gradske odluke (najniži razred 860 umesto 830 RSD). Električni automobil i dalje ne plaća porez na upotrebu vozila.
