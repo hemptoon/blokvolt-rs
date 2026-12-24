@@ -10,9 +10,9 @@ description_nalog: Kako blokvolt.rs postupa sa podacima o ličnosti i pod kojim 
 lead_consent_nalog: Nalog nije obavezan, a oglasnih piksela nema. Posete se broje bez kolačića, kolačić za analitiku postavlja se samo uz vašu dozvolu, a forme, prijave sa mape i nalog čuvaju samo ono što sami upišete.
 description_consent_nalog: Kako blokvolt.rs postupa sa podacima o ličnosti. Nalog nije obavezan; posete se broje bez kolačića, a kolačić za analitiku samo uz vašu dozvolu.
 kicker: Pravno
-updated: 09.11.2026
+updated: 24.12.2026
 published: 2026-09-21
-modified: 2026-10-27
+modified: 2026-12-24
 priority: 0.2
 path: /politika-privatnosti.html
 ---
@@ -60,15 +60,25 @@ Ako u baneru dozvolite kolačić, PostHog od sledeće stranice čuva nasumični 
 
 ### Aplikacija za iPhone {#aplikacija-iphone}
 
-Aplikacija BlokVolt za iPhone radi i bez naloga: tada na server BlokVolta šalje samo ono što sami pošaljete — prijave stanja punjača, ocene, komentare, fotografije (pre slanja smanjene i bez EXIF i GPS podataka), predloge ispravki i novih punjača. Vaša lokacija ne napušta telefon: rutu i pretragu adresa računaju Apple Mape.
+Aplikacija BlokVolt za iPhone radi i bez naloga: tada na server BlokVolta šalje samo ono što sami pošaljete — prijave stanja punjača, ocene, komentare, fotografije (pre slanja smanjene i bez EXIF i GPS podataka), predloge ispravki i novih punjača. Vaša lokacija se ne šalje BlokVoltu: koristi se na telefonu, za najbliže punjače i položaj na mapi. Van telefona ide samo kada tražite rutu od svoje lokacije — servisu koji tu rutu računa, kako je opisano niže, u delu [Mapa i navigacija u aplikacijama](#aplikacija-navigacija).
 
-Nalog „Moj BlokVolt“ je po želji. Prijavljujete se preko Apple naloga, Google naloga ili koda na e-adresu. Uz nalog se čuvaju vaša e-adresa, omiljeni punjači, izabrani auto, jezik i valuta, a prijave i fotografije poslate sa nalogom vezane su za nalog. Identifikator Apple ili Google naloga se ne čuva. Nalog i sve podatke možete da obrišete u aplikaciji (Više → Moj BlokVolt → Obriši nalog) ili na sajtu; preuzimanje podataka je na istom mestu. Aplikacija nema reklame, praćenje ni SDK trećih strana.
+Nalog „Moj BlokVolt“ je po želji. Prijavljujete se preko Apple naloga, Google naloga ili koda na e-adresu. Uz nalog se čuvaju vaša e-adresa, omiljeni punjači, izabrani auto, jezik i valuta, a prijave i fotografije poslate sa nalogom vezane su za nalog. Identifikator Apple ili Google naloga se ne čuva. Posle prijave Apple nalogom čuva se samo Apple-ov token te prijave, da bi prijava mogla da se opozove kod Apple-a kada obrišete nalog; briše se zajedno sa nalogom. Nalog i sve podatke možete da obrišete u aplikaciji (Više → Moj BlokVolt → Obriši nalog) ili na sajtu; preuzimanje podataka je na istom mestu. Aplikacija nema reklame, analitiku ni praćenje; za mapu i navigaciju koristi biblioteke otvorenog koda MapLibre i Ferrostar.
+
+Od verzije 2.1 mapa je u samoj aplikaciji. Kada u pretrazi mape tražite grad ili adresu van Srbije, upisani tekst ide servisu Photon (photon.komoot.io, Komoot GmbH, Nemačka), bez vaše lokacije i bez naloga. Predloge adresa u „Punjačima na putu“ i naziv tačke koju izaberete na mapi daju Apple Mape: njima ide upisani tekst, odnosno koordinate te tačke. Apple Mape računaju i rutu „Punjača na putu“ kada je javni server ruta ne pokriva. Vremensku zonu telefona aplikacija čita samo na uređaju, da pri prvom pokretanju predloži zemlju; nikome je ne šalje.
 
 ### Aplikacija za Android {#aplikacija-android}
 
 Aplikacija BlokVolt za Android šalje podatke samo na www.blokvolt.rs, i to samo kada to sami uradite: utiske o punjaču (stanje, ocena, komentar i nadimak po želji), fotografije (umanjene, bez EXIF i GPS podataka), ispravke i predloge novih punjača, a uz nalog „Moj BlokVolt“ — e-adresu, omiljene punjače, izabrani auto, grad, jezik, valutu i prijavu na Nedeljni pregled. Lokacija telefona koristi se samo na telefonu (najbliži punjači, vidžet) i ne šalje se sajtu.
 
 Za „Punjače na putu“ aplikacija šalje upisane adrese servisu Photon (Komoot), a kad mesto izaberete dugim pritiskom na mapu — i koordinate te tačke, da bi saznala njen naziv. Tačke rute, a ako ruta kreće „od moje lokacije“ i vašu lokaciju, šalje servisu OSRM (FOSSGIS). Podlogu mape isporučuje OpenFreeMap, koji kao svaki servis mapa vidi IP adresu i deo mape koji gledate. Prijava Google nalogom ide preko Google-a; BlokVolt dobija samo potvrdu sa e-adresom. Aplikacija nema reklame, analitiku ni praćenje. Nalog možete da obrišete u aplikaciji („Moj BlokVolt → Obriši nalog“) ili na [www.blokvolt.rs/nalog/](/nalog/).
+
+### Mapa i navigacija u aplikacijama {#aplikacija-navigacija}
+
+Od verzije 2.1 aplikacije za iPhone i Android prikazuju punjače i van Srbije i vode do njih glasom, na mapi u samoj aplikaciji. Podlogu mape isporučuje OpenFreeMap (tiles.openfreemap.org), a punjače van Srbije i podatke o zemljama serveri BlokVolta (tiles.blokvolt.rs i blokvolt.com). Ti serveri vide IP adresu telefona i deo mape koji gledate, ali ne i vašu lokaciju.
+
+Rutu za navigaciju računa javni server FOSSGIS e.V. (valhalla1.openstreetmap.de, Nemačka) na podacima OpenStreetMap. Zahtev ide direktno sa telefona, mimo servera BlokVolta, i samo kada sami pokrenete rutu, proverite obilazak do punjača ili tokom vožnje skrenete sa rute. Šalju se tačke polaska, usputnih stanica i cilja — polazak je vaša trenutna lokacija ako krećete od nje — a kada se ruta ponovo računa, trenutno mesto i pravac kretanja, uz podešavanja rute i jezik uputstava. Kao i svaki zahtev na internetu, i ovaj nosi IP adresu telefona. Ime, e-adresu, nalog i istoriju vožnji FOSSGIS ne dobija.
+
+BlokVolt rute i lokaciju ne dobija i ne čuva. Poslednji ciljevi (do 10) ostaju samo na telefonu i brišu se u podešavanjima navigacije; glasovna uputstva izgovara sam telefon. Šta FOSSGIS beleži na svom serveru, piše u njegovoj [politici privatnosti](https://www.fossgis.de/datenschutzerklärung) (na nemačkom). Ako ne želite da se ti podaci šalju, u podešavanjima navigacije, pod „Otvaraj rute u“, izaberite drugu aplikaciju: tada rutu računa ona.
 
 Verzija 1.0 za Android koja se preuzima sa stranice [Aplikacija](/aplikacija/) (APK) samo otvara ovaj sajt u Chrome-u ili drugom pregledaču, preko celog ekrana. Ne traži dozvole, ne šalje obaveštenja i sama ništa ne prikuplja: stranice učitava sa sajta kao pregledač, pa za nju važi sve što piše na ovoj stranici.
 
@@ -160,5 +170,6 @@ Sajt vodi tim BlokVolt (kontakt: hello@blokvolt.com). Korišćenjem sajta prihva
 <!--nalog-->- Dopuna o nalogu važi od {{NALOG_OD}}, a dopuna o „Mom autu“ u nalogu, istom kao na mapi, od 25.10.2026.<!--/nalog-->
 <!--pregled-->- Dopuna o Nedeljnom pregledu važi od {{PREGLED_OD}}.<!--/pregled-->
 - Dopuna o aplikacijama za iPhone i Android važi od 27.10.2026.
+- Dopuna o mapi, navigaciji i prijavi Apple nalogom u aplikacijama važi od 24.12.2026.
 
 </details>

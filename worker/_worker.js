@@ -664,6 +664,8 @@ async function createTables(env) {
     'CREATE INDEX IF NOT EXISTS consents_email ON consents (email)',
     'CREATE TABLE IF NOT EXISTS rl (k TEXT NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (k, day))',
     'CREATE TABLE IF NOT EXISTS suppressions (email_hash TEXT PRIMARY KEY, reason TEXT, at INTEGER)',
+    // Sign in with Apple: the refresh token of an account, kept only to revoke the sign-in when the account is deleted
+    'CREATE TABLE IF NOT EXISTS apple_tokens (uid TEXT PRIMARY KEY, refresh TEXT NOT NULL, client_id TEXT, at INTEGER)',
     // sending the issues
     'CREATE TABLE IF NOT EXISTS pg_previews (slug TEXT NOT NULL, hash TEXT NOT NULL, at INTEGER, PRIMARY KEY (slug, hash))',
     'CREATE TABLE IF NOT EXISTS pg_issues (slug TEXT PRIMARY KEY, hash TEXT, enqueued_at INTEGER, queued INTEGER, stopped_at INTEGER)',
@@ -1121,8 +1123,52 @@ async function idTokenClaims(env, idp, tok) {
   if (!idp.iss.includes(claims.iss) || !aud.some(a => auds.includes(a)) || !(claims.exp > t - 60) || (claims.iat && claims.iat > t + 300)) return null;
   return claims;
 }
+// Sign in with Apple, the server's side (RUNBOOK 3.27). The app sends Apple's one-time authorization code next to the
+// identity token (field `code`); the worker exchanges it for a refresh token and keeps that only to revoke the sign-in
+// at Apple when the account is deleted (App Store Review Guideline 5.1.1(v)). Needs the secrets APPLE_KEY_ID and
+// APPLE_PRIVATE_KEY (the .p8 file, PKCS#8 PEM); APPLE_TEAM_ID is optional and not a secret. Without the secrets or
+// without a code nothing here runs and sign-in works as before. A failure at Apple never fails a sign-in or a deletion.
+const APPLE_TEAM = '6GRVKGPT2V';
+const appleOn = env => !!(env.APPLE_KEY_ID && env.APPLE_PRIVATE_KEY);
+const b64uOf = bytes => btoa(String.fromCharCode(...new Uint8Array(bytes))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+// the client secret Apple asks for: a JWT (ES256) signed with the key, valid for five minutes
+async function appleClientSecret(env, clientId) {
+  const pem = String(env.APPLE_PRIVATE_KEY).replace(/-----[A-Z ]+-----/g, '').replace(/\s+/g, '');
+  const key = await crypto.subtle.importKey('pkcs8', b64bytes(pem), { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const t = now();
+  const head = b64uOf(enc.encode(JSON.stringify({ alg: 'ES256', kid: String(env.APPLE_KEY_ID).trim() })));
+  const body = b64uOf(enc.encode(JSON.stringify({ iss: String(env.APPLE_TEAM_ID || APPLE_TEAM).trim(), iat: t, exp: t + 300,
+    aud: 'https://appleid.apple.com', sub: clientId })));
+  const sig = await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, enc.encode(head + '.' + body));
+  return head + '.' + body + '.' + b64uOf(sig);
+}
+async function appleCall(env, path, clientId, fields) {
+  const form = new URLSearchParams({ client_id: clientId, client_secret: await appleClientSecret(env, clientId), ...fields });
+  return fetch('https://appleid.apple.com' + path, { method: 'POST', headers: { 'content-type': 'application/x-www-form-urlencoded' },
+    body: form.toString(), signal: AbortSignal.timeout(8000) });
+}
+// after a sign-in with Apple: code -> refresh token, one per account (the next sign-in replaces it)
+async function appleKeep(env, email, clientId, code) {
+  const r = await appleCall(env, '/auth/token', clientId, { code, grant_type: 'authorization_code' });
+  const j = r.ok ? await r.json().catch(() => null) : null;
+  if (!j || typeof j.refresh_token !== 'string' || !j.refresh_token || j.refresh_token.length > 2000) {
+    console.log('apple: the code was not exchanged (' + r.status + ')');
+    return false;
+  }
+  const u = await env.DB.prepare('SELECT id FROM users WHERE email = ?1').bind(email).first();
+  if (!u) return false;
+  await env.DB.prepare(`INSERT INTO apple_tokens (uid, refresh, client_id, at) VALUES (?1, ?2, ?3, ?4)
+    ON CONFLICT (uid) DO UPDATE SET refresh = ?2, client_id = ?3, at = ?4`).bind(u.id, j.refresh_token, clientId, now()).run();
+  return true;
+}
+// at account deletion: the sign-in is revoked at Apple; a failure is logged and the account is deleted all the same
+async function appleRevoke(env, row) {
+  const r = await appleCall(env, '/auth/revoke', row.client_id || 'rs.blokvolt.app', { token: row.refresh, token_type_hint: 'refresh_token' });
+  if (!r.ok) console.log('apple: revoke failed (' + r.status + ')');
+  return r.ok;
+}
 function nalogIdToken(kind) {
-  return async (request, env, b) => {
+  return async (request, env, b, ctx) => {
     await ensureSchema(env);
     const ip = await ipHash(request, env);
     if ((await used(env, 'nf:' + ip)) >= LIMIT.failIp) return bad('limit', 429);
@@ -1137,7 +1183,14 @@ function nalogIdToken(kind) {
     if (!(c.email_verified === true || c.email_verified === 'true')) return fail('email');
     const email = normEmail(c.email);
     if (!email) return fail('email');
-    return openSession(request, env, email, langOf(b.lang), b.opt_in === true, b.app === true);
+    const res = await openSession(request, env, email, langOf(b.lang), b.opt_in === true, b.app === true);
+    // Apple's authorization code (one use, five minutes): exchanged after the answer, never stored or logged itself
+    if (kind === 'apple' && appleOn(env) && typeof b.code === 'string' && b.code && b.code.length <= 1024) {
+      const ours = IDP.apple.aud(env).split(',').map(x => x.trim()).filter(Boolean);
+      const clientId = (Array.isArray(c.aud) ? c.aud : [c.aud]).find(x => ours.includes(x));
+      if (clientId) background(ctx, appleKeep(env, email, clientId, b.code));
+    }
+    return res;
   };
 }
 
@@ -1268,10 +1321,12 @@ async function nalogIzvoz(request, env) {
 // deletes the account, its sessions, favourites, codes and newsletter sign-up. The consent history keeps only the
 // SHA-256 of the address (proof of past consent without the address); reports and photos stay on the map without the link.
 // The rows of the issues keep no address either, and an issue still waiting for this address is not sent.
-async function nalogObrisi(request, env, b) {
+async function nalogObrisi(request, env, b, ctx) {
   const s = await sessionOf(request, env);
   if (!s) return bad('auth', 401);
   if (b.confirm !== 'OBRISI') return bad('confirm');
+  await ensureSchema(env);
+  const apple = await env.DB.prepare('SELECT refresh, client_id FROM apple_tokens WHERE uid = ?1').bind(s.uid).first();
   const u = await env.DB.prepare('SELECT email FROM users WHERE id = ?1').bind(s.uid).first();
   const q = [];
   if (u) {
@@ -1288,8 +1343,10 @@ async function nalogObrisi(request, env, b) {
   }
   q.push(env.DB.prepare('DELETE FROM favs WHERE uid = ?1').bind(s.uid),
     env.DB.prepare('DELETE FROM sessions WHERE uid = ?1').bind(s.uid),
+    env.DB.prepare('DELETE FROM apple_tokens WHERE uid = ?1').bind(s.uid),
     env.DB.prepare('DELETE FROM users WHERE id = ?1').bind(s.uid));
   await env.DB.batch(q);
+  if (apple && appleOn(env)) background(ctx, appleRevoke(env, apple));       // the sign-in with Apple ends at Apple too
   for (const t of ['checkins', 'photos']) {
     try { await env.DB.prepare(`UPDATE ${t} SET uid = NULL WHERE uid = ?1`).bind(s.uid).run(); } catch (e) { /* no such table */ }
   }
