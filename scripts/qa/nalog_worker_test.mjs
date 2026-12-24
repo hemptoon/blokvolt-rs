@@ -806,5 +806,53 @@ await D.mf.dispose();
   await I.mf.dispose();
 }
 
+// ======================================================================= the reviewers' address (REVIEW_EMAIL + REVIEW_CODE)
+{
+  const RV = 'appreview@blokvolt.rs', FIX = '482915';
+  const I = await instance({ MAIL_MODE: 'log', REVIEW_EMAIL: 'AppReview@blokvolt.rs', REVIEW_CODE: FIX });
+  const mails = async to => (await I.db.prepare('SELECT COUNT(*) AS n FROM mail_log WHERE to_addr = ?1').bind(to).first()).n;
+  let r = await I.call('POST', '/api/nalog/kod', { json: { email: RV, t: 4000, app: true, opt_in: true } });
+  const n1 = r.j && r.j.nonce;
+  await sleep(150);
+  check(r.status === 200 && !!n1 && (await mails(RV)) === 0, 'review address: a code is issued and no mail is written', { status: r.status, j: r.j });
+  r = await I.call('POST', '/api/nalog/potvrdi', { json: { email: RV, code: '000000', app: true, nonce: n1 } });
+  check(r.status !== 200, 'review address: a wrong code is refused', r.txt);
+  r = await I.call('POST', '/api/nalog/potvrdi', { json: { email: RV, code: FIX, app: true, nonce: n1 } });
+  check(r.status === 200 && !!(r.j && r.j.token), 'review address: the fixed code opens a session', r.txt);
+  await sleep(150);
+  const sub = await I.db.prepare("SELECT COUNT(*) AS n FROM mail_log WHERE to_addr = ?1").bind(RV).first();
+  check(sub.n === 0, 'review address: no mail after sign-in either (welcome, confirmation)', sub);
+  // every other address keeps its random code and its mail
+  r = await I.call('POST', '/api/nalog/kod', { json: { email: 'drugi@example.com', t: 4000, app: true } });
+  const n2 = r.j && r.j.nonce;
+  await sleep(150);
+  const txt = ((await I.db.prepare("SELECT text FROM mail_log WHERE to_addr = 'drugi@example.com' AND kind = 'code' ORDER BY id DESC LIMIT 1").first()) || {}).text || '';
+  const six = (txt.match(/\b\d{6}\b/) || [''])[0];
+  check(r.status === 200 && /^\d{6}$/.test(six), 'another address: the code still comes by mail', { status: r.status, six });
+  if (six !== FIX) {
+    r = await I.call('POST', '/api/nalog/potvrdi', { json: { email: 'drugi@example.com', code: FIX, app: true, nonce: n2 } });
+    check(r.status !== 200, 'another address: the reviewers\' code does not open it', r.txt);
+  }
+  await I.mf.dispose();
+  // only one of the two secrets: switched off (and with mail off the address gets 503 like any other)
+  const J = await instance({ REVIEW_EMAIL: RV });
+  r = await J.call('POST', '/api/nalog/kod', { json: { email: RV, t: 4000, app: true } });
+  check(r.status === 503, 'review address without REVIEW_CODE: not special (mail off answers 503)', r.txt);
+  await J.mf.dispose();
+  const K0 = await instance({ REVIEW_EMAIL: RV, REVIEW_CODE: '12345' });
+  r = await K0.call('POST', '/api/nalog/kod', { json: { email: RV, t: 4000, app: true } });
+  check(r.status === 503, 'review address with a code that is not six digits: not special', r.txt);
+  await K0.mf.dispose();
+  // both secrets, mail switched off: the reviewers can still sign in
+  const K = await instance({ REVIEW_EMAIL: RV, REVIEW_CODE: FIX });
+  r = await K.call('POST', '/api/nalog/kod', { json: { email: RV, t: 4000, app: true } });
+  const n3 = r.j && r.j.nonce;
+  const r2 = await K.call('POST', '/api/nalog/potvrdi', { json: { email: RV, code: FIX, app: true, nonce: n3 } });
+  check(r.status === 200 && r2.status === 200 && !!(r2.j && r2.j.token), 'review address works while mail is off', { a: r.status, b: r2.txt });
+  r = await K.call('POST', '/api/nalog/kod', { json: { email: 'drugi@example.com', t: 4000, app: true } });
+  check(r.status === 503, 'mail off: every other address still gets 503', r.txt);
+  await K.mf.dispose();
+}
+
 console.log(`\n${oks} passed, ${fails} failed`);
 process.exit(fails ? 1 : 0);
