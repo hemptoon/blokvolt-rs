@@ -58,9 +58,18 @@ let resendPlan = [];             // statuses the fake Resend API answers with, o
 let resendDelay = 0;             // ms the next call takes (a slow Resend)
 // Sign in with Apple / Google: the providers' key sets are answered here, signed with keys made in this script
 const IDP_KEYS = {};
+// Apple's token and revoke endpoints, answered here: what the worker sent and which status to answer next (default 200)
+const appleCalls = [], applePlan = [];
 async function outbound(req) {
   const u = new URL(req.url);
   if (IDP_KEYS[u.href]) return new Response(JSON.stringify({ keys: IDP_KEYS[u.href] }), { headers: { 'content-type': 'application/json' } });
+  if (u.hostname === 'appleid.apple.com' && (u.pathname === '/auth/token' || u.pathname === '/auth/revoke')) {
+    appleCalls.push({ path: u.pathname, form: Object.fromEntries(new URLSearchParams(await req.text())) });
+    const st = applePlan.length ? applePlan.shift() : 200;
+    if (st !== 200) return new Response(JSON.stringify({ error: 'invalid_grant' }), { status: st, headers: { 'content-type': 'application/json' } });
+    return new Response(u.pathname === '/auth/token' ? JSON.stringify({ access_token: 'at', token_type: 'Bearer', expires_in: 3600,
+      refresh_token: 'rt-' + appleCalls.length, id_token: 'x' }) : '', { headers: { 'content-type': 'application/json' } });
+  }
   if (u.hostname !== 'api.resend.com') return new Response('blocked in tests', { status: 599 });
   if (resendDelay) { const ms = resendDelay; resendDelay = 0; await new Promise(ok => setTimeout(ok, ms)); }
   const body = await req.json();
@@ -803,7 +812,82 @@ await D.mf.dispose();
   // a web sign-in through the same endpoint gets the session cookie
   r = await I.call('POST', '/api/nalog/google', { json: { id_token: google({ c: { aud: 'web.apps.googleusercontent.com' } }), nonce } });
   check(r.status === 200 && /bv_s=/.test(r.cookies.join('; ') || ''), 'google: without app the session goes into the cookie', r.cookies.join('; '));
+  // without APPLE_KEY_ID / APPLE_PRIVATE_KEY a code in the request changes nothing and Apple is not called
+  appleCalls.length = 0;
+  r = await I.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true, code: 'c-no-secrets' } });
+  await sleep(200);
+  check(r.status === 200 && appleCalls.length === 0, 'apple: a code without the secrets is ignored (no call to Apple)', { status: r.status, n: appleCalls.length });
   await I.mf.dispose();
+
+  // ---- the authorization code: exchanged for a refresh token, revoked when the account is deleted
+  const ec = generateKeyPairSync('ec', { namedCurve: 'prime256v1' });
+  const P8 = ec.privateKey.export({ type: 'pkcs8', format: 'pem' });
+  const A = await instance({ MAIL_MODE: 'log', APPLE_KEY_ID: 'KEY1234567', APPLE_PRIVATE_KEY: P8 });
+  const rows = async () => (await A.db.prepare('SELECT uid, refresh, client_id FROM apple_tokens').all()).results;
+  appleCalls.length = 0;
+  r = await A.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true, lang: 'en', code: 'c-first' } });
+  const tok1 = r.j && r.j.token;
+  await sleep(300);
+  let c0 = appleCalls[0] || { form: {} };
+  check(r.status === 200 && appleCalls.length === 1 && c0.path === '/auth/token' && c0.form.code === 'c-first'
+    && c0.form.grant_type === 'authorization_code' && c0.form.client_id === 'rs.blokvolt.app', 'apple: the code goes to /auth/token once', c0);
+  // the client secret: ES256, our key id and team, signed by the key in the secret
+  const cs = String(c0.form.client_secret || '').split('.');
+  const dec = x => JSON.parse(Buffer.from(x, 'base64url').toString());
+  let csOk = false, csH = {}, csC = {};
+  try {
+    csH = dec(cs[0]); csC = dec(cs[1]);
+    const { createVerify } = await import('node:crypto');
+    const v = createVerify('SHA256'); v.update(cs[0] + '.' + cs[1]);
+    csOk = v.verify({ key: ec.publicKey, dsaEncoding: 'ieee-p1363' }, Buffer.from(cs[2], 'base64url'));
+  } catch (e) { csOk = false; }
+  check(csOk && csH.alg === 'ES256' && csH.kid === 'KEY1234567' && csC.iss === '6GRVKGPT2V' && csC.sub === 'rs.blokvolt.app'
+    && csC.aud === 'https://appleid.apple.com' && csC.exp - csC.iat === 300, 'apple: the client secret is a valid ES256 token of our key', { csH, csC, csOk });
+  let rw = await rows();
+  check(rw.length === 1 && rw[0].refresh === 'rt-1' && rw[0].client_id === 'rs.blokvolt.app', 'apple: the refresh token is kept for the account', rw);
+  // the next sign-in replaces it; a refused code keeps the old one and the sign-in still works
+  r = await A.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true, code: 'c-second' } });
+  await sleep(300);
+  rw = await rows();
+  check(rw.length === 1 && rw[0].refresh === 'rt-2', 'apple: a later sign-in replaces the token', rw);
+  applePlan.push(400);
+  r = await A.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true, code: 'c-used' } });
+  await sleep(300);
+  rw = await rows();
+  check(r.status === 200 && !!(r.j && r.j.token) && rw.length === 1 && rw[0].refresh === 'rt-2', 'apple: a code Apple refuses does not fail the sign-in', { status: r.status, rw });
+  // no code, or a code that is not a string: no call
+  const before = appleCalls.length;
+  await A.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true } });
+  await A.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true, code: 12345 } });
+  await sleep(200);
+  check(appleCalls.length === before, 'apple: no code, no call', appleCalls.length - before);
+  // deleting the account revokes the token at Apple and removes it here
+  r = await A.call('POST', '/api/nalog/obrisi', { json: { confirm: 'OBRISI' }, bearer: tok1 });
+  await sleep(300);
+  const last = appleCalls[appleCalls.length - 1] || { form: {} };
+  rw = await rows();
+  check(r.status === 200 && last.path === '/auth/revoke' && last.form.token === 'rt-2' && last.form.token_type_hint === 'refresh_token'
+    && last.form.client_id === 'rs.blokvolt.app' && rw.length === 0, 'apple: deleting the account revokes the sign-in at Apple', { status: r.status, last: { path: last.path, token: last.form.token }, rw });
+  // a failed revoke does not stop the deletion
+  r = await A.call('POST', '/api/nalog/apple', { json: { id_token: apple(), nonce, app: true, code: 'c-third' } });
+  const tok2 = r.j && r.j.token;
+  await sleep(300);
+  applePlan.push(500);
+  r = await A.call('POST', '/api/nalog/obrisi', { json: { confirm: 'OBRISI' }, bearer: tok2 });
+  await sleep(300);
+  const gone = (await A.db.prepare("SELECT COUNT(*) AS n FROM users WHERE email = 'vozac@privaterelay.appleid.com'").first()).n;
+  check(r.status === 200 && gone === 0 && (await rows()).length === 0, 'apple: a failed revoke does not stop the deletion', { status: r.status, gone });
+  // an account that never signed in with Apple: deletion makes no call
+  const n0 = appleCalls.length;
+  r = await A.call('POST', '/api/nalog/kod', { json: { email: 'bez-apple@example.com', t: 4000, app: true } });
+  const kn2 = r.j && r.j.nonce;
+  await sleep(150);
+  const six2 = ((((await A.db.prepare("SELECT text FROM mail_log WHERE to_addr = 'bez-apple@example.com' ORDER BY id DESC LIMIT 1").first()) || {}).text || '').match(/\b\d{6}\b/) || [''])[0];
+  r = await A.call('POST', '/api/nalog/potvrdi', { json: { email: 'bez-apple@example.com', code: six2, app: true, nonce: kn2 } });
+  r = await A.call('POST', '/api/nalog/obrisi', { json: { confirm: 'OBRISI' }, bearer: r.j && r.j.token });
+  await sleep(200);
+  check(r.status === 200 && appleCalls.length === n0, 'deleting an account without Apple makes no call to Apple', { status: r.status, d: appleCalls.length - n0 });
+  await A.mf.dispose();
 }
 
 // ======================================================================= the reviewers' address (REVIEW_EMAIL + REVIEW_CODE)

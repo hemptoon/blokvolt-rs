@@ -1746,6 +1746,17 @@ browser.
   all rate limits stay as for any address. The code is written only in Cloudflare and in the review notes of the two
   stores, never in the repository. To switch it off remove either secret and redeploy; to change the code, change the
   secret and the store notes together. Tests: `scripts/qa/nalog_worker_test.mjs`, block "the reviewers' address".
+- `APPLE_KEY_ID` and `APPLE_PRIVATE_KEY` — both **Secrets**, both optional, both needed together: the ID and the
+  contents of the Sign in with Apple key (the `.p8` file, PKCS#8 PEM; Apple Developer → Keys, key «BlokVolt SIWA»,
+  team `6GRVKGPT2V`; another team goes into the variable `APPLE_TEAM_ID`). With them the worker honours App Store
+  Review Guideline 5.1.1(v): the iPhone app sends Apple's one-time authorization code next to the identity token
+  (`POST /api/nalog/apple`, field `code`, from the iPhone app 2.1; iOS commit `478ec77`); after the answer the worker exchanges it at
+  `appleid.apple.com/auth/token` (client secret = a five-minute ES256 token signed with the key, `sub` = the token's
+  audience) and keeps the refresh token in D1 `apple_tokens` (one row per account, replaced at the next sign-in).
+  `/api/nalog/obrisi` deletes the row and revokes the token at `appleid.apple.com/auth/revoke`. The code itself is
+  never stored or logged. A failure at Apple is only logged (`apple: …` in the worker's log): the sign-in and the
+  deletion succeed all the same. Without the secrets, or when the app sends no code, nothing of this runs. The policy
+  page names the token (section „Aplikacija za iPhone“). Tests: `scripts/qa/nalog_worker_test.mjs`, lines `apple: …`.
 - Optional: `MAIL_FROM` (default `BlokVolt <obavestenja@mail.blokvolt.com>`), `MAIL_REPLY_TO` (default
   `hello@blokvolt.com`; also the only address the previews and the sender's notices go to), `SITE` (default
   `https://www.blokvolt.rs`), `PREGLED_DAILY_CAP` (newsletter mails per UTC day, default 30; `0` pauses the sending). Never
