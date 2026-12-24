@@ -1750,7 +1750,7 @@ browser.
   contents of the Sign in with Apple key (the `.p8` file, PKCS#8 PEM; Apple Developer → Keys, key «BlokVolt SIWA»,
   team `6GRVKGPT2V`; another team goes into the variable `APPLE_TEAM_ID`). With them the worker honours App Store
   Review Guideline 5.1.1(v): the iPhone app sends Apple's one-time authorization code next to the identity token
-  (`POST /api/nalog/apple`, field `code`, from 2.1 build 14); after the answer the worker exchanges it at
+  (`POST /api/nalog/apple`, field `code`, from the iPhone app 2.1; iOS commit `478ec77`); after the answer the worker exchanges it at
   `appleid.apple.com/auth/token` (client secret = a five-minute ES256 token signed with the key, `sub` = the token's
   audience) and keeps the refresh token in D1 `apple_tokens` (one row per account, replaced at the next sign-in).
   `/api/nalog/obrisi` deletes the row and revokes the token at `appleid.apple.com/auth/revoke`. The code itself is
