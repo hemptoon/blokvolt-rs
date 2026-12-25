@@ -1,19 +1,19 @@
 {
  "checked": "23.09.2026",
- "next_check": "15.12.2026",
- "method": "Modeli i cene prepisani sa sajtova prodavaca iz registra BlokVolta (provera 22.09.2026). Cena je za sam uređaj, bez ugradnje, osim gde je izričito navedeno. Gde je cena objavljena bez PDV-a ili u evrima, preračun je naš (PDV 20 %, 117,2 RSD/€) i označen je u koloni.",
+ "next_check": "15.03.2027",
+ "method": "Modeli i cene prepisani sa sajtova prodavaca iz registra BlokVolta (provera 15.12.2026; cene koje tada nisu mogle da se provere nose raniji datum). Cena je za sam uređaj, bez ugradnje, osim gde je izričito navedeno. Gde je cena objavljena bez PDV-a ili u evrima, preračun je naš (PDV 20 %, 117,2 RSD/€) i označen je u koloni.",
  "rows": [
   {
    "brand": "ABB",
    "model": "Terra AC W7-T-R-0 (7 kW, utičnica, RFID)",
    "kw": 7,
-   "price_rsd": 85650,
+   "price_rsd": 85930,
    "vat": "nije naznačen",
    "seller": "jakov-sistem",
    "url": "https://jakov.rs/kategorije/punjaci-za-elektro-vozila",
-   "note": "akcijska cena, redovna 130.090",
+   "note": "akcijska cena, redovna 130.520",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ABB",
@@ -25,43 +25,43 @@
    "url": "https://elektronapon.rs/sr/punjac-tac-w7-t-r-0-terra-zidna-abb-tip2-1-fazni32a-rfid-ac/proizvod/2304",
    "note": "81.647,50 bez PDV-a; bez kabla",
    "stock": "trenutno nema na stanju",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ABB",
    "model": "Terra AC W7-T-R-0 (7,4 kW, RFID)",
    "kw": 7.4,
-   "price_rsd": 103892,
+   "price_rsd": 104233,
    "vat": "nije naznačen",
    "seller": "tehnoducan",
    "url": "https://www.tehnoducan.rs/shop/elektro-oprema/punjaci-za-elektro-vozila/privatni-kucni-ev-punjaci/view.0804030.html",
    "note": "",
    "stock": "na zalihama",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ABB",
    "model": "Terra AC W22-T-R-C-0 (22 kW, RFID, 4G)",
    "kw": 22,
-   "price_rsd": 76483,
+   "price_rsd": 76734,
    "vat": "nije naznačen",
    "seller": "tehnoducan",
-   "url": "https://www.tehnoducan.rs/shop/abb-w22-t-r-c-0/product.html?id=6AGC082153",
-   "note": "popust za online kupovinu, redovna 95.604",
+   "url": "https://www.tehnoducan.rs/shop/elektro-oprema/punjaci-za-elektro-vozila/privatni-kucni-ev-punjaci/view.0804030.html",
+   "note": "popust za online kupovinu, redovna 95.918",
    "stock": "na zalihama",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ABB",
    "model": "Terra AC W22-T-R-C-0 (22 kW, kabl, RFID, 4G)",
    "kw": 22,
-   "price_rsd": 78820,
+   "price_rsd": 79070,
    "vat": "nije naznačen",
    "seller": "jakov-sistem",
    "url": "https://jakov.rs/kategorije/punjaci-za-elektro-vozila",
-   "note": "akcijska cena, redovna 119.710",
+   "note": "akcijska cena, redovna 120.110",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ABB",
@@ -83,21 +83,81 @@
    "vat": "nije naznačen",
    "seller": "network-shop-bazzar",
    "url": "https://bazzar.rs/p/3352R69-abb-terra-ac-ev-punjac-22kw-3p-32a-uticnica-tip-2-rfid4g",
-   "note": "najviša objavljena cena za 22 kW u registru; ista cena zabeležena i 22.09.2026",
+   "note": "najviša objavljena cena za 22 kW u registru",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "ABB",
+   "model": "Terra AC W22-G5-R-C-V2-0 (22 kW, kabl 5 m, RFID, 4G)",
+   "kw": 22,
+   "price_rsd": 181770,
+   "vat": "nije naznačen",
+   "seller": "jakov-sistem",
+   "url": "https://jakov.rs/kategorije/punjaci-za-elektro-vozila",
+   "note": "akcijska cena, redovna 276.090",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "ABB",
+   "model": "Terra AC W11-S-R-V2-0 (11 kW, utičnica, RFID)",
+   "kw": 11,
+   "price_rsd": 157782,
+   "vat": "nije naznačen",
+   "seller": "tehnoducan",
+   "url": "https://www.tehnoducan.rs/shop/elektro-oprema/punjaci-za-elektro-vozila/privatni-kucni-ev-punjaci/view.0804030.html",
+   "note": "",
+   "stock": "dostupno za poručivanje",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "ABB",
+   "model": "Terra AC W11-G5-R-V2-0 (11 kW, kabl 5 m, RFID)",
+   "kw": 11,
+   "price_rsd": 180795,
+   "vat": "nije naznačen",
+   "seller": "tehnoducan",
+   "url": "https://www.tehnoducan.rs/shop/elektro-oprema/punjaci-za-elektro-vozila/privatni-kucni-ev-punjaci/view.0804030.html",
+   "note": "",
+   "stock": "dostupno za poručivanje",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "ABB",
+   "model": "Terra AC W22-G5-R-C-V2-0 (22 kW, kabl 5 m, RFID, 4G)",
+   "kw": 22,
+   "price_rsd": 220482,
+   "vat": "nije naznačen",
+   "seller": "tehnoducan",
+   "url": "https://www.tehnoducan.rs/shop/elektro-oprema/punjaci-za-elektro-vozila/privatni-kucni-ev-punjaci/view.0804030.html",
+   "note": "",
+   "stock": "na zalihama",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "ABB",
+   "model": "Terra AC W7-T-R-0 (7,4 kW, Tip 2)",
+   "kw": 7.4,
+   "price_rsd": 161929,
+   "vat": "nije naznačen",
+   "seller": "network-shop-bazzar",
+   "url": "https://bazzar.rs/c/punjaci-za-elektricna-vozila",
+   "note": "",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "Alfen",
    "model": "Eve Double Pro-line (dva mesta)",
    "kw": 22,
    "price_rsd": 443547.47,
-   "vat": "sa PDV-om (preračunato)",
+   "vat": "sa PDV-om",
    "seller": "telefon-inzenjering",
    "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
    "note": "na sajtu 369.622,89 bez PDV-a; uređaj za dva vozila, za zgrade i firme",
    "stock": "",
-   "date": "22.09.2026",
+   "date": "15.12.2026",
    "commercial": true
   },
   {
@@ -108,9 +168,9 @@
    "vat": "nije naznačen",
    "seller": "voltech",
    "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
-   "note": "ostali 22 kW modeli 55.000–80.000",
+   "note": "verzija sa 4G vezom 80.000",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ChargeGo",
@@ -122,7 +182,7 @@
    "url": "https://elektropunjaci.com/shop/",
    "note": "akcijska cena, redovna 75.000",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ChargeGo",
@@ -134,7 +194,7 @@
    "url": "https://elektropunjaci.com/shop/",
    "note": "bez kabla 69.000",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Circontrol",
@@ -146,67 +206,103 @@
    "url": "https://provision.rs/prodaja/circontrol-ehome-5-punjac/",
    "note": "preporučena maloprodajna cena; uz punjač se ne dobija kabl",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "DEWALT",
+   "model": "EV200D-32 W-22C (22 kW, Tip 2)",
+   "kw": 22,
+   "price_rsd": 54000,
+   "vat": "nije naznačen",
+   "seller": "elektroleum",
+   "url": "https://elektroleum.rs/proizvod/schneider-electric-wallbox-type-2-mode-3-22kw-rfid-nfc-evb3s22n41/",
+   "note": "",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "Digital",
    "model": "EVD02-07RD (7 kW, Tip 2)",
    "kw": 7,
-   "price_rsd": 43191,
-   "vat": "sa PDV-om",
+   "price_rsd": 46068.48,
+   "vat": "sa PDV-om (preračunato)",
    "seller": "digital-hajdukovic",
    "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
-   "note": "akcijska cena, redovna 47.990; prodavac ne navodi proizvođača uređaja",
+   "note": "na sajtu 38.390,40 bez PDV-a, akcijska cena, redovna 47.988; prodavac ne navodi proizvođača uređaja",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Digital",
    "model": "EVD02-11RD (11 kW, Tip 2)",
    "kw": 11,
-   "price_rsd": 47511,
-   "vat": "sa PDV-om",
+   "price_rsd": 64785.6,
+   "vat": "sa PDV-om (preračunato)",
    "seller": "digital-hajdukovic",
    "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
-   "note": "akcijska cena, redovna 52.790; prodavac ne navodi proizvođača uređaja",
+   "note": "na sajtu 53.988 bez PDV-a; prodavac ne navodi proizvođača uređaja",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Digital",
    "model": "EVD02-22RD (22 kW, Tip 2)",
    "kw": 22,
-   "price_rsd": 56151,
-   "vat": "sa PDV-om",
+   "price_rsd": 71985.6,
+   "vat": "sa PDV-om (preračunato)",
    "seller": "digital-hajdukovic",
    "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
-   "note": "akcijska cena, redovna 62.390",
+   "note": "na sajtu 59.988 bez PDV-a",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Digital",
    "model": "EVD02-22RW SMART (22 kW, WiFi aplikacija)",
    "kw": 22,
-   "price_rsd": 60471,
-   "vat": "sa PDV-om",
+   "price_rsd": 86385.6,
+   "vat": "sa PDV-om (preračunato)",
    "seller": "digital-hajdukovic",
    "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
-   "note": "akcijska cena, redovna 67.190",
+   "note": "na sajtu 71.988 bez PDV-a; sa OCPP i 4G 77.988 bez PDV-a",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Digital",
    "model": "M3W3 swift (22 kW, WiFi aplikacija)",
    "kw": 22,
-   "price_rsd": 89990,
-   "vat": "sa PDV-om",
+   "price_rsd": 107985.6,
+   "vat": "sa PDV-om (preračunato)",
    "seller": "digital-hajdukovic",
    "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
-   "note": "",
+   "note": "na sajtu 89.988 bez PDV-a",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Digital",
+   "model": "2u1, prenosni i zidni (11 kW, Tip 2)",
+   "kw": 11,
+   "price_rsd": 40305.6,
+   "vat": "sa PDV-om (preračunato)",
+   "seller": "digital-hajdukovic",
+   "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
+   "note": "na sajtu 33.588 bez PDV-a",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Easee",
+   "model": "Charge Up (do 22 kW)",
+   "kw": 22,
+   "price_rsd": 105900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/",
+   "note": "utičnica, 4G",
+   "stock": "po narudžbini, 3–5 nedelja",
+   "date": "15.12.2026"
   },
   {
    "brand": "ETEK",
@@ -218,7 +314,7 @@
    "url": "https://pmp.rs/prodaja/kategorija-proizvoda/etek/ev-punjaci/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ETEK",
@@ -228,9 +324,9 @@
    "vat": "sa PDV-om",
    "seller": "pmp",
    "url": "https://pmp.rs/prodaja/kategorija-proizvoda/etek/ev-punjaci/",
-   "note": "jedini javno objavljen model sa MID brojilom u uređaju",
+   "note": "MID brojilo je u uređaju",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "ETEK",
@@ -242,19 +338,55 @@
    "url": "https://pmp.rs/prodaja/kategorija-proizvoda/etek/ev-punjaci/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "ETEK",
+   "model": "Smart 22 kW OCPP sa ugrađenim MID brojilom",
+   "kw": 22,
+   "price_rsd": 68886.72,
+   "vat": "sa PDV-om",
+   "seller": "pmp",
+   "url": "https://pmp.rs/prodaja/kategorija-proizvoda/etek/ev-punjaci/",
+   "note": "MID brojilo je u uređaju",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "FMT",
    "model": "AC 7–22 kW",
    "kw": 22,
-   "price_rsd": 80200,
+   "price_rsd": 70320,
    "vat": "sa PDV-om (preračunato)",
    "seller": "edrive",
    "url": "https://edrive.co.rs/shop/",
-   "note": "na sajtu 570 € + PDV; preračun po 117,2 RSD/€",
+   "note": "na sajtu 500 € + PDV (redovno 570 €); preračun po 117,2 RSD/€",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Fronius",
+   "model": "Wattpilot Home 11J (11 kW)",
+   "kw": 11,
+   "price_rsd": 108225,
+   "vat": "sa PDV-om",
+   "seller": "telefon-inzenjering",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/page/2/",
+   "note": "na sajtu i 90.187,50 bez PDV-a",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Fronius",
+   "model": "Wattpilot Home 22J (22 kW)",
+   "kw": 22,
+   "price_rsd": 112320,
+   "vat": "sa PDV-om",
+   "seller": "telefon-inzenjering",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/page/2/",
+   "note": "na sajtu i 93.600 bez PDV-a",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "Growatt",
@@ -263,22 +395,34 @@
    "price_rsd": 101880,
    "vat": "nije naznačen",
    "seller": "andreja",
-   "url": "https://www.solar-shop.rs/kupi/growatt-thor-22kw-as-p-v1-ac-punjac-za-elektro-vozila-1263",
+   "url": "https://www.akumulator-shop.rs/punjaci-za-ev-vozila",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Growatt",
    "model": "THOR 22 kW",
    "kw": 22,
-   "price_rsd": 72000,
+   "price_rsd": 118800,
    "vat": "nije naznačen",
    "seller": "andreja",
    "url": "https://www.solar-shop.rs/kupi/growatt-thor-22kw-as-p-v1-ac-punjac-za-elektro-vozila-1263",
-   "note": "akcijska cena, redovna 118.800",
-   "stock": "",
-   "date": "22.09.2026"
+   "note": "",
+   "stock": "nema na stanju",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Heidelberg",
+   "model": "Energy Control 11 kW",
+   "kw": 11,
+   "price_rsd": 76900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/",
+   "note": "kabl 5 m",
+   "stock": "po narudžbini, 3–5 nedelja",
+   "date": "15.12.2026"
   },
   {
    "brand": "Huawei",
@@ -290,7 +434,7 @@
    "url": "https://www.akumulator-shop.rs/punjaci-za-ev-vozila",
    "note": "",
    "stock": "nema na stanju",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Iocharger",
@@ -302,7 +446,7 @@
    "url": "https://emobility.rs/prodavnica/",
    "note": "na sajtu 59.100 + PDV",
    "stock": "u dolasku",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Iocharger",
@@ -314,7 +458,7 @@
    "url": "https://emobility.rs/prodavnica/",
    "note": "na sajtu 80.900 + PDV",
    "stock": "",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Iocharger",
@@ -326,7 +470,7 @@
    "url": "https://shop.evolako.rs/iocharger-mini-22-kw-rfid/",
    "note": "IOCAH30-22T, kabl 5 m, RFID, podešava se i na 11 kW; uz bržu isporuku (3–5 radnih dana) 76.900",
    "stock": "rezervacija bez plaćanja, isporuka od sredine januara 2027",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Iocharger",
@@ -338,7 +482,7 @@
    "url": "https://shop.evolako.rs/iocharger-iocah20-uticnica/",
    "note": "IOCAH20-22S, ekran, RFID; uz bržu isporuku (3–5 radnih dana) 90.900",
    "stock": "rezervacija bez plaćanja, isporuka od sredine januara 2027",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Iocharger",
@@ -350,7 +494,19 @@
    "url": "https://shop.evolako.rs/iocharger-iocah20-kabl/",
    "note": "IOCAH20-22T, kabl 5 m, ekran, RFID; uz bržu isporuku (3–5 radnih dana) 103.900",
    "stock": "rezervacija bez plaćanja, isporuka od sredine januara 2027",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Iocharger",
+   "model": "Smart AC 22 kW sa utičnicom",
+   "kw": 22,
+   "price_rsd": 84960,
+   "vat": "sa PDV-om (preračunato)",
+   "seller": "emobility-d-o-o",
+   "url": "https://emobility.rs/prodavnica/",
+   "note": "na sajtu 70.800 + PDV",
+   "stock": "na stanju",
+   "date": "15.12.2026"
   },
   {
    "brand": "Morek",
@@ -386,7 +542,7 @@
    "url": "https://elektrowebshop.rs/category/punjaci-za-elektricna-vozila",
    "note": "oprema za merenje struje 22.999",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Orion eMobility",
@@ -416,25 +572,25 @@
    "brand": "Qoltec",
    "model": "7 kW",
    "kw": 7,
-   "price_rsd": 42900,
+   "price_rsd": 34320,
    "vat": "sa PDV-om",
    "seller": "qoltec",
    "url": "https://qoltec.co.rs/e-mobilnost/ev-punjaci/",
-   "note": "",
-   "stock": "",
-   "date": "22.09.2026"
+   "note": "akcijska cena, redovna 42.900",
+   "stock": "na zalihama",
+   "date": "15.12.2026"
   },
   {
    "brand": "Qoltec",
    "model": "11 kW",
    "kw": 11,
-   "price_rsd": 39800,
+   "price_rsd": 39000,
    "vat": "sa PDV-om",
    "seller": "qoltec",
    "url": "https://qoltec.co.rs/e-mobilnost/ev-punjaci/",
    "note": "akcijska cena, redovna 48.750",
-   "stock": "",
-   "date": "22.09.2026"
+   "stock": "na zalihama",
+   "date": "15.12.2026"
   },
   {
    "brand": "Qoltec",
@@ -444,9 +600,21 @@
    "vat": "sa PDV-om",
    "seller": "qoltec",
    "url": "https://qoltec.co.rs/e-mobilnost/ev-punjaci/",
-   "note": "verzija sa WiFi, LCD i RFID 67.490 (redovno 82.720)",
-   "stock": "",
-   "date": "22.09.2026"
+   "note": "akcijska cena, redovna 64.250",
+   "stock": "na zalihama",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Qoltec",
+   "model": "7 kW sa LED prikazom",
+   "kw": 7,
+   "price_rsd": 29400,
+   "vat": "sa PDV-om",
+   "seller": "qoltec",
+   "url": "https://qoltec.co.rs/e-mobilnost/ev-punjaci/",
+   "note": "akcijska cena, redovna 36.750",
+   "stock": "na zalihama",
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
@@ -457,8 +625,8 @@
    "seller": "elektro-centar-nais",
    "url": "https://www.ecn.rs/evlink-home-jednostavno-punjenje-ev-vozila-kod-kuce",
    "note": "3,7 kW verzija 110.920",
-   "stock": "",
-   "date": "22.09.2026"
+   "stock": "trenutno nema na stanju",
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
@@ -469,8 +637,8 @@
    "seller": "elektro-centar-nais",
    "url": "https://www.ecn.rs/evlink-home-jednostavno-punjenje-ev-vozila-kod-kuce",
    "note": "sa kablom 5 m 125.080–141.600; load-shedder 21.240–22.080",
-   "stock": "",
-   "date": "22.09.2026"
+   "stock": "trenutno nema na stanju",
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
@@ -482,7 +650,7 @@
    "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
@@ -494,7 +662,7 @@
    "url": "https://www.ep-solutions.rs/en/schneider-electric-evlink-wallbox-11-kw-t2-uticnica-stanice-za-punjenje-evh2s11p02k",
    "note": "",
    "stock": "out of stock",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
@@ -506,43 +674,91 @@
    "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
    "note": "sa kablom 7 m (11 kW) 97.920",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
    "model": "EVlink Pro AC 22 kW (EVB3S22N41)",
    "kw": 22,
    "price_rsd": 150000,
-   "vat": "nije naznačen",
+   "vat": "sa PDV-om",
    "seller": "elektroleum",
    "url": "https://elektroleum.rs/proizvod/schneider-electric-wallbox-type-2-mode-3-22kw-rfid-nfc-evb3s22n41/",
    "note": "na sajtu kao „Wallbox Type 2 Mode 3 22 kW RFID NFC“",
-   "stock": "",
-   "date": "23.09.2026"
+   "stock": "avansna prodaja sa rokom isporuke",
+   "date": "15.12.2026"
   },
   {
    "brand": "Schneider Electric",
    "model": "EVlink Pro AC 22 kW (EVB3I22NC0M)",
    "kw": 22,
    "price_rsd": 232000,
-   "vat": "nije naznačen",
+   "vat": "sa PDV-om",
    "seller": "elektroleum",
    "url": "https://elektroleum.rs/proizvod/schneider-electric-wallbox-type-2-mode-3-22kw-rfid-nfc-evb3i22nc0m/",
    "note": "na sajtu kao „Wallbox Type 2 Mode 3 22 kW RFID NFC“",
-   "stock": "",
-   "date": "23.09.2026"
+   "stock": "avansna prodaja sa rokom isporuke",
+   "date": "15.12.2026"
   },
   {
-   "brand": "Schrack",
-   "model": "i-CHARGE CION Home 22 kW (kabl Tip 2 4,7 m, bez mreže)",
-   "kw": 22,
-   "price_rsd": 82460,
+   "brand": "Schneider Electric",
+   "model": "EVlink Home 7,4 kW",
+   "kw": 7.4,
+   "price_rsd": 114460,
    "vat": "nije naznačen",
-   "seller": "schrack-technik",
-   "url": "https://www.schrack.rs/prodavnica/catalog/product/view/id/187537/",
-   "note": "prodavnica je namenjena i firmama",
+   "seller": "elmaks",
+   "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
+   "note": "",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Schneider Electric",
+   "model": "EVlink Wallbox 11 kW (EVH2S11P02K)",
+   "kw": 11,
+   "price_rsd": 130857,
+   "vat": "nije naznačen",
+   "seller": "elmaks",
+   "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
+   "note": "",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Schneider Electric",
+   "model": "EVlink Wallbox 22 kW (EVH2S22P02K)",
+   "kw": 22,
+   "price_rsd": 142796,
+   "vat": "nije naznačen",
+   "seller": "elmaks",
+   "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
+   "note": "sa kablom 154.500",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Schneider Electric",
+   "model": "EVlink Wallbox 7,4 kW (EVH2S7P02K)",
+   "kw": 7.4,
+   "price_rsd": 119387,
+   "vat": "nije naznačen",
+   "seller": "elmaks",
+   "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
+   "note": "sa kablom 131.091",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Sigen",
+   "model": "EV AC 22 kW sa utičnicom, 4G",
+   "kw": 22,
+   "price_rsd": 105370.2,
+   "vat": "sa PDV-om",
+   "seller": "telefon-inzenjering",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
+   "note": "akcijska cena, redovna 110.916",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "Sungrow",
@@ -553,8 +769,8 @@
    "seller": "sp-solar",
    "url": "https://spsolar.rs/proizvod/punjac-za-elektricna-vozila-sungrow-ac011e-01/",
    "note": "",
-   "stock": "",
-   "date": "22.09.2026"
+   "stock": "dostupno na lageru",
+   "date": "15.12.2026"
   },
   {
    "brand": "Sungrow",
@@ -563,10 +779,10 @@
    "price_rsd": 90000,
    "vat": "sa PDV-om",
    "seller": "chargego",
-   "url": "https://elektropunjaci.com/proizvod/sungrow-7-4-11-22kw-sa-kablom/",
+   "url": "https://elektropunjaci.com/shop/",
    "note": "akcijska cena, redovna 120.000; bez ugradnje",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Teltonika",
@@ -578,7 +794,7 @@
    "url": "https://store.it-home.rs/product-category/ev-punjaci/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Teltonika",
@@ -590,7 +806,7 @@
    "url": "https://store.it-home.rs/product-category/ev-punjaci/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Telwin",
@@ -602,7 +818,7 @@
    "url": "https://jakov.rs/kategorije/punjaci-za-elektro-vozila",
    "note": "akcijska cena, redovna 139.932",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Telwin",
@@ -614,7 +830,7 @@
    "url": "https://jakov.rs/kategorije/punjaci-za-elektro-vozila",
    "note": "akcijska cena, redovna 121.404; radi i jednofazno na 7,4 kW (podatak proizvođača)",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Telwin",
@@ -626,7 +842,7 @@
    "url": "https://jakov.rs/kategorije/punjaci-za-elektro-vozila",
    "note": "akcijska cena, redovna 190.548",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Union",
@@ -638,7 +854,7 @@
    "url": "https://bazzar.rs/p/DEVD25J-union-ev-auto-punjac-evc04-ac7swda",
    "note": "",
    "stock": "",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Vestel",
@@ -647,10 +863,10 @@
    "price_rsd": 88690,
    "vat": "sa PDV-om",
    "seller": "union-electronics-avtera",
-   "url": "https://www.bazzar.rs/",
+   "url": "https://bazzar.rs/c/punjaci-za-elektricna-vozila",
    "note": "oglas na marketplace-u Bazzar, prodavac Avtera",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Victron",
@@ -662,7 +878,19 @@
    "url": "https://www.akumulator-shop.rs/punjaci-za-ev-vozila",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Victron",
+   "model": "EV Charging Station 22 kW",
+   "kw": 22,
+   "price_rsd": 76050,
+   "vat": "sa PDV-om",
+   "seller": "telefon-inzenjering",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
+   "note": "na sajtu i 63.375 bez PDV-a",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "Voltech",
@@ -674,19 +902,19 @@
    "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Voltech",
    "model": "EVX11 11 kW",
    "kw": 11,
-   "price_rsd": 48000,
+   "price_rsd": 52000,
    "vat": "nije naznačen",
    "seller": "voltech",
    "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Voltech",
@@ -696,21 +924,81 @@
    "vat": "nije naznačen",
    "seller": "voltech",
    "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
-   "note": "Honor11 sa DLB 68.000",
+   "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Voltech",
+   "model": "Honor11 11 kW",
+   "kw": 11,
+   "price_rsd": 60000,
+   "vat": "nije naznačen",
+   "seller": "voltech",
+   "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
+   "note": "sa EM3-Box 70.000",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Voltech",
+   "model": "Lion Touch 11 kW",
+   "kw": 11,
+   "price_rsd": 57000,
+   "vat": "nije naznačen",
+   "seller": "voltech",
+   "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
+   "note": "",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Voltech",
+   "model": "EVX22 22 kW (WiFi)",
+   "kw": 22,
+   "price_rsd": 58000,
+   "vat": "nije naznačen",
+   "seller": "voltech",
+   "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
+   "note": "sa kablom od 10 m 62.000",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Voltech",
+   "model": "Gemini 22 kW",
+   "kw": 22,
+   "price_rsd": 70000,
+   "vat": "nije naznačen",
+   "seller": "voltech",
+   "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
+   "note": "",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Voltech",
+   "model": "Honor22 22 kW",
+   "kw": 22,
+   "price_rsd": 70000,
+   "vat": "nije naznačen",
+   "seller": "voltech",
+   "url": "https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/",
+   "note": "sa EM3-Box 80.000",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
    "model": "Pulsar Plus 7,4 kW",
    "kw": 7.4,
    "price_rsd": 96057.47,
-   "vat": "sa PDV-om (preračunato)",
+   "vat": "sa PDV-om",
    "seller": "telefon-inzenjering",
    "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
    "note": "na sajtu 80.047,89 bez PDV-a",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
@@ -722,31 +1010,19 @@
    "url": "https://www.stamteh.rs/catalog/tag/wallbox-punjaci-za-eletkro-vozila-ev-punjac-kucni",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
-  },
-  {
-   "brand": "Wallbox",
-   "model": "Pulsar Plus 22 kW",
-   "kw": 22,
-   "price_rsd": 100800,
-   "vat": "sa PDV-om (preračunato)",
-   "seller": "emobility-d-o-o",
-   "url": "https://emobility.rs/prodavnica/",
-   "note": "na sajtu 84.000 + PDV",
-   "stock": "nema na stanju",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
    "model": "Copper SB 22 kW",
    "kw": 22,
    "price_rsd": 109979.53,
-   "vat": "sa PDV-om (preračunato)",
+   "vat": "sa PDV-om",
    "seller": "telefon-inzenjering",
    "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
    "note": "na sajtu 91.649,61 bez PDV-a",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
@@ -758,19 +1034,19 @@
    "url": "https://www.stamteh.rs/catalog/tag/wallbox-punjaci-za-eletkro-vozila-ev-punjac-kucni",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
    "model": "Pulsar Max 22 kW",
    "kw": 22,
    "price_rsd": 110448.47,
-   "vat": "sa PDV-om (preračunato)",
+   "vat": "sa PDV-om",
    "seller": "telefon-inzenjering",
-   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/page/2/",
    "note": "na sajtu 92.040,39 bez PDV-a",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
@@ -782,19 +1058,55 @@
    "url": "https://www.stamteh.rs/catalog/tag/wallbox-punjaci-za-eletkro-vozila-ev-punjac-kucni",
    "note": "",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "brand": "Wallbox",
-   "model": "Pulsar Pro 22 kW",
+   "model": "Pulsar Max 22 kW",
    "kw": 22,
-   "price_rsd": 141600,
+   "price_rsd": 120360,
    "vat": "sa PDV-om (preračunato)",
    "seller": "emobility-d-o-o",
    "url": "https://emobility.rs/prodavnica/",
-   "note": "na sajtu 118.000 + PDV",
+   "note": "na sajtu 100.300 + PDV; kabl 5 m",
+   "stock": "u dolasku",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Wallbox",
+   "model": "Pulsar Max 11 kW",
+   "kw": 11,
+   "price_rsd": 106900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/",
+   "note": "kabl 5 m, OCPP",
+   "stock": "po narudžbini, 3–5 nedelja",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Wallbox",
+   "model": "Pulsar Plus 22 kW",
+   "kw": 22,
+   "price_rsd": 102024,
+   "vat": "sa PDV-om",
+   "seller": "telefon-inzenjering",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/page/2/",
+   "note": "na sajtu i 85.020 bez PDV-a",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Wallbox",
+   "model": "Commander 2s 22 kW",
+   "kw": 22,
+   "price_rsd": 118170.47,
+   "vat": "sa PDV-om",
+   "seller": "telefon-inzenjering",
+   "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/page/2/",
+   "note": "na sajtu i 98.475,39 bez PDV-a",
+   "stock": "",
+   "date": "15.12.2026"
   },
   {
    "brand": "WISE Smart Home",
@@ -804,17 +1116,53 @@
    "vat": "nije naznačen",
    "seller": "wise-smart-home",
    "url": "https://wifioprema.rs/product-category/wifi-pametna-oprema-pametna-kuca/punjaci-za-elektricna-vozila/",
-   "note": "WSCP07 62.390–72.390; WSCP02 67.390–82.390",
+   "note": "WSCP07 62.390–72.390",
    "stock": "",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "WISE Smart Home",
+   "model": "WSCP02 11 kW",
+   "kw": 11,
+   "price_rsd": 48993,
+   "vat": "nije naznačen",
+   "seller": "wise-smart-home",
+   "url": "https://wifioprema.rs/product-category/wifi-pametna-oprema-pametna-kuca/punjaci-za-elektricna-vozila/",
+   "note": "akcijska cena, redovna 69.990",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "WISE Smart Home",
+   "model": "WSCP02 22 kW",
+   "kw": 22,
+   "price_rsd": 82390,
+   "vat": "nije naznačen",
+   "seller": "wise-smart-home",
+   "url": "https://wifioprema.rs/product-category/wifi-pametna-oprema-pametna-kuca/punjaci-za-elektricna-vozila/",
+   "note": "",
+   "stock": "",
+   "date": "15.12.2026"
+  },
+  {
+   "brand": "Zaptec",
+   "model": "Go 2 (do 22 kW)",
+   "kw": 22,
+   "price_rsd": 125900,
+   "vat": "konačna cena",
+   "seller": "evolako",
+   "url": "https://shop.evolako.rs/",
+   "note": "utičnica, MID brojilo u uređaju, 4G",
+   "stock": "po narudžbini, 3–5 nedelja",
+   "date": "15.12.2026"
   }
  ],
  "compare_notes": [
   "**Sungrow**: 70.092 RSD za AC011E-01 (11 kW) kod SP Solara prema 90.000 RSD za „Sungrow 7,4/11/22 kW sa kablom“ kod ChargeGo — kod ChargeGo je u ceni kabl, a cena je akcijska (redovna 120.000).",
-  "**Schneider Electric**: ista marka, tri linije i tri cene za 11 kW — Charge 93.120 RSD (Elmaks), EVlink Home 120.360 (Elmaks i Elektro Centar Nais), EVlink Wallbox 157.028,40 (EP Solutions).",
-  "**Wallbox Pulsar**: Plus i Max se razlikuju po snazi i opremi, ne samo po imenu — Pulsar Plus 7,4 kW je oko 96.000–98.000 RSD, Pulsar Max 22 kW oko 110.000, a Pulsar Pro 22 kW 141.600 (Emobility).",
-  "**ABB Terra AC 22 kW**: najveći raspon u registru — 76.483 RSD (Tehnodućan, sa RFID i 4G, online popust sa 95.604), 78.820 (Jakov Sistem, akcija sa 119.710), 111.972 (Elektronapon, bez kabla) i 275.559 (Bazzar, sa RFID i 4G). Oznake modela nisu iste, pa ni uređaji nisu isti — razlika je u kablu, RFID-u i 4G modulu — ali višestruka razlika u ceni zaslužuje da se pre kupovine uporede tačne oznake.",
-  "**Iocharger**: Mini 22 kW i Smart AC 22 kW sa kablom prodaju i Emobility i Evolako. Kod Emobility je cena na sajtu bez PDV-a (ovde je sa PDV-om); 3. decembra 2026. Mini je imao oznaku „U dolasku“, a model sa kablom nije imao oznaku zalihe. Kod Evolako je niža cena za rezervaciju iz serije koja stiže sredinom januara 2027; uz bržu isporuku (3–5 radnih dana, zalihu potvrđuje u roku od 48 sati) Evolako naplaćuje 76.900 i 103.900 RSD, više nego Emobility."
+  "**Schneider Electric**: ista marka, tri linije i tri cene za 11 kW — Charge 93.120 RSD (Elmaks), EVlink Home 120.360 (Elmaks i Elektro Centar Nais), EVlink Wallbox 130.857 (Elmaks) i 157.028,40 (EP Solutions).",
+  "**Wallbox Pulsar**: Plus i Max se razlikuju po snazi i opremi, ne samo po imenu — Pulsar Plus 7,4 kW je oko 96.000–98.000 RSD, a Pulsar Max 22 kW 110.000–120.000. Cena Pulsar Pro 22 kW kod Emobility je sada na upit.",
+  "**ABB Terra AC 22 kW**: najveći raspon u registru — 76.734 RSD (Tehnodućan, sa RFID i 4G, online popust sa 95.918), 79.070 (Jakov Sistem, akcija sa 120.110), 111.972 (Elektronapon, bez kabla, cena od 22. septembra) i 275.559 (Bazzar, sa RFID i 4G). Oznake modela nisu iste, pa ni uređaji nisu isti — razlika je u kablu, RFID-u i 4G modulu — ali višestruka razlika u ceni zaslužuje da se pre kupovine uporede tačne oznake.",
+  "**Iocharger**: Mini 22 kW i Smart AC 22 kW sa kablom prodaju i Emobility i Evolako. Kod Emobility je cena na sajtu bez PDV-a (ovde je sa PDV-om); 15. decembra 2026. Mini ima oznaku „U dolasku“, a model sa kablom nema oznaku zalihe. Kod Evolako je niža cena za rezervaciju iz serije koja stiže sredinom januara 2027; uz bržu isporuku (3–5 radnih dana, zalihu potvrđuje u roku od 48 sati) Evolako naplaćuje 76.900 i 103.900 RSD, više nego Emobility."
  ],
- "updated": "03.12.2026"
+ "updated": "15.12.2026"
 }

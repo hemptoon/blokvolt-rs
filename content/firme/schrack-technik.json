@@ -1,7 +1,7 @@
 {
  "slug": "schrack-technik",
  "name": "Schrack Technik Srbija",
- "group": "C",
+ "group": "D",
  "publish": true,
  "is_us": false,
  "kind": "distributer",
@@ -13,9 +13,9 @@
  "brands": [
   "Schrack"
  ],
- "price_headline": "i-CHARGE CION Home 22 kW: 82.460 RSD",
+ "price_headline": "na upit",
  "cells": {
-  "cena": "<b class=\"pr\">i-CHARGE CION Home 22 kW, kabl Tip 2 4,7 m, bez mreže: 82.460 RSD</b><br/>i-CHARGE CION Semipublic 22 kW sa RFID karticama: cena nije prikazana<small>PDV nije naznačen uz cenu; prodavnica je namenjena i firmama; bez ugradnje</small>",
+  "cena": "<b class=\"v ask\">Na upit</b><small>i-CHARGE CION Home 22 kW: cena je „na zahtev“; 23.09.2026. bila je objavljena, 82.460 RSD</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -32,7 +32,7 @@
   {
    "url": "https://www.schrack.rs/prodavnica/catalog/product/view/id/187537/",
    "label": "schrack.rs — i-CHARGE CION Home 22 kW",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://www.schrack.rs/prodavnica/catalog/product/view/id/187538/",
@@ -40,7 +40,7 @@
    "date": "23.09.2026"
   }
  ],
- "verified": "23.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
- "notes": "Cena se vidi bez prijave; nije naznačeno da li je sa PDV-om, a prodavnica je prvenstveno za električare i firme."
+ "notes": "Prodavnica je prvenstveno za električare i firme."
 }

@@ -10,8 +10,11 @@
  "coverage": "cela Srbija",
  "offer": "WALLBOX 11 kW (Iocharger, OCPP, Type 2), Wallbox Plus (Iocharger 22 kW podešen na 11 kW, 4G veza), Wallbox Premium (Wallbox Pulsar Max), START (pojačana utičnica 2,3–3,7 kW) ili samo ugradnja već kupljenog punjača; MID brojilo u START i ZGRADA, uz wallbox po izboru; u prodavnici shop.evolako.rs i sam punjač bez ugradnje (Iocharger iz prve serije, drugi brendovi po narudžbini); cela Srbija",
  "brands": [
+  "Easee",
+  "Heidelberg",
   "Iocharger",
-  "Wallbox"
+  "Wallbox",
+  "Zaptec"
  ],
  "price_headline": "WALLBOX 11 kW: od 94.000 RSD",
  "cells": {
@@ -35,7 +38,7 @@
   {
    "url": "https://www.evolako.rs/paketi-i-cene",
    "label": "evolako.rs/paketi-i-cene",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://www.evolako.rs/cesta-pitanja",
@@ -50,10 +53,10 @@
   {
    "url": "https://shop.evolako.rs/",
    "label": "shop.evolako.rs",
-   "date": "03.12.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "03.12.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": "",
  "kind": "instalater"

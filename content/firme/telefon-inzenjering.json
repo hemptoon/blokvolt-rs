@@ -19,7 +19,7 @@
  ],
  "price_headline": "Wallbox Pulsar Max 22 kW: 92.040 RSD bez PDV",
  "cells": {
-  "cena": "<b class=\"pr\">Wallbox Pulsar Max 22 kW: 92.040,39 RSD bez PDV</b> (≈110.450 sa PDV)<br/>Pulsar Plus 7,4 kW: 80.047,89 bez PDV<br/>Copper SB 22 kW: 91.649,61 bez PDV<br/>Alfen Eve Double Pro-line: 369.622,89 bez PDV<small>web-shop solarni-paneli.co.rs (isto pravno lice), 22.09.2026; na elektro-punjaci.rs cene nema</small>",
+  "cena": "<b class=\"pr\">Wallbox Pulsar Max 22 kW: 92.040 RSD bez PDV</b><br/>(110.448,47 sa PDV)<br/>Fronius Wattpilot Home 11J: 90.187,50 bez PDV<br/>Fronius Wattpilot Home 22J: 93.600 bez PDV<br/>Victron 22 kW: 63.375 bez PDV<br/>Alfen Eve Single S-line: 79.267,50 bez PDV<br/>Wallbox Pulsar Plus 7,4 kW: 80.047,89 bez PDV<br/>Wallbox Pulsar Plus 22 kW: 85.020 bez PDV<br/>Sigen EV AC 22 kW sa utičnicom: 87.808,50 bez PDV<br/>Wallbox Copper SB 22 kW: 91.649,61 bez PDV<br/>Wallbox Commander 2s 22 kW: 98.475,39 bez PDV<br/>Alfen Eve Double Pro-line: 369.622,89 bez PDV<small>web-shop solarni-paneli.co.rs (isto pravno lice); uz svaku cenu na sajtu stoji i iznos sa porezom</small>",
   "ugradnja": "<b class=\"v ask\">Na upit</b><small>„Od planiranja, preko realizacije, do održavanja“</small>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -39,7 +39,7 @@
   {
    "url": "https://www.solarni-paneli.co.rs/kategorija-proizvoda/punjaci-za-elektricna-vozila/",
    "label": "solarni-paneli.co.rs — punjači (web-shop)",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://elektro-punjaci.rs",
@@ -47,7 +47,7 @@
    "date": "07.09.2026"
   }
  ],
- "verified": "22.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": "",
  "kind": "instalater"

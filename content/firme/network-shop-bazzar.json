@@ -9,14 +9,14 @@
  "domain": "bazzar.rs",
  "city": "Beograd",
  "coverage": "cela Srbija (online)",
- "offer": "Marketplace sa zasebnim prodavcima; u kategoriji punjača dva zidna uređaja (ABB, Union) i kablovi",
+ "offer": "Marketplace sa zasebnim prodavcima; u kategoriji punjača tri zidna uređaja (dva ABB, jedan Union) i kablovi",
  "brands": [
   "ABB",
   "Union (Vestel)"
  ],
  "price_headline": "Union EVC04-AC7SWDA: 88.690 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">Union EV punjač EVC04-AC7SWDA: 88.690 RSD</b><br/>ABB Terra AC 22 kW, 3P 32 A, utičnica Tip 2, RFID + 4G: 275.559<br/>Kabl Gembird Tip 2, 3,7 kW, 8 m: 9.561 · adapter 4.145 · držači kabla 503 i 915<small>PDV nije naznačen uz cenu; prodavac po artiklu, bez ugradnje</small>",
+  "cena": "<b class=\"pr\">Union EV punjač EVC04-AC7SWDA: 88.690 RSD</b><br/>ABB Terra AC 7,4 kW (W7-T-R-0): 161.929<br/>ABB Terra AC 22 kW, 3P 32 A, utičnica Tip 2, RFID + 4G: 275.559<br/>Kabl Gembird Tip 2, 3,7 kW, 8 m: 9.561 · adapter 4.145 · držači kabla 503 i 915<small>PDV nije naznačen uz cenu; prodavac po artiklu, bez ugradnje</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -35,7 +35,7 @@
   {
    "url": "https://bazzar.rs/c/punjaci-za-elektricna-vozila",
    "label": "bazzar.rs — punjači za električna vozila (kategorija)",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://bazzar.rs/p/3352R69-abb-terra-ac-ev-punjac-22kw-3p-32a-uticnica-tip-2-rfid4g",
@@ -48,7 +48,7 @@
    "date": "23.09.2026"
   }
  ],
- "verified": "23.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": "Marketplace, ne specijalizovana prodavnica: prodavac se razlikuje po artiklu. Cena ABB Terra AC 22 kW je ovde 275.559 RSD i ista je i pri ranijoj proveri 22.09.2026, dok isti model kod drugih prodavaca u registru ide od 78.820 do 111.972 — pre kupovine proveriti tačnu oznaku modela."
 }

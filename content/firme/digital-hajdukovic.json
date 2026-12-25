@@ -13,13 +13,13 @@
  "brands": [
   "Digital"
  ],
- "price_headline": "Wallbox 7 kW EVD02-07RD: 43.191 RSD",
+ "price_headline": "Wallbox 11 kW EVD02-11RD: 53.988 RSD bez PDV",
  "cells": {
-  "cena": "<b class=\"pr\">Wallbox 7 kW (EVD02-07RD): 43.191 RSD</b> (redovna 47.990)<br/>11 kW (EVD02-11RD): 47.511 (52.790)<br/>22 kW (EVD02-22RD): 56.151 (62.390)<br/>22 kW SMART sa WiFi aplikacijom (EVD02-22RW): 60.471 (67.190)<br/>22 kW M3W3 swift (WiFi): 89.990<br/>Prenosni 16 A (E0123016AT2C): 19.863 (22.070)<small>sajt navodi da su cene sa uračunatim porezom; bez ugradnje</small>",
+  "cena": "<b class=\"pr\">Wallbox 11 kW EVD02-11RD: 53.988 RSD bez PDV</b><br/>(≈ 64.786 sa PDV)<br/>7 kW (EVD02-07RD): 38.390,40<br/>(redovno 47.988)<br/>22 kW (EVD02-22RD): 59.988<br/>22 kW SMART sa WiFi aplikacijom (EVD02-22RW): 71.988<br/>22 kW SMART sa WiFi, OCPP i 4G (EVD02-22RW-4G): 77.988<br/>22 kW M3W Swift (WiFi, OCPP): 89.988<br/>2u1, prenosni i zidni 11 kW: 33.588<br/>Prenosni 11 kW: 29.988<br/>Prenosni 3,7 kW: 17.270,40<small>u podnožju sajta piše da su sve cene „bez PDV-a“; bez ugradnje</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
-  "usluga": "<b class=\"v no\">Ne pominje se</b><small>Garancija: 2 godine (navedeno uz kategoriju punjača)</small>"
+  "usluga": "<b class=\"v no\">Ne pominje se</b><small>Garancija: 24 ili 36 meseci uz prenosne i 2u1 modele; uz zidne modele nije navedena</small>"
  },
  "verdicts": {
   "ugradnja": "Ne pominje se",
@@ -36,7 +36,7 @@
   {
    "url": "https://digital.co.rs/punjaci-za-elektricna-vozila/",
    "label": "digital.co.rs — punjači za električna vozila (cene)",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://digital.rs/punjaci-za-elektricna-vozila",
@@ -44,7 +44,7 @@
    "date": "23.09.2026"
   }
  ],
- "verified": "23.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
- "notes": "Najniža objavljena cena zidnog punjača u registru na dan provere. Cene su akcijske — uz svaku stoji i redovna."
+ "notes": "Pri proveri 23.09.2026. cene su bile označene kao cene sa porezom; 15.12.2026. u podnožju sajta piše „bez PDV-a“. Pre kupovine proverite konačan iznos."
 }

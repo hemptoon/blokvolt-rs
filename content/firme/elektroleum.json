@@ -9,13 +9,14 @@
  "domain": "elektroleum.rs",
  "city": "Beograd",
  "coverage": "cela Srbija (online)",
- "offer": "Online prodavnica elektronskih komponenti i alata; Schneider Electric wallbox 22 kW",
+ "offer": "Online prodavnica elektronskih komponenti i alata; wallbox DEWALT i Schneider Electric 22 kW",
  "brands": [
+  "DEWALT",
   "Schneider Electric"
  ],
- "price_headline": "Schneider Electric 22 kW: 150.000 RSD",
+ "price_headline": "DEWALT 22 kW: 54.000 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">Schneider Electric wallbox 22 kW, RFID/NFC (EVB3S22N41): 150.000 RSD</b><br/>Schneider Electric wallbox 22 kW, RFID/NFC (EVB3I22NC0M): 232.000<small>PDV nije naznačen uz cenu; bez ugradnje. Kategorija „punjači za električna vozila“ na sajtu sadrži punjače za trotinete — wallbox se nalazi pretragom</small>",
+  "cena": "<b class=\"pr\">DEWALT 22 kW: 54.000 RSD</b><br/>Schneider Electric 22 kW, RFID/NFC (EVB3S22N41): 150.000<br/>Schneider Electric 22 kW, RFID/NFC (EVB3I22NC0M): 232.000<small>PDV-status DEWALT modela nije označen, a modeli Schneider Electric su „sa PDV-om“, uz avansnu prodaju sa rokom isporuke; oznaka DEWALT modela je EV200D-32 W-22C; bez ugradnje</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -34,12 +35,12 @@
   {
    "url": "https://elektroleum.rs/proizvod/schneider-electric-wallbox-type-2-mode-3-22kw-rfid-nfc-evb3s22n41/",
    "label": "elektroleum.rs — Schneider EVB3S22N41",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://elektroleum.rs/proizvod/schneider-electric-wallbox-type-2-mode-3-22kw-rfid-nfc-evb3i22nc0m/",
    "label": "elektroleum.rs — Schneider EVB3I22NC0M",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://elektroleum.rs/kontakt/",
@@ -47,7 +48,7 @@
    "date": "23.09.2026"
   }
  ],
- "verified": "23.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": ""
 }

@@ -1,0 +1,32 @@
+{
+  "sr": {
+    "hero": {
+      "value": "39.000",
+      "label": "RSD za punjač od 11 kW, bez ugradnje"
+    },
+    "brief": [
+      "Od septembra su cene promenjene kod 11 firmi iz registra",
+      "STASANET: 104.388 RSD za 11 kW sa PDV-om i standardnom ugradnjom"
+    ]
+  },
+  "en": {
+    "hero": {
+      "value": "39.000",
+      "label": "RSD for an 11 kW charger, without installation"
+    },
+    "brief": [
+      "Prices have changed at 11 companies in the register since September",
+      "STASANET: 104.388 RSD for 11 kW including VAT and standard installation"
+    ]
+  },
+  "ru": {
+    "hero": {
+      "value": "39.000",
+      "label": "RSD за зарядку на 11 кВт, без установки"
+    },
+    "brief": [
+      "С сентября цены изменились у 11 компаний реестра",
+      "STASANET: 104.388 RSD за 11 кВт с НДС и стандартной установкой"
+    ]
+  }
+}

@@ -13,9 +13,9 @@
  "brands": [
   "WISE"
  ],
- "price_headline": "WSCP08 7 kW: 62.890 RSD",
+ "price_headline": "WSCP02 11 kW: 48.993 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">WSCP08 7 kW: 62.890 RSD</b><br/>WSCP02: 67.390–82.390 · WSCP07: 62.390–72.390<br/>prenosni 3,5–7 kW: 21.690–52.990<small>PDV-status na sajtu nije označen (maloprodaja)</small>",
+  "cena": "<b class=\"pr\">WSCP02 11 kW: 48.993 RSD</b><br/>(redovno 69.990)<br/>WSCP08 7 kW: 62.890<br/>WSCP07: 62.390–72.390<br/>WSCP02 22 kW: 82.390<br/>Punjač WSCP04 11 kW: 37.093<br/>(redovno 52.990)<br/>Punjači WSCP01–05, 3,5–11 kW: 21.690–52.990<small>PDV-status na sajtu nije označen (maloprodaja)</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -35,10 +35,10 @@
   {
    "url": "https://wifioprema.rs/product-category/wifi-pametna-oprema-pametna-kuca/punjaci-za-elektricna-vozila/",
    "label": "wifioprema.rs/product-category/wifi-pametna-oprema-pametna-kuca/punjaci-za-elektricna-vozila",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "22.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": ""
 }

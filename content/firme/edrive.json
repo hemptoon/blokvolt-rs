@@ -13,9 +13,9 @@
   "FMT",
   "Teltonika"
  ],
- "price_headline": "FMT AC 7–22 kW: 570 € + PDV",
+ "price_headline": "FMT AC 7–22 kW: 500 € + PDV",
  "cells": {
-  "cena": "<b class=\"pr\">FMT AC 7–22 kW: 570 € + PDV</b><br/>(≈ 80.200 RSD sa PDV)<br/>Teltonika 11/22 kW: na upit",
+  "cena": "<b class=\"pr\">FMT AC 7–22 kW: 500 € + PDV</b><br/>(≈ 70.300 RSD sa PDV; redovno 570 € + PDV)<br/>FMT prenosivi punjač: 125 € + PDV<br/>(≈ 17.600 RSD sa PDV)<br/>Teltonika 11/22 kW: na upit",
   "ugradnja": "<b class=\"v ask\">Na upit</b><small>„Vršimo sve potrebne radove po sistemu ključ u ruke“; cena nije objavljena</small>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -30,12 +30,12 @@
  "contact": {},
  "sources": [
   {
-   "url": "https://edrive.co.rs",
+   "url": "https://edrive.co.rs/shop/",
    "label": "edrive.co.rs",
-   "date": "07.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "07.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": "",
  "kind": "instalater"

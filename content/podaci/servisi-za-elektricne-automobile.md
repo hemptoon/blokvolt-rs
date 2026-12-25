@@ -5,10 +5,10 @@ h1: Servisi za električne automobile
 description: Gde se servisira električni automobil u Srbiji: ovlašćeni servisi marki sa električnim modelima na mapi, Tesla bez ovlašćenog servisa, nezavisni servisi za baterije u Beogradu.
 kicker: Servisi
 lead: Popravka baterije i visokonaponskog sistema traži servis sa obučenim ljudima i posebnom opremom.
-updated: 25.10.2026
-next_check: 15.12.2026
+updated: 15.12.2026
+next_check: 15.01.2027
 published: 2026-09-22
-modified: 2026-10-25
+modified: 2026-12-25
 priority: 0.7
 sources: Tesla — servisni centri, Srbija (lista prazna) :: https://www.tesla.com/findus/list/services/Serbia | BYD Srbija — podrška, servisne tačke, pomoć na putu :: https://byd-auto.rs/podrska/ | BYD Srbija — prodajna i servisna mesta (24.10.2026) :: https://byd-auto.rs/distributeri/ | BYD Srbija — otvoren prvi BYD servis u Srbiji (15.10.2025) :: https://byd-auto.rs/vesti/otvoren-prvi-byd-servis-u-srbiji/ | BYD Srbija — prodajno-servisni salon u Novom Sadu (11.09.2026) :: https://byd-auto.rs/vesti/otvoren-prvi-prodajno-servisni-byd-salon-u-novom-sadu/ | BYD Srbija — salon u Nišu (11.09.2026) :: https://byd-auto.rs/vesti/byducnost-je-stigla-na-jug-otvoren-prvi-byd-salon-u-nisu/ | Auto centar Elektra :: https://acelektra.rs/ | Električni Automobili d.o.o. — servis električnih vozila (ažurirano 29.06.2026) :: https://elektricniautomobili.eu/servis-elektricnih-vozila-u-srbiji/ | EV Clinic Beograd — usluge :: https://evclinic-beograd.rs/our-services/ | KiBOST Car — mobilni servis Tesle :: https://kibostcar.com/mobilna-servisna-sluzba-tesle/ | EV fix :: https://evfix.rs/ | N1, 03.05.2026 — električni polovnjak: na šta paziti :: https://n1info.rs/magazin/auto/elektricni-polovnjak-cene-sta-je-vazno-gledati/
 ---
@@ -16,7 +16,7 @@ sources: Tesla — servisni centri, Srbija (lista prazna) :: https://www.tesla.c
 - Tesla u Srbiji **nema ovlašćeni servis** — održavaju je nezavisni servisi
 - BYD: **4 ovlašćena servisa**; pomoć na putu 0–24: **069/667-667**
 - Tipična garancija na bateriju: **8 godina ili 160.000 km**
-- Cenu dijagnostike baterije **niko ne objavljuje** — pitajte unapred
+- AVILOO test baterije u Beogradu: **12.000–15.000 RSD** (cene sa sajtova servisa)
 </div>
 
 Svi servisi na jednom mestu, sa adresom, telefonom i izvorom: **[mapa servisa za električne automobile](/servisi/)** — ovlašćeni servisi marki sa električnim modelima i nezavisni servisi.

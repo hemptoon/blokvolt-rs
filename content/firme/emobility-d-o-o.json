@@ -8,15 +8,15 @@
  "domain": "emobility.rs",
  "city": "Novi Sad",
  "coverage": "cela Srbija; partneri u Čačku i Somboru",
- "offer": "Wallbox Pulsar Plus / Pro, IoCharger, Etrel; DC (SCU); platforma za monitoring i naplatu; područje nije navedeno (mreža instalatera)",
+ "offer": "Wallbox Pulsar Max / Pro, IoCharger, Etrel; DC (SCU); platforma za monitoring i naplatu; područje nije navedeno (mreža instalatera)",
  "brands": [
   "Etrel",
   "Iocharger",
   "Wallbox"
  ],
- "price_headline": "Wallbox Pulsar Pro 22 kW: 118.000 RSD + PDV",
+ "price_headline": "Iocharger Mini Smart AC 22 kW: 59.100 RSD + PDV",
  "cells": {
-  "cena": "<b class=\"pr\">Wallbox Pulsar Pro 22 kW: 118.000 RSD + PDV</b><br/>(≈ 141.600 sa PDV)<br/>IoCharger Smart AC 22 kW sa kablom: 80.900 + PDV (≈ 97.080)<br/>Mini Smart AC 22 kW: 59.100 + PDV (≈ 70.920)<br/>Pulsar Plus 22 kW: 84.000 + PDV (≈ 100.800; „nema na stanju“)",
+  "cena": "<b class=\"pr\">Iocharger Mini Smart AC 22 kW: 59.100 RSD + PDV</b><br/>(≈ 70.920 sa PDV; „u dolasku“)<br/>Iocharger Smart AC 22 kW sa utičnicom: 70.800 + PDV<br/>(≈ 84.960 sa PDV; „na stanju“)<br/>Iocharger Smart AC 22 kW sa kablom: 80.900 + PDV<br/>(≈ 97.080 sa PDV)<br/>Etrel INCH Lite sa kablom: 79.560 + PDV<br/>(≈ 95.472 sa PDV)<br/>Etrel INCH Home sa kablom: 97.500 + PDV<br/>(≈ 117.000 sa PDV)<br/>Wallbox Pulsar Max 22 kW: 100.300 + PDV<br/>(≈ 120.360 sa PDV; „u dolasku“)<br/>Etrel INCH Pro sa kablom: 133.120 + PDV<br/>(≈ 159.744 sa PDV)<br/>Wallbox Pulsar Pro 22 kW: cena na upit",
   "ugradnja": "<b class=\"v ask\">Na upit</b><small>„Usluga ugradnje punjača“, „pregled lokacije“ i „tehnička dokumentacija“ — sve „pozovite za cenu“; merenja po SRPS HD 60364-6</small>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b><small>PowerBoost merač snage služi za upravljanje snagom, ne za obračun</small>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -36,10 +36,10 @@
   {
    "url": "https://emobility.rs/prodavnica/",
    "label": "emobility.rs/prodavnica",
-   "date": "08.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "07.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": "",
  "kind": "distributer"

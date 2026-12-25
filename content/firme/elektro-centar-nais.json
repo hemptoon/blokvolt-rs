@@ -15,7 +15,7 @@
  ],
  "price_headline": "EVlink Home 11 kW: 120.360 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">EVlink Home 11 kW (utičnica): 120.360 RSD</b><br/>3,7 kW: 110.920 · 7,4 kW: 114.460<br/>sa kablom 5 m: 125.080–141.600<br/>load-shedder: 21.240–22.080<small>PDV-status na stranici nije označen</small>",
+  "cena": "<b class=\"pr\">EVlink Home 11 kW (utičnica): 120.360 RSD</b><br/>3,7 kW: 110.920 · 7,4 kW: 114.460<br/>sa kablom 5 m: 125.080–141.600<br/>load-shedder: 21.240–22.080<small>svi modeli: „trenutno nema na stanju“; PDV-status na stranici nije označen</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b><small>inženjerska podrška; montaža se ne pominje</small>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -35,10 +35,10 @@
   {
    "url": "https://www.ecn.rs/evlink-home-jednostavno-punjenje-ev-vozila-kod-kuce",
    "label": "www.ecn.rs/evlink-home-jednostavno-punjenje-ev-vozila-kod-kuce",
-   "date": "22.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "22.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": ""
 }

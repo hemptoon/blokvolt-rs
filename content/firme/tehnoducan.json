@@ -9,13 +9,13 @@
  "domain": "tehnoducan.rs",
  "city": "Beograd",
  "coverage": "cela Srbija (online)",
- "offer": "Online prodavnica elektro opreme; ABB Terra AC 7,4 i 22 kW, kabl i RFID kartice",
+ "offer": "Online prodavnica elektro opreme; ABB Terra AC 7,4, 11 i 22 kW, kabl i RFID kartice",
  "brands": [
   "ABB"
  ],
- "price_headline": "ABB Terra AC 22 kW: 76.483 RSD",
+ "price_headline": "ABB Terra AC 22 kW: 76.734 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">ABB Terra AC 22 kW, RFID, 4G (W22-T-R-C-0): 76.483 RSD</b> (redovna 95.604 — popust samo za online kupovinu)<br/>ABB Terra AC 7,4 kW, RFID (W7-T-R-0): 103.892<br/>Kabl Tip 2 – Tip 2, 7 m, 32 A: 53.367 · RFID kartice, 5 kom: 3.410<small>PDV nije naznačen uz cenu; na zalihama 22 kW i 7,4 kW; bez ugradnje</small>",
+  "cena": "<b class=\"pr\">ABB Terra AC 22 kW: 76.734 RSD</b><br/>(redovno 95.918; popust samo za online kupovinu)<br/>ABB Terra AC 7,4 kW, RFID (W7-T-R-0): 104.233<br/>ABB Terra AC 11 kW V2, utičnica (W11-S-R-V2-0): 157.782<br/>ABB Terra AC 11 kW V2, kabl 5 m (W11-G5-R-V2-0): 180.795<br/>ABB Terra AC 22 kW V2, kabl 5 m, 4G (W22-G5-R-C-V2-0): 220.482<br/>Kabl Tip 2 – Tip 2, 7 m, 32 A: 53.542<br/>RFID kartice, 5 kom: 3.421<small>model od 22 kW sa popustom je W22-T-R-C-0 (RFID, 4G); modeli od 11 kW su „dostupni za poručivanje“, ostali punjači na zalihama; PDV nije naznačen uz cenu; bez ugradnje</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
@@ -36,7 +36,7 @@
   {
    "url": "https://www.tehnoducan.rs/shop/elektro-oprema/punjaci-za-elektro-vozila/privatni-kucni-ev-punjaci/view.0804030.html",
    "label": "tehnoducan.rs — kućni EV punjači (cene)",
-   "date": "23.09.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://www.tehnoducan.rs/shop/abb-w22-t-r-c-0/product.html?id=6AGC082153",
@@ -44,7 +44,7 @@
    "date": "23.09.2026"
   }
  ],
- "verified": "23.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
- "notes": "Ranije u tragovima jer se cena nije videla bez pregledača; 23.09.2026. proverena u pregledaču."
+ "notes": ""
 }

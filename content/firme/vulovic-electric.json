@@ -27,12 +27,12 @@
  "contact": {},
  "sources": [
   {
-   "url": "https://vulovicelectric.rs",
+   "url": "https://vulovicelectric.rs/services/ev-charger-install",
    "label": "vulovicelectric.rs",
-   "date": "07.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "07.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": "",
  "kind": "instalater"

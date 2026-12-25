@@ -4,7 +4,7 @@
     "brief": [
       "Tesla u Srbiji nema ovlašćeni servis: održavaju je nezavisni servisi",
       "BYD ima 4 ovlašćena servisa; pomoć na putu 0–24: 069/667-667",
-      "Cenu dijagnostike baterije niko ne objavljuje: pitajte unapred"
+      "AVILOO test baterije u Beogradu: 12.000–15.000 RSD, cene sa sajtova servisa"
     ],
     "keys": [
       {"value": "8 godina", "label": "ili 160.000 km: tipična garancija", "icon": "battery"},
@@ -21,7 +21,7 @@
     "brief": [
       "Tesla has no authorised workshop in Serbia: independent workshops service the cars",
       "BYD has 4 authorised workshops; roadside assistance 0–24: 069/667-667",
-      "Nobody publishes the price of battery diagnostics: ask in advance"
+      "AVILOO battery test in Belgrade: 12.000–15.000 RSD, prices from the services' websites"
     ],
     "keys": [
       {"value": "8 years", "label": "or 160.000 km: typical warranty", "icon": "battery"},
@@ -38,7 +38,7 @@
     "brief": [
       "У Tesla в Сербии нет официального сервиса: машины обслуживают независимые мастерские",
       "У BYD 4 официальных сервиса; помощь на дороге 0–24: 069/667-667",
-      "Цену диагностики батареи никто не публикует: спрашивайте заранее"
+      "Тест батареи AVILOO в Белграде: 12.000–15.000 RSD, цены с сайтов сервисов"
     ],
     "keys": [
       {"value": "8 лет", "label": "или 160.000 км: стандартная гарантия", "icon": "battery"},

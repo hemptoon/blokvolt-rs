@@ -15,7 +15,7 @@
  "price_headline": "Nije objavljena",
  "cells": {
   "cena": "<b class=\"pr\">Nije objavljena</b><small>„zatraži ponudu“</small>",
-  "ugradnja": "<b class=\"v ask\">Na upit</b><small>konsultacija i istraživanje lokacije — bez cena</small>",
+  "ugradnja": "<b class=\"v ask\">Na upit</b><small>„montaža se vrši na prethodno pripremljenu elektroinstalaciju“; izvođenje elektroinstalacije i kabl do parking mesta nisu deo usluge</small>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
   "usluga": "<b class=\"v no\">Ne pominje se</b><small>Garancija: nije navedena</small>"
@@ -29,12 +29,12 @@
  "contact": {},
  "sources": [
   {
-   "url": "https://smit.rs",
+   "url": "https://smit.rs/punjaci-za-e-vozila/",
    "label": "smit.rs",
-   "date": "07.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "07.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": "",
  "kind": "instalater"

@@ -8,14 +8,14 @@
  "domain": "punjac.rs",
  "city": "Beograd",
  "coverage": "cela Srbija",
- "offer": "Livoltek Atom / Robot, AC 7–22 kW i DC; aplikacija; „cela teritorija Srbije“; 12+ godina, 200+ partnera",
+ "offer": "Livoltek Robot 7,3 / 11 / 22 kW, Atom i DC; aplikacija MyLivoltek; ugradnja u Beogradu, Novom Sadu, Nišu, Kragujevcu, Subotici i drugim gradovima; 12+ godina, 200+ partnera",
  "brands": [
   "Livoltek"
  ],
- "price_headline": "11 kW: 95.000 RSD",
+ "price_headline": "Robot 11 kW: 104.388 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">11 kW: 95.000 RSD</b><br/>(redovno 130.000)<br/>22 kW: 110.000 (redovno 170.500)<small>„ukupno sa PDV-om i standardnom ugradnjom“</small>",
-  "ugradnja": "<b class=\"v\">Da</b><small>„standardna ugradnja na postojeće izvedene instalacije“; dodatni radovi po proceni na licu mesta; „kompletna instalacija sa kabliranjem od 150 €“</small>",
+  "cena": "<b class=\"pr\">Robot 11 kW: 104.388 RSD</b><br/>Robot 7,3 kW: 91.320<br/>Robot 22 kW: 113.496<small>ukupno sa PDV-om i standardnom ugradnjom od 24.000 RSD; uz punjač kabl 5 m i 4G SIM kartica sa 12 meseci interneta</small>",
+  "ugradnja": "<b class=\"v\">Da</b><small>standardna ugradnja 24.000 RSD na „pripremljenoj, odgovarajućoj instalaciji“; kabl i trasa od table, zaštita i izmene u tabli po proceni; ugradnja sa kabliranjem „od 150 €“</small>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b><small>„precizno merenje potrošnje po korisniku“ za deljene punjače; MID brojilo i obračun se ne pominju</small>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b>",
   "usluga": "<b class=\"v no\">Ne pominje se</b><small>Garancija: trajanje nije navedeno; „podrška i servis u Srbiji, u garanciji i van nje“</small>"
@@ -33,20 +33,20 @@
   {
    "url": "https://punjac.rs/",
    "label": "punjac.rs — cene",
-   "date": "06.10.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://punjac.rs/cena-ugradnje-ev-punjaca",
    "label": "punjac.rs/cena-ugradnje-ev-punjaca",
-   "date": "06.10.2026"
+   "date": "15.12.2026"
   },
   {
    "url": "https://punjac.rs/kucni-punjac-za-elektricni-auto",
    "label": "punjac.rs/kucni-punjac-za-elektricni-auto",
-   "date": "06.10.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "06.10.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": "",
  "kind": "instalater"

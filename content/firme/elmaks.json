@@ -14,7 +14,7 @@
  ],
  "price_headline": "Schneider Charge 7,4/11/22 kW: 93.120 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">Schneider Charge 7,4/11/22 kW: 93.120 RSD</b><br/>Schneider Charge 11 kW sa kablom 7 m: 97.920<br/>EVlink Home 11 kW: 120.360<small>PDV nije naznačen na sajtu</small>",
+  "cena": "<b class=\"pr\">Schneider Charge 7,4/11/22 kW: 93.120 RSD</b><br/>Schneider Charge 11 kW sa kablom 7 m: 97.920<br/>EVlink Home 7,4 kW: 114.460<br/>EVlink Home 11 kW: 120.360<br/>EVlink Wallbox 7,4 kW: 119.387<br/>EVlink Wallbox 11 kW: 130.857<br/>EVlink Wallbox 22 kW: 142.796<small>PDV nije naznačen na sajtu</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v no\">Ne pominje se</b>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b><small>samo prodaja uređaja</small>",
@@ -29,12 +29,12 @@
  "contact": {},
  "sources": [
   {
-   "url": "https://elmaks.rs",
+   "url": "https://elmaks.rs/kategorija/stanice-za-punjenje/",
    "label": "elmaks.rs",
-   "date": "07.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "07.09.2026",
+ "verified": "15.12.2026",
  "confidence": "srednje",
  "notes": "",
  "kind": "prodavnica"

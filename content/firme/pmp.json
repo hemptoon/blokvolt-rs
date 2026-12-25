@@ -14,7 +14,7 @@
  ],
  "price_headline": "11 kW RFID: 43.197,72 RSD",
  "cells": {
-  "cena": "<b class=\"pr\">11 kW RFID: 43.197,72 RSD</b><br/>Smart 11 kW OCPP sa ugrađenim MID brojilom: 64.294,27<br/>22 kW RFID: 48.364,22<small>sve „sa PDV“</small>",
+  "cena": "<b class=\"pr\">11 kW RFID: 43.197,72 RSD</b><br/>Smart 11 kW OCPP sa ugrađenim MID brojilom: 64.294,27<br/>22 kW RFID: 48.364,22<br/>Smart 22 kW OCPP sa ugrađenim MID brojilom: 68.886,72<small>sve „sa PDV“</small>",
   "ugradnja": "<b class=\"v no\">Ne pominje se</b>",
   "brojilo": "<b class=\"v ask\">U uređaju</b><small>Smart modeli imaju ugrađeno MID brojilo — uređaj, ne usluga obračuna</small>",
   "skupstina": "<b class=\"v no\">Ne pominje se</b><small>samo prodaja uređaja</small>",
@@ -29,12 +29,12 @@
  "contact": {},
  "sources": [
   {
-   "url": "https://pmp.rs",
+   "url": "https://pmp.rs/prodaja/kategorija-proizvoda/etek/ev-punjaci/",
    "label": "pmp.rs",
-   "date": "07.09.2026"
+   "date": "15.12.2026"
   }
  ],
- "verified": "07.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": "",
  "kind": "distributer"

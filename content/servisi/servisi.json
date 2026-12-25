@@ -4247,7 +4247,7 @@
     {
      "l": "acelektra.rs",
      "u": "https://acelektra.rs/Kontakt/",
-     "d": "24.10.2026"
+     "d": "15.12.2026"
     }
    ]
   },
@@ -4284,7 +4284,7 @@
    "a": "Crnog Bora 10",
    "tel": "+381 64 6484 939",
    "web": "https://evclinic-beograd.rs/",
-   "oh": "pon–pet 8–17",
+   "oh": "pon–pet 9–17",
    "lat": 44.854074,
    "lon": 20.488543,
    "pos": "src",
@@ -4293,7 +4293,7 @@
     {
      "l": "evclinic-beograd.rs",
      "u": "https://evclinic-beograd.rs/our-services/",
-     "d": "24.10.2026"
+     "d": "15.12.2026"
     },
     {
      "l": "evclinic.eu",
@@ -4330,7 +4330,7 @@
     {
      "l": "kibostcar.com",
      "u": "https://kibostcar.com/mobilna-servisna-sluzba-tesle/",
-     "d": "24.10.2026"
+     "d": "27.11.2026"
     }
    ]
   },
@@ -4718,7 +4718,7 @@
   },
   {
    "id": "sv-mobilni-mali-servis-beograd",
-   "n": "Mobilni mali servis",
+   "n": "Provera Auta (ranije Mobilni mali servis)",
    "t": "n",
    "m": [],
    "s": [
@@ -4729,14 +4729,14 @@
    "g": "Beograd",
    "a": "",
    "tel": "067/720-5044",
-   "web": "https://mobilnimaliservis.rs/",
+   "web": "https://proveraauta.rs/",
    "pos": "none",
    "ev": "AVILOO test baterije električnih vozila sa sertifikatom; pregled pre kupovine radi na lokaciji vozila",
    "src": [
     {
-     "l": "mobilnimaliservis.rs",
-     "u": "https://mobilnimaliservis.rs/provera-automobila-pre-kupovine",
-     "d": "25.10.2026"
+     "l": "proveraauta.rs",
+     "u": "https://proveraauta.rs/provera-automobila-pre-kupovine",
+     "d": "15.12.2026"
     }
    ]
   }

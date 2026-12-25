@@ -34,6 +34,11 @@
  },
  "sources": [
   {
+   "url": "https://elektropunjaci.com/shop/",
+   "label": "elektropunjaci.com — prodavnica (cene)",
+   "date": "15.12.2026"
+  },
+  {
    "url": "https://elektropunjaci.com/proizvod/sungrow-7-4-11-22kw-sa-kablom/",
    "label": "elektropunjaci.com — Sungrow",
    "date": "22.09.2026"
@@ -44,7 +49,7 @@
    "date": "22.09.2026"
   }
  ],
- "verified": "22.09.2026",
+ "verified": "15.12.2026",
  "confidence": "visoko",
  "notes": "Isto pravno lice kao javna mreža Charge&GO (79 punjača / 68 lokacija).",
  "kind": "instalater"
