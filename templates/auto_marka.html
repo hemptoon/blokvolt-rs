@@ -52,7 +52,7 @@
 <div class="sec">
 {% if b.credits %}<details class="src"><summary>Slike: izvorne fotografije, autori i licence ({{ b.credits|length|plural('fotografija', 'fotografije', 'fotografija') }})</summary><p>Slike modela su studijske ilustracije, napravljene alatom veštačke inteligencije prema fotografijama sa Wikimedia Commonsa: za svaki model isti ugao i ista pozadina. Autori i licence izvornih fotografija su navedeni ispod, a ilustracije se dele pod istim licencama. Ilustrativne su: auto na slici može biti druga verzija modela, a sitni detalji mogu odstupati od pravog vozila.</p>
 <ul>
-{% for c in b.credits %}<li><b>{{ c.name }}</b> — {{ c.au }}, <a href="{{ c.licurl }}" rel="nofollow noopener">{{ c.lic }}</a>, <a href="{{ c.page }}" rel="nofollow noopener">Wikimedia Commons</a></li>
+{% for c in b.credits %}<li><b>{{ c.name }}</b> — {{ c.au }}, <a href="{{ c.licurl }}" rel="nofollow noopener">{{ c.lic }}</a>, <a href="{{ c.page }}" rel="nofollow noopener">Wikimedia Commons</a>{% if c.page2 %}, <a href="{{ c.page2 }}" rel="nofollow noopener">Wikimedia Commons (2)</a>{% endif %}</li>
 {% endfor %}</ul></details>{% endif %}
 {{ src_block(b.src_items) }}
 <p class="upd">Provereno {{ b.verified }} · <a href="/ispravka/">Prijavite grešku</a></p>

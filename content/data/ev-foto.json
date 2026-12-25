@@ -76,6 +76,16 @@
    "bytes": 35540,
    "v": "5f5c730a"
   },
+  "BMW||i3 (Neue Klasse)": {
+   "slug": "bmw-i3",
+   "au": "© M 93",
+   "lic": "CC BY-SA 3.0 de",
+   "licurl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_i3_50_xDrive_First_Edition_(NA0)_%E2%80%93_f2_20082026.jpg",
+   "file": "BMW i3 50 xDrive First Edition (NA0) – f2 20082026.jpg",
+   "bytes": 40784,
+   "v": "3b605c7f"
+  },
   "BMW||i4": {
    "slug": "bmw-i4",
    "au": "Alexander Migl",
@@ -155,6 +165,28 @@
    "file": "BMW iX3 50 xDrive M Sportpaket Pro (NA5) – f 17052026.jpg",
    "bytes": 37343,
    "v": "05a27caf"
+  },
+  "BMW||iX4": {
+   "slug": "bmw-ix4",
+   "au": "Strubbl",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_2_2026-10-18_(cropped).jpg",
+   "file": "BMW iX4 M60 xDrive in der BMW Welt Bild 2 2026-10-18 (cropped).jpg",
+   "page2": "https://commons.wikimedia.org/wiki/File:BMW_iX4_M60_xDrive_in_der_BMW_Welt_Bild_3_2026-10-18_(cropped).jpg",
+   "file2": "BMW iX4 M60 xDrive in der BMW Welt Bild 3 2026-10-18 (cropped).jpg",
+   "bytes": 41706,
+   "v": "19ae6980"
+  },
+  "BMW||iX5": {
+   "slug": "bmw-ix5",
+   "au": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BMW_iX5_60_xDrive_Auto_Zuerich_2026_IMG_9154.jpg",
+   "file": "BMW iX5 60 xDrive Auto Zuerich 2026 IMG 9154.jpg",
+   "bytes": 46330,
+   "v": "9d50f0e9"
   },
   "BYD||Atto 2": {
    "slug": "byd-atto-2",
@@ -1225,6 +1257,18 @@
    "file": "Škoda Enyaq Coupé RS 1X7A0851.jpg",
    "bytes": 45287,
    "v": "09e74a7e"
+  },
+  "Škoda||Peaq": {
+   "slug": "skoda-peaq",
+   "au": "Alexander Migl",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8274.jpg",
+   "file": "Škoda Peaq Sindelfingen 2026 IMG 8274.jpg",
+   "page2": "https://commons.wikimedia.org/wiki/File:%C5%A0koda_Peaq_Sindelfingen_2026_IMG_8235.jpg",
+   "file2": "Škoda Peaq Sindelfingen 2026 IMG 8235.jpg",
+   "bytes": 50725,
+   "v": "3a586019"
   }
  },
  "ext": "jpg"

@@ -86,7 +86,7 @@
 <div class="sec" id="izvori">
 {% if m.credit %}{% set c = m.credit %}<details class="src" id="slike"><summary>Slike: izvorne fotografije, autori i licence ({{ 1|plural('fotografija', 'fotografije', 'fotografija') }})</summary><p>Slike modela su studijske ilustracije, napravljene alatom veštačke inteligencije prema fotografijama sa Wikimedia Commonsa: za svaki model isti ugao i ista pozadina. Autori i licence izvornih fotografija su navedeni ispod, a ilustracije se dele pod istim licencama. Ilustrativne su: auto na slici može biti druga verzija modela, a sitni detalji mogu odstupati od pravog vozila.</p>
 <ul>
-<li><b>{{ c.name }}</b> — {{ c.au }}, <a href="{{ c.licurl }}" rel="nofollow noopener">{{ c.lic }}</a>, <a href="{{ c.page }}" rel="nofollow noopener">Wikimedia Commons</a></li>
+<li><b>{{ c.name }}</b> — {{ c.au }}, <a href="{{ c.licurl }}" rel="nofollow noopener">{{ c.lic }}</a>, <a href="{{ c.page }}" rel="nofollow noopener">Wikimedia Commons</a>{% if c.page2 %}, <a href="{{ c.page2 }}" rel="nofollow noopener">Wikimedia Commons (2)</a>{% endif %}</li>
 </ul></details>{% endif %}
 <details class="src"><summary>Izvori ({{ m.sources|length }})</summary><ul>
 {% for s in m.sources %}<li><a href="{{ s.url }}"{% if s.ext %} rel="noopener nofollow"{% endif %}{% if s.nt %} translate="no"{% endif %}>{{ s.label }}</a>{% if s.date %} <small>{{ s.date }}</small>{% endif %}</li>

@@ -1759,9 +1759,9 @@ for _b in AUTO['brands']:
     _short = [re.sub(r'^' + re.escape(b['name']) + r'\s+', '', x) for x in _short]
     b['models_short'] = ', '.join(_short[:4]) + (' …' if len(_short) > 4 else '')
     b['news'] = _auto_news([b['name']] + b.get('aliases', []))
-    b['credits'] = sorted({(x['name'], x['foto']['au'], x['foto']['lic'], x['foto']['licurl'], x['foto']['page'])
+    b['credits'] = sorted({(x['name'], x['foto']['au'], x['foto']['lic'], x['foto']['licurl'], x['foto']['page'], x['foto'].get('page2', ''))
                            for x in b['priced'] + b['unpriced'] if x.get('foto')})
-    b['credits'] = [dict(zip(('name', 'au', 'lic', 'licurl', 'page'), c)) for c in b['credits']]
+    b['credits'] = [dict(zip(('name', 'au', 'lic', 'licurl', 'page', 'page2'), c)) for c in b['credits']]
     b['src_items'] = [dict(x) for x in b.get('sources', [])]   # the price sources are linked in the model table
     # model cards (templates/_auto_cards.html): the same fields for every model of every brand — photo if we have one,
     # name, cheapest published version, price before and after the subsidy with the notes of the price table, source

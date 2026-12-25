@@ -82,7 +82,8 @@ used_foto = [(name, FOTO_ITEMS[f'{brand}||{model_key}'])
              if f'{brand}||{model_key}' in FOTO_ITEMS]
 credit_li = '\n'.join(
     f'<li><b>{nm}</b> — {f["au"]}, <a href="{f["licurl"]}" rel="nofollow noopener">{f["lic"]}</a>, '
-    f'<a href="{f["page"]}" rel="nofollow noopener">Wikimedia Commons</a></li>'
+    f'<a href="{f["page"]}" rel="nofollow noopener">Wikimedia Commons</a>'
+    + (f', <a href="{f["page2"]}" rel="nofollow noopener">Wikimedia Commons (2)</a>' if f.get('page2') else '') + '</li>'
     for nm, f in sorted(used_foto, key=lambda x: x[0].lower()))
 n_foto = len(used_foto)
 

@@ -251,6 +251,8 @@ must change whenever the file does). `scripts/ev_rows.py` renders the image (car
 Models without an image today: JMEV Elight and EWind, Mercedes-Benz GLA and C-Klasa električna (no
 suitable free photo on Commons), Audi A2 e-tron (the only Commons photo shows the rear on a
 transporter — the generator would invent the front, so no image until a front photo exists).
+`page2` / `file2` (optional): a second source photo of the same car by the same author under the same licence; every
+credit list then links both.
 
 Rules, non-negotiable:
 - The source is a Commons file under a free licence (CC0, CC BY, CC BY-SA) — never a press, dealer or
@@ -293,6 +295,14 @@ How it is done (27.10.2026, 122 models, 2.75 credits each):
    1456x820 px, each quadrant 728x410. Crop each quadrant 2 px inside, resize to 720x400 and save as
    JPEG quality 86 (~40 KB) to `static/assets/auto/<slug>.jpg`; recompute `v` and `bytes` in
    `ev-foto.json`, run `gen_ev_modeli.py`, build.
+
+Since 25.12.2026 (BMW i3, iX4, iX5, Škoda Peaq; 2.25 credits each) steps 3 and 4 need no browser: the Higgsfield tool
+`sandbox_exec` reads the Commons API, downloads the results, puts each next to its source and returns the pictures
+(`image_paths`, up to 512 KB a call). There the final file is cut to 720x400 (JPEG 86); the picture returned this way is
+the same file byte for byte — compare sha256 before copying it to `static/assets/auto/`. Compare the side and the rear
+too, against a photo that shows them (mirrored if needed): from a front-only source the generator invented an upright tail
+for the iX4 coupé and a short one for the long Peaq. Give it a second photo of the side and describe the roofline, the
+rear window and the pillar in words. Check the balance (`balance`) before writing that there are no credits.
 
 ### 3.6 Statistics (quarterly, after SAUVD/ABS figures appear)
 
