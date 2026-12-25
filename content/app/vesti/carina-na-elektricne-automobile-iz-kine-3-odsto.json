@@ -1,0 +1,32 @@
+{
+  "sr": {
+    "hero": {
+      "value": "3 %",
+      "label": "carina na nov električni automobil iz Kine"
+    },
+    "brief": [
+      "Važi od 1. januara 2027. umesto 3,5 %; za polovan stopa pada sa 2 na 1 %",
+      "Bez dokaza o poreklu i direktnog prevoza plaća se 5 %, a PDV ostaje 20 %"
+    ]
+  },
+  "en": {
+    "hero": {
+      "value": "3 %",
+      "label": "duty on a new electric car from China"
+    },
+    "brief": [
+      "Applies from 1 January 2027 instead of 3,5 %; for used cars the rate falls from 2 to 1 %",
+      "Without proof of origin and direct transport the duty is 5 %, and VAT stays at 20 %"
+    ]
+  },
+  "ru": {
+    "hero": {
+      "value": "3 %",
+      "label": "пошлина на новый электромобиль из Китая"
+    },
+    "brief": [
+      "С 1 января 2027 вместо 3,5 %; для подержанных ставка снижается с 2 до 1 %",
+      "Без подтверждения происхождения и прямой перевозки — 5 %, НДС остаётся 20 %"
+    ]
+  }
+}

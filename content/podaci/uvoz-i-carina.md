@@ -1,20 +1,20 @@
 ---
 thumb: kamion-autotransporter
-title: Uvoz električnog automobila u Srbiju — carina i PDV 2026
+title: Uvoz električnog automobila u Srbiju — carina i PDV 2027
 h1: Uvoz i carina
-description: Carina za električni automobil: 0 % iz EU, 4,5 % za nov iz Kine, 5 % bez preferencijalnog porekla (12,5 % za benzin i hibride). Uvek i PDV 20 %.
+description: Carina za električni automobil: 0 % iz EU, 3 % za nov iz Kine od 1. januara 2027, 5 % bez preferencijalnog porekla (12,5 % za benzin i hibride). Uvek i PDV 20 %.
 kicker: Uvoz
 lead: Carina je za električni automobil niža nego za ostale automobile, a PDV od 20 % je isti.
-updated: 22.09.2026
+updated: 25.12.2026
 next_check: 15.01.2027
 published: 2026-09-22
-modified: 2026-09-22
+modified: 2026-12-25
 priority: 0.7
-sources: spediter.rs — uvoz i carinjenje električnih i hibridnih vozila (stope, poreklo, Kina, PDV, Euro norme) :: https://www.spediter.rs/uvoz-i-carinjenje-elektricnih-i-hibridnih-vozila/ | AMSS — snižene carine za uvoz automobila iz EU :: https://www.amss.org.rs/aktuelnosti/snizene-carine-za-uvoz-automobila-iz-eu | RT Balkan, 29.06.2024 — carine za kineska vozila po sporazumu o slobodnoj trgovini :: https://lat.rt.rs/ekonomija/97796-kineska-vozila-carine-slobodna-trgovina/ | registracija-vozila.rs, 02.09.2026 — električna vozila iz Kine 4,5 % :: https://registracija-vozila.rs/registracija-elektricnih-i-hibridnih-vozila-u-srbiji-cena-i-procedure | Uredba o uvozu motornih vozila, čl. 4 (Euro 3, bez starosnog ograničenja) :: https://www.paragraf.rs/propisi/uredba-o-uvozu-motornih-vozila-republike-srbije.html | Politika, 26.05.2023 — naknada za posebne tokove otpada pri uvozu automobila :: https://www.politika.rs/sr/clanak/554800/automobili-takse | Posebni tokovi otpada — novi iznosi naknada za 2026 (Sl. glasnik 118/2025) :: https://www.posebnitokoviotpada.rs/novi-iznos-naknada-za-2026-godinu/ | Bloomberg Adria, 12.02.2026 — uvoz polovnih automobila 2025 po Euro normama :: https://rs.bloombergadria.com/ekonomija/srbija/97083/rekord-prodaje-novih-automobila-a-polovni-dominiraju/news | N1, 03.05.2026 — električni polovnjak: uvoz, cene, na šta paziti :: https://n1info.rs/magazin/auto/elektricni-polovnjak-cene-sta-je-vazno-gledati/ | Biznis i Finansije, 22.07.2026 — uvoz polovnih vozila u prvoj polovini 2026 :: https://bif.rs/2026/07/kupce-u-srbiji-ne-zanimaju-elektricni-polovnjaci-i-hibridi/
+sources: Zakon o potvrđivanju Sporazuma o slobodnoj trgovini Srbije i Kine (Sl. glasnik RS — Međunarodni ugovori 6/2023), Uprava carina — bazna carina, kategorije i godine primene :: https://www.carina.rs/upload/media/2024/6/25/60494/FTA_KINA_ZAKON_Sl.gl_RS_6-32_od_23.10.2023.pdf | Uredba o usklađivanju nomenklature Carinske tarife za 2027. godinu (Sl. glasnik RS 122/2026) — primena od 1. januara 2027 :: https://www.mfin.gov.rs//upload/media/o5ExvV_6b20fa7e18a4d.pdf | Forbes Srbija, 10.11.2024 — Uprava carina o carini na električne automobile iz Kine :: https://forbes.n1info.rs/novac/kako-kupiti-kineski-elektricni-automobil-u-srbiji/ | Craveuo, 22.12.2026 — stope za električne automobile iz Kine po godinama :: https://www.craveuo.com/en/guides/import-chinese-ev-serbia | spediter.rs — uvoz i carinjenje električnih i hibridnih vozila (stope, poreklo, Kina, PDV, Euro norme) :: https://www.spediter.rs/uvoz-i-carinjenje-elektricnih-i-hibridnih-vozila/ | AMSS — snižene carine za uvoz automobila iz EU :: https://www.amss.org.rs/aktuelnosti/snizene-carine-za-uvoz-automobila-iz-eu | RT Balkan, 29.06.2024 — carine za kineska vozila po sporazumu o slobodnoj trgovini :: https://lat.rt.rs/ekonomija/97796-kineska-vozila-carine-slobodna-trgovina/ | Uredba o uvozu motornih vozila, čl. 4 (Euro 3, bez starosnog ograničenja) :: https://www.paragraf.rs/propisi/uredba-o-uvozu-motornih-vozila-republike-srbije.html | Politika, 26.05.2023 — naknada za posebne tokove otpada pri uvozu automobila :: https://www.politika.rs/sr/clanak/554800/automobili-takse | Posebni tokovi otpada — novi iznosi naknada za 2026 (Sl. glasnik 118/2025) :: https://www.posebnitokoviotpada.rs/novi-iznos-naknada-za-2026-godinu/ | Bloomberg Adria, 12.02.2026 — uvoz polovnih automobila 2025 po Euro normama :: https://rs.bloombergadria.com/ekonomija/srbija/97083/rekord-prodaje-novih-automobila-a-polovni-dominiraju/news | N1, 03.05.2026 — električni polovnjak: uvoz, cene, na šta paziti :: https://n1info.rs/magazin/auto/elektricni-polovnjak-cene-sta-je-vazno-gledati/ | Biznis i Finansije, 22.07.2026 — uvoz polovnih vozila u prvoj polovini 2026 :: https://bif.rs/2026/07/kupce-u-srbiji-ne-zanimaju-elektricni-polovnjaci-i-hibridi/
 ---
 <div class="sum" markdown="1">
 - Carina iz EU: **0 %**, uz EUR.1 ili izjavu o poreklu
-- Nov električni iz Kine: **4,5 %**, polovan **4 %**
+- Nov električni iz Kine: **3 %** od 1. januara 2027. (u 2026. 3,5 %), polovan **1 %** (u 2026. 2 %)
 - Bez preferencijalnog porekla: **5 %** za električni, **12,5 %** za benzin, dizel i hibrid
 - Uvek se plaća **PDV 20 %**
 - Polovni se uvoze **bez starosnog ograničenja**
@@ -27,14 +27,14 @@ PDV se računa na carinsku vrednost uvećanu za carinu. Stopu za konkretno vozil
 | Poreklo | Carina, € | PDV 20 %, € | Ukupno, € |
 |---|---|---|---|
 | EU, uz dokaz o poreklu | 0 | 6.000 | 6.000 |
-| Kina, nov električni (4,5 %) | 1.350 | 6.270 | 7.620 |
+| Kina, nov električni (3 %, od 1. januara 2027) | 900 | 6.180 | 7.080 |
 | Bez preferencijalnog porekla, električni (5 %) | 1.500 | 6.300 | 7.800 |
 | Isto, benzin ili hibrid (12,5 %) | 3.750 | 6.750 | 10.500 |
 
 <details markdown="1">
 <summary>Detalji: Kina, druge zemlje, naknada za otpad</summary>
 
-- Kina (sporazum o slobodnoj trgovini od 01.07.2024): carina za nov električni postepeno pada do 0 % 2034, za polovan se ukida za pet godina; za benzin, dizel i hibrid je 11,3–11,7 %, uz ukidanje za 10–15 godina. Raspored potiče iz medija, ne iz zvanične tabele sporazuma.
+- Kina (sporazum o slobodnoj trgovini od 01.07.2024): bazna carina od 5 % za nov električni automobil ukida se u deset jednakih godišnjih koraka, a za polovan u pet. Prva godina je 2024, a svaki sledeći korak počinje 1. januara: za nov 3,5 % u 2026, 3 % u 2027. i 0 % od 2033, za polovan 2 % u 2026, 1 % u 2027. i 0 % od 2028. Potrebni su dokaz o kineskom poreklu i direktan prevoz iz Kine. Za benzin, dizel i hibrid prva stopa je 2024. bila 11,3–11,7 % i smanjuje se svake godine, uz ukidanje za 10–15 godina.
 - Bez preferencijalnog porekla su npr. SAD, Japan i Koreja. Sa Turskom i Velikom Britanijom postoje sporazumi o trgovini, pa je uz dokaz o poreklu moguća povlašćena stopa (nije potvrđena).
 - Uvoznik plaća i naknadu za posebne tokove otpada: 2023. je iznosila 12 RSD po kilogramu mase, oko 12.000–20.000 RSD po automobilu. Iznosi za 2026. promenjeni su zakonom (Sl. glasnik 118/2025); posebno pravilo za električne automobile i baterije nije poznato.
 

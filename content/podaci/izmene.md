@@ -13,6 +13,8 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 25. decembar 2026
 
+- [Subvencije za električne automobile 2026](/podaci/subvencije-2026/): dodato je stanje za 2027. — uredba do 25. decembra nije objavljena, a država od 1. januara radi po privremenom finansiranju.
+- [Uvoz i carina](/podaci/uvoz-i-carina/): ispravljena je carina na električne automobile iz Kine. Stranica je navodila stope iz 2024. (4,5 % za nov, 4 % za polovan), a one se smanjuju svake godine: u 2026. su 3,5 i 2 %, od 1. januara 2027. 3 i 1 %. Računica za auto od 30.000 € sada iznosi 7.080 €, a carina na nove ukida se 2033, ne 2034.
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 25.12.2026 — evrodizel 226 RSD, benzin BMB 95 187 RSD (nedelju ranije 227 i 190 RSD).
 - Novi vodič [Auto na duže parkiran](/auto-na-duze-parkiran.html): na koliko procenata ostaviti električni auto pred odmor, koliko se isprazni za nekoliko nedelja i šta o kablu kažu Tesla, Volvo i Mercedes.
 - [Registar firmi](/firme/): kvartalna provera 15. decembra 2026. Na sajtovima je provereno 48 od 51 firme. Sajtovi Orion eMobility i Solar Energy Lazić nisu mogli da se otvore, a kod Sirotina se cene nisu videle, pa ta tri zapisa zadržavaju septembarske podatke i datum.

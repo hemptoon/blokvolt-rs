@@ -4,12 +4,12 @@ h1: Subvencije za električne automobile 2026
 description: Subvencija 2026: 5.000 € za nov električni automobil, 500 € za motocikl, 250 € za moped. Prijem zahteva preko eUprave završen je 1. decembra.
 kicker: Subvencije
 lead: Za nov električni automobil država 2026. daje 5.000 €; prijem zahteva preko eUprave završen je 1. decembra.
-updated: 05.12.2026
+updated: 25.12.2026
 next_check: 15.01.2027
 published: 2026-09-22
-modified: 2026-12-05
+modified: 2026-12-25
 priority: 0.9
-sources: Uredba o uslovima i načinu sprovođenja subvencionisane kupovine novih vozila koja imaju isključivo električni pogon (Sl. glasnik RS 12/2026, 86/2026) :: https://www.paragraf.rs/propisi/uredba-o-uslovima-subvencionisane-kupovine-elektricnih-hibridnih-vozila.html | eUprava — životna situacija „Električna vozila“ (usluge 01107 i 01108) :: https://euprava.gov.rs/%C5%BEivotna-oblast/18/%C5%BEivotna-situacija/184 | Najčešća pitanja i odgovori — Ministarstvo zaštite životne sredine (PDF) :: https://euprava.gov.rs/media/dokumenta/Najcesca_pitanja_odgovori_subvencija_mv.pdf | Biznis.rs, 10.09.2026 — rok produžen do 1. decembra :: https://biznis.rs/vesti/srbija/produzen-rok-za-subvencije-za-elektricna-vozila-prijave-do-1-decembra/ | 021.rs, 12.09.2026 — rok produžen, 170 miliona pre rebalansa :: https://www.021.rs/info/biznis-i-ekonomija/455006/rok-za-subvencije-za-elektricna-vozila-produzen-do-1-decembra | Tanjug, 07.08.2026 — preko 1.000 zahteva, ~600 vozila finansirano :: https://www.tanjug.rs/ekonomija/srbija/271957/pavkov-veliko-interesovanje-za-elektricna-vozila-u-srbiji-1000-prijava-za-subvencije/vest | Biznis.rs, 31.08.2026 — Skupština usvojila rebalans budžeta za 2026. :: https://biznis.rs/vesti/srbija/skupstina-srbije-usvojila-rebalans-republickog-budzeta-za-2026-godinu/ | Paragraf (Euronews), 28.09.2026 — uslovi i prekid dodele ako novac bude potrošen :: https://www.paragraf.rs/dnevne-vesti/071026/071026-vest10.html | Paragraf dnevne vesti, 12.02.2026 — 170 miliona dinara za 2026 :: https://www.paragraf.rs/dnevne-vesti/120226/120226-vest10.html | B92, 08.01.2026 — rezultati 2025: 980 odobrenih zahteva :: https://www.b92.net/automobili/visoki-napon/196442/subvencije-dale-rezultat-gotovo-1000-elektricnih-automobila-kupljeno-u-2025-pomoc-stize-i-u-2026/vest
+sources: Uredba o uslovima i načinu sprovođenja subvencionisane kupovine novih vozila koja imaju isključivo električni pogon (Sl. glasnik RS 12/2026, 86/2026) :: https://www.paragraf.rs/propisi/uredba-o-uslovima-subvencionisane-kupovine-elektricnih-hibridnih-vozila.html | eUprava — životna situacija „Električna vozila“ (usluge 01107 i 01108) :: https://euprava.gov.rs/%C5%BEivotna-oblast/18/%C5%BEivotna-situacija/184 | Najčešća pitanja i odgovori — Ministarstvo zaštite životne sredine (PDF) :: https://euprava.gov.rs/media/dokumenta/Najcesca_pitanja_odgovori_subvencija_mv.pdf | Paragraf, 23.12.2026 — istekao rok za budžet za 2027, privremeno finansiranje :: https://www.paragraf.rs/dnevne-vesti/231226/231226-vest1.html | Biznis.rs, 10.09.2026 — rok produžen do 1. decembra :: https://biznis.rs/vesti/srbija/produzen-rok-za-subvencije-za-elektricna-vozila-prijave-do-1-decembra/ | 021.rs, 12.09.2026 — rok produžen, 170 miliona pre rebalansa :: https://www.021.rs/info/biznis-i-ekonomija/455006/rok-za-subvencije-za-elektricna-vozila-produzen-do-1-decembra | Tanjug, 07.08.2026 — preko 1.000 zahteva, ~600 vozila finansirano :: https://www.tanjug.rs/ekonomija/srbija/271957/pavkov-veliko-interesovanje-za-elektricna-vozila-u-srbiji-1000-prijava-za-subvencije/vest | Biznis.rs, 31.08.2026 — Skupština usvojila rebalans budžeta za 2026. :: https://biznis.rs/vesti/srbija/skupstina-srbije-usvojila-rebalans-republickog-budzeta-za-2026-godinu/ | Paragraf (Euronews), 28.09.2026 — uslovi i prekid dodele ako novac bude potrošen :: https://www.paragraf.rs/dnevne-vesti/071026/071026-vest10.html | Paragraf dnevne vesti, 12.02.2026 — 170 miliona dinara za 2026 :: https://www.paragraf.rs/dnevne-vesti/120226/120226-vest10.html | B92, 08.01.2026 — rezultati 2025: 980 odobrenih zahteva :: https://www.b92.net/automobili/visoki-napon/196442/subvencije-dale-rezultat-gotovo-1000-elektricnih-automobila-kupljeno-u-2025-pomoc-stize-i-u-2026/vest
 image: ac-punjac-bulevar
 image_alt: Mali električni auto na punjenju na bulevaru
 ---
@@ -17,7 +17,7 @@ image_alt: Mali električni auto na punjenju na bulevaru
 - **5.000 €** za nov električni automobil, oko **586.000 RSD**
 - **500 €** za motocikl, **250 €** za moped
 - Samo **potpuno električna vozila**; hibridi i plug-in hibridi nemaju subvenciju od 2025.
-- Prijem zahteva preko **eUprave** završen je **1. decembra 2026.**; uredba za 2027. do 4. decembra nije objavljena
+- Prijem zahteva preko **eUprave** završen je **1. decembra 2026.**; uredba za 2027. do 25. decembra nije objavljena
 - Budžet: **170 miliona RSD** na početku godine; novi iznos nije objavljen
 </div>
 
@@ -70,6 +70,10 @@ Budžet od 170 miliona RSD (≈1,45 mil. €) objavljen je 6. februara. Ministar
 U 2025: 980 odobrenih zahteva (207 fizičkih, 773 pravna lica), skoro 1.000 vozila. Prvobitnih 170 miliona potrošeno je do avgusta; ukupan budžet je, po medijima, premašio 450 miliona RSD. Od 2020. do kraja 2025. država je isplatila više od 1,67 milijardi RSD za preko 3.800 vozila, uključujući hibride.
 
 </details>
+
+## Subvencije u 2027.
+
+Uredba za 2027. do 25. decembra 2026. nije objavljena. Državni budžet za 2027. nije usvojen do roka, 20. decembra, pa od 1. januara do 31. marta važi [privremeno finansiranje](/vesti/srbija-u-2027-bez-budzeta-subvencije/). Iznos i datum početka prijema zahteva nisu poznati.
 
 ## Druge povlastice
 
