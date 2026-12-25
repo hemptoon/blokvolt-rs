@@ -455,6 +455,8 @@ def putevi_official(stations):
             if ac:
                 # "For AC chargers, you need to use your own cable unless otherwise indicated" (putevi-srbije.rs)
                 st['cab'] = {'own': True, 'src': 'JP Putevi Srbije', 'd': ps['checked']}
+            if site.get('id'):   # joined to an open record later: keep the id it already had on the map (favourites, reports, links)
+                st['id'] = site['id']
             st['net'] = 'putevi-srbije'
             st['n'] = site['name']
             st['a'] = ' · '.join([site['road']] + dirs)

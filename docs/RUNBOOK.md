@@ -1509,14 +1509,16 @@ to the committed lists without the region-data cache). So a correction survives 
   entries they confirm, then `python3 scripts/com_maps.py` (needs 0 warnings) and look at what the lists have and the map does
   not. Lists: ELEN (above; use its codes to tell neighbours apart — Križ Jug `01021` and Križ Sjever `01020` are 221 m apart),
   Tesla (`/findus/list/chargers|superchargers/<Country>`; the Bosnian list also has the marinas Frapa in Dubrovnik and
-  Rogoznica), Qelo, Lidl Croatia (the PDF linked on `lidl.hr/c/e-punionice/s10038053`: the same file name = the same list),
+  Rogoznica), Qelo, Lidl Croatia (37 stores with their charger model in the PDF linked on `lidl.hr/c/e-punionice/s10038053`:
+  the same file name = the same list; Brave shows it, its text cannot be read by a script),
   Lidl Slovenia (63 stores), e-GO (in OSM the brand is e-Go and the operator Moon Power), EP BiH (PDF of 20.04.2026), EVN
   (64 rows), and the owners' pages in the file. Eleport no longer publishes a price list per station, Ionity's page is a summer
   campaign: those five keep their November dates.
-- **A list with addresses only** (Lidl Slovenia, EVN): take the point from OpenStreetMap (Nominatim: the shop, hotel or fuel
-  station with the same name or house number; one request in two seconds, never the network's Google Maps link), ids
-  `kar12-<cc>-…`. No exact object — no point: not on the map yet are 3 Lidl stores (Murska Sobota, 47 m from another charger;
-  Ljubljana BTC; Koper Kolodvorska 5) and 20 EVN places (Bitola, Bogdanci, Delčevo ×2, Kičevo, Kratovo, Kumanovo ×2, Ohrid
+- **A list with addresses only** (Lidl Croatia and Slovenia, EVN): take the point from OpenStreetMap (Nominatim: the shop, hotel
+  or fuel station with the same name or house number; one request in two seconds, never the network's Google Maps link), ids
+  `kar12-<cc>-…`. An unnamed charger within 80 m of the store is the store's own: patch it instead of adding a second one.
+  No exact object — no point: not on the map yet are 4 Lidl stores (Umag Poduzetnika 3; Murska Sobota, 47 m from another
+  charger; Ljubljana BTC; Koper Kolodvorska 5) and 20 EVN places (Bitola, Bogdanci, Delčevo ×2, Kičevo, Kratovo, Kumanovo ×2, Ohrid
   airport, Prilep, Probištip, Radoviš, Struga, Strumica ×2, Tetovo; in Skopje Saraj, Hrom, Gazi Baba, Čair, Sky parking).
 
 ### 3.24 Help (/pomoc/)
