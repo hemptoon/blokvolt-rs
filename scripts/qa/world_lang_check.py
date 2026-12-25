@@ -114,7 +114,7 @@ def main(out, sample):
         # D3 — month of the press page
         hp = page(out, I.slugs(l)['press'])
         if hp:
-            m = I.month_label(sorted(p.stem for p in (I.WORLD / 'index_history').glob('*.json'))[-1], l)
+            m = I.month_label(sorted(p.stem for p in (I.WORLD / 'index_history').glob('[0-9]*.json'))[-1], l)
             if m not in text(hp):
                 fail(f'{l} D3: "{m}" not on {I.slugs(l)["press"]}')
         # section folders (LANG0 contract of slugs.json; D7 replaced by it, LANG_pool "Поправка 18:45")

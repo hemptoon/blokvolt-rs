@@ -81,7 +81,7 @@
  ],
  "verified": "04.12.2026",
  "confidence": "srednja — cene iz aplikacije (04.12.2026); mesto YESLA-NOVA i YESLA-MONETA po položaju na mapi aplikacije; za nove AC lokacije u Beogradu aplikacija ne daje tačku",
- "notes": "Pet lokacija Yesla je na mapi punjača, sa tačkama iz aplikacije mreže; dve nove AC lokacije u Beogradu (tri punjača) još nisu na mapi, jer aplikacija za njih ne daje tačku.",
+ "notes": "Šest lokacija Yesla je na mapi punjača: pet sa tačkama iz aplikacije mreže, a Hotel Zavičaj (Oblakovska 59) po adresi. YESLA-PIRKE-01 (Rucovićeva 5) nije na mapi, jer mreža ne navodi tačno mesto ni da li je pristup javan.",
  "card": "7 lokacija · 48–78 RSD/kWh",
  "kind_label": "Operator mreže + aplikacija",
  "publish": true,

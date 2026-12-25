@@ -56,7 +56,8 @@ async def main():
             check(f.get('ocm-150105', {}).get('k') == 'tesla' and f['ocm-150105']['p'] == 'T' and f['ocm-150105']['pl'] == '', f'{tag} tesla pin (no switch): {f.get("ocm-150105")}')
             check(f.get('osm-n6797205414', {}).get('pl') == '0 RSD' and f['osm-n6797205414']['k'] == 'free', f'{tag} IKEA pin: {f.get("osm-n6797205414")}')
             check(f.get('osm-w1451968119', {}).get('pl') == '56-60 RSD/kWh', f'{tag} OMV Metro pin: {f.get("osm-w1451968119")}')
-            check(f.get('ocm-260781', {}).get('pl') == '79 RSD/kWh', f'{tag} Stari Banovci pin: {f.get("ocm-260781")}')
+            # the network's price of this charger (58,33 RSD/min, about 45 kW) goes before the receipt of August 2026
+            check(f.get('ocm-260781', {}).get('pl') == '~78 RSD/kWh', f'{tag} Stari Banovci pin: {f.get("ocm-260781")}')
             ests = [x['pl'] for x in f.values() if x['pl'].startswith('~')]
             unk = sum(1 for x in f.values() if x['pl'] == '?')
             print(f'{tag} pins: {len(f)}; estimates {len(ests)} e.g. {ests[:6]}; unknown {unk}; free {sum(1 for x in f.values() if x["pl"] == "0 RSD")}')
@@ -97,11 +98,11 @@ async def main():
             check('OMV Metro (Zemun park)' in t and '56–60 RSD/kWh' in t and 'Po računima sa ovog punjača' in t and 'probnom radu' in t, f'{tag} OMV Metro card')
             t = await card('/mapa/#ocm-260781', 'stari_banovci')
             check(t.startswith('Gazprom Stari Banovci') or '\nGazprom Stari Banovci' in t or 'Gazprom Stari Banovci' in t.split('\n')[0:3].__str__(), f'{tag} Stari Banovci title without network prefix')
-            check('79 RSD/kWh' in t, f'{tag} Stari Banovci receipt price')
+            check('58,33 RSD/min' in t and 'Račun: 349,98 RSD za 4,43 kWh, 79 RSD po kWh' in t, f'{tag} Stari Banovci: the network\'s price and the receipt')
             t = await card('/mapa/#ocm-125797', 'obilicev')
             check('Obilićev venac 14–16' in t and '0–24' in t and 'Potvrđeno' in t, f'{tag} Obilićev venac card')
             t = await card('/mapa/#rm-4479035-2042305', 'hub')
-            check('10 priključaka' in t, f'{tag} hub note')
+            check('TC Konjarnik' in t and '180 kW' in t, f'{tag} eDrive site from the roaming map')
             t = await card('/mapa/#cg-65', 'cg65')
             check('≈' in t and 'RSD po kWh ako auto puni sa' in t, f'{tag} per-minute estimate line (cg-65)')
             # English and Russian

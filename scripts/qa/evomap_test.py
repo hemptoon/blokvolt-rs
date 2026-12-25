@@ -3,7 +3,7 @@
 # the cheapest sort, „Najbliži punjač“, SR/EN/RU, phone width, no JS errors.
 # Usage: python3 scripts/evomap/build.py && python3 build.py && python3 scripts/qa/evomap_test.py
 # (MapLibre 5.24.0 is taken from npm into /tmp/evomap/ml the first time; the container cannot reach jsDelivr or OpenFreeMap.)
-import asyncio, json, os, re, subprocess, sys, tarfile
+import asyncio, datetime, json, os, re, subprocess, sys, tarfile
 from pathlib import Path
 from playwright.async_api import async_playwright
 
@@ -66,6 +66,11 @@ async def main():
         b = await p.chromium.launch()
         for lang, w, h in [('sr', 1440, 900), ('en', 1440, 900), ('ru', 390, 844), ('sr', 390, 844)]:
             ctx = await b.new_context(viewport={'width': w, 'height': h}, geolocation={'latitude': 45.2551, 'longitude': 19.8452}, permissions=['geolocation'])
+            # as in map_v2_test.py: the cost per km adds the car's winter factor from November to March; the expected numbers are for a
+            # month without it, so the page's clock runs on 15 October at today's time of day
+            now = datetime.datetime.now()
+            off = int((now - now.replace(year=2026, month=10, day=15)).total_seconds() * 1000)
+            await ctx.add_init_script('(() => { const off = %d, R = Date; class D extends R { constructor(...a) { if (a.length) super(...a); else super(R.now() - off); } static now() { return R.now() - off; } } window.Date = D; })();' % off)
             pg = await ctx.new_page()
             errs = []
             pg.on('pageerror', lambda e: errs.append('JS ' + str(e)[:200]))

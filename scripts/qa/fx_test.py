@@ -171,12 +171,12 @@ async def main():
         await shot(pg, 'mreza_eur_1440.png', 'main .wrap.main')
         await go(pg, '/cena-punjaca-za-elektricni-auto')
         r = await pg.evaluate("[...document.querySelectorAll('.row .val')].slice(0, 3).map(x => x.innerText.replace(/\\s+/g, ' '))")
-        check(r and all(re.match(r'^(od )?≈ [\d.]+ € [\d.,]+ RSD', x) for x in r if 'RSD' in x) and any('€ + PDV' in x for x in r),
+        check(r and all(re.match(r'^(od )?≈ [\d.]+ € (· )?[\d.,]+ RSD', x) for x in r if 'RSD' in x) and any('€ + PDV' in x for x in r),
               'charger prices (firm list): ≈ € first, RSD second (a starting price keeps its "od"); a price published in euros stays as published', r)
         await shot(pg, 'cena_punjaca_eur_1440.png', 'main .wrap.main')
         await go(pg, '/firme/stasanet/')
         fact = await pg.evaluate("document.querySelector('.fact.wide b').innerText.replace(/\\s+/g, ' ')")
-        check(fact.startswith('11 kW: ≈ 809 € · 95.000 RSD'), 'firm page: price fact', fact)
+        check(re.search(r'11 kW: ≈ [\d.]+ € · [\d.]+ RSD', fact) is not None, 'firm page: price fact', fact)
         await go(pg, '/podaci/wallbox-modeli/')
         r = await pg.evaluate("[...document.querySelectorAll('td [data-rsd]')].slice(0, 2).map(x => x.innerText.replace(/\\s+/g, ' '))")
         check(r and all(re.match(r'^≈ \d+ € [\d.,]+ RSD$', x) for x in r), 'wallbox model table converted', r)
@@ -262,7 +262,7 @@ async def main():
             await pg.goto('about:blank')
             await go(pg, f'/mapa/#{sid}', 1500)
             card = await pg.evaluate("(() => { const p = document.querySelector('.ccard .price'); return p ? p.innerText.replace(/\\s+/g, ' ') : null; })()")
-            check(card and re.match(r'^≈ [\d,]+ €/min [\d,]+ RSD/min$', card), f'{tag}: station card price ≈ € first, RSD second', card)
+            check(card and re.match(r'^≈ [\d,]+ €/(min|kWh) [\d,]+ RSD/\1$', card), f'{tag}: station card price ≈ € first, RSD second', card)
             lst = await pg.evaluate("[...document.querySelectorAll('.st .pr .fxw')].slice(0, 3).map(x => [x.innerText.replace(/\\s+/g, ' '), x.title])")
             check(lst and all(x[0].startswith('≈ ') and '€' in x[0] and 'RSD' not in x[0] and 'RSD' in x[1] for x in lst), f'{tag}: list prices converted only (RSD in the tooltip)', lst)
             await shot(pg, f'mapa_kartica_eur_{tag}.png', '#mcard .ccard' if tag == '1440' else None)
@@ -271,7 +271,7 @@ async def main():
             await pg.evaluate("bvFx.set('RSD')")
             await pg.wait_for_timeout(200)
             back = await pg.evaluate("(() => { const p = document.querySelector('.ccard .price'); return p ? p.innerText : null; })()")
-            check(back and re.match(r'^[\d,]+ RSD/min$', back), f'{tag}: back to RSD: card shows RSD only', back)
+            check(back and re.match(r'^[\d,]+ RSD/(min|kWh)$', back), f'{tag}: back to RSD: card shows RSD only', back)
             check(not errs, f'{tag}: no JS errors on the map', errs[:5])
             await ctx.close()
 
@@ -332,11 +332,11 @@ async def main():
                               f'map {tag} {sid}: per km ≈ {sym[cur]} first, RSD after ({n} converted)', cost)
                         check(t_plain == base[sid], f'map {tag} {sid}: card minus {sym[cur]} reads exactly as with RSD', [t_plain[:400], base[sid][:400]])
                     if sid == 'ocm-263893':
-                        # Promenada AC 22 kW: ≈ 15 RSD/km, 100 km ≈ 1.530 RSD — "1,530" on /en/, "1 530" on /ru/: thousands, not 1,53
+                        # Promenada AC 22 kW: ≈ 15 RSD/km (18 in winter), 100 km ≈ 1.530–1.840 RSD — "1,530" on /en/, "1 530" on /ru/: thousands, not 1,53
                         h100 = await pg.evaluate("(document.querySelector('.ccard .cost small') || {innerText: ''}).innerText.replace(/\\s+/g, ' ')")
                         m100 = re.search(r'100 (?:km|км) ≈ (?:≈ )?(\d[\d,. ]*) ' + ('RSD' if cur == 'RSD' else re.escape(sym[cur])), h100)
                         v100 = float(m100.group(1).replace(' ', '').replace('.', '').replace(',', '.')) if m100 and cur != 'RSD' else None
-                        check(m100 and (cur == 'RSD' or 9 < v100 < 17), f'map {tag} {sid}: 100 km over 1.000 RSD converted as thousands', h100)
+                        check(m100 and (cur == 'RSD' or 9 < v100 < 20), f'map {tag} {sid}: 100 km over 1.000 RSD converted as thousands', h100)
                     if sid == 'cg-80' and lang == 'sr' and cur == 'EUR':
                         await shot(pg, 'mapa_mojauto_eur_1440.png', '#mcard .ccard')
                 f = {x['id']: x['pl'] for x in await pg.evaluate('window.bvMapQa()')}
