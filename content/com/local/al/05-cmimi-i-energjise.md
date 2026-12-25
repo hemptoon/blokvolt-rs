@@ -5,14 +5,14 @@ order: 5
 nav: Çmimi i energjisë
 icon: bolt
 priority: 0.85
-title: Çmimi i energjisë elektrike për familjet në Shqipëri 2026 | BlokVolt
-description: Kilovat-ora për familjet me TVSH: 10,2 lekë deri në 700 kWh në muaj dhe 11,4 lekë mbi 700 kWh për gjithë konsumin. Pragu, karikimi i makinës dhe burimet e ERE-së.
+title: Çmimi i energjisë elektrike për familjet në Shqipëri 2027 | BlokVolt
+description: Çmimet mbeten të njëjta nga 1 janari 2027: 10,2 lekë për kWh me TVSH deri në 700 kWh në muaj dhe 11,4 lekë mbi 700 kWh, për gjithë konsumin e muajit.
 kicker: Energjia për familjet
-h1: Çmimi i energjisë elektrike në Shqipëri në vitin 2026
-lead: Sa paguan një familje për një kilovat-orë energji elektrike te furnizuesi universal i grupit OSHEE, sipas tarifave të ERE-së për vitin 2026 — me TVSH, me pragun e 700 kWh në muaj — dhe sa kushton karikimi i makinës elektrike në shtëpi.
+h1: Çmimi i energjisë elektrike në Shqipëri në vitin 2027
+lead: Sa paguan një familje për një kilovat-orë energji elektrike te furnizuesi universal i grupit OSHEE, sipas çmimeve që ERE-ja ka lënë në fuqi për vitin 2027 — me TVSH, me pragun e 700 kWh në muaj — dhe sa kushton karikimi i makinës elektrike në shtëpi.
 card: Kilovat-ora me TVSH deri dhe mbi 700 kWh në muaj, pragu që e shtrenjton gjithë faturën dhe karikimi i makinës në shtëpi.
-checked: 10.11.2026
-checked_iso: 2026-11-10
+checked: 25.12.2026
+checked_iso: 2026-12-25
 related: home, prices, map
 ---
 {% set P = C.power %}
@@ -29,16 +29,18 @@ related: home, prices, map
 
 ## Çmimi i kilovat-orës për familjet
 
+**Nga 1 janari 2027 çmimet nuk ndryshojnë.** ERE-ja i la në fuqi përkohësisht çmimet e vitit 2026 deri më 31.12.2027 (Vendimi nr. 371, datë 07.12.2026). Furnizuesi universal mund të kërkojë çmime të reja deri më 31.01.2027; nëse nuk e bën, ERE-ja e vlerëson vetë nevojën për ndryshim deri më 31.03.2027. Çmimet e reja, nëse miratohen, vlejnë që nga hyrja e tyre në fuqi.
+
 | Konsumi në muaj | Pa TVSH | Me TVSH |
 |---|---|---|
 | Deri në 700 kWh | {{ num(a.base, 1) }} | **{{ num(a.allin, 1) }}** |
 | Mbi 700 kWh, për gjithë konsumin | {{ num(b.base, 1) }} | **{{ num(b.allin, 1) }}** |
 
-Çmimet janë në lekë për kWh. Furnizuesi universal i familjeve është shoqëria e grupit OSHEE, kurse çmimet i miraton Enti Rregullator i Energjisë (ERE) me Vendimin nr. 322, datë 15.12.2025, për periudhën 1 janar – 31 dhjetor 2026. ERE-ja i ka shpallur këto çmime pa TVSH; mbi to shtohet TVSH {{ P.vat }} %.
+Çmimet janë në lekë për kWh. Furnizuesi universal i familjeve është shoqëria e grupit OSHEE, kurse çmimet i miraton Enti Rregullator i Energjisë (ERE) me Vendimin nr. 322, datë 15.12.2025, të zgjatur për vitin 2027 me Vendimin nr. 371. ERE-ja i ka shpallur këto çmime pa TVSH; mbi to shtohet TVSH {{ P.vat }} %.
 
 - **Pragu i 700 kWh.** {{ P.blocks }}
 - **Pa tarifë nate.** {{ P.nt_hours }}
-- **Pa tarifë fikse.** Tabela e ERE-së për vitin 2026 nuk ka tarifë fikse mujore për familjet.
+- **Pa tarifë fikse.** Tabela e ERE-së nuk ka tarifë fikse mujore për familjet.
 
 ## Si e ndikon makina pragun e 700 kWh
 
@@ -85,16 +87,23 @@ Për {{ num(1200) }} km në muaj makina merr nga matësi rreth 224 kWh: {{ money
 ## Pyetje të shpeshta
 
 <details markdown="1">
-<summary>Sa kushton një kilovat-orë energji elektrike në Shqipëri në vitin 2026?</summary>
+<summary>Sa kushton një kilovat-orë energji elektrike në Shqipëri në vitin 2027?</summary>
 
 Për familjet: {{ money(a.allin) }} me TVSH ({{ num(a.base, 1) }} lekë pa TVSH) kur konsumi i muajit është deri në 700 kWh, dhe {{ money(b.allin) }} me TVSH ({{ num(b.base, 1) }} lekë pa TVSH) për gjithë konsumin kur kalon 700 kWh.
 
 </details>
 
 <details markdown="1">
+<summary>A shtrenjtohet energjia elektrike nga 1 janari 2027?</summary>
+
+Jo. ERE-ja vendosi më 07.12.2026 që çmimet e vitit 2026 të mbeten përkohësisht në fuqi edhe në vitin 2027. Gjatë vitit ato mund të rishikohen: furnizuesi universal mund të kërkojë çmime të reja deri më 31.01.2027, ose ERE-ja e vlerëson vetë nevojën deri më 31.03.2027.
+
+</details>
+
+<details markdown="1">
 <summary>A ka tarifë nate për familjet?</summary>
 
-Jo. Në tabelën e ERE-së për vitin 2026 familjet kanë një çmim të vetëm gjatë gjithë ditës; orari pik vlen vetëm për klientët jofamiljarë dhe për pikat e karikimit mbi 11 kW.
+Jo. Në tabelën e ERE-së familjet kanë një çmim të vetëm gjatë gjithë ditës; orari pik vlen vetëm për klientët jofamiljarë dhe për pikat e karikimit mbi 11 kW.
 
 </details>
 
@@ -114,6 +123,6 @@ Për 100 km duhen rreth 18,7 kWh nga matësi: {{ money(a.allin * 18.7, 0) }} në
 
 ## Burimet dhe kontrolli
 
-Çmimet u kontrolluan më {{ E.checked }} në faqet e ERE-së dhe të OSHEE-së. Kontrolli i radhës: {{ E.next_check }}.
+Çmimet u kontrolluan më {{ E.checked }} në vendimin e ERE-së. Kontrolli i radhës: {{ E.next_check }}.
 
 {{ w.sources(E.sources) }}

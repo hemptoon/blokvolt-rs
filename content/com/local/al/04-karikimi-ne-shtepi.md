@@ -6,9 +6,9 @@ nav: Në shtëpi
 icon: calc
 priority: 0.9
 title: Karikimi në shtëpi: kalkulatori dhe tarifat e ERE-së | BlokVolt
-description: Kalkulatori me tarifat e ERE-së për 2026 (8,5 dhe 9,5 lekë plus TVSH), pragu i 700 kWh, karikimi publik, krahasimi me karburantin dhe karikuesi në pallat.
+description: Kalkulatori me tarifat e ERE-së për 2027 (8,5 dhe 9,5 lekë plus TVSH), pragu i 700 kWh, karikimi publik, krahasimi me karburantin dhe karikuesi në pallat.
 h1: Karikimi në shtëpi apo në karikues publik
-lead: Sa kushton në muaj energjia për makinën elektrike në shtëpi dhe në karikuesit publikë, krahasuar me benzinën ose naftën — me tarifat e ERE-së për vitin 2026.
+lead: Sa kushton në muaj energjia për makinën elektrike në shtëpi dhe në karikuesit publikë, krahasuar me benzinën ose naftën — me tarifat e ERE-së për vitin 2027.
 card: Kalkulatori me tarifat e ERE-së, pragun e 700 kWh dhe krahasimin me karburantin; karikuesi në pallat.
 schema: WebPage
 related: prices, subsidies, map
@@ -23,7 +23,7 @@ related: prices, subsidies, map
 
 - **Pragu i 700 kWh.** {{ C.power.blocks }}
 - **Pa tarifë nate.** {{ C.power.nt_hours }}
-- **Pa tarifë fikse.** Tabela e ERE-së për vitin 2026 nuk ka tarifë fikse mujore për familjet dhe asnjë burim tjetër nuk përmend të tillë.
+- **Pa tarifë fikse.** Tabela e ERE-së nuk ka tarifë fikse mujore për familjet dhe asnjë burim tjetër nuk përmend të tillë.
 
 **Shembull.** Makina merr nga priza {{ C.power.example.ev_kwh }} kWh në muaj, mjaftueshëm për rreth {{ num(1070) }} km me 17 kWh për 100 km dhe 10 % humbje. Shumat janë me TVSH.
 

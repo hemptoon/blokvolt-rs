@@ -356,56 +356,56 @@
  "electricity": [
   {
    "what": "Household energy price, higher tariff, block 1 (up to 210 kWh)",
-   "price": "4.7074 MKD/kWh (≈ €0.077, approx.)",
-   "note": "Regulated price of the universal supplier EVN Home for households, in force from 01.01.2026. Energy component only: the transmission and distribution fee (2.0339 MKD/kWh), the network access fee (200 MKD a month), the municipal public-lighting fee and VAT (18%) are added on the bill; see the rows below. VAT is not stated in the decision. The same rates are shown on evn.mk (checked 23.09.2026).",
-   "source": "https://www.erc.org.mk/odluki/2025.12.22%20ODLUKA%20-%20EVN%20HOME%202026.pdf",
-   "source_title": "Одлука за ЕВН Хоум – цени за 2026 (РКЕ, седница од 22.12.2025)",
-   "source_date": "22.12.2025 (applies from 01.01.2026); checked 28.10.2026 on the regulator's price page",
+   "price": "4.8347 MKD/kWh from 01.01.2027 (≈ €0.079, approx.); 4.7074 until 31.12.2026",
+   "note": "Regulated price of the universal supplier EVN Home for households, in force from 01.01.2027 (regulator's decision УП1 No. 08-413/26 of 25.12.2026, which obliges EVN Home to bring its price list into line by 28.12.2026). Energy component only: the transmission and distribution fee (2.1025 MKD/kWh), the network access fee (200 MKD a month), the municipal public-lighting fee and VAT (18%) are added on the bill; see the rows below.",
+   "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
+   "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
+   "source_date": "25.12.2026 (applies from 01.01.2027)",
    "confidence": "high"
   },
   {
    "what": "Household energy price, higher tariff, block 2 (211–630 kWh)",
-   "price": "5.8976 MKD/kWh (≈ €0.096, approx.)",
+   "price": "6.1365 MKD/kWh from 01.01.2027 (≈ €0.100, approx.); 5.8976 until 31.12.2026",
    "note": "Energy component only; see block 1.",
-   "source": "https://www.erc.org.mk/odluki/2025.12.22%20ODLUKA%20-%20EVN%20HOME%202026.pdf",
-   "source_title": "Одлука за ЕВН Хоум – цени за 2026 (РКЕ, седница од 22.12.2025)",
-   "source_date": "22.12.2025 (applies from 01.01.2026); checked 28.10.2026 on the regulator's price page",
+   "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
+   "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
+   "source_date": "25.12.2026 (applies from 01.01.2027)",
    "confidence": "high"
   },
   {
    "what": "Household energy price, higher tariff, block 3 (631–1,050 kWh)",
-   "price": "7.8537 MKD/kWh (≈ €0.128, approx.)",
+   "price": "8.8795 MKD/kWh from 01.01.2027 (≈ €0.144, approx.); 7.8537 until 31.12.2026",
    "note": "Energy component only; see block 1.",
-   "source": "https://www.erc.org.mk/odluki/2025.12.22%20ODLUKA%20-%20EVN%20HOME%202026.pdf",
-   "source_title": "Одлука за ЕВН Хоум – цени за 2026 (РКЕ, седница од 22.12.2025)",
-   "source_date": "22.12.2025 (applies from 01.01.2026); checked 28.10.2026 on the regulator's price page",
+   "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
+   "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
+   "source_date": "25.12.2026 (applies from 01.01.2027)",
    "confidence": "high"
   },
   {
    "what": "Household energy price, higher tariff, block 4 (over 1,050 kWh)",
-   "price": "19.1904 MKD/kWh (≈ €0.312, approx.)",
+   "price": "21.9532 MKD/kWh from 01.01.2027 (≈ €0.357, approx.); 19.1904 until 31.12.2026",
    "note": "Energy component only; see block 1.",
-   "source": "https://www.erc.org.mk/odluki/2025.12.22%20ODLUKA%20-%20EVN%20HOME%202026.pdf",
-   "source_title": "Одлука за ЕВН Хоум – цени за 2026 (РКЕ, седница од 22.12.2025)",
-   "source_date": "22.12.2025 (applies from 01.01.2026); checked 28.10.2026 on the regulator's price page",
+   "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
+   "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
+   "source_date": "25.12.2026 (applies from 01.01.2027)",
    "confidence": "high"
   },
   {
    "what": "Household energy price, lower tariff",
-   "price": "2.1893 MKD/kWh (≈ €0.036, approx.)",
+   "price": "2.2618 MKD/kWh from 01.01.2027 (≈ €0.037, approx.); 2.1893 until 31.12.2026",
    "note": "One lower-tariff rate, not split into blocks; energy component only (see block 1).",
-   "source": "https://www.erc.org.mk/odluki/2025.12.22%20ODLUKA%20-%20EVN%20HOME%202026.pdf",
-   "source_title": "Одлука за ЕВН Хоум – цени за 2026 (РКЕ, седница од 22.12.2025)",
-   "source_date": "22.12.2025 (applies from 01.01.2026); checked 28.10.2026 on the regulator's price page",
+   "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
+   "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
+   "source_date": "25.12.2026 (applies from 01.01.2027)",
    "confidence": "high"
   },
   {
-   "what": "Transmission and distribution fee, households, 2026",
-   "price": "2.0339 MKD/kWh on every kWh, in both tariffs (≈ €0.033, approx.)",
-   "note": "Billed on top of the energy price: EVN's tariff-system page says the fee for using the transmission and distribution system is calculated separately, as consumed energy × the transmission and distribution tariff. The rate comes from the bill calculator that the energy regulator's website links to (https://erc.org.mk/page.aspx?id=478), with prices from 01.01.2026; its worked example charges 460 kWh × 2.0339 = 936 MKD. VAT is added. The calculator's page does not name its publisher.",
-   "source": "https://www.erc.org.mk/page.aspx?id=287",
-   "source_title": "РКЕ – цени на електричната енергија за домаќинствата (универзален снабдувач)",
-   "source_date": "prices from 01.01.2026; checked 28.10.2026",
+   "what": "Transmission and distribution fee, households, 2027",
+   "price": "2.1025 MKD/kWh on every kWh, in both tariffs (≈ €0.034, approx.); 2.0339 until 31.12.2026",
+   "note": "Distribution 1.8005 + transmission 0.3020 MKD/kWh, two decisions of the regulator of 21.12.2026 for Elektrodistribucija and MEPSO, from 01.01.2027. Billed on top of the energy price; VAT is added.",
+   "source": "https://www.erc.org.mk/odluki/21.12.2026%20%D0%9E%D0%B4%D0%BB%D1%83%D0%BA%D0%B0%20%D0%95%D0%9B%D0%95%D0%9A%D0%A2%D0%A0%D0%9E%D0%94%D0%98%D0%A1%D0%A2%D0%A0%D0%98%D0%91%D0%A3%D0%A6%D0%98%D0%88%D0%90%202027.pdf",
+   "source_title": "РКЕ – одлука за тарифата за дистрибуција за 2027 (Електродистрибуција)",
+   "source_date": "21.12.2026 (applies from 01.01.2027)",
    "confidence": "high"
   },
   {
@@ -418,12 +418,12 @@
    "confidence": "high"
   },
   {
-   "what": "All-in price per kWh at home, 2026 (calculated)",
-   "price": "Lower tariff 4.98 MKD/kWh (≈ €0.081, approx.); higher tariff: block 1 7.95, block 2 9.36, block 3 11.67, block 4 25.04 MKD/kWh",
-   "note": "Calculated: (energy price + transmission and distribution fee 2.0339 MKD/kWh) × 1.18 for 18% VAT, e.g. lower tariff (2.1893 + 2.0339) × 1.18 = 4.98 MKD/kWh. The access fee and the public-lighting fee are left out because they do not depend on consumption. A car using 200 kWh a month adds about 997 MKD to the bill when charged in the lower tariff, or about 1,872 MKD in the higher tariff on top of 350 kWh of household use (block 2).",
-   "source": "https://pees-feit.edu.mk/ts-us/",
-   "source_title": "Калкулатор за електрична енергија за УС (bill calculator linked from erc.org.mk as 'Калкулатор за твојата сметка')",
-   "source_date": "calculated 28.09.2026 from prices valid from 01.01.2026",
+   "what": "All-in price per kWh at home, 2027 (calculated)",
+   "price": "Lower tariff 5.15 MKD/kWh (≈ €0.084, approx.); higher tariff: block 1 8.19, block 2 9.72, block 3 12.96, block 4 28.39 MKD/kWh",
+   "note": "Calculated: (energy price + transmission and distribution fee 2.1025 MKD/kWh) × 1.18 for 18% VAT, e.g. lower tariff (2.2618 + 2.1025) × 1.18 = 5.15 MKD/kWh. Until 31.12.2026: 4.98 in the lower tariff and 7.95 / 9.36 / 11.67 / 25.04 by block. The access fee and the public-lighting fee are left out because they do not depend on consumption. A car using 200 kWh a month adds about 1,030 MKD to the bill when charged in the lower tariff, or about 1,944 MKD in the higher tariff on top of 350 kWh of household use (block 2).",
+   "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
+   "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
+   "source_date": "calculated 25.12.2026 from prices valid from 01.01.2027",
    "confidence": "high"
   },
   {
@@ -436,18 +436,18 @@
    "confidence": "high"
   },
   {
-   "what": "Price change from 01.01.2026",
-   "price": "+2.45% (block 1), +2.87% (block 2), +3.32% (block 3), +3.84% (block 4), +2.5% (lower tariff)",
-   "note": "Decided by the energy regulator (ERC); EVN Home had asked for 7.66%. From the same date ERC also cut the distribution fee by 3.64%, the transmission fee by 2.67% and the market-operator fee by 3.40% (Energetika24, 05.12.2025).",
-   "source": "https://grid.mk/c/2KBVS5sBspgDJCUVUF0B/2025-12-23/vo-novata-godina-%D1%9Ce-vlezeme-so-poskapena-struja-rke-gi-objavi-detalite",
-   "source_title": "Во новата година ќе влеземе со поскапена струја - РКЕ ги објави деталите - GRID.mk",
-   "source_date": "23.12.2025",
+   "what": "Price change from 01.01.2027",
+   "price": "+2.91% (block 1), +3.88% (block 2), +11.07% (block 3), +13.34% (block 4), +3.34% (lower tariff)",
+   "note": "Total price (energy plus network) as announced by the regulator on 25.12.2026; BlokVolt's calculation from the two decisions gives the same figures.",
+   "source": "https://makfax.com.mk/makedonija/od-1-januari-strujata-poskapuva-rke-gi-objavi-novite-ceni/",
+   "source_title": "Од 1 јануари струјата поскапува, РКЕ ги објави новите цени – Макфакс",
+   "source_date": "25.12.2026",
    "confidence": "medium"
   },
   {
    "what": "Price per kWh including network fee, 2025 (reference)",
    "price": "Block 1: 6.58 MKD/kWh (energy 4.44 + network 2.14; ≈ €0.107, approx.); block 2: 7.71; block 3: 9.57; block 4: 20.4; lower tariff: 4.12 MKD/kWh",
-   "note": "2025 figures given by the regulator's chairman, as reported; VAT not stated. For 2026, see the calculated all-in prices above.",
+   "note": "2025 figures given by the regulator's chairman, as reported; VAT not stated. For 2027, see the calculated all-in prices above.",
    "source": "https://nezavisen.mk/vo-novata-godina-so-minimalno-zgolemena-cena-na-strujata-i-ponatamu-dnevna-evtina-tarifa-od-13-do-15-chasot/",
    "source_title": "Во Новата година со минимално зголемена цена на струјата, и понатаму дневна евтина тарифа од 13 до 15 часот - Независен Весник",
    "source_date": "01.01.2025",
@@ -465,7 +465,7 @@
   {
    "what": "All-in cost of charging at home – installer estimate",
    "price": "About 3.5–4 MKD/kWh in the cheap tariff and 7.5–8.5 MKD/kWh in the expensive tariff (≈ €0.06 and €0.12–0.14, approx.)",
-   "note": "Estimate on an installer's blog, no official source cited: about 60–65 MKD per 100 km when charging at home in the cheap tariff, 120–135 MKD in the expensive tariff, and 350–500 MKD on public fast chargers. It is below the 2026 prices calculated above (energy + network fee + VAT), so it is shown only as a published estimate.",
+   "note": "Estimate on an installer's blog, no official source cited: about 60–65 MKD per 100 km when charging at home in the cheap tariff, 120–135 MKD in the expensive tariff, and 350–500 MKD on public fast chargers. It is below the 2027 prices calculated above (energy + network fee + VAT), so it is shown only as a published estimate.",
    "source": "https://www.polnac.mk/blog/kolku-cini-kosta-polnenje-elektricna-kola-100km-cena-struja-denari-punjac-za-kola",
    "source_title": "Колку денари чини 100 km возење на електричен автомобил во Македонија? | Polnac.mk",
    "source_date": "06.08.2026",
@@ -600,7 +600,7 @@
   "lawesgo.mk (title 'Electric chargers and cards') did not load (robots.txt timeout); its role (public chargers, cards or sales) is unknown.",
   "Home chargers: loging.mk ('chargers for electric cars' category) returned 403 and e-vozila.apptree.mk did not load; large electronics retailers and car importers' wallbox offers were not checked. Charge&GO MK sells no home chargers locally and links to its Serbian shop (elektropunjaci.com), whose delivery or installation in North Macedonia was not checked.",
   "Installation prices: no company publishes a fixed installation price; the only range (€100–300) comes from an import-advice site without a cited source.",
-  "Electricity: the 2026 all-in household price per kWh is calculated from the regulated energy price, the transmission and distribution fee (2.0339 MKD/kWh, on the regulator's price page) and 18% VAT (EVN); the 2026 municipal public-lighting fee was not found.",
+  "Electricity: the 2027 all-in household price per kWh is calculated from the regulated energy price, the transmission and distribution fee (2.1025 MKD/kWh, the regulator's decisions of 21.12.2026) and 18% VAT; EVN Home's own price list for 2027 had not been published on 25.12.2026. The municipal public-lighting fee is set by each municipality and was not found.",
   "Subsidies: no source explicitly confirms or rules out support for home chargers; the City of Skopje's public calls were checked on 27.10.2026, other municipalities were not; the September 2025 taxi-subsidy announcement has a reported share (15%) and total (about €840,000), but no published rules, dates or call.",
   "Method: the web-search quota ran out during the check; the remaining items were verified by fetching known URLs only."
  ]

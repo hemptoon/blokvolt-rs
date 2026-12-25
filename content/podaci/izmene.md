@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 25. decembar 2026
 
+- Cena struje u susednim zemljama na blokvolt.com: unete su cene od 1. januara 2027. U [Severnoj Makedoniji](https://blokvolt.com/mk/cena-na-struja/) kilovat-sat poskupljuje za 3,3 % u nižoj i za 2,9–13,3 % u višoj tarifi. U [Crnoj Gori](https://blokvolt.com/me/cijena-struje/) ukupna cena ostaje gotovo ista, jer je energija skuplja, a mreža jeftinija. U [Federaciji BiH](https://blokvolt.com/ba/cijena-struje/) raste samo naknada za obnovljive izvore, a u [Albaniji](https://blokvolt.com/al/cmimi-i-energjise/) cene ostaju iste.
 - [Subvencije za električne automobile 2026](/podaci/subvencije-2026/): dodato je stanje za 2027. — uredba do 25. decembra nije objavljena, a država od 1. januara radi po privremenom finansiranju.
 - [Uvoz i carina](/podaci/uvoz-i-carina/): ispravljena je carina na električne automobile iz Kine. Stranica je navodila stope iz 2024. (4,5 % za nov, 4 % za polovan), a one se smanjuju svake godine: u 2026. su 3,5 i 2 %, od 1. januara 2027. 3 i 1 %. Računica za auto od 30.000 € sada iznosi 7.080 €, a carina na nove ukida se 2033, ne 2034.
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 25.12.2026 — evrodizel 226 RSD, benzin BMB 95 187 RSD (nedelju ranije 227 i 190 RSD).

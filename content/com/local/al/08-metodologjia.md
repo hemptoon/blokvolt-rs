@@ -29,7 +29,7 @@ Karikuesit vijnë nga OpenStreetMap (ODbL 1.0) dhe Open Charge Map (CC BY 4.0). 
 
 ## Tarifat dhe karburanti
 
-Çmimet e energjisë në shtëpi janë llogaritur nga tabela e ERE-së për vitin 2026, me TVSH 20 %; tabela nuk e përmend TVSH-në, prandaj norma merret nga raportimet e medias. Formula është pranë [kalkulatorit]({{ PAGES.home.path }}). Çmimet e karburantit janë çmimet maksimale të Bordit të Transparencës, sipas medias, sepse faqja e Bordit nuk ishte e disponueshme.
+Çmimet e energjisë në shtëpi janë llogaritur nga tabela e ERE-së për vitin 2026, e lënë në fuqi edhe për vitin 2027 (Vendimi nr. 371, datë 07.12.2026), me TVSH 20 %; tabela nuk e përmend TVSH-në, prandaj norma merret nga raportimet e medias. Formula është pranë [kalkulatorit]({{ PAGES.home.path }}). Çmimet e karburantit janë çmimet maksimale të Bordit të Transparencës, sipas medias, sepse faqja e Bordit nuk ishte e disponueshme.
 
 ## Gabime dhe korrigjime
 

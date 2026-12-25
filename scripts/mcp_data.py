@@ -124,7 +124,8 @@ def neighbour(dist, cc):
         'stations': dict(_write(dist, cc, S.get('retrieved', ''), st),
                          note='Open data (OpenStreetMap and Open Charge Map), not checked one by one.'),
         'prices': {'checked': C.get('checked', ''), 'networks': nets},
-        'home': {'default': K['tariff'], 'checked': (C.get('electricity') or {}).get('checked', '') or C.get('checked', ''),
+        'home': {'valid_from': (C.get('electricity') or {}).get('valid_from', ''),   # shown while prices of the next year are announced
+                 'default': K['tariff'], 'checked': (C.get('electricity') or {}).get('checked', '') or C.get('checked', ''),
                  'tariffs': [{'id': t['id'], 'name': t['name'], 'per_kwh': t['allin']} for t in P['tariffs']],
                  'note': 'Price per kWh with every fee and VAT, as on the page about charging at home.'},
         'public': {'default': 'default', 'checked': C.get('checked', ''),

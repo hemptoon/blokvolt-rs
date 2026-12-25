@@ -126,19 +126,19 @@
   {
    "what": "Households, up to 700 kWh a month",
    "price": "8.5 lek/kWh without VAT (10.2 with 20% VAT)",
-   "note": "ERE decision no. 322 of 15.12.2025, valid 1 January–31 December 2026. One price per block, with no day/night difference and no fixed monthly charge in the table. The ERE table does not mention VAT; media reports (Panorama, 01.02.2025) say these prices exclude VAT and 20% is added.",
-   "source": "https://www.ere.gov.al/media/files/2025/12/24/Tarifat_dhe_%C3%87mimet_e_energjis%C3%AB_Elektrike_dhe_Gazit_natyror_p%C3%ABr_VITIN_2026.pdf",
-   "source_title": "ERE – electricity and gas tariffs 2026",
-   "source_date": "24.12.2025",
+   "note": "ERE decision no. 322 of 15.12.2025, kept in force provisionally from 1 January to 31 December 2027 by decision no. 371 of 07.12.2026. The universal supplier may apply for new prices by 31.01.2027; if it does not, ERE will assess the need itself by 31.03.2027. One price per block, with no day/night difference and no fixed monthly charge in the table. The ERE table does not mention VAT; media reports (Panorama, 01.02.2025) say these prices exclude VAT and 20% is added.",
+   "source": "https://www.ere.gov.al/images/files/2026/12/14/Vendim_Nr_371_2026.pdf",
+   "source_title": "ERE – decision no. 371 of 07.12.2026 (2026 household prices stay in force in 2027)",
+   "source_date": "07.12.2026; checked 25.12.2026",
    "confidence": "high"
   },
   {
    "what": "Households, above 700 kWh a month",
    "price": "9.5 lek/kWh without VAT (11.4 with VAT) for the whole month's consumption",
    "note": "From 701 kWh the higher price applies to the whole month, not only to the kWh above the threshold. Example (calculated, VAT included): a household using 550 kWh adds 200 kWh of charging and its bill rises from 5,610 to 8,550 lek, which works out at 14.7 lek per EV kWh.",
-   "source": "https://www.ere.gov.al/media/files/2025/12/24/Tarifat_dhe_%C3%87mimet_e_energjis%C3%AB_Elektrike_dhe_Gazit_natyror_p%C3%ABr_VITIN_2026.pdf",
-   "source_title": "ERE – electricity and gas tariffs 2026",
-   "source_date": "24.12.2025",
+   "source": "https://www.ere.gov.al/images/files/2026/12/14/Vendim_Nr_371_2026.pdf",
+   "source_title": "ERE – decision no. 371 of 07.12.2026 (2026 household prices stay in force in 2027)",
+   "source_date": "07.12.2026; checked 25.12.2026",
    "confidence": "high"
   },
   {

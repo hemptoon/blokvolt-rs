@@ -639,6 +639,20 @@ Refresh: prices, tariffs, fuel and subsidies monthly (edit `country.json` and `r
 honest, then set `checked`/`checked_iso` of the section and of `site.json`); the map data monthly by itself (3.23).
 After any change: build, look at the changed pages at 1440 and 390 px, then commit here.
 
+**Household electricity prices of the neighbours — every December, for 1 January** (first done 25.12.2026). Pages with key
+`electricity`; data in `country.json` → `power` (tariffs, parts, example) and `electricity` (`checked`, `next_check`,
+`valid_from`, `prev` = the prices until the day before, shown next to the new ones); the same figures in
+`research/<CODE>.json` → `electricity` for the English pages, and in the MCP data (`scripts/mcp_data.py`), so the commit
+must deploy blokvolt.rs too: no `[skip deploy]`. Primary sources, opened in the browser (their sites refuse scripts):
+- MK: erc.org.mk, decisions of the last ten days of December: EVN Home (energy by block), Elektrodistribucija (LV2) and
+  MEPSO (transmission); all-in = (energy + distribution + transmission) × 1.18. Control: the change in % the regulator
+  announces must come out of our numbers to the second decimal. The first decision can be replaced within days (2026: a new one on 25.12.).
+- ME: epcg.com/cijene (the tables are pictures), network prices against REGAGEN's CEDIS decision; control: EPCG's sample
+  bill for 500 kWh. The renewables fee is not charged on the first 300 kWh a month.
+- BA: the fee for renewables in the Federation (Službene novine FBiH, mid-December); EPBiH's calculator, ephzhb.ba, reers.ba
+  (RS prices change in February), derk.ba (Brčko, February).
+- AL: ere.gov.al → Vendimet → the year: the board's decision on the prices of the universal supplier.
+
 **Publish — automatic since 27.10.2026 (owner's decision 26.10.2026: "да" to automatic publishing of blokvolt.com).**
 The workflow `.github/workflows/deploy.yml` of `hemptoon/blokvolt-com` runs every hour (minute 23) and by hand (Actions
 → Build and deploy → Run workflow, "force" to rebuild without a change). When `main` or `region-data` of this repository

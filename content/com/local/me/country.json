@@ -148,107 +148,121 @@
  ],
  "power": {
   "vat": 21,
-  "note": "Cijene su iz cjenovnika EPCG-a za domaćinstva od 01.01.2026. (osnovni model): aktivna energija, angažovanje mrežnog kapaciteta, gubici u mreži i naknada za obnovljive izvore, uz PDV 21 %. Fiksna mjesečna naknada za priključnu snagu nije uračunata.",
+  "note": "Cijene su iz cjenovnika EPCG-a za domaćinstva od 01.01.2027. (osnovni model): aktivna energija, angažovanje mrežnog kapaciteta, gubici u mreži i naknada za obnovljive izvore, uz PDV 21 %. Naknada za obnovljive izvore plaća se samo na potrošnju preko 300 kWh mjesečno, a iznos za 2027. još nije objavljen, pa je računat iznos za 2026. Fiksna mjesečna naknada za priključnu snagu nije uračunata.",
   "nt_hours": "Niža tarifa: od 23 do 7 h, a na novim multifunkcionalnim brojilima i nedjeljom cijeli dan; starija dvotarifna brojila s uklopnim satom po ljetnjem računanju vremena računaju je od 0 do 8 h (REGAGEN, metodologija iz jula 2026.).",
   "tariffs": [
    {
     "id": "nt",
     "name": "Dvotarifno, niža tarifa (noć)",
-    "allin": 0.07271616,
-    "parts": "energija 2,6212 + mreža 2,9154 + OIE 0,4730 c€, + PDV 21 %"
+    "allin": 0.07286015,
+    "parts": "energija 3,0156 + mreža 2,5329 + OIE 0,4730 c€, + PDV 21 %"
    },
    {
     "id": "vt",
     "name": "Dvotarifno, viša tarifa (dan)",
-    "allin": 0.13970902,
-    "parts": "energija 5,2424 + mreža 5,8308 + OIE 0,4730 c€, + PDV 21 %"
+    "allin": 0.13999579,
+    "parts": "energija 6,0312 + mreža 5,0657 + OIE 0,4730 c€, + PDV 21 %"
    },
    {
     "id": "jt",
     "name": "Jednotarifno brojilo",
-    "allin": 0.11522709,
-    "parts": "energija 4,2686 + mreža 4,7813 + OIE 0,4730 c€, + PDV 21 %"
+    "allin": 0.11555258,
+    "parts": "energija 4,9100 + mreža 4,1668 + OIE 0,4730 c€, + PDV 21 %"
    }
   ],
   "sources": [
    {
-    "label": "EPCG — cijene za domaćinstva od 01.01.2026. (aktivna energija po modelima, mrežne usluge i naknade)",
+    "label": "EPCG — cijene za domaćinstva od 01.01.2027. (objavljeno 15.12.2026.) (aktivna energija po modelima, mrežne usluge i naknade)",
     "url": "https://epcg.com/cijene",
-    "date": "provjereno 28.10.2026."
+    "date": "provjereno 25.12.2026."
    },
    {
-    "label": "REGAGEN — privremene cijene za korišćenje distributivnog sistema 2026. (CEDIS)",
-    "url": "https://regagen.co.me/wp-content/uploads/2025/11/2025.11.21_CEDIS_Privremene-cijene-2026.pdf",
-    "date": "21.11.2025."
+    "label": "REGAGEN — cijene za korišćenje distributivnog sistema 2027–2029. (CEDIS, odluka 26/2902-22): angažovani kapacitet, gubici, fiksna naknada",
+    "url": "https://regagen.co.me/wp-content/uploads/2026/12/2026.11.30_CEDIS_RDP_-Odluka.pdf",
+    "date": "30.11.2026."
    },
    {
     "label": "REGAGEN — metodologija za distributivni sistem (Sl. list CG 97/26), čl. 27: sati niže tarife",
     "url": "https://regagen.co.me/wp-content/uploads/2026/07/2026.07.16_Metodologije-RDP_ODS_Final.pdf",
     "date": "06.07.2026."
+   },
+   {
+    "label": "Uredba o naknadi za podsticanje obnovljivih izvora: domaćinstva ne plaćaju naknadu na prvih 300 kWh mjesečno (eKapija); isto pokazuje EPCG-ov primjer računa za 500 kWh",
+    "url": "https://www.ekapija.com/news/3252599/vlada-crne-gore-preispitace-subvencije-za-proizvodnju-struje-iz-obnovljivih-izvora-energije",
+    "date": "april 2021."
    }
   ]
  },
  "electricity": {
-  "checked": "28.10.2026.",
-  "checked_iso": "2026-10-28",
-  "next_check": "20.12.2026.",
-  "computed": "Cijena kWh s PDV-om = (aktivna energija + angažovanje mrežnog kapaciteta + gubici u mreži + naknada za podsticanje OIE) × 1,21, sve iz cjenovnika EPCG-a od 01.01.2026. (c€/kWh): noću 2,6212 + 1,9589 + 0,9565 + 0,4730, danju 5,2424 + 3,9178 + 1,9130 + 0,4730, jednotarifno 4,2686 + 3,2126 + 1,5687 + 0,4730; plavi model VT150/NT150 i VT+/NT+, zeleni model + 0,2000. Gubici u prenosnom sistemu (REGAGEN, CGES: 0,2124 c€ noću, 0,4247 c€ danju) nisu uračunati jer ih cjenovnik EPCG-a za domaćinstva ne navodi. Vrijednosti nisu zaokružene.",
+  "checked": "25.12.2026.",
+  "checked_iso": "2026-12-25",
+  "next_check": "31.01.2027.",
+  "valid_from": "01.01.2027.",
+  "prev": {
+   "until": "31.12.2026.",
+   "nt": 0.07271616,
+   "vt": 0.13970902,
+   "jt": 0.11522709
+  },
+  "oie": 0.473,
+  "oie_free_kwh": 300,
+  "computed": "Cijena kWh s PDV-om = (aktivna energija + angažovanje mrežnog kapaciteta + gubici u mreži + naknada za podsticanje OIE) × 1,21, sve iz cjenovnika EPCG-a od 01.01.2027. (c€/kWh): noću 3,0156 + 1,7267 + 0,8062 + 0,4730, danju 6,0312 + 3,4534 + 1,6123 + 0,4730, jednotarifno 4,9100 + 2,8402 + 1,3266 + 0,4730; plavi model VT150/NT150 (5,5720/2,7860, JT do 300 kWh 4,5395) i VT+/NT+ (6,3120/3,1560, JT 5,1210), zeleni model + 0,2000. Naknada za OIE: iznos za 2026. (za 2027. još nije objavljen), plaća se na potrošnju preko 300 kWh mjesečno. Kontrola: EPCG-ov primjer 500 kWh (350 VT + 150 NT, 8–16 kW) daje 25,63 € energije i 22,69 € mreže. Gubici u prenosnom sistemu (REGAGEN, CGES 2027: 0,0664 c€ noću, 0,1328 c€ danju) nisu uračunati jer ih cjenovnik EPCG-a za domaćinstva ne navodi. prev: cijene osnovnog modela do 31.12.2026. Vrijednosti nisu zaokružene.",
   "rows": [
    {
     "id": "osnovni",
     "name": "Osnovni model",
     "range": "",
-    "nt": 0.07271616,
-    "vt": 0.13970902,
-    "jt": 0.11522709
+    "nt": 0.07286015,
+    "vt": 0.13999579,
+    "jt": 0.11555258
    },
    {
     "id": "plavi150",
     "name": "Plavi model, prvih 150 kWh u tarifi",
     "range": "jednotarifno: do 300 kWh",
-    "nt": 0.07030221,
-    "vt": 0.13488112,
-    "jt": 0.11132968
+    "nt": 0.07008199,
+    "vt": 0.13443947,
+    "jt": 0.11106953
    },
    {
     "id": "plavi_plus",
     "name": "Plavi model, preko toga",
     "range": "",
-    "nt": 0.07448034,
-    "vt": 0.14323738,
-    "jt": 0.11794475
+    "nt": 0.07455899,
+    "vt": 0.14339347,
+    "jt": 0.11810568
    },
    {
     "id": "zeleni",
     "name": "Zeleni model, 100 % iz obnovljivih izvora",
     "range": "",
-    "nt": 0.07513616,
-    "vt": 0.14212902,
-    "jt": 0.11764709
+    "nt": 0.07528015,
+    "vt": 0.14241579,
+    "jt": 0.11797258
    }
   ],
   "energy": {
-   "osnovni_nt": 2.6212,
-   "osnovni_vt": 5.2424,
-   "crveni": 4.4932
+   "osnovni_nt": 3.0156,
+   "osnovni_vt": 6.0312,
+   "crveni": 5.121
   },
   "fixed": [
    [
     8,
-    0.6916
+    0.5817
    ],
    [
     16,
-    1.3832
+    1.1633
    ],
    [
     34.5,
-    2.9824
+    2.5085
    ]
   ],
   "cges": {
-   "nt": 0.2124,
-   "vt": 0.4247
+   "nt": 0.0664,
+   "vt": 0.1328
   },
   "hours": [
    [
@@ -262,24 +276,29 @@
   ],
   "sources": [
    {
-    "label": "EPCG — cijene za domaćinstva od 01.01.2026.: aktivna energija po modelima (1.1) i mrežne usluge i naknade (1.2)",
+    "label": "EPCG — cijene za domaćinstva od 01.01.2027. (objavljeno 15.12.2026.): aktivna energija po modelima (1.1) i mrežne usluge i naknade (1.2)",
     "url": "https://epcg.com/cijene",
-    "date": "provjereno 28.10.2026."
+    "date": "provjereno 25.12.2026."
    },
    {
-    "label": "REGAGEN — privremene cijene za korišćenje distributivnog sistema 2026. (CEDIS): angažovani kapacitet, gubici, fiksna naknada",
-    "url": "https://regagen.co.me/wp-content/uploads/2025/11/2025.11.21_CEDIS_Privremene-cijene-2026.pdf",
-    "date": "21.11.2025."
+    "label": "REGAGEN — cijene za korišćenje distributivnog sistema 2027–2029. (CEDIS, odluka 26/2902-22): angažovani kapacitet, gubici, fiksna naknada",
+    "url": "https://regagen.co.me/wp-content/uploads/2026/12/2026.11.30_CEDIS_RDP_-Odluka.pdf",
+    "date": "30.11.2026."
    },
    {
-    "label": "REGAGEN — privremene cijene za korišćenje prenosnog sistema 2026. (CGES): gubici u prenosnom sistemu",
-    "url": "https://regagen.co.me/wp-content/uploads/2025/11/2025.11.21_CGES_Privremene-cijene-2026.pdf",
-    "date": "21.11.2025."
+    "label": "REGAGEN — cijene za korišćenje prenosnog sistema 2027–2029. (CGES): gubici u prenosnom sistemu",
+    "url": "https://regagen.co.me/wp-content/uploads/2026/12/2026.11.30_Odluka-CGES_RDP-2027-2029_Final-usvojen.pdf",
+    "date": "30.11.2026."
    },
    {
     "label": "REGAGEN — metodologija za distributivni sistem (Sl. list CG 97/26), čl. 27: viša i niža dnevna tarifa",
     "url": "https://regagen.co.me/wp-content/uploads/2026/07/2026.07.16_Metodologije-RDP_ODS_Final.pdf",
     "date": "06.07.2026."
+   },
+   {
+    "label": "Uredba o naknadi za podsticanje obnovljivih izvora: domaćinstva ne plaćaju naknadu na prvih 300 kWh mjesečno (eKapija); isto pokazuje EPCG-ov primjer računa za 500 kWh",
+    "url": "https://www.ekapija.com/news/3252599/vlada-crne-gore-preispitace-subvencije-za-proizvodnju-struje-iz-obnovljivih-izvora-energije",
+    "date": "april 2021."
    }
   ]
  },

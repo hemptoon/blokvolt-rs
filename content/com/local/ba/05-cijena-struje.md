@@ -5,14 +5,14 @@ order: 5
 nav: Cijena struje
 icon: bolt
 priority: 0.85
-title: Cijena struje u BiH 2026. – kWh kod EPBiH, ERS i EP HZ HB | BlokVolt
+title: Cijena struje u BiH 2027. – kWh kod EPBiH, ERS i EP HZ HB | BlokVolt
 description: Kilovat-sat s PDV-om noću od 0,094 KM (Elektroprivreda RS) i 0,12 KM (EPBiH), danju oko dva puta više. Sati jeftinije struje, blokovi, zone i punjenje auta.
 kicker: Struja za domaćinstva
-h1: Cijena struje u BiH 2026. za domaćinstva
+h1: Cijena struje u BiH 2027. za domaćinstva
 lead: Koliko kilovat-sat struje plaća domaćinstvo kod EPBiH, Elektroprivrede RS, EP HZ HB i u Brčko distriktu — noću i danju, s naknadama i PDV-om — i od koliko sati je struja jeftinija.
 card: Kilovat-sat noću i danju kod EPBiH, ERS-a, EP HZ HB i u Brčkom, sati jeftinije struje i punjenje auta.
-checked: 29.10.2026.
-checked_iso: 2026-10-29
+checked: 25.12.2026.
+checked_iso: 2026-12-25
 related: home, prices, map
 ---
 {% set E = C.electricity %}
@@ -37,8 +37,10 @@ related: home, prices, map
 | {{ r.name }}{% if r.range %} ({{ r.range }}){% endif %} | **{{ num(r.nt, 3) }}** | {{ num(r.vt, 3) }} |
 {% endfor %}
 
-Cijene su u KM po kWh, s PDV-om 17 %, a kod EPBiH i EP HZ HB i s naknadom za obnovljive izvore ({{ num(C.power.oie, 6) }} KM/kWh u 2026.). Cijene noću i danju važe uz dvotarifno brojilo.
+Cijene su u KM po kWh, s PDV-om 17 %, a kod EPBiH i EP HZ HB i s naknadom za obnovljive izvore ({{ num(C.power.oie, 6) }} KM/kWh od 01.01.2027.). Cijene noću i danju važe uz dvotarifno brojilo.
 
+- **Šta se mijenja od 1. januara 2027.** U Federaciji BiH raste samo naknada za obnovljive izvore: sa {{ num(E.oie_prev, 6) }} na {{ num(C.power.oie, 6) }} KM/kWh bez PDV-a, što je na 100 kWh oko {{ num((C.power.oie - E.oie_prev) * 1.17 * 100, 2) }} KM više. Cijene snabdjevača do {{ E.checked }} nisu promijenjene.
+- **Najavljeno poskupljenje.** EPBiH u planu poslovanja predviđa više cijene za domaćinstva od 01.04.2027, u prosjeku za oko 8 %. Za to je potrebna saglasnost FERK-a, koja još nije data.
 - **Blokovi kod EPBiH.** Prvih 350 kWh mjesečno plaća se po zelenom bloku, od 351 do 1.000 kWh po plavom, a svaki kWh preko 1.000 po crvenom. Cijene važe od 01.09.2025.
 - **Zone kod Elektroprivrede RS.** Prvih 500 kWh mjesečno ide u bijelu zonu, sljedećih 1.000 kWh u plavu, a ostatak u crvenu. Cijene važe od 01.02.2026.
 - **EP HZ HB** ima višu i nižu sezonu, s cijenama od 01.01.2020. Koji mjeseci pripadaju kojoj sezoni, cjenovnik ne navodi (nije potvrđeno).
@@ -91,7 +93,7 @@ Tih 224 kWh dodaje se potrošnji domaćinstva i može ga prebaciti u skuplji blo
 <details markdown="1"><summary>Kako je računato</summary>
 
 - **EPBiH:** cijena snabdijevanja i mrežarina iz kalkulatora EPBiH (cjenovnik od 01.09.2025.) + naknada za obnovljive izvore {{ num(C.power.oie, 6) }} KM/kWh, sve × 1,17 (PDV). Plavi blok noću: (0,0586 + 0,0426 + {{ num(C.power.oie, 6) }}) × 1,17 = {{ num(ep.nt, 4) }} KM.
-- **Elektroprivreda RS:** energija + mrežarina iz odluke RERS-a (primjena od 01.02.2026.) × 1,17. Bijela zona noću: (0,0406 + 0,0397) × 1,17 = {{ num(ers.nt, 4) }} KM. Naknada za obnovljive izvore u Republici Srpskoj nije uračunata, jer iznos za 2026. nije potvrđen.
+- **Elektroprivreda RS:** energija + mrežarina iz odluke RERS-a (primjena od 01.02.2026.) × 1,17. Bijela zona noću: (0,0406 + 0,0397) × 1,17 = {{ num(ers.nt, 4) }} KM. Naknada za obnovljive izvore u Republici Srpskoj nije uračunata, jer iznos nije potvrđen.
 - **EP HZ HB:** tarifa iz cjenovnika (od 01.01.2020.) + naknada za obnovljive izvore, × 1,17.
 - **Brčko distrikt:** snabdijevanje + distribucija iz odluka DERK-a (od 01.02.2026.) × 1,17; naknada za obnovljive izvore nije uračunata (nije potvrđeno da li se plaća).
 - **Fiksne mjesečne stavke** (mjerno mjesto, obračunska snaga kod ERS-a, EP HZ HB i u Brčkom) plaćaju se i bez auta, pa nisu u cijeni kWh.
@@ -102,9 +104,16 @@ Tih 224 kWh dodaje se potrošnji domaćinstva i može ga prebaciti u skuplji blo
 ## Česta pitanja
 
 <details markdown="1">
-<summary>Koliko košta kilovat struje u BiH 2026.?</summary>
+<summary>Koliko košta kilovat struje u BiH 2027.?</summary>
 
 S PDV-om: kod EPBiH (plavi blok) {{ money(ep.nt, 3) }} noću i {{ money(ep.vt, 3) }} danju, kod Elektroprivrede RS (bijela zona) {{ money(ers.nt, 3) }} i {{ money(ers.vt, 3) }}, kod EP HZ HB (viša sezona) {{ money(hz.nt, 3) }} i {{ money(hz.vt, 3) }}, a u Brčko distriktu {{ money(br.nt, 3) }} i {{ money(br.vt, 3) }}.
+
+</details>
+
+<details markdown="1">
+<summary>Da li struja u BiH poskupljuje u 2027.?</summary>
+
+Od 1. januara 2027. u Federaciji BiH raste naknada za obnovljive izvore, za oko {{ num((C.power.oie - E.oie_prev) * 1.17 * 100, 2) }} KM na 100 kWh. EPBiH planira više cijene za domaćinstva od 1. aprila 2027, u prosjeku za oko 8 %, ali FERK o tome još nije odlučio. Za Elektroprivredu RS i Brčko distrikt nova odluka do {{ E.checked }} nije pronađena.
 
 </details>
 

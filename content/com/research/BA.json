@@ -392,19 +392,19 @@
   {
    "what": "Federation of BiH – Elektroprivreda BiH (EPBiH) households, single-rate meter, from 01.09.2025",
    "price": "0.1590 KM/kWh (green block, the first 350 kWh a month); 0.1620 KM/kWh (blue, 351–1,000 kWh); 0.1650 KM/kWh (red, every kWh over 1,000)",
-   "note": "Supply price plus network charge from EPBiH's own bill calculator (price list from 01.09.2025, the only one it offered on 28.10.2026): 0.0908 / 0.0938 / 0.0968 + 0.0682 KM/kWh. Excl. the renewable-energy fee (0.003524 KM/kWh in 2026) and 17% VAT; with both, 0.190 / 0.194 / 0.197 KM/kWh. The blocks are steps of the month's consumption (FERK decision, Sl. novine FBiH 57/25). Euronews BiH (20.10.2025) gives the same figures.",
+   "note": "Supply price plus network charge from EPBiH's own bill calculator (price list from 01.09.2025, the only one it offered on 25.12.2026): 0.0908 / 0.0938 / 0.0968 + 0.0682 KM/kWh. Excl. the renewable-energy fee (0.003873 KM/kWh from 01.01.2027) and 17% VAT; with both, 0.191 / 0.194 / 0.198 KM/kWh. EPBiH's business plan foresees higher household prices from 01.04.2027 (about 8% on average); they need the consent of the regulator FERK. The blocks are steps of the month's consumption (FERK decision, Sl. novine FBiH 57/25). Euronews BiH (20.10.2025) gives the same figures.",
    "source": "https://mojaenergija.epbih.ba/javno-snabdijevanje/cijene-elektricne-energije/kalkulator/",
    "source_title": "EPBiH – Kalkulator (cjenovnik od 01.09.2025.)",
-   "source_date": "price list from 01.09.2025; checked 28.10.2026",
+   "source_date": "price list from 01.09.2025; checked 25.12.2026",
    "confidence": "high"
   },
   {
    "what": "Federation of BiH – EPBiH households, two-rate meter (day/night), from 01.09.2025",
    "price": "Higher tariff 0.1988 / 0.2025 / 0.2063 KM/kWh; lower tariff 0.0994 / 0.1012 / 0.1031 KM/kWh (green / blue / red block)",
-   "note": "Supply price plus network charge from EPBiH's bill calculator: higher tariff 0.1135 / 0.1172 / 0.1210 + 0.0853, lower tariff 0.0568 / 0.0586 / 0.0605 + 0.0426 KM/kWh. Excl. the renewable-energy fee and VAT; with both, the blue-block lower tariff is 0.1225 KM/kWh (≈ €0.063) and the higher tariff 0.2410 KM/kWh. Euronews BiH (20.10.2025) gives the same figures.",
+   "note": "Supply price plus network charge from EPBiH's bill calculator: higher tariff 0.1135 / 0.1172 / 0.1210 + 0.0853, lower tariff 0.0568 / 0.0586 / 0.0605 + 0.0426 KM/kWh. Excl. the renewable-energy fee and VAT; with both, the blue-block lower tariff is 0.1229 KM/kWh (≈ €0.063) and the higher tariff 0.2415 KM/kWh. Euronews BiH (20.10.2025) gives the same figures.",
    "source": "https://mojaenergija.epbih.ba/javno-snabdijevanje/cijene-elektricne-energije/kalkulator/",
    "source_title": "EPBiH – Kalkulator (cjenovnik od 01.09.2025.)",
-   "source_date": "price list from 01.09.2025; checked 28.10.2026",
+   "source_date": "price list from 01.09.2025; checked 25.12.2026",
    "confidence": "high"
   },
   {
@@ -422,7 +422,7 @@
    "note": "The table excludes the renewable-energy fee and VAT. 15.79 fening is about €0.081 per kWh. Seasons per Euronews (20.10.2025): winter 1 November–28 February, summer 1 March–31 October; Euronews gives the same per-kWh figures.",
    "source": "https://ephzhb.ba/en/kupci/kucanstva/",
    "source_title": "Elektroprivreda HZHB Mostar – Kućanstva",
-   "source_date": "no date on page (table 'from 01.01.2020'); checked 28.10.2026",
+   "source_date": "no date on page (table 'from 01.01.2020'); checked 25.12.2026",
    "confidence": "high"
   },
   {
@@ -462,12 +462,12 @@
    "confidence": "high"
   },
   {
-   "what": "Federation of BiH – renewable-energy fee (naknada za podsticanje OIEiEK), 2026",
-   "price": "0.003524 KM/kWh, excl. VAT",
-   "note": "Set by the FBiH Government on 30.12.2025 for 2026; paid on every kWh by final customers in the Federation (EPBiH and Elektroprivreda HZ HB bills). EPBiH's bill calculator still used 0.002896 KM/kWh on 28.10.2026.",
-   "source": "https://www.oieiek.ba/naknada-za-podsticanje/",
-   "source_title": "Operator za OIEiEK – Naknada za podsticanje",
-   "source_date": "30.12.2025; checked 28.10.2026",
+   "what": "Federation of BiH – renewable-energy fee (naknada za podsticanje OIEiEK), 2027",
+   "price": "0.003873 KM/kWh, excl. VAT, from 01.01.2027 (0.003524 in 2026)",
+   "note": "Set by the FBiH Government for 2027 (Službene novine FBiH 98/26, in force since 17.12.2026); paid on every kWh by final customers in the Federation (EPBiH and Elektroprivreda HZ HB bills).",
+   "source": "https://www.akta.ba/vijesti/bih/211256/od-2027-veca-naknada-za-obnovljive-izvore-u-fbih-koliko-ce-placati-gradani",
+   "source_title": "Od 2027. veća naknada za obnovljive izvore u FBiH – Akta.ba",
+   "source_date": "17.12.2026",
    "confidence": "high"
   },
   {

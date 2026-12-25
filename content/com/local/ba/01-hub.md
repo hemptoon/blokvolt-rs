@@ -17,7 +17,7 @@ card: Mapa punjača, cijene, kalkulator s tarifama EPBiH, ERS i EP HZ HB, potica
 
 ## Koliko košta 100 km
 
-Električni automobil troši oko 17 kWh na 100 km. Uz cijene objavljene do 27.10.2026.:
+Električni automobil troši oko 17 kWh na 100 km. Uz cijene struje od 01.01.2027. i cijene punjača objavljene do 27.10.2026.:
 
 | Gdje punite | Cijena kWh | 100 km |
 |---|---|---|

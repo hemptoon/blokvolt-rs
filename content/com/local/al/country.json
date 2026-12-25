@@ -269,7 +269,7 @@
     "src_label": "OSHEE, 11.11.2025"
   },
   "station_tariff": {
-    "text": "ERE ka një tarifë të veçantë për pikat dhe stacionet e karikimit me fuqi të instaluar mbi 11 kW: 22 lekë për kWh dhe 25,3 lekë në orar pik. Orari pik është 18:00–22:00 nga 1 nëntori deri më 31 mars dhe 19:00–23:00 nga 1 prilli deri më 31 tetor. Kjo është tarifa me të cilën operatori i stacionit blen energjinë nga furnizuesi universal, jo çmimi që paguan shoferi; nuk thuhet nëse përfshin TVSH. E vendosi fillimisht Vendimi nr. 255, 15.10.2025, nga 01.11.2025; për periudhën 1 janar – 31 dhjetor 2026 e miraton Vendimi nr. 322, 15.12.2025. Disa media e kanë paraqitur si çmimin e karikimit për shoferët.",
+    "text": "ERE ka një tarifë të veçantë për pikat dhe stacionet e karikimit me fuqi të instaluar mbi 11 kW: 22 lekë për kWh dhe 25,3 lekë në orar pik. Orari pik është 18:00–22:00 nga 1 nëntori deri më 31 mars dhe 19:00–23:00 nga 1 prilli deri më 31 tetor. Kjo është tarifa me të cilën operatori i stacionit blen energjinë nga furnizuesi universal, jo çmimi që paguan shoferi; nuk thuhet nëse përfshin TVSH. E vendosi fillimisht Vendimi nr. 255, 15.10.2025, nga 01.11.2025; për vitin 2026 e miratoi Vendimi nr. 322, 15.12.2025, dhe Vendimi nr. 371, 07.12.2026, i la në fuqi përkohësisht çmimet e atij vendimi edhe për vitin 2027. Disa media e kanë paraqitur si çmimin e karikimit për shoferët.",
     "src": "https://www.ere.gov.al/media/files/2025/11/13/Tarifat_dhe_%C3%87mimet_e_energjis%C3%AB_Elektrike_dhe_Gazit_natyror_p%C3%ABr_periudh%C3%ABn_1_Shkurt-31_Dhjetor_2025.pdf",
     "src_label": "ERE, tarifat 1 shkurt–31 dhjetor 2025"
   },
@@ -297,9 +297,9 @@
   ],
   "power": {
     "vat": 20,
-    "note": "Çmimet për familjet i miraton Enti Rregullator i Energjisë (ERE) për klientët e furnizuesit universal: Vendimi nr. 322, datë 15.12.2025, në fuqi nga 01.01.2026 deri më 31.12.2026. Tabela e ERE-së nuk e përmend TVSH-në; sipas medias, këto çmime janë pa TVSH dhe mbi to shtohet TVSH 20 %.",
+    "note": "Çmimet për familjet i miraton Enti Rregullator i Energjisë (ERE) për klientët e furnizuesit universal: Vendimi nr. 322, datë 15.12.2025, i lënë përkohësisht në fuqi edhe nga 01.01.2027 deri më 31.12.2027 me Vendimin nr. 371, datë 07.12.2026. Tabela e ERE-së nuk e përmend TVSH-në; sipas medias, këto çmime janë pa TVSH dhe mbi to shtohet TVSH 20 %.",
     "blocks": "Kur familja konsumon deri në 700 kWh në muaj, kilovat-ora kushton 8,5 lekë pa TVSH. Nga 701 kWh e lart, çmimi 9,5 lekë vlen për të gjithë konsumin e muajit, jo vetëm për kWh mbi prag.",
-    "nt_hours": "Familjet kanë një çmim të vetëm gjatë gjithë ditës: në tabelën e ERE-së për vitin 2026 orari pik vlen vetëm për klientët jofamiljarë.",
+    "nt_hours": "Familjet kanë një çmim të vetëm gjatë gjithë ditës: në tabelën e ERE-së orari pik vlen vetëm për klientët jofamiljarë.",
     "tariffs": [
       {
         "id": "deri700",
@@ -334,6 +334,7 @@
       "above": 2280
     },
     "sources": [
+   {"label": "ERE — Vendimi nr. 371, datë 07.12.2026: çmimet e Vendimit nr. 322 mbeten përkohësisht në fuqi nga 01.01.2027 deri më 31.12.2027", "url": "https://www.ere.gov.al/images/files/2026/12/14/Vendim_Nr_371_2026.pdf", "date": "07.12.2026"},
       {
         "label": "ERE — Tarifat dhe çmimet e energjisë elektrike dhe gazit natyror për vitin 2026 (Vendimi nr. 322, 15.12.2025)",
         "url": "https://www.ere.gov.al/media/files/2025/12/24/Tarifat_dhe_%C3%87mimet_e_energjis%C3%AB_Elektrike_dhe_Gazit_natyror_p%C3%ABr_VITIN_2026.pdf",
@@ -718,11 +719,13 @@
     ]
   },
   "electricity": {
-    "checked": "10.11.2026",
-    "checked_iso": "2026-11-10",
-    "next_check": "20.12.2026 (ERE miraton tarifat për vitin 2027 zakonisht në dhjetor)",
+    "checked": "25.12.2026",
+    "checked_iso": "2026-12-25",
+    "valid_from": "01.01.2027",
+    "next_check": "01.04.2027",
     "computed": "Faqja përdor power.tariffs: çmimi me TVSH = çmimi i ERE-së × 1,20. 100 kWh = allin × 100; 44 kWh nga matësi (40 kWh në bateri + 10 % humbje) = allin × 44; 100 km = 17 kWh × 1,1 = 18,7 kWh; 1.200 km në muaj = 224,4 kWh. Shembulli i pragut: power.example (550 kWh shtëpia + 200 kWh makina).",
     "sources": [
+   {"label": "ERE — Vendimi nr. 371, datë 07.12.2026: çmimet e Vendimit nr. 322 mbeten përkohësisht në fuqi nga 01.01.2027 deri më 31.12.2027", "url": "https://www.ere.gov.al/images/files/2026/12/14/Vendim_Nr_371_2026.pdf", "date": "07.12.2026"},
       {
         "label": "ERE — Tarifat dhe çmimet e energjisë elektrike për vitin 2026 (Vendimi nr. 322, 15.12.2025): familjarët 8,5 lekë/kWh deri në 700 kWh në muaj dhe 9,5 lekë/kWh mbi 700 kWh për gjithë konsumin",
         "url": "https://www.ere.gov.al/media/files/2025/12/24/Tarifat_dhe_%C3%87mimet_e_energjis%C3%AB_Elektrike_dhe_Gazit_natyror_p%C3%ABr_VITIN_2026.pdf",
