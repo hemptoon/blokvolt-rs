@@ -3,12 +3,12 @@
   "sr": {
     "hero": {"value": "17.990 €", "label": "najjeftiniji nov: Dacia Spring"},
     "brief": [
-      "Posle subvencije od 5.000 € Dacia Spring košta 12.990 €",
-      "85 modela 26 marki imaju javnu cenu, 18 je ispod 30.000 €",
+      "Prijem zahteva za subvenciju od 5.000 € za 2026. završen je 1. decembra",
+      "86 modela 26 marki imaju javnu cenu, 18 je ispod 30.000 €",
       "„Cena od“ je najniža cena uvoznika, po pravilu sa PDV-om, ponegde akcijska"
     ],
     "keys": [
-      {"value": "85", "label": "modela sa javnom cenom", "icon": "car"},
+      {"value": "86", "label": "modela sa javnom cenom", "icon": "car"},
       {"value": "18", "label": "modela ispod 30.000 €", "icon": "coins"}
     ],
     "bars": {
@@ -27,12 +27,12 @@
   "en": {
     "hero": {"value": "17.990 €", "label": "cheapest new car: Dacia Spring"},
     "brief": [
-      "After the 5.000 € subsidy the Dacia Spring costs 12.990 €",
-      "85 models from 26 brands have a public price, 18 cost under 30.000 €",
+      "Applications for the 5.000 € subsidy for 2026 closed on 1 December",
+      "86 models from 26 brands have a public price, 18 cost under 30.000 €",
       "“Price from” is the importer's lowest price, as a rule incl. VAT, some promotional"
     ],
     "keys": [
-      {"value": "85", "label": "models with a public price", "icon": "car"},
+      {"value": "86", "label": "models with a public price", "icon": "car"},
       {"value": "18", "label": "models under 30.000 €", "icon": "coins"}
     ],
     "bars": {
@@ -51,12 +51,12 @@
   "ru": {
     "hero": {"value": "17.990 €", "label": "самый дешёвый новый: Dacia Spring"},
     "brief": [
-      "После субсидии 5.000 € Dacia Spring стоит 12.990 €",
-      "Публичная цена есть у 85 моделей 26 марок, 18 — дешевле 30.000 €",
+      "Приём заявок на субсидию 5.000 € за 2026 год завершён 1 декабря",
+      "Публичная цена есть у 86 моделей 26 марок, 18 — дешевле 30.000 €",
       "«Цена от» — самая низкая цена импортёра, как правило с НДС, местами акционная"
     ],
     "keys": [
-      {"value": "85", "label": "моделей с публичной ценой", "icon": "car"},
+      {"value": "86", "label": "моделей с публичной ценой", "icon": "car"},
       {"value": "18", "label": "моделей дешевле 30.000 €", "icon": "coins"}
     ],
     "bars": {

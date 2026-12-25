@@ -2,6 +2,9 @@
   "checked": "05.12.2026",
   "next_check": "05.02.2027",
   "subsidy_eur": 5000,
+  "subsidy_open": false,
+  "subsidy_closed": "prijem zahteva za 2026. završen je 1. decembra",
+  "subsidy_open_note": "false = no call for applications is open (2026 decree: applications until 01.12.2026, Art. 9; no 2027 decree yet): the price after the subsidy is not shown anywhere (price table, brand cards, model pages, FAQ, meta descriptions) and the pages say the 2026 call is closed. Set true again with subsidy_eur when a new decree opens applications (RUNBOOK 3.32).",
   "method_note": "Od 24.10.2026: kad uvoznik ne objavljuje cenu, uzima se cena sa sajta ovlašćenog prodavca (source_type 'official_retailer': Volvo Car centar Beograd, AK Kompresor za Leapmotor T03); cene iz medija (source_type 'media': GAC, Leapmotor B10/C10) nisu u tabeli cena. Cene preuzete isključivo sa zvaničnih sajtova/cenovnika uvoznika (osim Leapmotor — mediji). Dodatna polja po modelu: 'price_includes_subsidy' (true = objavljena cena je već umanjena za državnu subvenciju 5.000 €; false = subvencija izričito nije uračunata; null = nije navedeno) i 'note'. PDF-ovi blokirani robots.txt nisu zaobilaženi. WebSearch budžet sesije iscrpljen tokom rada — brendovi 25+ provereni samo direktnim pristupom domenima.",
   "brands": [
     {
@@ -173,6 +176,23 @@
           "url": "https://www.skoda-auto.rs/_doc/3b82805a-776e-4f2e-a46f-6f363bf51cb6",
           "seen": "05.12.2026",
           "note": "Cenovnik 'Novi Enyaq Coupé MY2027' (novi dokument na stranici cenovnika 05.12.2026), datum važenja nije naveden; 85 55.200 €; 85x 58.900 €. Do 05.12.2026: 49.800 €."
+        },
+        {
+          "model": "Peaq",
+          "version": "60 Sportline (63 kWh, 150 kW)",
+          "battery_kwh": 63,
+          "range_wltp_km": null,
+          "price_regular": 54500,
+          "price_promo": null,
+          "currency": "EUR",
+          "vat": "sa PDV",
+          "subsidy_note": "nije navedeno",
+          "price_includes_subsidy": null,
+          "promo_note": "",
+          "source_type": "pricelist_pdf",
+          "url": "https://www.skoda-auto.rs/_doc/c2e41919-ee40-4559-99a2-3b6f3dbd8e74",
+          "seen": "11.12.2026",
+          "note": "Cenovnik 'Peaq MY2027' (Sportline), datum važenja nije naveden; 90 (91 kWh, 210 kW) 61.500 €; 90x 4x4 (91 kWh, 220 kW) 64.000 €; metalik boja +753 €. 'U cenu vozila je uračunata carina, carinske dažbine, svi zavisni troškovi i PDV'. WLTP domet u cenovniku nije naveden."
         }
       ],
       "notes": "skoda.rs se ne razrešava (DNS) — zvanični sajt je skoda-auto.rs. Lista cenovnika: https://www.skoda-auto.rs/kontakti/cenovnik (posebni cenovnici i za Elroq/Enyaq Sportline i RS). Plaćanje u dinarskoj protivvrednosti; subvencija se ne pominje."
@@ -2738,5 +2758,5 @@
       "date": "18.03.2026"
     }
   ],
-  "updated": "05.12.2026"
+  "updated": "11.12.2026"
 }

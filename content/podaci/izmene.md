@@ -14,7 +14,8 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ## 25. decembar 2026
 
 - [Cene javnog punjenja](/javno-punjenje/): cene mreže Charge&GO ponovo proverene na svim priključcima. OMV Ada Ciganlija poskupela je sa 33,33 na 58,33 RSD/min, a punjači Forma Ideale u Mladenovcu pojeftinili sa 114,17 na 101,67 RSD/min. Na mapi su i novi punjači mreže: OMV Kikinda (DC 60 kW, 58,33 RSD/min), OMV Gornji Milanovac (DC 120 kW, 101,67 RSD/min) i Spa centar Protić u Šapcu (AC 22 kW). Zbog ovih promena je ispravljena računica na stranicama [Kako platiti manje](/javno-punjenje/kako-jeftinije-puniti/) i [Plug-in hibrid na javnom punjaču](/javno-punjenje/plug-in-hibrid-na-javnom-punjacu/).
-- [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): proradio je punjač na naplatnoj stanici Prilipac (A2, smer Preljina–Požega, DC 120 kW, za sada do 60 kW). Radi 28 od 37 punjača, 5 trenutno ne radi, a 4 se priključuju.
+- [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): proradio je punjač na naplatnoj stanici Prilipac (A2, smer Preljina–Požega, DC 120 kW, za sada do 60 kW). Radi 28 od 37 punjača, 5 trenutno ne radi, a 4 se priključuju. Prilipac je dodat i u vodič [Beograd–Zlatibor i Kopaonik](/javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/).
+- [Cene električnih automobila](/podaci/cene-elektricnih-automobila/): dodata je [Škoda Peaq](/elektricni-automobili/skoda/peaq/) po cenovniku uvoznika, od 54.500 € sa PDV-om. Pošto je prijem zahteva za subvenciju za 2026. završen 1. decembra, cena posle subvencije više se ne prikazuje ni u tabeli ni na stranicama marki i modela.
 - [Punjenje u regionu](/javno-punjenje/region/) i [Tranzit: Mađarska, Rumunija, Bugarska](/javno-punjenje/tranzit-madjarska-rumunija-bugarska/): dodate cene mreže ELEN u Hrvatskoj za plaćanje karticom bez naloga (od 30. novembra 2026), cene MOL Plugee i Mobiliti u Mađarskoj preuzete su sa sajtova operatora, a za Crnu Goru je dodat spisak stanica Jugopetrola sa punjačem.
 - [Putarina i parking](/podaci/putarina-i-parking/): dodata opšta cena garaže „Obilićev venac“, 150 RSD po započetom satu.
 
@@ -97,13 +98,10 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 - Subvencije u susednim zemljama na blokvolt.com: u [Hrvatskoj](https://blokvolt.com/hr/poticaji/) je poziv za građane otvoren 5. novembra i posle tri sata privremeno zatvoren, posle 17.759 prijava; u Federaciji [BiH](https://blokvolt.com/ba/poticaji/) je poziv JP EV 2026 1. decembra ponovo privremeno zatvoren, a u [Sloveniji](https://blokvolt.com/si/subvencije/) je Borzenov poziv za vozila zaključen 5. novembra.
 - Cene goriva u kalkulatorima na blokvolt.com osvežene su po odlukama od 19. novembra do 2. decembra (Hrvatska, Slovenija, Crna Gora, Severna Makedonija, Albanija, Kosovo).
 - [Subvencije 2026](/podaci/subvencije-2026/): prijem zahteva po uredbi za 2026. završen je 1. decembra, a uredba za 2027. do 4. decembra nije objavljena. Ispravljeno je i po kom kursu se subvencija preračunava u dinare: po srednjem kursu NBS na dan uplate kupoprodajne cene, a ne na dan isplate.
-- [Subvencije 2026](/podaci/subvencije-2026/): prijem zahteva po uredbi za 2026. završen je 1. decembra, a uredba za 2027. do 4. decembra nije objavljena. Ispravljeno je i po kom kursu se subvencija preračunava u dinare: po srednjem kursu NBS na dan uplate kupoprodajne cene, a ne na dan isplate.
-- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 4. decembra — evrodizel 233 RSD, benzin BMB 95 198 RSD (nedelju ranije 233 i 201 RSD).
 
 ## 4. decembar 2026
 
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 4. decembra — evrodizel 233 RSD, benzin BMB 95 198 RSD (nedelju ranije 233 i 201 RSD).
-- Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
 - Novi vodič [Kako planirati put električnim autom](/javno-punjenje/kako-planirati-put-elektricnim-autom/): ABRP, Google Maps i planer u autu, predgrevanje baterije pred brzi punjač i koliko rezerve ostaviti do sledećeg punjača.
 
 ## 3. decembar 2026

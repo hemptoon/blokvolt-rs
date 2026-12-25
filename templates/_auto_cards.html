@@ -8,8 +8,8 @@
 <span class="amc-ph{% if not m.img %} empty{% endif %}">{% if m.img %}{{ m.img|safe }}{% elif b.logo %}<img class="amc-lg" src="{{ b.logo }}" alt="" loading="lazy" decoding="async">{% else %}{{ ic('car') }}{% endif %}{% if m.lead %}<span class="amc-tag">Najniža cena</span>{% endif %}</span>
 <span class="amc-b"><b class="amc-n" translate="no">{% if m.page %}<a href="{{ m.page }}">{{ m.name }}</a>{% else %}{{ m.name }}{% endif %}</b>{% if m.ver %}<span class="amc-v">{{ m.ver }}</span>{% endif %}
 {% if m.price %}<span class="amc-row"><span class="amc-l">Cena od</span><span class="amc-p">{{ m.price|safe }}</span></span>
-<span class="amc-row sub"><span class="amc-l">Posle subvencije</span><span class="amc-a">{{ m.after|safe }}</span></span>
-{% else %}<span class="amc-row"><span class="amc-l">Cena</span><span class="amc-p muted">{{ m.price_txt }}</span></span>{% if m.note %}<span class="amc-note">{{ m.note }}</span>{% endif %}{% endif %}
+{% if m.after %}<span class="amc-row sub"><span class="amc-l">Posle subvencije</span><span class="amc-a">{{ m.after|safe }}</span></span>
+{% endif %}{% else %}<span class="amc-row"><span class="amc-l">Cena</span><span class="amc-p muted">{{ m.price_txt }}</span></span>{% if m.note %}<span class="amc-note">{{ m.note }}</span>{% endif %}{% endif %}
 <span class="amc-src">{% if m.src_url %}<a href="{{ m.src_url }}" rel="noopener nofollow" target="_blank">{{ m.src_kind }}{{ ic('ext') }}</a>{% else %}{{ m.src_kind }}{% endif %}{% if m.src_date %}<small>{{ m.src_date }}</small>{% endif %}</span></span>
 </{{ tag }}>{% endmacro %}
 

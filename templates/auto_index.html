@@ -22,7 +22,7 @@
 </div>
 
 <div class="sec" id="marke"><div class="sec-head"><h2>Marke, uvoznici i saloni</h2><a href="/podaci/cene-elektricnih-automobila/">Cene svih modela →</a></div>
-<p class="note">Abecedno. Otvorite marku: modeli sa cenom pre i posle subvencije, izvor i datum, uvoznik, gradovi sa salonom, servis i polovni.</p>
+<p class="note">Abecedno. Otvorite marku: modeli sa cenom{% if sub_open %} pre i posle subvencije{% endif %}, izvor i datum, uvoznik, gradovi sa salonom, servis i polovni.</p>
 <div data-filter-list class="amb-list">
 <div class="list-tools">
 <div class="search-box">{{ ic('search') }}<input class="input" data-f-q type="search" placeholder="Marka, model ili uvoznik" aria-label="Pretraga marki i modela" autocomplete="off"></div>

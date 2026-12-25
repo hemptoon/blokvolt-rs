@@ -15,7 +15,7 @@ image: odmoriste-brzi-punjaci
 image_alt: Brzi punjači na odmorištu uz autoput
 ---
 <div class="sum" markdown="1">
-- Autoputevi: **37 državnih punjača**, trenutno radi **27** — **besplatno**, uz aplikaciju **Orion eMobility**
+- Autoputevi: **37 državnih punjača**, trenutno radi **28** — **besplatno**, uz aplikaciju **Orion eMobility**
 - IKEA Beograd: **2 punjača AC 22 kW**, besplatno, kartica na info pultu od **10 do 21**
 - Lidl na Limanu (Novi Sad): besplatno svakog dana **08–22**, najviše **60 minuta dnevno**
 - Garaže Parking servisa u Beogradu: punjenje se **ne naplaćuje**, plaća se parking

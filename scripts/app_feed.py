@@ -720,7 +720,11 @@ def cars(dist, lang):
                 m['afterEUR'] = _eur(m['after'])
                 m['labels'] = [_text(r.select_one('.amc-l')) for r in rows]
             else:
-                m['price'], m['priceEUR'] = _text(li.select_one('.amc-p')), None
+                # a priced model without the "after the subsidy" row (no call for applications open, ev-modeli.json
+                # subsidy_open) still has its price; only an unpriced model (.amc-p.muted) has none
+                _p = li.select_one('.amc-p')
+                m['price'] = _text(_p)
+                m['priceEUR'] = _eur(m['price']) if _p is not None and 'muted' not in (_p.get('class') or []) else None
                 m['labels'] = [_text(r.select_one('.amc-l')) for r in rows]
                 if li.select_one('.amc-note') is not None:
                     m['note'] = _text(li.select_one('.amc-note'))

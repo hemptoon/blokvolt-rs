@@ -1398,7 +1398,7 @@ CENE_TILES = [
     {'href': '/cena-punjaca-za-elektricni-auto', 'name': 'Kućni punjač sa ugradnjom', 'desc': 'Koliko traže firme i šta ulazi u ugradnju.', 'icon': 'plug'},
     {'href': '/podaci/wallbox-modeli/', 'name': 'Wallbox uređaji', 'desc': 'Cene modela kod prodavaca u Srbiji.', 'icon': 'firm'},
     {'href': '/podaci/tarife-eps/', 'name': 'Struja kod kuće', 'desc': 'Zone, tarife i sati jeftinije struje.', 'icon': 'coins'},
-    {'href': '/podaci/cene-elektricnih-automobila/', 'name': 'Električni automobili', 'desc': 'Cene modela kod uvoznika i posle subvencije.', 'icon': 'car'},
+    {'href': '/podaci/cene-elektricnih-automobila/', 'name': 'Električni automobili', 'desc': 'Cene modela kod uvoznika i posle subvencije.' if json.load(open(ROOT / 'content' / 'data' / 'ev-modeli.json', encoding='utf-8')).get('subsidy_open', True) else 'Cene modela kod uvoznika, sa izvorom i datumom.', 'icon': 'car'},
     {'href': '/alati/kalkulator-troskova/', 'name': 'Kalkulator troškova', 'desc': 'Koliko košta 100 km: kuća, javni punjač, benzin.', 'icon': 'calc'},
 ]
 
@@ -1679,6 +1679,9 @@ import ev_rows  # noqa: E402
 AUTO = json.load(open(ROOT / 'content' / 'data' / 'automobili.json', encoding='utf-8'))
 _EVR = ev_rows.rows()
 AUTO_SUB = ev_rows.eur(ev_rows.SUB)
+# no call for applications open (ev-modeli.json subsidy_open false): no price after the subsidy anywhere, a note instead
+AUTO_SUB_OPEN = ev_rows.SUB_OPEN
+AUTO_SUB_NOTE = (f'Subvencija {AUTO_SUB} za nov električni automobil: {ev_rows.SUB_CLOSED}.' if not AUTO_SUB_OPEN else '')
 AUTO_STATUS = ('zvanicno', 'najava', 'bez')
 
 
@@ -1765,7 +1768,7 @@ for _b in AUTO['brands']:
     b['cards'] = []
     for r in b['priced']:
         b['cards'].append({'img': ev_rows.thumb(r['brand'], r['model'], r['name']) if r.get('foto') else '', 'name': r['name'],
-                           'ver': r['ver'], 'price': r['price_cell'], 'after': r['after_cell'], 'src_url': r['url'],
+                           'ver': r['ver'], 'price': r['price_cell'], 'after': r['after_cell'] if AUTO_SUB_OPEN else '', 'src_url': r['url'],
                            'src_kind': r['kind'], 'src_date': re.sub('^' + re.escape(r['kind']) + r',?\s+', '', r['date_txt']), 'base': r['base'],
                            'page': r.get('page')})
     for m in b['unpriced']:
@@ -1851,7 +1854,7 @@ for b in AUTO_BRANDS:
     b.setdefault('fact4', b.get('since') or b['verified'])
     b.setdefault('table_note', '„Cena od“ je najniža cena koju uvoznik objavljuje, po pravilu sa PDV-om. Kada uvoznik objavi cenu '
                                'već umanjenu za subvenciju, na kartici je cena pre subvencije, a objavljena cena stoji ispod. '
-                               f"„Posle subvencije“ je ta cena umanjena za {AUTO_SUB}." if b['priced']
+                               + (f"„Posle subvencije“ je ta cena umanjena za {AUTO_SUB}." if AUTO_SUB_OPEN else AUTO_SUB_NOTE) if b['priced']
                   else 'Cene za Srbiju nisu objavljene na sajtu marke. Kada se pojave, biće ovde sa izvorom i datumom.')
     b['used_url'] = b.get('used_url') or ''
     b.setdefault('used_title', 'Polovni i uvezeni')
@@ -1944,8 +1947,8 @@ def _model_spec(r):
 
 def _model_desc(name, base, after, bat, rng, home):
     """The meta description (≤ 158), from parts that drop off the end when it gets too long; its English and Russian come
-    from the same pattern (3.9 todo)."""
-    head = f'{name} u Srbiji: od {base} pre subvencije, {after} posle.'
+    from the same pattern (3.9 todo). Without an open call for subsidies (after = None) only the price."""
+    head = f'{name} u Srbiji: od {base} pre subvencije, {after} posle.' if after else f'{name} u Srbiji: od {base}.'
     tail = []
     if bat and rng:
         tail.append(f' Baterija {bat} kWh, domet {rng} km (WLTP).')
@@ -2020,9 +2023,9 @@ for r in _EVR:
          'offer': not r['computed_base'], 'seller': b.get('importer_short') or b.get('seller') or ''}
     _parts = ['cena u Srbiji'] + (['domet'] if mp['range'] else []) + (['punjenje'] if spec_rows or times else [])
     _title = f"{r['name']}: " + (', '.join(_parts[:-1]) + ' i ' + _parts[-1] if len(_parts) > 1 else _parts[0]) + ' | BlokVolt'
-    _after_eur = re.match(r'[\d.]+ €', card['after']).group(0)
+    _after_eur = re.match(r'[\d.]+ €', card['after']).group(0) if card['after'] else None
     _desc = _model_desc(r['name'], ev_rows.eur(r['base']), _after_eur, mp['battery'], mp['range'], cost['home'] if cost else None)
-    render('auto_model.html', r['page'], b=b, m=mp, sub=AUTO_SUB, before=MODEL_BEFORE, h1=r['name'], title=_title, description=_desc)
+    render('auto_model.html', r['page'], b=b, m=mp, sub=AUTO_SUB, sub_note=AUTO_SUB_NOTE, before=MODEL_BEFORE, h1=r['name'], title=_title, description=_desc)
     add_url(r['page'], '0.6', iso(r['seen']))
     MODEL_PAGES.append({'name': r['name'], 'page': r['page'], 'base': r['base'], 'seen': r['seen'], 'spec': bool(sp)})
 print(f'electric car models: {len(MODEL_PAGES)} pages, {sum(1 for x in MODEL_PAGES if x["spec"])} with charging data')
@@ -2032,6 +2035,8 @@ _reg = (SITE_META.get('home_stats') or [{}, {}])[1]
 AUTO_FAQ = []
 for q in AUTO.get('faq', []):
     a = q['a']
+    if not AUTO_SUB_OPEN:
+        a = a.replace(', a posle subvencije {cheapest_after}', '')
     _u30 = sum(1 for r in _EVR if r['base'] < 30000)
     for k, v in {'{n_marki_acc}': sr_plural(len(AUTO_OFFICIAL), 'marku', 'marke', 'marki'),
                  '{official_names}': ', '.join(x['name'] for x in AUTO_OFFICIAL),
@@ -2048,7 +2053,7 @@ for _x in AUTO_OFFICIAL:
 AUTO_CITY_OPTS = [(re.sub(r'[^a-z0-9]+', '-', fold(c).lower()).strip('-'), c) for c, n in sorted(_AC.items(), key=lambda t: (-t[1], fold(t[0]))) if n > 1]
 AUTO_CREDITS = sorted({tuple(c.items()) for _x in AUTO_OFFICIAL for c in _x['credits']}, key=lambda t: fold(dict(t)['name']))
 AUTO_CREDITS = [dict(c) for c in AUTO_CREDITS]
-render('auto_index.html', '/elektricni-automobili/', city_opts=AUTO_CITY_OPTS, credits=AUTO_CREDITS, sub=AUTO_SUB, official=AUTO_OFFICIAL, announced=AUTO_ANNOUNCED, noimp=AUTO_NOIMP, lcv=AUTO_LCV,
+render('auto_index.html', '/elektricni-automobili/', city_opts=AUTO_CITY_OPTS, credits=AUTO_CREDITS, sub=AUTO_SUB, sub_open=AUTO_SUB_OPEN, official=AUTO_OFFICIAL, announced=AUTO_ANNOUNCED, noimp=AUTO_NOIMP, lcv=AUTO_LCV,
        before=AUTO_BEFORE, faq=AUTO_FAQ, checked=AUTO['checked'], next_check=AUTO['next_check'], sources=AUTO.get('sources', []),
        cheapest={'price': ev_rows.eur(_cheap['base']), 'name': _cheap['name']}, reg=_reg, used=_ATT.get('used', {}), texts=_ATT,
        h1='Električni automobili u Srbiji', lead=_ATT['hub_lead'],
@@ -2685,7 +2690,7 @@ _LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javn
        ('Cena kućnog punjača', '/cena-punjaca-za-elektricni-auto', 'uređaj, ugradnja i javne cene firmi'),
        ('Cena struje za domaćinstva', '/podaci/tarife-eps/', 'EPS po zonama i tarifama, sa svim dažbinama'),
        ('Cena goriva i struje', '/podaci/cena-goriva-i-struje/', 'najviše cene goriva po nedeljama i koliko košta 100 km na gorivo i na struju'),
-       ('Cene električnih automobila', '/podaci/cene-elektricnih-automobila/', 'svi modeli kod uvoznika, pre i posle subvencije'),
+       ('Cene električnih automobila', '/podaci/cene-elektricnih-automobila/', 'svi modeli kod uvoznika, pre i posle subvencije' if AUTO_SUB_OPEN else 'svi modeli kod uvoznika, sa izvorom i datumom'),
        ('Električni automobili po markama', '/elektricni-automobili/', 'uvoznici, saloni i modeli'),
        ('Subvencije 2026', '/podaci/subvencije-2026/', 'iznos, rok i uslovi'),
        ('Kalkulator troškova', '/alati/kalkulator-troskova/', 'koliko košta 100 km: kuća, javni punjač, benzin'),

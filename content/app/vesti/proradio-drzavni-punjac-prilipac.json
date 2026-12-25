@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "28 od 37", "label": "državnih punjača na autoputevima radi"},
+    "brief": [
+      "Punjač na naplatnoj stanici Prilipac radi u smeru Preljina–Požega, za sada do 60 kW",
+      "Punjenje je besplatno i pokreće se u aplikaciji Orion eMobility"
+    ]
+  },
+  "en": {
+    "hero": {"value": "28 of 37", "label": "state chargers on motorways are working"},
+    "brief": [
+      "The charger at the Prilipac toll plaza works towards Požega, for now up to 60 kW",
+      "Charging is free and is started in the Orion eMobility app"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "28 из 37", "label": "госзарядок на автомагистралях работают"},
+    "brief": [
+      "Зарядка на пункте оплаты Прилипац работает в сторону Пожеги, пока до 60 кВт",
+      "Зарядка бесплатная и запускается в приложении Orion eMobility"
+    ]
+  }
+}

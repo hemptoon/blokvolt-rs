@@ -10,6 +10,9 @@ DATA = json.load(open(ROOT / 'content' / 'data' / 'ev-modeli.json', encoding='ut
 FOTO = json.load(open(ROOT / 'content' / 'data' / 'ev-foto.json', encoding='utf-8'))
 FOTO_ITEMS = FOTO['items']
 SUB = DATA.get('subsidy_eur', 5000)
+# is a call for subsidy applications open now? When not, no page shows a price after the subsidy (since 11.12.2026)
+SUB_OPEN = DATA.get('subsidy_open', True)
+SUB_CLOSED = DATA.get('subsidy_closed') or ''
 CHECKED = DATA.get('checked', '22.09.2026')
 NEXT_CHECK = DATA.get('next_check', '15.11.2026')
 # the brand pages' slugs (content/data/automobili.json, field `ev` = the brand name in ev-modeli.json): a priced model has
@@ -154,7 +157,7 @@ DATES = {
     ('Toyota', 'C-HR+'): 'cenovnik 14.09.2026', ('Toyota', 'Proace City Verso Electric (putnički kombi, M1)'): 'cenovnik 02.04.2026',
     ('Fiat', 'Grande Panda (električni)'): 'cenovnik 01.08.2026', ('Fiat', '500e'): 'cenovnik 01.08.2026', ('Fiat', '600e'): 'cenovnik 12.02.2025 (stariji)',
     ('Peugeot', 'E-208'): 'cenovnik 01.11.2025', ('Peugeot', 'E-2008'): 'cenovnik 11.2025', ('Peugeot', 'E-3008'): 'cenovnik, datum nejasan', ('Peugeot', 'E-5008'): 'cenovnik, datum nejasan',
-    ('Škoda', 'Elroq'): 'cenovnik MY2027, bez datuma', ('Škoda', 'Enyaq'): 'cenovnik MY2027, bez datuma', ('Škoda', 'Enyaq Coupé'): 'cenovnik MY2027, bez datuma',
+    ('Škoda', 'Elroq'): 'cenovnik MY2027, bez datuma', ('Škoda', 'Enyaq'): 'cenovnik MY2027, bez datuma', ('Škoda', 'Enyaq Coupé'): 'cenovnik MY2027, bez datuma', ('Škoda', 'Peaq'): 'cenovnik MY2027, bez datuma',
     ('Ford', 'Puma Gen-E'): 'cenovnik 07.2026', ('Ford', 'Explorer EV'): 'cenovnik 06.2026', ('Ford', 'Capri'): 'cenovnik 04.2026',
     ('Toyota', 'bZ4X'): 'cenovnik 01.10.2026', ('Jeep', 'Avenger Electric'): 'cenovnik 01.08.2026',
     ('Jeep', 'Compass Electric'): 'cenovnik 01.10.2026', ('Lexus', 'RZ'): 'cenovnik 01.09.2026',

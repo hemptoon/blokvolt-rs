@@ -24,7 +24,7 @@
 <nav class="crumbs" aria-label="Putanja"><a href="/">Početna</a><span aria-hidden="true">›</span><a href="/elektricni-automobili/">Električni automobili</a><span aria-hidden="true">›</span><a href="{{ b.url }}" translate="no">{{ b.name }}</a></nav>
 <div class="amh{% if m.img %} has-ph{% endif %}"><div class="amh-t">
 <h1 translate="no">{{ m.name }}</h1>
-<p class="lead am-gen">{% if m.cost %}Cena u Srbiji, punjenje kod kuće i na brzom punjaču i trošak 100 km. Uz svaki podatak su izvor i datum.{% elif m.times %}Cena u Srbiji i koliko traje punjenje kod kuće. Uz svaki podatak su izvor i datum.{% else %}Cena u Srbiji, pre i posle subvencije, i gde se auto kupuje. Uz svaki podatak su izvor i datum.{% endif %}</p>
+<p class="lead am-gen">{% if m.cost %}Cena u Srbiji, punjenje kod kuće i na brzom punjaču i trošak 100 km. Uz svaki podatak su izvor i datum.{% elif m.times %}Cena u Srbiji i koliko traje punjenje kod kuće. Uz svaki podatak su izvor i datum.{% else %}{% if m.after %}Cena u Srbiji, pre i posle subvencije, i gde se auto kupuje. Uz svaki podatak su izvor i datum.{% else %}Cena u Srbiji i gde se auto kupuje. Uz svaki podatak su izvor i datum.{% endif %}{% endif %}</p>
 <div class="ph-actions"><a class="btn dark" href="{{ m.src_url }}" rel="noopener nofollow" target="_blank">{{ ic('ext') }}<span>{{ 'Cena kod prodavca' if m.src_kind == 'sajt prodavca' else 'Cena kod uvoznika' }}</span></a><a class="btn" href="{{ b.url }}"><span>Sve o marki</span> <span translate="no">{{ b.name }}</span>{{ ic('arrow') }}</a></div>
 </div>{% if m.img %}
 <figure class="amh-ph"><img src="{{ m.img.src }}" width="{{ m.img.w }}" height="{{ m.img.h }}" alt="{{ m.name }}" decoding="async" fetchpriority="high"><figcaption><a href="#slike">Ilustracija</a></figcaption></figure>{% endif %}
@@ -33,14 +33,14 @@
 {% block content %}
 <div class="facts am-facts">
 <div class="fact wide"><span>Cena od</span><b>{{ m.price|safe }}</b>{% if m.ver %}<small>{{ m.ver }}</small>{% endif %}</div>
-<div class="fact"><span>Posle subvencije</span><b>{{ m.after|safe }}</b></div>
-{% if m.battery %}<div class="fact"><span>Baterija</span><b>{{ m.battery }} kWh</b><small>prema uvozniku</small></div>
+{% if m.after %}<div class="fact"><span>Posle subvencije</span><b>{{ m.after|safe }}</b></div>
+{% endif %}{% if m.battery %}<div class="fact"><span>Baterija</span><b>{{ m.battery }} kWh</b><small>prema uvozniku</small></div>
 {% endif %}{% if m.range %}<div class="fact"><span>Domet po WLTP</span><b>{{ m.range }} km</b></div>
 {% endif %}<div class="fact"><span>{{ 'Uvoznik' if b.importer or not b.seller else 'Ovlašćeni prodavac' }}</span><b>{% if b.importer %}<span translate="no">{{ b.importer_short }}</span>{% elif b.seller %}<span translate="no">{{ b.seller }}</span>{% else %}nije naveden{% endif %}</b></div>
 </div>
 <div class="am-src"><span>Izvor cene</span> <a href="{{ m.src_url }}" rel="noopener nofollow" target="_blank">{{ m.src_kind }}{{ ic('ext') }}</a> <small>{{ m.src_date }}</small></div>
 <p class="note am-gen">„Cena od“ je najniža cena koju uvoznik ili prodavac objavljuje za ovaj model, po pravilu sa PDV-om. Kada je objavljena cena već umanjena za subvenciju, ovde je cena pre subvencije, a objavljena stoji ispod nje. Konačnu cenu i uslove proverite kod prodavca.</p>
-<p class="note am-gen">Subvencija za nov električni automobil u 2026. iznosi {{ sub }}. <a href="/podaci/subvencije-2026/">Ko ima pravo, rok i postupak</a></p>
+<p class="note am-gen">{% if sub_note %}{{ sub_note }} <a href="/podaci/subvencije-2026/">Uslovi i rokovi</a>{% else %}Subvencija za nov električni automobil u 2026. iznosi {{ sub }}. <a href="/podaci/subvencije-2026/">Ko ima pravo, rok i postupak</a>{% endif %}</p>
 
 {% if m.spec_rows or m.times %}<div class="sec" id="punjenje"><div class="sec-head"><h2>Punjenje</h2><a href="/javno-punjenje/cena-punjenja-po-modelu/">Cena punjenja po modelu →</a></div>
 {% if m.spec_rows %}<div class="tw"><table class="am-spec"><tbody>{% for s in m.spec_rows %}<tr><td class="am-k">{{ s.label }}</td><td><b>{{ s.value }}</b>{% if s.note %}<small>{{ s.note }}</small>{% endif %}</td></tr>{% endfor %}</tbody></table></div>
