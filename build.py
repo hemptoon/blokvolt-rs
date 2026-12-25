@@ -2674,8 +2674,11 @@ render('article.html', '/404.html', crumbs=[], noindex=True, section='',
 # ---------------------------------------------------------------- robots, redirects, headers
 # the pages stay open to search engines and AI; the data files of the map, the API and the apps' feed are not for crawlers
 # (punjaci.json, the open ODbL data set, stays allowed). docs/RUNBOOK.md 3.28
-(DIST / 'robots.txt').write_text(f'User-agent: *\nAllow: /\nAllow: /assets/map/punjaci.json\nDisallow: /assets/map/\nDisallow: /api/\n'
-                                 f'Disallow: /app/\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
+# Content signals (contentsignals.org; AGENT 25.12.2026, RUNBOOK 3.53): the pages may be used for search and for AI answers
+# (ai-input). Nothing is said about AI training: an absent signal neither grants nor restricts.
+(DIST / 'robots.txt').write_text('# Content signals (https://contentsignals.org/): search and AI answers may use these pages.\n'
+                                 'User-agent: *\nContent-Signal: search=yes, ai-input=yes\nAllow: /\nAllow: /assets/map/punjaci.json\n'
+                                 f'Disallow: /assets/map/\nDisallow: /api/\nDisallow: /app/\nSitemap: {SITE}/sitemap.xml\n', encoding='utf-8')
 # /llms.txt (llmstxt.org, SEO 26.10.2026): what the site is and its main pages, for AI assistants that read it. Plain facts, no
 # ranking of firms (the same neutrality as the pages, docs/RUNBOOK.md §0).
 _LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javna punjača', 'javnih punjača')} u Srbiji: mreža, snaga, priključci, cena i stanje"),
@@ -2692,6 +2695,8 @@ _LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javn
        ('Vodiči', '/vodici/', 'punjenje u zgradi, na putu, kupovina i troškovi'),
        ('Vesti', '/vesti/', 'subvencije, punjači, cene i modeli, sa izvorom'),
        ('Podaci za preuzimanje', '/preuzimanje/', 'CSV tabele i otvoreni skup punjaci.json (ODbL)'),
+       ('Podaci za programere i medije', '/za-programere/', 'otvoreni JSON sa lokacijama javnih punjača (ODbL), CSV tabele cena i uslovi korišćenja'),
+       ('Mapa punjača za vaš sajt', '/mapa-za-vas-sajt/', 'besplatan vidžet mape sa cenama: grad, filteri i jezik, kod za ugradnju'),
        ('Metodologija', '/metodologija/', 'izvori, provere i ispravke')]
 (DIST / 'llms.txt').write_text('# BlokVolt\n\n> Referentni sajt o električnim automobilima u Srbiji: mapa javnih punjača sa cenama, registar firmi za '
                                'kućni punjač, cene struje i automobila, subvencije i vodiči. Svaki podatak ima izvor i datum provere. '
@@ -2708,6 +2713,24 @@ _LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javn
 (DIST / '.well-known').mkdir(exist_ok=True)
 (DIST / '.well-known' / 'tdmrep.json').write_text(json.dumps([{'location': '/assets/map/*', 'tdm-reservation': 1, 'tdm-policy': f'{SITE}/politika-privatnosti.html#uslovi'},
                                                               {'location': '/api/*', 'tdm-reservation': 1, 'tdm-policy': f'{SITE}/politika-privatnosti.html#uslovi'}]), encoding='utf-8')
+# API catalog (RFC 9727; AGENT 25.12.2026, RUNBOOK 3.53): where the open data and its documentation are, for programs that
+# look at /.well-known/api-catalog. It lists only what /za-programere/ and /preuzimanje/ already publish.
+_API_CAT = {'linkset': [
+    {'anchor': f'{SITE}/.well-known/api-catalog',
+     'item': [{'href': f'{SITE}/assets/map/punjaci.json', 'type': 'application/json'}]
+             + [{'href': f"{SITE}/preuzimanje/{d['name']}", 'type': 'text/csv'} for d in DATASETS]},
+    {'anchor': f'{SITE}/assets/map/punjaci.json',
+     'service-doc': [{'href': f'{SITE}/za-programere/', 'type': 'text/html'}],
+     'license': [{'href': 'https://opendatacommons.org/licenses/odbl/1-0/'}]}]
+    + [{'anchor': f"{SITE}/preuzimanje/{d['name']}",
+        'service-doc': [{'href': f'{SITE}/preuzimanje/', 'type': 'text/html'}],
+        'license': [{'href': 'https://creativecommons.org/licenses/by-nc/4.0/'}]} for d in DATASETS]}
+for _ctx in _API_CAT['linkset']:   # every address of ours in the catalog is a file of this build
+    for _h in [_ctx['anchor']] + [t['href'] for k, v in _ctx.items() if k != 'anchor' for t in v]:
+        if _h.startswith(SITE + '/') and not _h.endswith('/api-catalog'):
+            _f = DIST / _h[len(SITE) + 1:]
+            assert (_f / 'index.html').exists() if _h.endswith('/') else _f.exists(), f'api-catalog: {_h} is not in the build'
+(DIST / '.well-known' / 'api-catalog').write_text(json.dumps(_API_CAT, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 # security.txt (RFC 9116): where to report a vulnerability (RUNBOOK 3.33). Expires moves with every build, so it never lapses
 _sec_exp = (datetime.date.fromisoformat(NOW_ISO) + datetime.timedelta(days=330)).isoformat() + 'T00:00:00Z'
 (DIST / '.well-known' / 'security.txt').write_text(f'Contact: mailto:hello@blokvolt.com\nExpires: {_sec_exp}\n'
@@ -3144,6 +3167,18 @@ CSP = '; '.join([
     '/.well-known/tdmrep.json',
     '  Content-Type: application/json',
     '  Cache-Control: public, max-age=3600',
+    # agent readiness (RUNBOOK 3.53): the media type of the API catalog (RFC 9727) and Link headers (RFC 8288) on the
+    # three home pages, so a program that reads only the headers finds the data, its documentation and the page lists
+    '/.well-known/api-catalog',
+    '  Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"',
+    '  Access-Control-Allow-Origin: *',
+    '  Cache-Control: public, max-age=3600',
+    '/',
+    '  Link: </.well-known/api-catalog>; rel="api-catalog", </za-programere/>; rel="service-doc"; type="text/html", </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"',
+    '/en/',
+    '  Link: </.well-known/api-catalog>; rel="api-catalog", </za-programere/>; rel="service-doc"; type="text/html", </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"',
+    '/ru/',
+    '  Link: </.well-known/api-catalog>; rel="api-catalog", </za-programere/>; rel="service-doc"; type="text/html", </llms.txt>; rel="describedby"; type="text/plain", </sitemap.xml>; rel="sitemap"; type="application/xml"',
     # the issue e-mails for the sender (the worker reads them through env.ASSETS; RUNBOOK 3.27): never in a search engine
     '/pregled-mail/*',
     '  X-Robots-Tag: noindex, nofollow',

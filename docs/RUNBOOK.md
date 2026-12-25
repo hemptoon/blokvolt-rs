@@ -1962,7 +1962,7 @@ In use:
    need written consent; text and data mining is reserved for the data files. Open parts and their licences: punjaci.json
    ODbL (OpenStreetMap's condition), the CSV downloads CC BY-NC 4.0 from 06.10.2026 (copies taken before stay CC BY).
 2. `robots.txt`: `Disallow: /assets/map/` (with `Allow: /assets/map/punjaci.json`), `/api/`, `/app/`. Pages stay open to
-   search engines and AI (llms.txt).
+   search engines and AI (llms.txt). Since 25.12.2026 the file says so as a content signal too (3.53).
 3. Headers on `/assets/map/*`: `X-Robots-Tag: noindex`, `TDM-Reservation: 1`, `TDM-Policy` (the terms);
    `/.well-known/tdmrep.json` says the same. `Access-Control-Allow-Origin: *` stays (evolako.rs reads the data; apps).
 4. **Watermark**: dopune.json coordinates get a 7th decimal from `sha1(id|YYYY-MM of checked)` (+1…9 × 1e-7°, ≤ 0,1 m;
@@ -3033,6 +3033,34 @@ updates, the map data on R2, the mask — is `docs/APP_WORLD_FEED.md`; change th
   texts of the long pages (methodology, terms — the app opens the site).
 
 **Routes for the apps' navigation (`manifest.route`, since 14.12.2026; owner 14.12.2026: «не пишем, опираемся на опубликованные правила и включаем навигацию без вопроса»).** `content/world/config.json` `app_route` names the routing server the apps use for turn-by-turn directions: today `https://valhalla1.openstreetmap.de`, the public Valhalla of FOSSGIS e.V., free, under its terms (https://www.fossgis.de/arbeitsgruppen/osm-server/nutzungsbedingungen/ — read 03.12.2026: one request per second at most, a User-Agent naming the app, OpenStreetMap attribution with the fixthemap link, a contact e-mail on the app's site and store pages, no heavy or substantially commercial use, no guarantee, permission may be withdrawn at any time). The apps take the address only from this field. **To switch navigation off for every installed app, remove `app_route` and release** (the apps then open routes in another app, as 2.0 did); to move to another server, change the object. Nothing is paid for and no key is involved; a server of our own is the step for the day the traffic grows.
+
+### 3.53 Agent readiness: content signals, API catalog, Link headers (AGENT, since 25.12.2026)
+
+Owner's word 25.12.2026 ("да" to the small agent-readiness commit after the AI-traffic review; journal entry
+"25.12 · AIREADY"). Decided with it: no separate version of the site for bots, no Markdown copies of pages, and AI crawlers
+stay allowed in Cloudflare (blokvolt.rs → Security → Settings → "AI Crawler and Agent access policies": Search, Training,
+Agents = Allow). The Cloudflare-managed robots.txt stays OFF: it would add `ai-train=no` and Disallow lines for AI crawlers.
+
+- **robots.txt** (`build.py`): `Content-Signal: search=yes, ai-input=yes` in the `User-agent: *` group, with a one-line
+  comment that points to contentsignals.org. `ai-train` is absent on purpose (an absent signal neither grants nor
+  restricts): the owner approved "search and AI answers" only, so `ai-train=yes|no` needs his word. The Disallow lines and
+  the TDM reservation of 3.28 are unchanged.
+- **/.well-known/api-catalog** (RFC 9727, a linkset in JSON): the open data that /za-programere/ and /preuzimanje/ already
+  publish — `punjaci.json` (ODbL) and the CSV files (CC BY-NC 4.0) — each with `service-doc` and `license`. It is made from
+  `DATASETS`, so a new CSV appears in it by itself, and the build fails when an address of ours in it is not a file of the
+  build. `_headers`: `Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"`, CORS `*`.
+  It opens nothing new: no points of the private list (3.40), no per-connector prices.
+- **Link headers** (RFC 8288) on `/`, `/en/` and `/ru/` (`_headers`): `api-catalog`, `service-doc` → /za-programere/,
+  `describedby` → /llms.txt, `sitemap`.
+- **llms.txt**: /za-programere/ and /mapa-za-vas-sajt/ are in "Glavne stranice".
+- **Checks.** `scripts/qa/live_smoke.py::check_agent` (nightly, warnings only). After a deploy: Cloudflare dashboard →
+  blokvolt.rs → Agent Readiness → Diagnostics → Rescan — "Content Signals", "API Catalog" and "Link Headers" turn green
+  (25.12.2026 before the change: level 1 — 3 of 5, level 2 — 0 of 3). By hand:
+  `curl -sI https://www.blokvolt.rs/ | grep -i ^link` and
+  `curl -sI https://www.blokvolt.rs/.well-known/api-catalog | grep -i content-type`.
+- **Not done, on purpose:** Markdown negotiation (Cloudflare's "Markdown for Agents" is a Pro feature; Google and Bing
+  advise against separate versions for bots), an MCP server card and a skills index (only when such a server exists),
+  blokvolt.com (GitHub Pages; its robots.txt carries no content signal yet).
 
 ## 4. Build and check
 
