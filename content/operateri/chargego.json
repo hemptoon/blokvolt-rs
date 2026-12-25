@@ -50,9 +50,9 @@
    "confidence": "primarni izvor (aplikacija)"
   },
   {
-   "what": "DC 24–30 kW — Aerodrom Niš, Airport City Beograd, Intertrans Lučani",
+   "what": "DC 24–30 kW — Aerodrom Niš, Airport City Beograd, Intertrans Lučani (DeLasol Lapovo na DC 25 kW)",
    "value": "33,33 RSD/min",
-   "date": "22.12.2026",
+   "date": "25.12.2026",
    "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
@@ -82,9 +82,9 @@
    "confidence": "primarni izvor (aplikacija)"
   },
   {
-   "what": "DC 70–75 kW — OMV Kraljevo 2, Bela Palanka, DeLasol Lapovo (DeLasol Lapovo i na DC 50 kW)",
+   "what": "DC 70–75 kW — OMV Kraljevo 2, Bela Palanka",
    "value": "80,83 RSD/min",
-   "date": "22.12.2026",
+   "date": "25.12.2026",
    "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"
@@ -181,6 +181,14 @@
    "what": "Istorija: DC 30 i 50 kW, OMV Ada Ciganlija, Beograd",
    "value": "33,33 RSD/min",
    "date": "16.11.2026",
+   "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
+   "url": "https://chargego.rs/",
+   "confidence": "primarni izvor (aplikacija)"
+  },
+  {
+   "what": "Istorija: DC 50 i 75 kW, DeLasol Lapovo",
+   "value": "80,83 RSD/min",
+   "date": "22.12.2026",
    "source": "veb-klijent Charge&GO (client.chargego.rs) — cena svakog priključka",
    "url": "https://chargego.rs/",
    "confidence": "primarni izvor (aplikacija)"

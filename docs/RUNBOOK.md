@@ -759,7 +759,7 @@ Inputs in `content/mapa/mreze/` (dates in `izvori.json`, change them when a list
 - `chargego-raw.txt` — Charge&GO's public map (client.chargego.rs, the `data-locations` attribute),
   `id|lat|lon|name|street|city|access|icon|connectors`; `access=test` and Skopje are skipped.
 - `roaming-raw.txt` — the roaming layer of the same portal (Hubject: RS*ORI = Orion eMobility, also the
-  state chargers; RS*007/RO*PLG = network not published), `lat|lon|op|n|statuses|date|name|street|city|plugs|power`.
+  state chargers; RS*EDV and RS*ART = eDrive, `ROAM_NET` in map_data.py), `lat|lon|op|n|statuses|date|name|street|city|plugs|power`.
 - `tesla.json` — Tesla's own lists of Superchargers and Destination chargers (`tesla.com/findus/list/superchargers/Serbia`
   and `…/chargers/Serbia`, without a locale; the `/destinationchargers/` path renders empty).
 - `content/mapa/provera.json` — the hand check: `x` (remove, with the reason), `dup` (join into another
@@ -785,9 +785,23 @@ positions only; operator, name, address, plugs and power come from `<#baseURL ur
 request a point, 60 a minute at most, ~1.2 s apart). Filter the points by country boxes first (16.11.2026: 496 points,
 68 to read, 94 Serbian records) and run the loop in the foreground tab in batches of ~25 that end within 35 s —
 background tabs throttle timers. Never a retry loop on 429 and never ids that are not on the list.
+25.12.2026: eDrive moved from the code RS*007 to **RS*EDV**; the 28 old RS*007 records (and RO*PLG E03200) are still in the
+roaming answer with the last status of 12.10.2026 and often a wrong point (eleven of them on one spot at Bulevar Milutina
+Milankovića 5) — skip every record whose `evse_status_last_update` is older than the read by more than a month, and one with no status at all
+(E00051 Kraljevo). One plug type and one power in a record: the EVSE count is the plug count (`_rm_conns`). An own site
+(`ostale.json`, `opn` „eDrive…“) within 100 m of a roaming record of that network is joined with it in `official_sites()`;
+a `tim` site that the roaming map now names leaves `tim.json`. An address country other than SRB does not mean the site is
+abroad: `HR*ELC` Emmezeta Bežanijska kosa carries a Croatian town (`ROAM_OPN`: Electrip). When the owner's Brave is not
+connected, everything here also reads in the desktop app's built-in browser (client.chargego.rs, Etrel, Yesla, Tesla, EKO,
+Google Maps) and marriott.com in the cloud browser; pages render only when a picture is taken (`tab.zoom`), so take a tiny
+one after each `goto` on Google Maps.
 Google check for the `g_*` stations: search "EV charging station" at the station's coordinates (zoom 18),
 open the nearest place within ~100 m, sort reviews by newest; a review younger than 12 months = `g`.
 Do not batch more than two places per browser call; Google rate-limits fast loops.
+Before writing `g_none`, repeat the search in Serbian („punjač za električna vozila“): some places have only a Serbian name
+(25.12.2026: Paraćin, 7 m from the point, not found by two English searches). Signed out, Google shows five reviews a
+place — with no date younger than 12 months among them the station is `g_old`. `checked` in `provera.json` moves only
+after this check of all `g_*` stations (the nightly check of evolako.rs is red when it is older than 35 days).
 
 #### 3.11d "Dodaj punjač" — chargers drivers add (owner's decision 20.10.2026)
 

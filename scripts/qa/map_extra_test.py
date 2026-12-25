@@ -100,8 +100,8 @@ async def main():
             check('79 RSD/kWh' in t, f'{tag} Stari Banovci receipt price')
             t = await card('/mapa/#ocm-125797', 'obilicev')
             check('Obilićev venac 14–16' in t and '0–24' in t and 'Potvrđeno' in t, f'{tag} Obilićev venac card')
-            t = await card('/mapa/#rm-4479035-2042305', 'hub')
-            check('10 priključaka' in t, f'{tag} hub note')
+            t = await card('/mapa/#rm-4477665-2050984', 'hub')
+            check('TC Konjarnik' in t and '180 kW' in t, f'{tag} eDrive site from the roaming map')
             t = await card('/mapa/#cg-65', 'cg65')
             check('≈' in t and 'RSD po kWh ako auto puni sa' in t, f'{tag} per-minute estimate line (cg-65)')
             # English and Russian

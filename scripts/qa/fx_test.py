@@ -262,7 +262,7 @@ async def main():
             await pg.goto('about:blank')
             await go(pg, f'/mapa/#{sid}', 1500)
             card = await pg.evaluate("(() => { const p = document.querySelector('.ccard .price'); return p ? p.innerText.replace(/\\s+/g, ' ') : null; })()")
-            check(card and re.match(r'^≈ [\d,]+ €/min [\d,]+ RSD/min$', card), f'{tag}: station card price ≈ € first, RSD second', card)
+            check(card and re.match(r'^≈ [\d,]+ €/(min|kWh) [\d,]+ RSD/\1$', card), f'{tag}: station card price ≈ € first, RSD second', card)
             lst = await pg.evaluate("[...document.querySelectorAll('.st .pr .fxw')].slice(0, 3).map(x => [x.innerText.replace(/\\s+/g, ' '), x.title])")
             check(lst and all(x[0].startswith('≈ ') and '€' in x[0] and 'RSD' not in x[0] and 'RSD' in x[1] for x in lst), f'{tag}: list prices converted only (RSD in the tooltip)', lst)
             await shot(pg, f'mapa_kartica_eur_{tag}.png', '#mcard .ccard' if tag == '1440' else None)
@@ -271,7 +271,7 @@ async def main():
             await pg.evaluate("bvFx.set('RSD')")
             await pg.wait_for_timeout(200)
             back = await pg.evaluate("(() => { const p = document.querySelector('.ccard .price'); return p ? p.innerText : null; })()")
-            check(back and re.match(r'^[\d,]+ RSD/min$', back), f'{tag}: back to RSD: card shows RSD only', back)
+            check(back and re.match(r'^[\d,]+ RSD/(min|kWh)$', back), f'{tag}: back to RSD: card shows RSD only', back)
             check(not errs, f'{tag}: no JS errors on the map', errs[:5])
             await ctx.close()
 
@@ -314,7 +314,7 @@ async def main():
                     check(t_plain == base['gz'], f'map {tag}: connector card minus {sym[cur]} reads exactly as with RSD', [t_plain[:300], base['gz'][:300]])
                 # "Moj auto": per km in the card, list and pins
                 await pg.evaluate(f"localStorage.setItem('bv:car', JSON.stringify({{id: '{m3}', cons: null, cab: false, opt: false}}))")
-                for sid in ('cg-80', 'rm-4479035-2042305', 'ocm-263893'):
+                for sid in ('cg-80', 'rm-4477665-2050984', 'ocm-263893'):
                     await pg.goto('about:blank')
                     await go(pg, pre + f'/mapa/?qa=1#{sid}', 1400)
                     full = await pg.evaluate(card_txt)
@@ -341,8 +341,8 @@ async def main():
                         await shot(pg, 'mapa_mojauto_eur_1440.png', '#mcard .ccard')
                 f = {x['id']: x['pl'] for x in await pg.evaluate('window.bvMapQa()')}
                 code = {'RSD': 'RSD', 'EUR': 'EUR', 'USD': 'USD'}[cur]
-                check(all(re.match(r'^~[\d,.]+ ' + code + '/km$', f.get(i) or '') for i in ('cg-80', 'ocm-263893', 'rm-4479035-2042305')),
-                      f'map {tag}: pins per km, ASCII', [f.get('cg-80'), f.get('ocm-263893'), f.get('rm-4479035-2042305')])
+                check(all(re.match(r'^~[\d,.]+ ' + code + '/km$', f.get(i) or '') for i in ('cg-80', 'ocm-263893', 'rm-4477665-2050984')),
+                      f'map {tag}: pins per km, ASCII', [f.get('cg-80'), f.get('ocm-263893'), f.get('rm-4477665-2050984')])
                 lst = await pg.evaluate("[...document.querySelectorAll('#mlist .st .pr')].map(e => [e.innerText.replace(/\\s+/g, ' ').trim(), (e.querySelector('.fxw') || {}).title || '']).filter(x => x[0])")
                 if cur == 'RSD':
                     bad = [x for x in lst if re.search(r'[€$]', x[0])]

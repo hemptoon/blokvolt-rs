@@ -64,7 +64,7 @@
   {
    "op": "chargego",
    "op_name": "Charge&GO",
-   "date": "22.12.2026",
+   "date": "25.12.2026",
    "source": "Charge&GO (veb-klijent client.chargego.rs)",
    "url": "https://chargego.rs/",
    "conf": "primarni izvor (aplikacija)",
@@ -74,7 +74,7 @@
     33.33
    ],
    "label": "33,33 RSD/min",
-   "who": "",
+   "who": "DeLasol Lapovo na DC 25 kW",
    "assume_kw": [
     25,
     20
@@ -143,23 +143,23 @@
   {
    "op": "chargego",
    "op_name": "Charge&GO",
-   "date": "22.12.2026",
+   "date": "25.12.2026",
    "source": "Charge&GO (veb-klijent client.chargego.rs)",
    "url": "https://chargego.rs/",
    "conf": "primarni izvor (aplikacija)",
-   "where": "OMV Kraljevo 2, Bela Palanka, DeLasol Lapovo",
+   "where": "OMV Kraljevo 2, Bela Palanka",
    "charger": "DC 70–75 kW",
    "rsd_min": [
     80.83
    ],
    "label": "80,83 RSD/min",
-   "who": "DeLasol Lapovo i na DC 50 kW",
+   "who": "",
    "assume_kw": [
     55,
     40
    ],
    "sum": "DC 70–75 kW",
-   "exc": "DeLasol Lapovo (DC 50 kW) 80,83 RSD/min"
+   "key": "OMV Kraljevo 2, Bela Palanka, DeLasol Lapovo|DC 70–75 kW"
   },
   {
    "op": "chargego",
@@ -696,15 +696,16 @@
    "source": "aplikacija eDrive",
    "url": "https://www.edrive.co.rs/edrive",
    "conf": "primarni izvor (aplikacija)",
-   "where": "BEX Konjarnik, West End, Monogramlux Inđija, Ingrap-Omni Remont, OLIMP Zrenjanin",
-   "charger": "DC 50–90 kW",
+   "where": "TC Konjarnik, West End, Monogramlux Inđija, Ingrap Remont, Auto centar Olimp",
+   "charger": "DC 60–180 kW",
    "date": "05.10.2026",
    "rsd_kwh": [
     48
    ],
    "start_rsd": 199,
    "label": "48 RSD/kWh",
-   "who": "+ 199 RSD po punjenju; u aplikaciji „token“ ≈ 1 kWh"
+   "who": "+ 199 RSD po punjenju; u aplikaciji „token“ ≈ 1 kWh",
+   "key": "BEX Konjarnik, West End, Monogramlux Inđija, Ingrap-Omni Remont, OLIMP Zrenjanin|DC 50–90 kW"
   },
   {
    "op": "edrive",

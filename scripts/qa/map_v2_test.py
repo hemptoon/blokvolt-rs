@@ -82,11 +82,11 @@ async def main():
             check('Mesto zauzeto ×2' in t, f'{tag} drivers\' answers shown: reasons')
             t = await card('/mapa/?qa=1#ocm-260785', 'borca')
             check('Ograničen pristup 01–05 h' in t and ('sada radi do 01:00' in t or 'sada zatvoreno, otvara u 05:00' in t), f'{tag} hours + open now (Stop Shop Borča)')
-            t = await card('/mapa/?qa=1#rm-4479035-2042305', 'edrive')
-            check('BEX Konjarnik' in t and '48 RSD/kWh' in t and '199 RSD' in t, f'{tag} eDrive own price')
+            t = await card('/mapa/?qa=1#rm-4477665-2050984', 'edrive')
+            check('TC Konjarnik' in t and '48 RSD/kWh' in t and '199 RSD' in t, f'{tag} eDrive own price')
             check('eDrive' in t and 'Prevucite za start' in t and 'Opšte uputstvo' not in t, f'{tag} eDrive network + how-to')
             f = {x['id']: x for x in await pg.evaluate('window.bvMapQa()')}
-            check(f['rm-4479035-2042305']['pl'] == '~56 RSD/kWh', f"{tag} eDrive pin: {f['rm-4479035-2042305']['pl']}")
+            check(f['rm-4477665-2050984']['pl'] == '~56 RSD/kWh', f"{tag} eDrive pin: {f['rm-4477665-2050984']['pl']}")
             check(f['cg-80']['pl'].startswith('~') and f['cg-80']['pl'].endswith('RSD/kWh'), f"{tag} Super Vero NS pin: {f['cg-80']['pl']}")
 
             # 2. "Moj auto": Tesla Model 3 Long Range AWD (2019–2023)
