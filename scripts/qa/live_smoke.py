@@ -169,6 +169,17 @@ def check_mcp(base):
     out = ((j or {}).get('result') or {}).get('structuredContent') or {} if isinstance(j, dict) else {}
     ok = st == 200 and out.get('currency') == 'RSD' and (out.get('total_cost') or 0) > 0
     add('OK' if ok else 'WARN', 'MCP: a tool call answers with a number', '' if ok else f'HTTP {st}, {str(out)[:80]}')
+    try:   # how a catalog finds the server: the domain's catalog → the card → the address of the server; and the older card
+        st, h, body = fetch(base + '/.well-known/ai-catalog.json', follow=False)
+        url = json.loads(body)['entries'][0]['url']
+        st2, h2, body2 = fetch(base + url[len('https://www.blokvolt.rs'):], follow=False)
+        card = json.loads(body2)
+        st3, _, body3 = fetch(base + '/.well-known/mcp/server-card.json', follow=False)
+        ok = (st, st2, st3) == (200, 200, 200) and h2.get('content-type', '').startswith('application/mcp-server-card+json') \
+            and card['remotes'][0]['url'].endswith('/api/mcp') and json.loads(body3)['transport']['endpoint'] == '/api/mcp'
+        add('OK' if ok else 'WARN', 'MCP: the catalog leads to the server card', '' if ok else f"HTTP {st}/{st2}/{st3}, {h2.get('content-type')}")
+    except Exception as e:  # noqa: BLE001
+        add('WARN', 'MCP: the catalog leads to the server card', str(e)[:80])
 
 
 def check_app(base):

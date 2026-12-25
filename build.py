@@ -2741,6 +2741,25 @@ for _ctx in _API_CAT['linkset']:   # every address of ours in the catalog is a f
             _f = DIST / _h[len(SITE) + 1:]
             assert (_f / 'index.html').exists() if _h.endswith('/') else _f.exists(), f'api-catalog: {_h} is not in the build'
 (DIST / '.well-known' / 'api-catalog').write_text(json.dumps(_API_CAT, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+# how programs find the MCP server (RUNBOOK 3.54): the AI Catalog of the domain names the server card that the worker serves
+# at /api/mcp/server-card (SEP-2127); the second file is the earlier card (SEP-1649) that some scanners still ask for
+_wk = (ROOT / 'worker' / '_worker.js').read_text(encoding='utf-8')
+_mi = re.search(r"const MCP_INFO = \{ name: '([^']+)', title: '([^']+)', version: '([^']+)' \};", _wk)
+_md = re.search(r"\n  description: '([^']{20,100})',\n  websiteUrl:", _wk)
+_ml = re.search(r"const MCP_LEGACY = \['([\d-]+)'", _wk)
+assert _mi and _md and _ml, 'MCP server card: the constants in worker/_worker.js have changed (the description takes 20–100 characters)'
+(DIST / '.well-known' / 'ai-catalog.json').write_text(json.dumps({
+    'specVersion': '1.0', 'host': {'displayName': 'BlokVolt', 'documentationUrl': f'{SITE}/za-programere/'},
+    'entries': [{'identifier': 'urn:air:blokvolt.rs:mcp:ev-charging', 'displayName': _mi[2], 'description': _md[1],
+                 'type': 'application/mcp-server-card+json', 'url': f'{SITE}/api/mcp/server-card'}]},
+    ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+(DIST / '.well-known' / 'mcp').mkdir(exist_ok=True)
+(DIST / '.well-known' / 'mcp' / 'server-card.json').write_text(json.dumps({
+    'version': '1.0', 'protocolVersion': _ml[1], 'serverInfo': {'name': _mi[1], 'title': _mi[2], 'version': _mi[3]},
+    'description': _md[1], 'documentationUrl': f'{SITE}/za-programere/',
+    'transport': {'type': 'streamable-http', 'endpoint': '/api/mcp', 'url': f'{SITE}/api/mcp'},
+    'capabilities': {'tools': {'listChanged': False}}, 'authentication': {'required': False}, 'tools': ['dynamic']},
+    ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 # data of the read-only MCP server (worker/_worker.js → /api/mcp, RUNBOOK 3.54): only what is already open or published
 import mcp_data as _mcp  # noqa: E402
 _mcp_n = _mcp.build(DIST, SITE, CALC, PRICE_SUMMARY, PRICE_DATE, operators, TOWN_CFG, TOWN_XY, all_in, datetime.date.today().isoformat())
@@ -3183,6 +3202,13 @@ CSP = '; '.join([
     '  Cache-Control: public, max-age=3600',
     # agent readiness (RUNBOOK 3.53): the media type of the API catalog (RFC 9727) and Link headers (RFC 8288) on the
     # three home pages, so a program that reads only the headers finds the data, its documentation and the page lists
+    '/.well-known/ai-catalog.json',
+    '  Content-Type: application/ai-catalog+json',
+    '  Access-Control-Allow-Origin: *',
+    '  Cache-Control: public, max-age=3600',
+    '/.well-known/mcp/*',
+    '  Access-Control-Allow-Origin: *',
+    '  Cache-Control: public, max-age=3600',
     '/.well-known/api-catalog',
     '  Content-Type: application/linkset+json; profile="https://www.rfc-editor.org/info/rfc9727"',
     '  Access-Control-Allow-Origin: *',

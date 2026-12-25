@@ -3152,6 +3152,10 @@ directories, a subject for a note to the media and exact answers with our name w
 - **Address.** `POST https://www.blokvolt.rs/api/mcp` — the Model Context Protocol over Streamable HTTP, stateless, no
   sign-in, no key, no cookies; JSON answers only (no stream). `worker/_worker.js`, the last section; `api()` sends
   `/api/mcp` there before the database check, so the server answers without D1 too.
+- **How it is found.** `/.well-known/ai-catalog.json` (build.py) names the server card `GET /api/mcp/server-card`
+  (SEP-2127, final 06.10.2026: identity and address, no tools; constant `MCP_CARD` in the worker) and
+  `/.well-known/mcp/server-card.json` is the earlier shape (SEP-1649) that some scanners still ask for. Name, version and
+  description come from the worker's constants; the build stops when it cannot read them.
 - **Tools** (fixed order, each with `title` and the read-only annotations the connector directories ask for):
   `charging_prices` — the published network prices of a country; `nearby_chargers` — at most 10 open chargers around a
   point or a town (`place` is looked up in the towns of the site, Cyrillic or Latin); `trip_cost` — the calculators'

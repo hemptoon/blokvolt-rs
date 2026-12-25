@@ -234,6 +234,24 @@ check(r.status === 403, 'transport: an Origin that is not a web origin — 403',
 r = await raw({ jsonrpc: '2.0', id: 7, method: 'tools/list' }, { headers: { origin: 'https://claude.ai' } });
 check(r.status === 200, 'transport: any web origin may call (public data, no cookies)', r.status);
 
+// ---------------------------------------------------------------- the server card (SEP-2127) and the files that lead to it
+const cardReq = m => W.fetch(new Request('https://www.blokvolt.rs/api/mcp/server-card', { method: m }), env, { waitUntil() {} });
+r = await cardReq('GET');
+const card = await r.json();
+check(r.status === 200 && r.headers.get('content-type') === 'application/mcp-server-card+json' && r.headers.get('access-control-allow-origin') === '*',
+  'card: GET answers with its own media type, readable from any site', [r.status, r.headers.get('content-type')]);
+check(/^[a-z0-9.-]+\/[a-zA-Z0-9._-]+$/.test(card.name) && card.description.length <= 100 && /^\d+\.\d+\.\d+$/.test(card.version) && card.remotes[0].type === 'streamable-http' && card.remotes[0].url === 'https://www.blokvolt.rs/api/mcp',
+  'card: reverse-DNS name, exact version, a description of at most 100 characters, the address', card);
+r = await modern('server/discover', {});
+check(JSON.stringify(card.remotes[0].supportedProtocolVersions) === JSON.stringify([...new Set([...r.j.result.supportedVersions, ...card.remotes[0].supportedProtocolVersions])]),
+  'card: the revisions are the ones the server names', [card.remotes[0].supportedProtocolVersions, r.j.result.supportedVersions]);
+check((await cardReq('POST')).status === 405 && (await cardReq('HEAD')).status === 200, 'card: GET and HEAD only');
+const wk = f => rd('dist', '.well-known', ...f.split('/'));
+const cat = wk('ai-catalog.json'), old = wk('mcp/server-card.json');
+check(cat.specVersion === '1.0' && cat.entries.length === 1 && cat.entries[0].type === 'application/mcp-server-card+json' && cat.entries[0].url === 'https://www.blokvolt.rs/api/mcp/server-card' && !('data' in cat.entries[0]),
+  'catalog: one entry that leads to the card', cat);
+check(old.serverInfo.version === card.version && old.transport.endpoint === '/api/mcp' && old.description === card.description, 'the older card says the same', old);
+
 // ---------------------------------------------------------------- limits, counters, nothing stored
 const stat = rows('SELECT day, tool, ua, n FROM mcp_stat ORDER BY tool, ua');
 const cols = rows('PRAGMA table_info(mcp_stat)').map(c => c.name).join();

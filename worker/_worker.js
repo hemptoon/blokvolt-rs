@@ -2407,6 +2407,7 @@ async function api(request, env, ctx) {
   const p = url.pathname.replace(/\/+$/, '');
   const m = request.method;
   if (p === '/api/kurs') return kurs(request, env, ctx);              // works without the database too
+  if (p === '/api/mcp/server-card') return mcpCard(request);           // who the MCP server is and where, for catalogs (SEP-2127)
   if (p === '/api/mcp') return mcp(request, env);                     // read-only MCP server (RUNBOOK 3.54); works without the database too
   if (!env.DB) return bad('no database', 503);
   if (p.startsWith('/api/nalog/') || p.startsWith('/api/posta/') || p === '/api/admin/posta') return accountApi(request, env, ctx, url, p, m);
@@ -3397,6 +3398,23 @@ async function mcpOne(request, env, msg, batch) {
     }
   }
   return { status: modern ? 404 : 200, body: mcpErr(id, -32601, 'Method not found: ' + clean(method, 60)) };
+}
+
+// GET /api/mcp/server-card — the server card of SEP-2127 (final 06.10.2026): identity and address, no list of tools. The
+// build writes the catalog that points here (/.well-known/ai-catalog.json) and the older card some scanners still read.
+const MCP_CARD = {
+  $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json',
+  name: 'rs.blokvolt/ev-charging', version: MCP_INFO.version, title: MCP_INFO.title,
+  description: 'EV charging prices, nearby chargers and trip costs for Serbia and six nearby countries. Read-only.',
+  websiteUrl: 'https://www.blokvolt.rs/za-programere/',
+  remotes: [{ type: 'streamable-http', url: 'https://www.blokvolt.rs/api/mcp', supportedProtocolVersions: [...MCP_MODERN, ...MCP_LEGACY] }],
+};
+function mcpCard(request) {
+  const m = request.method;
+  if (m === 'OPTIONS') return new Response(null, { status: 204, headers: { ...MCP_CORS, 'access-control-allow-methods': 'GET, HEAD, OPTIONS' } });
+  if (m !== 'GET' && m !== 'HEAD') return new Response('method', { status: 405, headers: { allow: 'GET, HEAD, OPTIONS' } });
+  return new Response(m === 'HEAD' ? null : JSON.stringify(MCP_CARD, null, 1), { headers: {
+    'content-type': 'application/mcp-server-card+json', 'cache-control': 'public, max-age=3600', 'access-control-allow-origin': '*', 'x-content-type-options': 'nosniff' } });
 }
 
 async function mcp(request, env) {
