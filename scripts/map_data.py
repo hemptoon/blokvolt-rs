@@ -68,7 +68,8 @@ TOWNS = [('Beograd', 44.8125, 20.4612), ('Novi Sad', 45.2671, 19.8335), ('Niš',
          ('Bačka Topola', 45.8150, 19.6350), ('Senta', 45.9275, 20.0772), ('Bečej', 45.6164, 20.0489), ('Ćuprija', 43.9275, 21.3700),
          ('Negotin', 44.2267, 22.5308), ('Knjaževac', 43.5667, 22.2567), ('Preševo', 42.3089, 21.6500), ('Ivanjica', 43.5811, 20.2297),
          ('Prijepolje', 43.3897, 19.6489), ('Kovin', 44.7475, 20.9761), ('Velika Plana', 44.3336, 21.0756), ('Lapovo', 44.1842, 21.1033),
-         ('Doljevac', 43.1967, 21.8322), ('Dimitrovgrad', 43.0161, 22.7753), ('Horgoš', 46.1564, 19.9725), ('Batrovci', 45.0517, 19.1047)]
+         ('Doljevac', 43.1967, 21.8322), ('Dimitrovgrad', 43.0161, 22.7753), ('Horgoš', 46.1564, 19.9725), ('Batrovci', 45.0517, 19.1047),
+         ('Sokobanja', 43.6439, 21.8745)]
 NAMES = {
     'chargego': 'Charge&GO', 'orion-emobility': 'Orion eMobility', 'putevi-srbije': 'Putevi Srbije',
     'tesla': 'Tesla', 'nis-gazprom': 'NIS Petrol', 'omv': 'OMV', 'lidl-echarge': 'Lidl',
@@ -454,6 +455,8 @@ def putevi_official(stations):
             if ac:
                 # "For AC chargers, you need to use your own cable unless otherwise indicated" (putevi-srbije.rs)
                 st['cab'] = {'own': True, 'src': 'JP Putevi Srbije', 'd': ps['checked']}
+            if site.get('id'):   # joined to an open record later: keep the id it already had on the map (favourites, reports, links)
+                st['id'] = site['id']
             st['net'] = 'putevi-srbije'
             st['n'] = site['name']
             st['a'] = ' · '.join([site['road']] + dirs)
@@ -498,22 +501,39 @@ NAME_FIX = {
     'MILKOP DOO RAŠKA': 'Milkop Raška', 'Crowne Plaza Hypercharger': 'Crowne Plaza', 'Shell Batajnica 1': 'Shell Batajnica',
     'Shell Adaševci 1': 'Shell Adaševci', 'BEX Subotica 1': 'BEX Subotica', 'BEX Jagodina 1': 'BEX Jagodina', 'NIS Zmaj 1': 'NIS Zmaj',
     'Delta kongresni centar - Sava Centar': 'Sava Centar (Delta kongresni centar)', 'Opština Bela Palanka': 'Bela Palanka',
-    'Ražanj - E13002': 'Ražanj',
+    'Ražanj - E13002': 'Ražanj', 'AC MIG DOO Tehnicki pregled i auto servis': 'AC MIG', 'Monogramlux - Inđija': 'Monogramlux Inđija',
+    'Auto Centar Jasa': 'Auto centar Jasa', 'Tensel d.o.o. - Leskovac': 'Lesko Park', 'OLIMP': 'Auto centar Olimp',
 }
 CITY_FIX = {'belgrade': 'Beograd', 'unknown': '', 'vojvodina': '', 'bajina basta': 'Bajina Bašta', 'loznica 15300': 'Loznica',
             'ub': 'Ub', 'indjija': 'Inđija', 'krusevac': 'Kruševac', 'razanj': 'Ražanj', 'cicevac': 'Ćićevac', 'kosevi': 'Koševi',
-            'vrnjacka banja': 'Vrnjačka Banja', 'pecinci': 'Pećinci', 'sokolici': 'Sokolići', "sokoli'i=": 'Sokolići', 'jagodina 35000': 'Jagodina'}
+            'vrnjacka banja': 'Vrnjačka Banja', 'pecinci': 'Pećinci', 'sokolici': 'Sokolići', "sokoli'i=": 'Sokolići', 'jagodina 35000': 'Jagodina', 'uzice': 'Užice'}
 KEEP_UP = {'OMV', 'BIG', 'NIS', 'BEX', 'HBIS', 'NCR', 'BMW', 'ABB', 'KPM', 'MIF', 'OBD2', 'FMC', 'MIND', 'SIRIUS'}
 PLUS_CODE = r'\b[23456789CFGHJMPQRVWX]{4}\+[23456789CFGHJMPQRVWX]{2,3}\b'
 # roaming operators of the Charge&GO roaming map: RS*ORI = Orion eMobility; RS*007 = eDrive (Voltic d.o.o.) — its EVSE
 # numbers E000xx are the ones the eDrive app shows on its own stations (05.10.2026). RS*ART and RO*PLG (Ražanj): the roaming
-# record names the operator RS*007 "Voltic d.o.o. (CPO)" (28.10.2026), so these are eDrive sites too
-ROAM_NET = {'RS*ORI': 'orion-emobility', 'RS*007': 'edrive', 'RS*ART': 'edrive', 'RO*PLG': 'edrive'}
-# eDrive's own names of its sites (eDrive app, 05.10.2026), by the EVSE number on the roaming map
+# record names the operator RS*007 "Voltic d.o.o. (CPO)" (28.10.2026), so these are eDrive sites too. Since 28.10.2026 eDrive
+# publishes its EVSEs under RS*EDV (same operator "Voltic d.o.o. (CPO)", sub-operator "eDrive"); the old RS*007 records stay on
+# the roaming map with their last status of 12.10.2026 and, for some, the operator's office as the position — they are left
+# out when the list is read (RUNBOOK 3.11b, 25.12.2026)
+ROAM_NET = {'RS*ORI': 'orion-emobility', 'RS*007': 'edrive', 'RS*EDV': 'edrive', 'RS*ART': 'edrive', 'RO*PLG': 'edrive'}
+# eDrive's own names of its sites (eDrive app, 05.10.2026), by the EVSE number on the roaming map — only for records the
+# roaming map names by the bare EVSE number; since the RS*EDV records the map carries the network's names ("TC Konjarnik - E00023")
 EVSE_NAMES = {'E00040': 'Ingrap-Omni Valjevo', 'E00050': 'Ingrap-Omni Divčibare', 'E00045': 'Monogramlux Inđija',
               'E00004': 'Gradska plaža Čačak', 'E00003': 'West End', 'E00023': 'BEX Konjarnik', 'E00020': 'Dragović Petrol'}
-# addresses the roaming map gets wrong (28.10.2026: E00043 stands in Valjevo — its pin and street — but the record says "Grocka")
-EVSE_ADDR = {'E00043': 'Hajduk Veljkova 30, Valjevo'}
+# addresses the roaming map gets wrong, by EVSE number (25.12.2026: E00053 ButanGas stands in Niš — its pin and street — but
+# the record says "Beograd"). Until 25.12.2026 E00043 was listed here as Valjevo: that pin was the stale RS*007 record; the
+# live record puts E00043 at Restoran Vinogradi, Hajduk Veljkova 30, Grocka
+EVSE_ADDR = {'E00053': 'Dimitrija Tucovića, Niš'}
+# roaming operators without a network card here: the name shown as the operator (HR*ELC: sub-operator "Electrip Serbia"; its one
+# Serbian site carries a Croatian town in the record, "Bedenica" — the pin, the street and the name are in Belgrade)
+ROAM_OPN = {'HR*ELC': 'Electrip'}
+EVSE_CODE = re.compile(r'\bE\d{5}\b')
+# a network moved its record of a charger that was already on the map: the station keeps the id it had, because favourites (in
+# the browser, in the account, in the apps), drivers' reports and links go by the id. 25.12.2026, eDrive's records under
+# RS*EDV: E00004 Čačak moved by 22 m, E00050 Divčibare by 51 m, Valjevo (Omni Gas) by 7 m; E00023 Konjarnik, whose old RS*007
+# record stood at the operator's office (Bulevar Milutina Milankovića 5)
+RM_ID = {'rm-4389837-2034052': 'rm-4389846-2034077', 'rm-4411343-1999714': 'rm-4411356-1999653',
+         'rm-4426357-1989120': 'rm-4426351-1989119', 'rm-4477665-2050984': 'rm-4479035-2042305'}
 MATCH_M = {'same': 250, 'host': 150, 'none': 100}   # official site <-> open-data station, by how well the networks agree
 HOST_NETS = {'nis-gazprom', 'omv'}   # hosts whose chargers another network runs
 
@@ -539,7 +559,7 @@ def _city(c):
 
 # spelling in the networks' lists
 STREET_FIX = [(r'\bTransvezala\b', 'Transverzala'), (r'\bOslobodjenja\b', 'Oslobođenja'), (r'\bDjure Djakovi', 'Đure Đakovi'),
-              (r'\bSalinačka\b', 'Šalinačka')]
+              (r'\bSalinačka\b', 'Šalinačka'), (r'\bVladimira Tomanovica\b', 'Vladimira Tomanovića')]
 
 
 def _street(s, city):
@@ -573,8 +593,10 @@ def _cg_conns(s):
     return [[t, cur, kw, n] for (t, cur, kw), n in out.items()]
 
 
-def _rm_conns(plugs, power):
-    """'T2o;CHA;CCS', '22AC_3_PHASE;50DC;75DC' -> connectors; powers pair with plugs when the lists are as long."""
+def _rm_conns(plugs, power, evse=None):
+    """'T2o;CHA;CCS', '22AC_3_PHASE;50DC;75DC' -> connectors; powers pair with plugs when the lists are as long. One plug type
+    and one power at every EVSE of the record: as many connectors as EVSEs (25.12.2026); otherwise the list does not say how
+    the plugs are divided, so each type counts once."""
     pl = [p for p in plugs.split(';') if p in RM_T]
     pw = [p for p in power.split(';') if p]
     out = []
@@ -594,6 +616,8 @@ def _rm_conns(plugs, power):
     for c in out:
         k = tuple(c[:3])
         uniq[k] = uniq.get(k, 0) + c[3]
+    if evse and len(uniq) == 1 and len({_kw(w) for w in pw}) == 1:
+        uniq = {k: evse for k in uniq}
     return [[t, cur, kw, n] for (t, cur, kw), n in uniq.items()]
 
 
@@ -620,11 +644,16 @@ def official_sites():
         if re.search(r'(?i)\btest\b', name):
             continue
         c = _city(city)
-        nm = EVSE_NAMES.get(name) or ('' if re.fullmatch(r'E\d{5}', name) else smart_case(NAME_FIX.get(name, name)))
-        recs.append({'k': 'rm', 'id': 'rm-%d-%d' % (round(lat * 1e5), round(lon * 1e5)), 'lat': lat, 'lon': lon,
+        # "TC Konjarnik - E00023" -> "TC Konjarnik" (the EVSE number is the network's, not part of the place's name)
+        core = re.sub(r'\s*\(Electrip Serbia\)$', '', re.sub(r'\s*[-–]\s*E\d{5}$', '', name)).strip() or name
+        code = EVSE_CODE.search(name)
+        nm = EVSE_NAMES.get(core) or ('' if re.fullmatch(r'E\d{5}', core) else smart_case(NAME_FIX.get(core, core)))
+        rid = 'rm-%d-%d' % (round(lat * 1e5), round(lon * 1e5))
+        recs.append({'k': 'rm', 'id': RM_ID.get(rid, rid), 'lat': lat, 'lon': lon,
                      'net': ROAM_NET.get(op, ''), 'op': op, 'raw': name, 'n': nm,
-                     'a': EVSE_ADDR.get(name) or ', '.join(x for x in (_street(street, c), c) if x), 'c': _rm_conns(f[9], f[10]), 'evse': n,
-                     'putevi': bool(re.search(r'(?i)putevi|naplatn|odmori', name + ' ' + street))})
+                     'a': (code and EVSE_ADDR.get(code.group(0))) or ', '.join(x for x in (_street(street, c), c) if x), 'c': _rm_conns(f[9], f[10], n), 'evse': n,
+                     'putevi': bool(re.search(r'(?i)putevi|naplatn|odmori', name + ' ' + street)),
+                     'extra': {'opn': ROAM_OPN[op]} if op in ROAM_OPN else {}})
     # a roaming record without a name of its own within 30 m of a named one is the same site (28.10.2026: Ražanj, two
     # EVSE codes of one eDrive site 6 m apart): its connectors join the named record
     rms = [r for r in recs if r['k'] == 'rm']
@@ -680,6 +709,34 @@ def official_sites():
             recs.append({'k': 'tim', 'id': x['id'], 'lat': x['lat'], 'lon': x['lon'], 'net': x.get('net', ''), 'raw': x['n'], 'n': x['n'],
                          'a': x.get('a', ''), 'c': x.get('c') or [], 'evse': None, 'u': t['url'], 'l': t['label'],
                          'src2': x.get('src2'), 'extra': extra, 'dt': x.get('d'), 'tim': True})
+    # a roaming record at a site that the owner's page (or the network's own post) already names, with that network as the
+    # operator (ostale.json: opn "eDrive"), is the same charger: the listed site keeps its id and its facts, the roaming map
+    # adds the network, the connectors and a second confirmation (25.12.2026: eDrive's Lesko Park, Hotel Srebrno jezero and
+    # Auto centar Olimp came onto the roaming map under RS*EDV, 3–42 m from the sites already listed)
+    for o in [r for r in recs if r['k'] == 'own' and (r.get('extra') or {}).get('opn')]:
+        opn = fold(o['extra']['opn'])
+        near = sorted(((dist_m(_ll(o), _ll(r)), i) for i, r in enumerate(recs)
+                       if r['k'] == 'rm' and not r.get('putevi') and not r.get('_gone') and r['net']
+                       and fold(NAMES.get(r['net'], r['net'])).split()[0] in opn))
+        if near and near[0][0] <= 100:
+            r = recs[near[0][1]]
+            o['net'] = o['net'] or r['net']
+            if r['c']:
+                # the roaming map says the type and the power, the listed page how many of them there are
+                cnt = {}
+                for c in o['c']:
+                    cnt[(c[0], c[1])] = cnt.get((c[0], c[1]), 0) + (c[3] or 1)
+                kinds = [(c[0], c[1]) for c in r['c']]
+                o['c'] = [[c[0], c[1], c[2], max(c[3] or 1, cnt.get((c[0], c[1]), 0)) if kinds.count((c[0], c[1])) == 1 else c[3]]
+                          for c in r['c']]
+            o['by_also'] = ['rm']
+            rm_iso = '-'.join(reversed(meta['rm']['date'].split('.')))
+            o['src_also'] = {'d': 'rm', 'u': meta['rm']['url'], 'upd': rm_iso}
+            o['dt_src'] = o.get('dt')   # the owner's page keeps the day it was read
+            if not o.get('dt') or rm_iso > '-'.join(reversed(o['dt'].split('.'))):
+                o['dt'] = meta['rm']['date']   # confirmed on the day of the newer of the two sources
+            r['_gone'] = True
+    recs[:] = [r for r in recs if not r.get('_gone')]
     # one site per network within 80 m (Crowne Plaza 1, 2, 3 and the hypercharger; SIRIUS eksterno / interno)
     sites = []
     for r in recs:
@@ -977,10 +1034,10 @@ def verify(stations, notes, checked):
 
     def site_src(site):
         # where the site is listed: the network's list, or the owner's own page (ostale.json: u, l), plus a second source
-        x = {'d': site['k'], 'u': site.get('u') or meta[site['k']]['url'], 'upd': iso(sdate(site))}
+        x = {'d': site['k'], 'u': site.get('u') or meta[site['k']]['url'], 'upd': iso(site.get('dt_src') or sdate(site))}
         if site.get('l'):
             x['l'] = site['l']
-        return [x] + ([site['src2']] if site.get('src2') else [])
+        return [x] + ([site['src2']] if site.get('src2') else []) + ([site['src_also']] if site.get('src_also') else [])
     # roaming records of the state chargers (Orion runs them): known by name, or by a state charger next to them
     ps_at = [s for s in stations if s.get('ps')]
     for site in sites:
@@ -1021,7 +1078,7 @@ def verify(stations, notes, checked):
             if af:
                 upd[keep['id']] = dict(af, src=af_src)
             continue
-        by = sorted(set((keep.get('v') or {}).get('by', [])) | {site.get('by') or site['k']})
+        by = sorted(set((keep.get('v') or {}).get('by', [])) | {site.get('by') or site['k']} | set(site.get('by_also') or []))
         keep['v'] = {'s': 'ok', 'by': by, 'd': sdate(site)}
         if site.get('putevi') or keep.get('ps'):
             continue   # the state chargers keep the official list of JP "Putevi Srbije"
@@ -1057,7 +1114,8 @@ def verify(stations, notes, checked):
                          'c': site['c'], 'dc': max(dc) if dc else None, 'ac': max(ac) if ac else None, 'acc': 'public',
                          'src': site_src(site)
                          + ([{'d': 'cga', 'l': 'aplikacija Charge&GO', 'u': meta['cga']['url'], 'upd': iso(meta['cga']['date'])}] if af else []),
-                         'v': {'s': 'nep', 'g': 'tim', 'd': sdate(site)} if site.get('tim') else {'s': 'ok', 'by': [site.get('by') or site['k']], 'd': sdate(site)}},
+                         'v': {'s': 'nep', 'g': 'tim', 'd': sdate(site)} if site.get('tim')
+                         else {'s': 'ok', 'by': sorted({site.get('by') or site['k']} | set(site.get('by_also') or [])), 'd': sdate(site)}},
                         **af, **(site.get('extra') or {})))
     for s in stations:
         if s.get('ps') and not s.get('v'):

@@ -709,7 +709,8 @@ under `/images/putarine/`) and update `content/mapa/putevi-srbije.json`: status 
 missing from both snapshots is added at `lat`/`lon` = the toll plaza or rest area in OpenStreetMap (`pos`
 = that OSM element — find it with Overpass/Nominatim from the browser, never guess). The build prints
 `putevi-srbije.json: station … is not in the open data any more` when a snapshot dropped a listed id —
-fix `ids` then. Note: the page text says "N operational" — that is the row count of the
+fix `ids` then. A site that was on the map from the list alone and later gets an open record in `ids` keeps its public id
+with the key `id` (Naplatna stanica Ruma, 25.12.2026): favourites, reports and links go by it. Note: the page text says "N operational" — that is the row count of the
 "u funkciji" table, which also holds rows marked "Trenutno nije u funkciji" / "Nije u funkciji"; count the
 working chargers from the table image, never from that line (10.10.2026: text "31", table 24 working + 7 down).
 The images' Last-Modified header (same-origin fetch from the image tab) shows whether the tables changed. After the update: the "radi 24 od 36" sync points (2), `izmene.md`, and the EN/RU todo —
@@ -759,7 +760,7 @@ Inputs in `content/mapa/mreze/` (dates in `izvori.json`, change them when a list
 - `chargego-raw.txt` — Charge&GO's public map (client.chargego.rs, the `data-locations` attribute),
   `id|lat|lon|name|street|city|access|icon|connectors`; `access=test` and Skopje are skipped.
 - `roaming-raw.txt` — the roaming layer of the same portal (Hubject: RS*ORI = Orion eMobility, also the
-  state chargers; RS*007/RO*PLG = network not published), `lat|lon|op|n|statuses|date|name|street|city|plugs|power`.
+  state chargers; RS*EDV and RS*ART = eDrive, `ROAM_NET` in map_data.py), `lat|lon|op|n|statuses|date|name|street|city|plugs|power`.
 - `tesla.json` — Tesla's own lists of Superchargers and Destination chargers (`tesla.com/findus/list/superchargers/Serbia`
   and `…/chargers/Serbia`, without a locale; the `/destinationchargers/` path renders empty).
 - `content/mapa/provera.json` — the hand check: `x` (remove, with the reason), `dup` (join into another
@@ -785,9 +786,29 @@ positions only; operator, name, address, plugs and power come from `<#baseURL ur
 request a point, 60 a minute at most, ~1.2 s apart). Filter the points by country boxes first (16.11.2026: 496 points,
 68 to read, 94 Serbian records) and run the loop in the foreground tab in batches of ~25 that end within 35 s —
 background tabs throttle timers. Never a retry loop on 429 and never ids that are not on the list.
+25.12.2026: eDrive moved from the code RS*007 to **RS*EDV**; the 28 old RS*007 records (and RO*PLG E03200) are still in the
+roaming answer with the last status of 12.10.2026 and often a wrong point (eleven of them on one spot at Bulevar Milutina
+Milankovića 5) — skip every record whose `evse_status_last_update` is older than the read by more than a month, and one with no status at all
+(E00051 Kraljevo). One plug type and one power in a record: the EVSE count is the plug count (`_rm_conns`). An own site
+(`ostale.json`, `opn` „eDrive…“) within 100 m of a roaming record of that network is joined with it in `official_sites()`;
+a `tim` site that the roaming map now names leaves `tim.json`. An address country other than SRB does not mean the site is
+abroad: `HR*ELC` Emmezeta Bežanijska kosa carries a Croatian town (`ROAM_OPN`: Electrip). The id of a roaming station is made
+from its point, so when a network moves a record the station would get a new id and favourites, drivers' reports and links to
+it would be lost: put the pair new id → old id into `RM_ID` in `map_data.py`.
+Pages that draw only in a visible tab (Google Maps, the Etrel portals) stand still in a tab in the background: take a small
+screenshot after each step, or the script in the page times out.
+Networks list more in their apps than on their sites: Yesla's site has five places, its app nine chargers, by name
+(`YESLA-ZAVICAJ-01/02` = Hotel Zavičaj, Oblakovska 59, confirmed by the hotel's own site, on the map since 25.12.2026;
+`YESLA-PIRKE-01`, Rucovićeva 5, is not on the map: the network says neither the exact place nor whether it is open to the
+public). JKP Parking servis: chargers in 4 of its 26 garages and car parks (each garage's page, „паркинг-места са пуњачима“).
 Google check for the `g_*` stations: search "EV charging station" at the station's coordinates (zoom 18),
 open the nearest place within ~100 m, sort reviews by newest; a review younger than 12 months = `g`.
 Do not batch more than two places per browser call; Google rate-limits fast loops.
+Before writing `g_none`, repeat the search in Serbian („punjač za električna vozila“): some places have only a Serbian name
+(25.12.2026: Paraćin, 7 m from the point, not found by two English searches). Always sort by „Newest“ (it works signed out
+too): the first reviews shown are the „most relevant“ ones, often years old (25.12.2026: ProCredit Novi Sad looked `g_old` that
+way, the newest review was two months old). `checked` in `provera.json` moves only
+after this check of all `g_*` stations (the nightly check of evolako.rs is red when it is older than 35 days).
 
 #### 3.11d "Dodaj punjač" — chargers drivers add (owner's decision 20.10.2026)
 
@@ -1485,6 +1506,21 @@ to the committed lists without the region-data cache). So a correction survives 
   The first set (270 entries: B1–B3 checks, MAPFIX 09.11.2026) matched the region-data
   of 03.11.2026 without a warning. The words "Potvrđeno … na stranici mreže" of the blokvolt.com cards are `v_mr`, `v_te`,
   `v_own` in the section strings.
+- **Monthly check of the region** (last 25.12.2026): read the networks' own lists again, move `d`, `upd` and `checked` of the
+  entries they confirm, then `python3 scripts/com_maps.py` (needs 0 warnings) and look at what the lists have and the map does
+  not. Lists: ELEN (above; use its codes to tell neighbours apart — Križ Jug `01021` and Križ Sjever `01020` are 221 m apart),
+  Tesla (`/findus/list/chargers|superchargers/<Country>`; the Bosnian list also has the marinas Frapa in Dubrovnik and
+  Rogoznica), Qelo, Lidl Croatia (37 stores with their charger model in the PDF linked on `lidl.hr/c/e-punionice/s10038053`:
+  the same file name = the same list; Brave shows it, its text cannot be read by a script),
+  Lidl Slovenia (63 stores), e-GO (in OSM the brand is e-Go and the operator Moon Power), EP BiH (PDF of 20.04.2026), EVN
+  (64 rows), and the owners' pages in the file. Eleport no longer publishes a price list per station, Ionity's page is a summer
+  campaign: those five keep their November dates.
+- **A list with addresses only** (Lidl Croatia and Slovenia, EVN): take the point from OpenStreetMap (Nominatim: the shop, hotel
+  or fuel station with the same name or house number; one request in two seconds, never the network's Google Maps link), ids
+  `kar12-<cc>-…`. An unnamed charger within 80 m of the store is the store's own: patch it instead of adding a second one.
+  No exact object — no point: not on the map yet are 4 Lidl stores (Umag Poduzetnika 3; Murska Sobota, 47 m from another
+  charger; Ljubljana BTC; Koper Kolodvorska 5) and 20 EVN places (Bitola, Bogdanci, Delčevo ×2, Kičevo, Kratovo, Kumanovo ×2, Ohrid
+  airport, Prilep, Probištip, Radoviš, Struga, Strumica ×2, Tetovo; in Skopje Saraj, Hrom, Gazi Baba, Čair, Sky parking).
 
 ### 3.24 Help (/pomoc/)
 
@@ -1558,7 +1594,9 @@ the footer ("Pomoć"), the text under /mapa/, /aplikacija/ and /ispravka/. Rules
   (3.11): every charger at every zoom, a tap on several dots zooms in. Since 28.10.2026 the price capsules never cover a pin or
   another capsule, and pins at one place are drawn apart from zoom 16 (3.11; `scripts/qa/map_labels_test.py`). Since 27.10.2026 the destination of „Punjači na putu“ can be picked
   on the map (a tapped place name, a long press, a right click) and the place search ignores diacritics, as on /mapa/
-  (3.18); its TOWNS list is a copy of `scripts/map_data.py` TOWNS — change both together. It reads `files.map.auta` and
+  (3.18); its TOWNS list is a copy of `scripts/map_data.py` TOWNS — change both together. Since 25.12.2026 both have
+  Sokobanja: the bundle `evomap-98d403fd51.js` is on blokvolt.rs, the tag on evolako.rs still loads `evomap-a6d937e5e4.js`
+  (it works with the new data; the new tag only adds the town to the search) — replace it with the next release of evolako.rs. It reads `files.map.auta` and
   `files.data` (fuel price) from the feed; `/assets/app/*` and `/assets/embed/*` carry `Access-Control-Allow-Origin: *`.
   Order of a change: source → build.py → deploy blokvolt.rs (the new file next to the old ones) → in
   `hemptoon/evolako-web`, branch `site-migration`, replace only the script tag (`src` and `integrity`) in

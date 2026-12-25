@@ -1,7 +1,12 @@
 {
  "about": "Naše proverene dopune mape punjača (docs/RUNBOOK.md §3.11d): tačno mesto, radno vreme, pristup i ko puni besplatno, sa izvorom i datumom. Nije deo otvorenog skupa podataka punjaci.json; objavljuje se kao /assets/map/dopune.json i spaja u pregledaču posle mreze.json. Polja: n, a, lat, lon, net, c, dc, ac (kao u punjaci.json); loc {q: net|osm|ocm|site|field, venue, find}; oh {t, h24, src, w: dnevni prozori u minutima od 00:00, npr. [[360, 1560]] = 06–02 h}; ax {who: all|tesla|guests|customers, how: app|rfid|staff|card-desk, limit, t}; park {t, src, d} (parking); cab {own, src, d} (potreban sopstveni kabl); fee {free: all|tesla|limited, t, src, note}; v (provera); al (drugi nazivi za pretragu i cene); note; src [{d, l, u, upd}]. Tekstovi (find, venue, t, src, note, park.t) prevode se kroz content/i18n kao tx:<tekst>.",
- "checked": "06.10.2026",
+ "checked": "25.12.2026",
  "stations": {
+  "cg-138": {
+   "al": [
+    "Spa centar Protić"
+   ]
+  },
   "ocm-150105": {
    "n": "Tesla Supercharger Beograd",
    "a": "Astrid Lindgren 23, 11231 Beograd",
@@ -11,8 +16,8 @@
    "oh": {"t": "0–24", "h24": true, "src": "tesla.com"},
    "ax": {"who": "tesla", "t": "Samo Tesla vozila"},
    "fee": {"free": "tesla", "t": "0 RSD za Tesla vozila", "src": "po vozačima 2022–2024, potvrđeno i u septembru 2026", "note": "Tesla cenu za Srbiju ne objavljuje. Punjenje može postati naplatno bez najave."},
-   "v": {"s": "ok", "by": ["te"], "d": "16.11.2026"},
-   "src": [{"d": "te", "l": "Tesla — Beograd", "u": "https://www.tesla.com/findus/location/supercharger/belgradeavasupercharger", "upd": "2026-11-16"}]
+   "v": {"s": "ok", "by": ["te"], "d": "25.12.2026"},
+   "src": [{"d": "te", "l": "Tesla — Beograd", "u": "https://www.tesla.com/findus/location/supercharger/belgradeavasupercharger", "upd": "2026-12-25"}]
   },
   "ocm-150106": {
    "n": "Tesla Supercharger Aleksinac",
@@ -23,8 +28,8 @@
    "oh": {"t": "0–24", "h24": true, "src": "tesla.com"},
    "ax": {"who": "tesla", "t": "Samo Tesla vozila"},
    "fee": {"free": "tesla", "t": "0 RSD za Tesla vozila", "src": "po vozačima 2022–2024, potvrđeno i u septembru 2026", "note": "Tesla cenu za Srbiju ne objavljuje. Punjenje može postati naplatno bez najave."},
-   "v": {"s": "ok", "by": ["te"], "d": "16.11.2026"},
-   "src": [{"d": "te", "l": "Tesla — Aleksinac", "u": "https://www.tesla.com/findus/location/supercharger/aleksinacsupercharger", "upd": "2026-11-16"}]
+   "v": {"s": "ok", "by": ["te"], "d": "25.12.2026"},
+   "src": [{"d": "te", "l": "Tesla — Aleksinac", "u": "https://www.tesla.com/findus/location/supercharger/aleksinacsupercharger", "upd": "2026-12-25"}]
   },
   "osm-n6797205414": {
    "n": "IKEA Beograd — besplatni punjači",
@@ -34,9 +39,9 @@
    "loc": {"q": "osm", "venue": "Parking IKEA, red A9", "find": "Red A9 na parkingu IKEA. Karticu za punjenje uzmite na info pultu uz ličnu kartu."},
    "oh": {"t": "10–21 (kartica na info pultu)", "h24": false, "src": "IKEA", "w": [[600, 1260]]},
    "ax": {"who": "all", "how": "card-desk", "t": "Kartica na info pultu"},
-   "fee": {"free": "all", "t": "Besplatno", "src": "IKEA, septembar 2026"},
-   "v": {"s": "ok", "by": ["own"], "d": "16.11.2026"},
-   "src": [{"d": "own", "l": "IKEA", "u": "https://www.ikea.com/rs/sr/customer-service/services/punjac-za-elektricna-vozila-pub9e55db50/", "upd": "2026-11-16"}]
+   "fee": {"free": "all", "t": "Besplatno", "src": "IKEA, 25.12.2026"},
+   "v": {"s": "ok", "by": ["own"], "d": "25.12.2026"},
+   "src": [{"d": "own", "l": "IKEA", "u": "https://www.ikea.com/rs/sr/customer-service/services/punjac-za-elektricna-vozila-pub9e55db50/", "upd": "2026-12-25"}]
   },
   "ocm-125797": {
    "a": "Obilićev venac 14–16, 11000 Beograd",
@@ -44,26 +49,23 @@
    "loc": {"q": "site", "venue": "Javna garaža Obilićev venac", "find": "Ulaz u garažu iz Ulice maršala Birjuzova. Kabl je kod obezbeđenja (podatak iz 2021)."},
    "oh": {"t": "0–24", "h24": true, "src": "Parking servis"},
    "ax": {"who": "all", "how": "staff", "t": "Plaća se parking"},
-   "v": {"s": "ok", "by": ["own"], "d": "16.11.2026"},
-   "src": [{"d": "own", "l": "Parking servis", "u": "https://www.parking-servis.co.rs/garaza-obilicev-venac", "upd": "2026-11-16"}, {"d": "own", "l": "N1 — cene garaža Parking servisa od 2025", "u": "https://n1info.rs/biznis/parking-servis-konacno-objavio-kompletan-cenovnik-pojedina-poskupljenja-i-118-odsto/", "upd": "2024-12-25"}],
+   "v": {"s": "ok", "by": ["own"], "d": "25.12.2026"},
+   "src": [{"d": "own", "l": "Parking servis", "u": "https://www.parking-servis.co.rs/garaza-obilicev-venac", "upd": "2026-12-25"}, {"d": "own", "l": "N1 — cene garaža Parking servisa od 2025", "u": "https://n1info.rs/biznis/parking-servis-konacno-objavio-kompletan-cenovnik-pojedina-poskupljenja-i-118-odsto/", "upd": "2024-12-25"}],
    "park": {"t": "Parking 150 RSD po satu (opšta cena od januara 2025)", "src": "N1, 25.12.2024", "d": "25.12.2024"}
   },
   "osm-w1451968119": {
    "n": "OMV Metro (Zemun park)",
    "a": "Novi novosadski put bb, Beograd",
    "al": ["OMV Zemun park"],
-   "v": {"s": "ok", "by": ["own"], "d": "28.09.2026"},
+   "v": {"s": "ok", "by": ["own"], "d": "25.12.2026"},
    "note": "Na spisku Charge&GO punjač je u probnom radu, ali je na spisku OMV i računi iz septembra 2026. pokazuju da radi.",
-   "src": [{"d": "own", "l": "OMV", "u": "https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije", "upd": "2026-09-28"}]
+   "src": [{"d": "own", "l": "OMV", "u": "https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije", "upd": "2026-12-25"}]
   },
   "osm-n10961949709": {
    "a": "Ive Andrića 16, 21000 Novi Sad",
    "loc": {"q": "osm", "venue": "Parking prodavnice Lidl, Liman"},
    "oh": {"t": "08–22", "h24": false, "src": "Lidl, 2022", "w": [[480, 1320]]},
    "ax": {"who": "all", "how": "rfid", "limit": "60 min dnevno", "t": "Bilo koja RFID kartica"}
-  },
-  "rm-4479035-2042305": {
-   "note": "Na roming mapi Charge&GO ovde je 10 priključaka, DC 31–90 kW (23.09.2026). Mreža je eDrive (oznaka RS*007)."
   },
   "ocm-260782": {
    "a": "Peta centralna radna 14, 22330 Nova Pazova",
@@ -96,10 +98,10 @@
   "ocm-296382": {
    "a": "Miladina Pećinara 2a, Zlatibor",
    "ax": {"who": "all", "limit": "Najviše 3 sata", "t": "Dostupno svima"},
-   "fee": {"free": "all", "t": "Besplatno", "src": "Turistička organizacija Zlatibor, 16.11.2026"},
-   "v": {"s": "ok", "by": ["to"], "d": "16.11.2026"},
+   "fee": {"free": "all", "t": "Besplatno", "src": "Turistička organizacija Zlatibor, 25.12.2026"},
+   "v": {"s": "ok", "by": ["to"], "d": "25.12.2026"},
    "note": "Po spisku Turističke organizacije Zlatibor punjač je sporog tipa, besplatan i dostupan svima, najviše 3 sata.",
-   "src": [{"d": "own", "l": "Turistička organizacija Zlatibor", "u": "https://www.zlatibor.org.rs/sr/novosti/vesti/punjaci-za-elektricne-automobile-na-zlatiboru", "upd": "2026-11-16"}]
+   "src": [{"d": "own", "l": "Turistička organizacija Zlatibor", "u": "https://www.zlatibor.org.rs/sr/novosti/vesti/punjaci-za-elektricne-automobile-na-zlatiboru", "upd": "2026-12-25"}]
   },
   "osm-n9630355880": {
    "c": [["type2", "ac", 22, 1]], "dc": null, "ac": 22,
@@ -129,10 +131,6 @@
    "n": "Mövenpick Resort & Spa Fruške Terme",
    "src": [{"d": "own", "l": "Turistička organizacija Vojvodine", "u": "https://vojvodina.travel/en/accommodation/movenpick-resort-and-spa-fruske-terme-vrdnik", "upd": "2026-11-09"}]
   },
-  "tim-zgrada-dositeja-obradovica-38-cuprija": {
-   "n": "Duo-Pro",
-   "src": [{"d": "ocm", "u": "https://openchargemap.org/site/poi/details/265794", "upd": "2026-11-09"}]
-  },
   "tim-hotel-o2-tornik-jablanica-zlatibor": {
    "c": [["type2", "ac", 11, 2]], "dc": null, "ac": 11,
    "src": [{"d": "ocm", "u": "https://openchargemap.org/site/poi/details/499981", "upd": "2026-11-09"}]
@@ -151,10 +149,10 @@
    "net": "orion-emobility",
    "c": [["ccs2", "dc", 50, 1]], "dc": 50, "ac": null,
    "ax": {"who": "all", "t": "Dostupno svima"},
-   "fee": {"paid": true, "t": "50 RSD naknada za priključenje, prva 3 minuta besplatno, zatim 89 RSD po minutu", "src": "Turistička organizacija Zlatibor, 01.12.2026"},
-   "v": {"s": "ok", "by": ["to"], "d": "01.12.2026"},
+   "fee": {"paid": true, "t": "50 RSD naknada za priključenje, prva 3 minuta besplatno, zatim 89 RSD po minutu", "src": "Turistička organizacija Zlatibor, 25.12.2026"},
+   "v": {"s": "ok", "by": ["to"], "d": "25.12.2026"},
    "note": "Po spisku Turističke organizacije Zlatibor ovo je BMW punjač snage 50 kW, a na roming mapi je jednosmerni (DC) punjač 50 kW sa CCS priključkom u mreži Orion eMobility.",
-   "src": [{"d": "own", "l": "Turistička organizacija Zlatibor", "u": "https://www.zlatibor.org.rs/sr/novosti/vesti/punjaci-za-elektricne-automobile-na-zlatiboru", "upd": "2026-12-01"}]
+   "src": [{"d": "own", "l": "Turistička organizacija Zlatibor", "u": "https://www.zlatibor.org.rs/sr/novosti/vesti/punjaci-za-elektricne-automobile-na-zlatiboru", "upd": "2026-12-25"}]
   }
  }
 }

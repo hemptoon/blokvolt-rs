@@ -3,14 +3,14 @@
  "name": "eDrive (Voltic d.o.o., Beograd)",
  "kind": "cpo",
  "order": 6,
- "short": "Mreža brzih punjača i aplikacija za punjenje (CPO + eMSP) firme Voltic d.o.o.: oko deset lokacija u Srbiji (BEX Konjarnik, West End, Inđija, Valjevo, Čačak, Zrenjanin, Smederevo) i punjači drugih mreža kroz roming Hubject.",
+ "short": "Mreža brzih punjača i aplikacija za punjenje (CPO + eMSP) firme Voltic d.o.o.: 18 lokacija u Srbiji (Beograd, Valjevo, Niš, Leskovac, Čačak, Ruma, Inđija, Zrenjanin, Smederevo) i punjači drugih mreža kroz roming Hubject.",
  "website": "https://www.edrive.co.rs/edrive",
  "domain": "edrive.co.rs",
  "app": "eDrive (iOS/Android)",
  "city": "Beograd",
- "coverage": "Beograd, Inđija, Valjevo i Divčibare, Čačak, Zrenjanin, Smederevo, Barajevo; u romingu i punjači Charge&GO i Orion eMobility",
- "network": "Sopstveni punjači na roming mapi Charge&GO (operater Voltic d.o.o., oznake RS*007, RS*ART i RO*PLG, 28.10.2026): 10 lokacija, najveća BEX Konjarnik sa 24 priključka (DC 30–90 kW); u aplikaciji eDrive 05.10.2026 i Ingrap-Omni Remont (Valjevo) i OLIMP (Zrenjanin).",
- "power": "DC 31–90 kW; AC 22 kW (Smederevo)",
+ "coverage": "Beograd, Barajevo, Grocka, Inđija, Ruma, Zrenjanin, Smederevo, Srebrno jezero, Valjevo i Divčibare, Čačak, Raška, Ražanj, Niš, Leskovac; u romingu i punjači Charge&GO i Orion eMobility",
+ "network": "Sopstveni punjači na roming mapi Charge&GO (operater Voltic d.o.o., oznake RS*EDV i RS*ART, 25.12.2026): 18 lokacija, najčešće sa po dva priključka; najjači je punjač na TC Konjarnik u Beogradu (DC 180 kW).",
+ "power": "DC 30–180 kW; AC 22 kW (Smederevo, Grocka, Ražanj, World Center u Beogradu)",
  "billing": "Na sopstvenim DC punjačima: 199 RSD za pokretanje punjenja + 48 RSD po „tokenu“, a token je u aplikaciji ≈ 1 kWh; na AC punjaču u Smederevu 99 RSD + 11 RSD/min (aplikacija, 05.10.2026). Naplata sa kartice posle svake sesije; faktura i fiskalni račun stižu na e-mail.",
  "verdicts": {
   "cenovnik": "Samo u aplikaciji",
@@ -26,7 +26,7 @@
  },
  "prices": [
   {
-   "what": "DC 50–90 kW — BEX Konjarnik, West End, Monogramlux Inđija, Ingrap-Omni Remont, OLIMP Zrenjanin",
+   "what": "DC 60–180 kW — TC Konjarnik, West End, Monogramlux Inđija, Ingrap Remont, Auto centar Olimp",
    "value": "48 RSD/kWh + 199 RSD po punjenju",
    "date": "05.10.2026",
    "source": "aplikacija eDrive — snimak ekrana redakcije",
@@ -75,8 +75,8 @@
   },
   {
    "url": "https://client.chargego.rs/",
-   "label": "client.chargego.rs — roming mapa (lokacije RS*007)",
-   "date": "23.09.2026"
+   "label": "client.chargego.rs — roming mapa (lokacije RS*EDV i RS*ART)",
+   "date": "25.12.2026"
   },
   {
    "url": "https://www.edrive.co.rs/edrive",
@@ -90,17 +90,17 @@
   }
  ],
  "verified": "05.10.2026",
- "confidence": "visoka za cene iz aplikacije (05.10.2026) · veličina mreže po roming mapi",
- "notes": "U registru kućnih punjača: <a href=\"/firme/edrive/\">eDrive</a>. Oznaka mreže na evropskoj roming mapi je RS*007; brojevi priključaka E000xx isti su kao u aplikaciji eDrive.",
- "card": "oko 10 lokacija · 48 RSD/kWh + 199 RSD",
+ "confidence": "visoka za cene iz aplikacije (05.10.2026) · veličina mreže po roming mapi (25.12.2026)",
+ "notes": "U registru kućnih punjača: <a href=\"/firme/edrive/\">eDrive</a>. Oznaka mreže na evropskoj roming mapi je RS*EDV (do oktobra 2026. RS*007); brojevi priključaka E000xx isti su kao u aplikaciji eDrive.",
+ "card": "18 lokacija · 48 RSD/kWh + 199 RSD",
  "kind_label": "Operator mreže + aplikacija",
  "publish": true,
  "short_name": "eDrive",
  "seo_title": "eDrive punjači: cena po kWh i lokacije",
  "h1": "eDrive: brzi punjači i cena po kWh",
  "lead": "Mreža brzih punjača i aplikacija firme Voltic. Na svojim punjačima naplaćuje po kWh, uz 199 RSD za pokretanje.",
- "network_short": "oko 10 lokacija",
- "power_short": "DC 31–90 kW, AC 22 kW",
+ "network_short": "18 lokacija",
+ "power_short": "DC 30–180 kW, AC 22 kW",
  "billing_short": "48 RSD/kWh + 199 RSD po punjenju (DC).",
  "payment_short": "Kartica u aplikaciji",
  "kako": {

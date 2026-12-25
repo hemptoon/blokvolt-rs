@@ -384,7 +384,10 @@
   {
    "name": "Naplatna stanica Ruma",
    "road": "A8",
-   "ids": [],
+   "ids": [
+    "osm-n12769389499"
+   ],
+   "id": "ps-naplatna-stanica-ruma",
    "chargers": [
     {
      "dir": "Beograd–Ruma",
