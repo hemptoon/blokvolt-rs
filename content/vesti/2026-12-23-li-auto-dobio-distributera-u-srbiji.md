@@ -3,7 +3,7 @@ title: Li Auto dobio distributera u Srbiji, cene najavljene oko 28. decembra
 lead: Kemoimpex Motors zvanični je distributer kineske marke Li Auto za Srbiju, a u ponudi su i dva potpuno električna modela, Li6 i Li8.
 description: Li Auto u Srbiji zastupa Kemoimpex Motors. Električni modeli Li6 i Li8, tri modela sa produživačem dometa, cenovnici najavljeni oko 28. decembra 2026.
 date: 23.12.2026
-published: 2026-12-24
+published: 2026-12-23
 tag: modeli
 image: vest-punjac-na-trotoaru
 sources: Li Auto Srbija, otvoreno 23.12.2026 — zvanični distributer Kemoimpex Motors, pet modela, garancija :: https://li-auto.rs/ | Li Auto Srbija, cenovnici, otvoreno 23.12.2026 — objava se očekuje oko 28. decembra 2026 :: https://li-auto.rs/cenovnici | Li Auto Srbija, centri, otvoreno 23.12.2026 — Beograd, Novi Sad i Niš u pripremi :: https://li-auto.rs/centri | Li Auto Srbija, Li6 — baterija 96 kWh, domet po CLTC, konfiguracija za Kinu :: https://li-auto.rs/modeli/i6 | Li Auto Srbija, Li8 — baterija 97,8 kWh, domet po CLTC, konfiguracija za Kinu :: https://li-auto.rs/modeli/i8 | Infostud, profil poslodavca — Kemoimpex Motors, zvanični zastupnik brenda Li Auto za Srbiju :: https://poslovi.infostud.com/poslodavac/li-auto/140676

@@ -1479,7 +1479,7 @@
           "version": "eDrive20 (204 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 58099,
+          "price_regular": 58899,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1487,16 +1487,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 58.099 €."
         },
         {
           "model": "iX2",
           "version": "eDrive20 (204 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 59833,
+          "price_regular": 60433,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1504,16 +1504,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 59.833 €."
         },
         {
           "model": "i4",
           "version": "eDrive35 (286 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 65790,
+          "price_regular": 66290,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1521,16 +1521,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 65.790 €."
         },
         {
           "model": "i3 (Neue Klasse)",
           "version": "40 xDrive",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 67825,
+          "price_regular": 68452,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1538,16 +1538,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Nov u cenovniku od 1.11.2026 (odeljak limuzine): i3 40 xDrive 67.825 €, i3 50 xDrive 74.580 €; 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 67.825 €. i3 50 xDrive 75.180 €."
         },
         {
           "model": "iX3 (Neue Klasse)",
           "version": "40 eDrive (320 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 69000,
+          "price_regular": 70000,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1555,16 +1555,50 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 69.000 €."
+        },
+        {
+          "model": "iX4",
+          "version": "40 xDrive (374 KS)",
+          "battery_kwh": null,
+          "range_wltp_km": null,
+          "price_regular": 79990,
+          "price_promo": null,
+          "currency": "EUR",
+          "vat": "sa PDV",
+          "subsidy_note": "nije navedeno",
+          "price_includes_subsidy": null,
+          "promo_note": "",
+          "source_type": "pricelist_pdf",
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; iX4 50 xDrive (469 KS) 85.990 €."
+        },
+        {
+          "model": "iX5",
+          "version": "60 xDrive (578 KS)",
+          "battery_kwh": null,
+          "range_wltp_km": null,
+          "price_regular": 124000,
+          "price_promo": null,
+          "currency": "EUR",
+          "vat": "sa PDV",
+          "subsidy_note": "nije navedeno",
+          "price_includes_subsidy": null,
+          "promo_note": "",
+          "source_type": "pricelist_pdf",
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; jedina električna verzija u cenovniku."
         },
         {
           "model": "i5",
           "version": "eDrive40 (340 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 81590,
+          "price_regular": 85276,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1572,16 +1606,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 81.590 €."
         },
         {
           "model": "i5 Touring",
           "version": "eDrive40 (340 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 83324,
+          "price_regular": 86817,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1589,16 +1623,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 83.324 €."
         },
         {
           "model": "iX",
           "version": "xDrive45 (408 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 91790,
+          "price_regular": 92790,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1606,16 +1640,16 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 91.790 €."
         },
         {
           "model": "i7",
           "version": "xDrive50 (455 KS)",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": 130000,
+          "price_regular": 144064,
           "price_promo": null,
           "currency": "EUR",
           "vat": "sa PDV",
@@ -1623,9 +1657,9 @@
           "price_includes_subsidy": null,
           "promo_note": "",
           "source_type": "pricelist_pdf",
-          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnik-01-11-2026-/Cenovnik%201.11.2026.coredownload.pdf",
-          "seen": "05.12.2026",
-          "note": "Cenovnik 1.11.2026 (ranije 'VAŽI OD 1.7.2026', ista cena), 'Preporučena maloprodajna cena sa PDV-om'."
+          "url": "https://www.bmw.rs/content/dam/bmw/marketB4R1/bmw_rs/Topics/offers-and-services/pricelist/cenovnici-01-12-2026-/BMW_Cenovnik_1.12.2026..pdf.coredownload.pdf",
+          "seen": "25.12.2026",
+          "note": "Cenovnik 'VAŽI OD 1.12.2026', 'Preporučena maloprodajna cena sa PDV-om'; po cenovniku od 1.11.2026 cena je bila 130.000 €."
         }
       ],
       "notes": "Stranica cenovnika: https://www.bmw.rs/sr/topics/offers-and-services/bmw-cenovnik.html . Subvencija se ne pominje. Plaćanje u dinarima po srednjem kursu NBS."
@@ -2758,5 +2792,5 @@
       "date": "18.03.2026"
     }
   ],
-  "updated": "11.12.2026"
+  "updated": "25.12.2026"
 }

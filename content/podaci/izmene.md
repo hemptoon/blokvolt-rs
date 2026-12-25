@@ -23,12 +23,9 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 - [Cene javnog punjenja](/javno-punjenje/): cene mreže Charge&GO ponovo proverene na svim priključcima. OMV Ada Ciganlija poskupela je sa 33,33 na 58,33 RSD/min, a punjači Forma Ideale u Mladenovcu pojeftinili sa 114,17 na 101,67 RSD/min. Na mapi su i novi punjači mreže: OMV Kikinda (DC 60 kW, 58,33 RSD/min), OMV Gornji Milanovac (DC 120 kW, 101,67 RSD/min) i Spa centar Protić u Šapcu (AC 22 kW). Zbog ovih promena je ispravljena računica na stranicama [Kako platiti manje](/javno-punjenje/kako-jeftinije-puniti/) i [Plug-in hibrid na javnom punjaču](/javno-punjenje/plug-in-hibrid-na-javnom-punjacu/).
 - [Državni punjači na autoputevima](/javno-punjenje/putevi-srbije/): proradio je punjač na naplatnoj stanici Prilipac (A2, smer Preljina–Požega, DC 120 kW, za sada do 60 kW). Radi 28 od 37 punjača, 5 trenutno ne radi, a 4 se priključuju. Prilipac je dodat i u vodič [Beograd–Zlatibor i Kopaonik](/javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/).
 - [Cene električnih automobila](/podaci/cene-elektricnih-automobila/): dodata je [Škoda Peaq](/elektricni-automobili/skoda/peaq/) po cenovniku uvoznika, od 54.500 € sa PDV-om. Pošto je prijem zahteva za subvenciju za 2026. završen 1. decembra, cena posle subvencije više se ne prikazuje ni u tabeli ni na stranicama marki i modela.
+- [Cene električnih automobila](/podaci/cene-elektricnih-automobila/): cene modela [BMW](/elektricni-automobili/bmw/) po cenovniku od 1. decembra 2026 — iX1 od 58.899 € (ranije 58.099 €), i5 od 85.276 € (ranije 81.590 €), i7 od 144.064 € (ranije 130.000 €). Dodati su [BMW iX4](/elektricni-automobili/bmw/ix4/), od 79.990 €, i [BMW iX5](/elektricni-automobili/bmw/ix5/), od 124.000 €.
 - [Punjenje u regionu](/javno-punjenje/region/) i [Tranzit: Mađarska, Rumunija, Bugarska](/javno-punjenje/tranzit-madjarska-rumunija-bugarska/): dodate cene mreže ELEN u Hrvatskoj za plaćanje karticom bez naloga (od 30. novembra 2026), cene MOL Plugee i Mobiliti u Mađarskoj preuzete su sa sajtova operatora, a za Crnu Goru je dodat spisak stanica Jugopetrola sa punjačem.
 - [Putarina i parking](/podaci/putarina-i-parking/): dodata opšta cena garaže „Obilićev venac“, 150 RSD po započetom satu.
-
-## 24. decembar 2026
-
-- [Registracija i porezi](/podaci/registracija-i-porezi/): dodati iznosi komunalne takse za Beograd od 1. januara 2027, prema nacrtu gradske odluke (najniži razred 860 umesto 830 RSD). Električni automobil i dalje ne plaća porez na upotrebu vozila.
 
 ## 23. decembar 2026
 
@@ -37,7 +34,6 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ## 22. decembar 2026
 
 - Novi vodič [Prazan 12V akumulator](/12v-akumulator-elektricni-auto.html): zašto električni auto sa punom baterijom ne kreće, šta za pokretanje kablovima dozvoljavaju BYD, Dacia, Tesla, Volkswagen, Volvo, BMW i Mercedes i koliko u Srbiji košta nov akumulator.
-- [Punjenje u regionu](/javno-punjenje/region/): dodato pravilo EU po kome od 1. januara 2027. i stariji javni punjači od 50 kW uz glavne evropske puteve moraju da primaju platnu karticu.
 
 ## 21. decembar 2026
 
