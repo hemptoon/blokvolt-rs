@@ -16,6 +16,7 @@ within --ahead days (default 10). Sources of truth:
   content/data/site.json                        `firms_checked` (full firm register revision, every ~90 days)
   content/firme/*.json                          `verified` per firm (published) and leads (group L, publish=false)
   content/operateri/*.json                      `verified` per network
+  content/mapa/provera.json                     `checked` (full check of every charger on /mapa/, monthly — RUNBOOK 3.11b)
 Plus fixed calendar items (fuel every Friday, OIE fee in December, subsidy deadline, …).
 Exit code is always 0; the report is for the person or session doing the update."""
 import argparse, datetime as dt, glob, json, re
@@ -136,6 +137,14 @@ def main():
         v = parse(o.get('verified'))
         check(v + dt.timedelta(days=35) if v else None, str(Path(p).relative_to(ROOT)),
               f"network card {o.get('name')}, verified {o.get('verified')}")
+
+    # 6b) the map: this date is `checked` of /assets/map/punjaci.json and „Provereno …“ on the cards. Only the full check moves
+    # it, and that needs the owner's browser: a run without one reports the line and leaves the date alone.
+    pv = json.load(open(ROOT / 'content' / 'mapa' / 'provera.json', encoding='utf-8'))
+    mc = parse(pv.get('checked'))
+    check(mc + dt.timedelta(days=30) if mc else None, 'content/mapa/provera.json (the map, every charger)',
+          f"full check of /mapa/ — the networks' lists, then the Google check of the stations on no list; last {pv.get('checked')} "
+          f"— RUNBOOK 3.11, 3.11b; needs the browser, the date never changes without the check")
 
     # 7) calendar items
     if today.weekday() == 4 or (fd and (today - fd).days >= 7):
