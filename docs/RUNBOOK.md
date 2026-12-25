@@ -2460,7 +2460,9 @@ the SQL):
 apply --3way`; blokvolt-rs: `build.py`, `templates/*.html`, `content/**`), `i18n-en` / `i18n-ru` (blokvolt-rs: the JSON
 for `scripts/i18n.py add`, keys exactly as `i18n.py todo` lists them after a build with the new files), `izmene`
 (blokvolt-rs: one list line for /izmene/; the script puts it under the publish day's heading, adds the heading's EN/RU,
-sets the dates of /izmene/ and `content/data/site.json`; the line's own EN/RU go in `i18n-en`/`i18n-ru`). Placeholders in
+sets the dates of /izmene/ and `content/data/site.json`; the line's own EN/RU go in `i18n-en`/`i18n-ru`; since 25.12.2026
+these lines are applied after every `write` and `patch` of the item, in any order of rows — before that a `patch` of
+`site.json` failed with „does not match index“, outbox 55). Placeholders in
 `write` bodies get the publish day (Belgrade): `@PUBISO@` → `2026-11-11`, `@PUBDATE@` → `11.11.2026`, `@NEXT30@` →
 30 days later as `DD.MM.YYYY` — use them for `published`, `modified`, `updated`, `next_check` and `meta.json` dates, so
 a guide that waits in the queue carries the day it really went out. Paths outside the allowed ones (code, workflows,

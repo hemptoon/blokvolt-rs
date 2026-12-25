@@ -16,12 +16,12 @@ File ops (outbox_files.op):
   patch    a unified diff for `git apply --3way` (blokvolt-rs: build.py and templates/ only, for the guide lists)
   i18n-en, i18n-ru   (blokvolt-rs) a JSON {sr: translation} for `scripts/i18n.py add <lang>`
   izmene   (blokvolt-rs) one Markdown list line for /izmene/ under today's heading; heading, its EN/RU translation and
-           the dates of the page and of content/data/site.json are set here
+           the dates of the page and of content/data/site.json are set here; applied after every write and patch of the item
 Placeholders in 'write' bodies, replaced with the publish day (Belgrade): @PUBISO@ 2026-11-11, @PUBDATE@ 11.11.2026,
 @NEXT30@ the day 30 days later as DD.MM.YYYY.
 
 Usage: python3 scripts/outbox.py run [--max N]      (in GitHub Actions only: needs the OIDC request variables)
-       python3 scripts/outbox.py selftest           (offline: path rules, placeholders, the /izmene/ heading)
+       python3 scripts/outbox.py selftest           (offline: path rules, placeholders, the /izmene/ heading, the order of ops)
 """
 import base64, datetime as dt, hashlib, json, os, re, subprocess, sys, tempfile, time, urllib.request
 from pathlib import Path
@@ -181,7 +181,7 @@ def izmene_add(root, line, d):
 
 def apply_item(root, repo, item, d):
     """Write the item's files; return the translation files to add after a build (i18n add needs the built site)."""
-    i18n = []
+    i18n, izmene = [], []
     cfg = CONFIG[repo].get(item['branch'])
     if not cfg:
         raise RuntimeError(f"branch {item['branch']} is not allowed for {repo}")
@@ -211,16 +211,20 @@ def apply_item(root, repo, item, d):
                 tf.write(raw)
             i18n.append((op[5:], tf.name))
         elif op == 'izmene' and repo == 'hemptoon/blokvolt-rs':
-            lines = [l for l in raw.decode('utf-8').splitlines() if l.strip()]
-            for extra in reversed(lines[1:]):     # several lines in one row: keep their order under the heading
-                izmene_add(root, extra, d)
-            raw = lines[0].encode('utf-8') if lines else b''
-            for lang, tr in izmene_add(root, raw.decode('utf-8'), d).items():
-                with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as tf:
-                    json.dump(tr, tf, ensure_ascii=False)
-                i18n.append((lang, tf.name))
+            izmene.append(raw.decode('utf-8'))
         else:
             raise RuntimeError(f'unknown op {op}')
+    # /izmene/ lines go last, whatever their place in the item: izmene_add also changes content/data/site.json (and
+    # izmene.md), and `git apply --3way` refuses a file that no longer matches the index ("does not match index" —
+    # outbox 55, the quarterly firm revision of 15.12.2026, was not published because of it)
+    for text in izmene:
+        lines = [l for l in text.splitlines() if l.strip()]
+        for extra in reversed(lines[1:]):     # several lines in one row: keep their order under the heading
+            izmene_add(root, extra, d)
+        for lang, tr in izmene_add(root, lines[0] if lines else '', d).items():
+            with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False, encoding='utf-8') as tf:
+                json.dump(tr, tf, ensure_ascii=False)
+            i18n.append((lang, tf.name))
     return i18n
 
 
@@ -332,6 +336,35 @@ def selftest():
         assert '"updated": "11.11.2026"' in (r / 'content/data/site.json').read_text()
         assert izmene_add(r, 'Novi vodič A', d) == {}       # the same line again: nothing added
         assert (r / 'content/podaci/izmene.md').read_text(encoding='utf-8').count('- Novi vodič A') == 1
+    # /izmene/ lines listed before a patch of content/data/site.json (outbox 55): the patch still applies, both changes stay
+    back = Path.cwd()
+    with tempfile.TemporaryDirectory() as t:
+        r = Path(t)
+        for sub in ('content/podaci', 'content/i18n', 'content/data'):
+            (r / sub).mkdir(parents=True)
+        (r / 'content/podaci/izmene.md').write_text('---\ntitle: X\nupdated: 01.11.2026\nmodified: 2026-11-01\n---\n## 1. novembar 2026\n\n- old\n', encoding='utf-8')
+        for l in ('en', 'ru'):
+            (r / f'content/i18n/{l}.json').write_text('{}', encoding='utf-8')
+        site = '{\n "updated": "01.11.2026",\n "note": "x",\n "firms_checked": "22.09.2026"\n}\n'
+        (r / 'content/data/site.json').write_text(site, encoding='utf-8')
+        try:
+            os.chdir(r)
+            sh('git init -q . && git add -A && git -c user.name=t -c user.email=t@t -c commit.gpgsign=false commit -q -m base')
+            (r / 'content/data/site.json').write_text(site.replace('22.09.2026', '15.12.2026'), encoding='utf-8')
+            patch = subprocess.run(['git', 'diff', '--', 'content/data/site.json'], text=True, capture_output=True, check=True).stdout
+            sh('git checkout -q -- content/data/site.json')
+            item = {'branch': 'main', 'files': [
+                {'op': 'izmene', 'path': 'content/podaci/izmene.md', 'body': '- Red A'},
+                {'op': 'izmene', 'path': 'content/podaci/izmene.md', 'body': '- Red B'},
+                {'op': 'patch', 'path': 'content/data/site.json', 'body': patch, 'sha256': hashlib.sha256(patch.encode()).hexdigest()},
+                {'op': 'write', 'path': 'content/podaci/x.md', 'body': 'modified: @PUBISO@\n'}]}
+            i18n = apply_item(r, 'hemptoon/blokvolt-rs', item, d)
+        finally:
+            os.chdir(back)
+        assert json.loads((r / 'content/data/site.json').read_text()) == {'updated': '11.11.2026', 'note': 'x', 'firms_checked': '15.12.2026'}
+        assert '## 11. novembar 2026\n\n- Red B\n- Red A\n' in (r / 'content/podaci/izmene.md').read_text(encoding='utf-8')
+        assert (r / 'content/podaci/x.md').read_text() == 'modified: 2026-11-11\n'
+        assert {l for l, _ in i18n} == {'en', 'ru'}
     log = ('aaa\x1fNews: X\n\nPublished from the queue (outbox item 42, RUNBOOK 3.39).\n\x1e'
            'bbb\x1fGuide\n\nPublished from the queue (outbox item 4, RUNBOOK 3.39).\n\x1e')
     assert find_item(log, 42) == 'aaa' and find_item(log, 4) == 'bbb' and find_item(log, 2) is None
