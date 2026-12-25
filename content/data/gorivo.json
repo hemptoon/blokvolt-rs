@@ -4,11 +4,12 @@
  "published": "2026-10-29",
  "regime": {
   "margin_rsd": 21,
-  "valid_until": "31.12.2026",
-  "source": "Paragraf (eKapija, 17.10.2026) — Uredba o ograničenju visine cena derivata nafte produžena do 31.12.2026, „Sl. glasnik RS“ br. 98/2026",
-  "url": "https://www.paragraf.rs/dnevne-vesti/191026/191026-vest7.html"
+  "valid_until": "31.01.2027",
+  "source": "021.rs, 25.12.2026 — Uredba o ograničenju visine cena derivata nafte produžena do kraja januara 2027",
+  "url": "https://www.021.rs/info/biznis-i-ekonomija/465863/ponovo-pojeftinilo-gorivo-ovo-su-nove-cene"
  },
  "weeks": [
+  {"from": "25.12.2026", "to": "31.12.2026", "dizel": 226, "benzin": 187, "source": "Novosti, 25.12.2026 — saopštenje Ministarstva unutrašnje i spoljne trgovine", "url": "https://www.novosti.rs/ekonomija/vesti/1684147/pojeftinili-dizel-benzin-ovo-nove-cene-goriva-srbiji"},
   {"from": "18.12.2026", "to": "25.12.2026", "dizel": 227, "benzin": 190, "source": "Moj Novi Sad, 18.12.2026", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-25-decembra/"},
   {"from": "11.12.2026", "to": "18.12.2026", "dizel": 232, "benzin": 195, "source": "Moj Novi Sad, 11.12.2026", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-18-decembra/"},
   {"from": "04.12.2026", "to": "11.12.2026", "dizel": 233, "benzin": 198, "source": "Insajder, 04.12.2026 — saopštenje Ministarstva unutrašnje i spoljne trgovine", "url": "https://insajder.net/prenosimo/ministarstvo-unutrasnje-i-spoljne-trgovine-objavilo-nove-cene-goriva-koje-ce-vaziti-do-11-decembra"},

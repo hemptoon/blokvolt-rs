@@ -13,6 +13,7 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 25. decembar 2026
 
+- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 25.12.2026 — evrodizel 226 RSD, benzin BMB 95 187 RSD (nedelju ranije 227 i 190 RSD).
 - Novi vodič [Auto na duže parkiran](/auto-na-duze-parkiran.html): na koliko procenata ostaviti električni auto pred odmor, koliko se isprazni za nekoliko nedelja i šta o kablu kažu Tesla, Volvo i Mercedes.
 - [Registar firmi](/firme/): kvartalna provera 15. decembra 2026. Na sajtovima je provereno 48 od 51 firme. Sajtovi Orion eMobility i Solar Energy Lazić nisu mogli da se otvore, a kod Sirotina se cene nisu videle, pa ta tri zapisa zadržavaju septembarske podatke i datum.
 - [Cene kućnih punjača](/cena-punjaca-za-elektricni-auto): nove cene kod 11 firmi — Andreja, Digital Hajduković, eDrive, Emobility, Jakov Sistem, Qoltec, Schrack Technik, STASANET, Tehnodućan, Voltech i WISE Smart Home. STASANET sada objavljuje Livoltek Robot 11 kW za 104.388 RSD sa PDV-om i standardnom ugradnjom (ranije 95.000 RSD za 11 kW). Schrack Technik više ne prikazuje cenu, pa je prešao među firme sa cenom na upit.
