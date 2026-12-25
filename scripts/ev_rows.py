@@ -163,8 +163,8 @@ DATES = {
     ('Jeep', 'Compass Electric'): 'cenovnik 01.10.2026', ('Lexus', 'RZ'): 'cenovnik 01.09.2026',
     ('Lexus', 'ES (električni)'): 'cenovnik 01.09.2026', ('Changan', 'Deepal S05'): 'cenovnik 01.10.2026',
 }
-for _m in ('iX1', 'iX2', 'i4', 'iX3 (Neue Klasse)', 'i5', 'i5 Touring', 'iX', 'i7'):
-    DATES[('BMW', _m)] = 'cenovnik 01.07.2026'
+for _m in ('iX1', 'iX2', 'i4', 'i3 (Neue Klasse)', 'iX3 (Neue Klasse)', 'iX4', 'i5', 'i5 Touring', 'iX', 'iX5', 'i7'):
+    DATES[('BMW', _m)] = 'cenovnik 01.12.2026'
 for _m in ('Cooper E (električni)', 'Aceman', 'Countryman (električni)'):
     DATES[('MINI', _m)] = 'cenovnik 01.06.2026'
 
