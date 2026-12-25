@@ -117,6 +117,26 @@ def check_sitemap_sample(base):
     add('FAIL' if broken else 'OK', f'sitemap sample {len(sample)} pages', ', '.join(broken[:10]))
 
 
+def check_agent(base):
+    """Agent readiness (RUNBOOK 3.53): content signals in robots.txt, the API catalog as a linkset, Link headers on the
+    home page. A miss is a warning: nothing a reader sees depends on these."""
+    st, h, body = fetch(base + '/robots.txt')
+    ok = st == 200 and b'Content-Signal: search=yes, ai-input=yes' in body
+    add('OK' if ok else 'WARN', 'robots.txt carries the content signals', '' if ok else f'HTTP {st}')
+    st, h, body = fetch(base + '/.well-known/api-catalog', follow=False)
+    try:
+        n = len(json.loads(body)['linkset'])
+        ok = st == 200 and n > 1
+        as_linkset = 'linkset+json' in h.get('content-type', '')
+        add('OK' if ok and as_linkset else 'WARN', 'api-catalog lists the open data, as a linkset',
+            '' if ok and as_linkset else f"HTTP {st}, {n} contexts, {h.get('content-type', '')}")
+    except Exception as e:  # noqa: BLE001
+        add('WARN', 'api-catalog', f'HTTP {st}, {e}')
+    st, h, body = fetch(base + '/')
+    ok = 'rel="api-catalog"' in h.get('link', '')
+    add('OK' if ok else 'WARN', 'the home page has the Link headers', '' if ok else f"HTTP {st}, Link: {h.get('link', '')[:80]}")
+
+
 def check_app(base):
     app = json.loads((ROOT / 'content' / 'data' / 'app.json').read_text(encoding='utf-8'))
     st, h, body = fetch(f"{base}/aplikacija/{app['apk']}")
@@ -279,6 +299,7 @@ def main():
     check_pages(base)
     check_sitemap_sample(base)
     check_app(base)
+    check_agent(base)
     check_headers(base)
     if not a.local:
         check_api(base)
