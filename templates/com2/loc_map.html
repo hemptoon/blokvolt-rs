@@ -39,6 +39,20 @@
 </div>
 </div>
 <div class="wrap map-below">
+{% if below %}{# MAPTXT 25.12.2026: readable without JavaScript — networks with list prices, towns with a page (gen_com.map_below) #}
+<div class="sec-head"><h2>{{ below.nets_h }}</h2><a href="{{ PAGES.prices.path }}">{{ PAGES.prices.nav }} →</a></div>
+<div class="pcards">{% for n in below.nets %}
+<div class="pcard">
+<div class="pcard-h"><span class="lg mono" aria-hidden="true" translate="no">{{ n.name|mono }}</span><div><b><a href="{{ PAGES.prices.path }}#{{ n.slug }}">{{ n.name }}</a></b>{% if n.n %}<span>{{ num(n.n) }} {{ pl(n.n, *below.T.n_forms) }} {{ below.T.stat_n }}</span>{% endif %}</div></div>
+{% if n.rows %}<ul class="pl">{% for label, price in n.rows %}<li><span>{{ label }}</span><b>{{ price }}</b></li>{% endfor %}</ul>{% if n.note %}
+<p class="note">{{ n.note }}</p>{% endif %}
+{% else %}<p class="note">{{ below.T.net_no_page }}</p>{% endif %}
+</div>{% endfor %}
+</div>
+<p class="note">{{ S.checked }} {{ C.checked }}</p>
+{% if below.towns %}<div class="sec-head"><h2>{{ below.T.idx_h1 }}</h2><a href="{{ below.idx_path }}">{{ below.T.all_towns }}</a></div>
+<ul class="tlinks">{% for t in below.towns %}<li><a class="lnk" href="{{ t.url }}" translate="no">{{ t.name }} · {{ num(t.n) }}</a></li>{% endfor %}</ul>{% endif %}
+{% endif %}
 <div class="prose cwide">
 {{ body }}
 </div>

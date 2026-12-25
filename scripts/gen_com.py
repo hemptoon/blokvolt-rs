@@ -481,6 +481,31 @@ def price_file(C, loc):
     return {'about': 'Our table of public charging prices per network (not open data).', 'nets': nets}
 
 
+def map_below(loc, C, M, S, st):
+    """The text under the map of a local section that needs no JavaScript (MAPTXT 25.12.2026, RUNBOOK 3.10): every network
+    of the price page with its number of stations on the map and the range of its list prices per kWh by kind of
+    charging, then the towns with a page — the same two blocks as on blokvolt.rs/mapa/. Search engines and AI assistants
+    read the page without running map.js, and a reader without JavaScript gets the same. Only strings the section
+    already has; a price that is not from the network's own list keeps the note it has on the price page (conf). None
+    when the section has no town list."""
+    import loc_towns as lt
+    tw = lt.map_towns(S, loc, st)
+    if tw is None:
+        return None
+    T, idx_path, towns = tw
+    nets = []
+    for n in C['networks']:
+        rows = []
+        for seg, label in (('AC', S['ac']), ('DC', S['dc']), ('HPC', S['hpc'])):
+            v = [p['v'] for p in n.get('prices', []) if p.get('seg') == seg and p.get('v') is not None]
+            if v:
+                rows.append((label, num(min(v), 2, loc) + ('–' + num(max(v), 2, loc) if max(v) != min(v) else '')
+                             + '\u00a0' + S['per_kwh']))
+        note = (n.get('conf_note') or S.get('conf_' + n['conf'], '')) if rows and n.get('conf') in ('medium', 'low') else ''
+        nets.append(dict(slug=n['slug'], name=n['name'], n=M['by_net'].get(n['slug'], 0), rows=rows, note=note))
+    return dict(T=T, idx_path=idx_path, towns=towns, nets=nets, nets_h=T['nets_prices'].rstrip(' →').strip())
+
+
 def hreflang(key, loc, all_pages):
     alts = []
     for l2 in LOCALES.values():
@@ -542,6 +567,7 @@ def build_local(loc, C, st, pages, all_pages):
             }, ensure_ascii=False).replace('</', '<\\/')
             extra['map_i18n'] = json.dumps(S['map'], ensure_ascii=False)
             extra['chips'] = [(slug, C['net_names'].get(slug, slug), n) for slug, n in sorted(M['by_net'].items(), key=lambda x: -x[1]) if n >= 3][:7]
+            extra['below'] = map_below(loc, C, M, S, st)
         render(tpl, p['path'], dict(ctx, **extra, title=p['title'], description=p['description'], meta=p, body=Markup(html),
                                     related=related, alts=hreflang(p['key'], loc, all_pages)),
                # a page checked later than the rest of its section (front matter checked / checked_iso) says so itself

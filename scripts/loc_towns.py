@@ -119,6 +119,22 @@ def strings_of(S, d):
     return T
 
 
+def map_towns(S, loc, st):
+    """The towns with a page and at least one station, most stations first, for the text under the section's map
+    (gen_com.map_below, MAPTXT 25.12.2026): (T, index path, [{name, url, n}]). None when the section has no town list."""
+    d = loc['dir']
+    towns = load_towns(d)
+    if towns is None:
+        return None
+    T = strings_of(S, d)
+    res, _ = counts(st['stations'], towns)
+    idx_path = f"/{d}/{T['word']}/"
+    rows = [dict(name=t['name'], url=f"{idx_path}{t['slug']}/", n=c['n'])
+            for t, c in zip(towns, res) if has_page(t, c) and c['n']]
+    rows.sort(key=lambda r: (-r['n'], r['name']))
+    return T, idx_path, rows
+
+
 def date_local(ddmmyyyy, loc):
     """'26.10.2026' -> hr '26. 10. 2026.', ba/me '26.10.2026.', the others as they are (RUNBOOK 3.10)."""
     m = re.match(r'(\d{1,2})\.(\d{1,2})\.(\d{4})', ddmmyyyy or '')
