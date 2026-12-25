@@ -4,7 +4,7 @@ lead: Cene su od septembra promenjene kod 11 firmi u registru, a ponuda STASANET
 date: 15.12.2026
 published: 2026-12-25
 tag: cene
-image: vest-punjac-garaza
+image: vest-utikac-garaza
 sources: Qoltec, 15.12.2026 — EV punjači, cene sa PDV-om :: https://qoltec.co.rs/e-mobilnost/ev-punjaci/ | STASANET, 15.12.2026 — Livoltek Robot, cene sa standardnom ugradnjom :: https://punjac.rs/ | Voltech, 15.12.2026 — wallbox 7–22 kW :: https://voltech.rs/product-category/punjaci-za-ev/wallbox-od-7-22kw/ | WISE Smart Home, 15.12.2026 — punjači za električna vozila :: https://wifioprema.rs/product-category/wifi-pametna-oprema-pametna-kuca/punjaci-za-elektricna-vozila/ | eDrive, 15.12.2026 — prodavnica :: https://edrive.co.rs/shop/ | Solar-shop.rs, 15.12.2026 — Growatt THOR 22 kW :: https://www.solar-shop.rs/kupi/growatt-thor-22kw-as-p-v1-ac-punjac-za-elektro-vozila-1263
 related: /podaci/wallbox-modeli/ | /firme/
 ---

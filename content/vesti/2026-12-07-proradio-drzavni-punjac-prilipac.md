@@ -5,6 +5,7 @@ description: Punjač na naplatnoj stanici Prilipac (A2, Preljina–Požega) radi
 date: 07.12.2026
 published: 2026-12-25
 tag: punjaci
+image: vest-novi-beograd-autoput
 sources: JP „Putevi Srbije“, 07.12.2026 — tabele priključenih punjača i punjača u postupku priključenja; 19.11.2026 — planirani punjači :: https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di | Državni punjači na BlokVoltu (stanje po lokaciji) :: https://www.blokvolt.rs/javno-punjenje/putevi-srbije/
 related: /javno-punjenje/putevi-srbije/ | /javno-punjenje/beograd-zlatibor-kopaonik-elektricnim-autom/ | /mapa/
 ---
