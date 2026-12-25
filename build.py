@@ -2703,6 +2703,7 @@ _LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javn
        ('Podaci za preuzimanje', '/preuzimanje/', 'CSV tabele i otvoreni skup punjaci.json (ODbL)'),
        ('Podaci za programere i medije', '/za-programere/', 'otvoreni JSON sa lokacijama javnih punjača (ODbL), CSV tabele cena i uslovi korišćenja'),
        ('Mapa punjača za vaš sajt', '/mapa-za-vas-sajt/', 'besplatan vidžet mape sa cenama: grad, filteri i jezik, kod za ugradnju'),
+       ('MCP server za AI asistente', '/za-programere/#dv-mcp', f'adresa {SITE}/api/mcp (Streamable HTTP, samo čitanje, bez ključa): cene javnog punjenja po mrežama, punjači u blizini, trošak puta; Srbija i šest zemalja regiona'),
        ('Metodologija', '/metodologija/', 'izvori, provere i ispravke')]
 (DIST / 'llms.txt').write_text('# BlokVolt\n\n> Referentni sajt o električnim automobilima u Srbiji: mapa javnih punjača sa cenama, registar firmi za '
                                'kućni punjač, cene struje i automobila, subvencije i vodiči. Svaki podatak ima izvor i datum provere. '
@@ -2724,7 +2725,10 @@ _LL = [('Mapa punjača', '/mapa/', f"{sr_plural(MAP['n'], 'javni punjač', 'javn
 _API_CAT = {'linkset': [
     {'anchor': f'{SITE}/.well-known/api-catalog',
      'item': [{'href': f'{SITE}/assets/map/punjaci.json', 'type': 'application/json'}]
-             + [{'href': f"{SITE}/preuzimanje/{d['name']}", 'type': 'text/csv'} for d in DATASETS]},
+             + [{'href': f"{SITE}/preuzimanje/{d['name']}", 'type': 'text/csv'} for d in DATASETS]
+             + [{'href': f'{SITE}/api/mcp', 'type': 'application/json'}]},   # the read-only MCP server (RUNBOOK 3.54)
+    {'anchor': f'{SITE}/api/mcp',
+     'service-doc': [{'href': f'{SITE}/za-programere/', 'type': 'text/html'}]},
     {'anchor': f'{SITE}/assets/map/punjaci.json',
      'service-doc': [{'href': f'{SITE}/za-programere/', 'type': 'text/html'}],
      'license': [{'href': 'https://opendatacommons.org/licenses/odbl/1-0/'}]}]
@@ -2733,10 +2737,14 @@ _API_CAT = {'linkset': [
         'license': [{'href': 'https://creativecommons.org/licenses/by-nc/4.0/'}]} for d in DATASETS]}
 for _ctx in _API_CAT['linkset']:   # every address of ours in the catalog is a file of this build
     for _h in [_ctx['anchor']] + [t['href'] for k, v in _ctx.items() if k != 'anchor' for t in v]:
-        if _h.startswith(SITE + '/') and not _h.endswith('/api-catalog'):
+        if _h.startswith(SITE + '/') and not _h.endswith('/api-catalog') and not _h.startswith(SITE + '/api/'):   # /api/ is the worker
             _f = DIST / _h[len(SITE) + 1:]
             assert (_f / 'index.html').exists() if _h.endswith('/') else _f.exists(), f'api-catalog: {_h} is not in the build'
 (DIST / '.well-known' / 'api-catalog').write_text(json.dumps(_API_CAT, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+# data of the read-only MCP server (worker/_worker.js → /api/mcp, RUNBOOK 3.54): only what is already open or published
+import mcp_data as _mcp  # noqa: E402
+_mcp_n = _mcp.build(DIST, SITE, CALC, PRICE_SUMMARY, PRICE_DATE, operators, TOWN_CFG, TOWN_XY, all_in, datetime.date.today().isoformat())
+print('mcp data: ' + ', '.join(f'{k} {v}' for k, v in _mcp_n.items()) + ' open stations')
 # security.txt (RFC 9116): where to report a vulnerability (RUNBOOK 3.33). Expires moves with every build, so it never lapses
 _sec_exp = (datetime.date.fromisoformat(NOW_ISO) + datetime.timedelta(days=330)).isoformat() + 'T00:00:00Z'
 (DIST / '.well-known' / 'security.txt').write_text(f'Contact: mailto:hello@blokvolt.com\nExpires: {_sec_exp}\n'

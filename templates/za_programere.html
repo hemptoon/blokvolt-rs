@@ -34,6 +34,18 @@
 <p><a class="btn" href="/preuzimanje/">{{ ic('download') }}Podaci za preuzimanje</a></p>
 </section>
 
+<section class="dv-sec" aria-labelledby="dv-mcp">
+<h2 id="dv-mcp">Za AI asistente: MCP server</h2>
+<p>Isti podaci za Claude, ChatGPT i druge asistente koji podržavaju Model Context Protocol. Samo čitanje, bez ključa i registracije.</p>
+<div class="dv-url"><code translate="no">{{ SITE }}/api/mcp</code></div>
+<dl class="dv-dl">
+<dt>Alati</dt><dd>Cene javnog punjenja po mrežama, punjači u blizini mesta ili tačke (najviše 10 po upitu) i trošak puta. Srbija, Hrvatska, Bosna i Hercegovina, Crna Gora, Severna Makedonija, Albanija i Slovenija.</dd>
+<dt>Podaci</dt><dd>Otvoreni skup lokacija i cene mreža objavljene na sajtu, uz datum provere. Punjači sa spiskova mreža i cene po priključku nisu deo servera.</dd>
+<dt>Povezivanje</dt><dd>U asistentu dodajte prilagođeni konektor (MCP) i unesite adresu iznad. Protokol: Streamable HTTP.</dd>
+<dt>Ograničenje</dt><dd>300 upita dnevno po adresi. Upiti se ne čuvaju: beleži se samo broj poziva po danu, alatu i vrsti klijenta.</dd>
+</dl>
+</section>
+
 <section class="dv-sec" aria-labelledby="dv-req">
 <h2 id="dv-req">Treba vam više?</h2>
 <p>Cene po priključku, radno vreme, provere na licu mesta, istorija cena i punjači sa spiskova mreža nisu deo otvorenog skupa. Napišite šta vam treba i za šta: odgovaramo u roku od 48 sati.</p>

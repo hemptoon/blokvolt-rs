@@ -137,6 +137,40 @@ def check_agent(base):
     add('OK' if ok else 'WARN', 'the home page has the Link headers', '' if ok else f"HTTP {st}, Link: {h.get('link', '')[:80]}")
 
 
+def check_mcp(base):
+    """The read-only MCP server (RUNBOOK 3.54): the list of tools in revision 2026-07-28, `initialize` of the older
+    revisions and one tool call with a number in it. A miss is a warning: no page depends on the server."""
+    def post(msg, headers=None):
+        req = urllib.request.Request(base + '/api/mcp', method='POST', data=json.dumps(msg).encode(),
+                                     headers={'User-Agent': UA, 'Content-Type': 'application/json',
+                                              'Accept': 'application/json, text/event-stream', **(headers or {})})
+        try:
+            with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                return r.status, json.loads(r.read() or b'null')
+        except urllib.error.HTTPError as e:
+            return e.code, None
+        except Exception as e:  # noqa: BLE001
+            return 0, str(e)
+    v = '2026-07-28'
+    meta = {'io.modelcontextprotocol/protocolVersion': v, 'io.modelcontextprotocol/clientInfo': {'name': 'live_smoke', 'version': '1'},
+            'io.modelcontextprotocol/clientCapabilities': {}}
+    st, j = post({'jsonrpc': '2.0', 'id': 1, 'method': 'tools/list', 'params': {'_meta': meta}},
+                 {'MCP-Protocol-Version': v, 'Mcp-Method': 'tools/list'})
+    names = [t.get('name') for t in ((j or {}).get('result') or {}).get('tools', [])] if isinstance(j, dict) else []
+    ok = st == 200 and names == ['charging_prices', 'nearby_chargers', 'trip_cost']
+    add('OK' if ok else 'WARN', 'MCP: the three tools are listed (revision 2026-07-28)', '' if ok else f'HTTP {st}, {names}')
+    st, j = post({'jsonrpc': '2.0', 'id': 2, 'method': 'initialize',
+                  'params': {'protocolVersion': '2025-06-18', 'capabilities': {}, 'clientInfo': {'name': 'live_smoke', 'version': '1'}}})
+    ok = st == 200 and isinstance(j, dict) and (j.get('result') or {}).get('protocolVersion') == '2025-06-18'
+    add('OK' if ok else 'WARN', 'MCP: initialize of the older revisions', '' if ok else f'HTTP {st}')
+    st, j = post({'jsonrpc': '2.0', 'id': 3, 'method': 'tools/call',
+                  'params': {'name': 'trip_cost', 'arguments': {'distance_km': 100}, '_meta': meta}},
+                 {'MCP-Protocol-Version': v, 'Mcp-Method': 'tools/call', 'Mcp-Name': 'trip_cost'})
+    out = ((j or {}).get('result') or {}).get('structuredContent') or {} if isinstance(j, dict) else {}
+    ok = st == 200 and out.get('currency') == 'RSD' and (out.get('total_cost') or 0) > 0
+    add('OK' if ok else 'WARN', 'MCP: a tool call answers with a number', '' if ok else f'HTTP {st}, {str(out)[:80]}')
+
+
 def check_app(base):
     app = json.loads((ROOT / 'content' / 'data' / 'app.json').read_text(encoding='utf-8'))
     st, h, body = fetch(f"{base}/aplikacija/{app['apk']}")
@@ -300,6 +334,7 @@ def main():
     check_sitemap_sample(base)
     check_app(base)
     check_agent(base)
+    check_mcp(base)
     check_headers(base)
     if not a.local:
         check_api(base)

@@ -3125,8 +3125,54 @@ Agents = Allow). The Cloudflare-managed robots.txt stays OFF: it would add `ai-t
   `curl -sI https://www.blokvolt.rs/ | grep -i ^link` and
   `curl -sI https://www.blokvolt.rs/.well-known/api-catalog | grep -i content-type`.
 - **Not done, on purpose:** Markdown negotiation (Cloudflare's "Markdown for Agents" is a Pro feature; Google and Bing
-  advise against separate versions for bots), an MCP server card and a skills index (only when such a server exists),
+  advise against separate versions for bots), an MCP server card (the server itself exists since 25.12.2026, 3.54; the
+  card's format is still moving) and a skills index,
   blokvolt.com (GitHub Pages; its robots.txt carries no content signal yet).
+
+### 3.54 MCP server for AI assistants: read-only, three tools (MCP1, since 25.12.2026)
+
+Owner's decision 25.12.2026 («делаем MCP»): a small read-only server, on the same free worker, separate from Evolako. It
+is not a traffic lever — assistants read the pages without it (3.53); it gives a place in the assistants' connector
+directories, a subject for a note to the media and exact answers with our name where it is connected.
+
+- **Address.** `POST https://www.blokvolt.rs/api/mcp` — the Model Context Protocol over Streamable HTTP, stateless, no
+  sign-in, no key, no cookies; JSON answers only (no stream). `worker/_worker.js`, the last section; `api()` sends
+  `/api/mcp` there before the database check, so the server answers without D1 too.
+- **Tools** (fixed order, each with `title` and the read-only annotations the connector directories ask for):
+  `charging_prices` — the published network prices of a country; `nearby_chargers` — at most 10 open chargers around a
+  point or a town (`place` is looked up in the towns of the site, Cyrillic or Latin); `trip_cost` — the calculators'
+  formula (need = km × kWh/100; at home × (1 + losses) × tariff; public × price per kWh) with petrol and diesel next to it.
+  A wrong argument is a tool error the model can read (`isError: true`), an unknown tool is the protocol error -32602.
+- **Data: only what is already published for reuse.** `scripts/mcp_data.py` (called by `build.py`) writes
+  `/assets/map/mcp.json` (per country: the price cards of /mapa/ for Serbia and `networks` of `country.json` for the
+  others, the home tariffs and public prices of the calculators, fuel, the towns) and `/assets/map/mcp-<cc>.json` (the
+  open station list: `punjaci.json` for Serbia, `stanice.json` of the blokvolt.com sections for HR, BA, ME, MK, AL, SI).
+  **Not there, and never to be added without the owner's word:** chargers from the networks' own lists (`mreze.json`),
+  prices per connector, opening hours, checks on site, the history of prices, anything from a private list. Kosovo is not
+  part of blokvolt.rs (3.25), so it is not here. Nothing about Evolako in any answer (neutrality; the test checks it).
+  Every number therefore changes by itself with the page it comes from; the server has no data of its own.
+- **Two eras of the protocol on one address** (modelcontextprotocol.io → Versioning, "dual-era"). A request that names
+  revision 2026-07-28 (`MCP-Protocol-Version` header = `_meta` version) is served by it: `server/discover`,
+  `resultType: "complete"`, `ttlMs` / `cacheScope` on lists, `Mcp-Method` and `Mcp-Name` checked against the body (400
+  and -32020), an unknown version 400 and -32022 with the supported list, an unknown method 404 and -32601, no `ping`.
+  `initialize` and the revisions 2024-11-05 … 2025-11-25 are served as they were (no session id; a notification gets
+  202; GET and DELETE get 405; a batch is answered message by message). A new revision of the protocol: read its
+  changelog, add it to `MCP_MODERN`, extend `scripts/qa/mcp_worker_test.mjs` first.
+- **Limits and counters.** Tool calls only: 300 a day per address (the day's fingerprint, IPv6 as /64 — `rl` key
+  `mcp:<fingerprint>`) and 5,000 a day for everyone (`mcp:all`); over the limit the caller gets a readable refusal, not
+  an HTTP error. `mcp_stat` (day, tool, kind of client: claude, openai, google, cursor, vscode, mistral, perplexity,
+  inspector, script, other) counts calls — no address, no question, no coordinates are stored. Usage:
+  `SELECT day, tool, ua, n FROM mcp_stat ORDER BY day DESC` in D1 `blokvolt` (the monthly AI measurement reads it).
+  Any web Origin may call: the data are public and no request carries the caller's authority.
+- **Where it is named.** /za-programere/ (the block "Za AI asistente: MCP server", SR / EN / RU), `llms.txt`, the API
+  catalog (3.53). The connector directories (Claude, ChatGPT, the MCP registry and the like) are forms of third parties:
+  each submission needs the owner's «да» for that form; a server card under `/.well-known/` is not written while its
+  format is still moving (SEP-2127).
+- **Checks.** `node --no-warnings scripts/qa/mcp_worker_test.mjs` after a build (Site checks runs it): both eras, the
+  tools against the published files and the calculators' formula, what must not be there, limits, nothing stored.
+  `python3 scripts/mcp_data.py` prints what the server reads. Live: `scripts/qa/live_smoke.py` → `check_mcp` (warnings).
+- **Not done on purpose:** sign-in (OAuth), tools that write, resources and prompts, a stream, a paid tier. A request for
+  more data goes through the form on /za-programere/ as before.
 
 ## 4. Build and check
 

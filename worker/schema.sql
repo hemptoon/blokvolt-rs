@@ -366,3 +366,14 @@ CREATE TABLE IF NOT EXISTS world_checkins (
 );
 CREATE INDEX IF NOT EXISTS world_checkins_pid ON world_checkins (pid, created_at);
 CREATE INDEX IF NOT EXISTS world_checkins_price ON world_checkins (price_status, created_at);
+
+-- ---------------------------------------------------------------- MCP server (RUNBOOK 3.54)
+-- Tool calls of /api/mcp per day, tool and kind of client (claude, openai, script, other …). No address, no question,
+-- no coordinates: the daily limits use the rl table (mcp:<fingerprint of the day>, mcp:all). Created by the worker too.
+CREATE TABLE IF NOT EXISTS mcp_stat (
+  day TEXT NOT NULL,
+  tool TEXT NOT NULL,
+  ua TEXT NOT NULL,
+  n INTEGER NOT NULL DEFAULT 0,
+  PRIMARY KEY (day, tool, ua)
+);

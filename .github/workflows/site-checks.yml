@@ -64,6 +64,8 @@ jobs:
           node --no-warnings scripts/qa/pretraga_worker_test.mjs
       - name: Security basics of the worker (pages.dev alias, IPv6 limits, photo ceilings, admin key; RUNBOOK 3.33)
         run: node --no-warnings scripts/qa/zastita_worker_test.mjs
+      - name: MCP server (both eras of the protocol, the three tools against the published data, limits; RUNBOOK 3.54)
+        run: node --no-warnings scripts/qa/mcp_worker_test.mjs
       - name: Visit counter (/api/s/p → the bot through the BOT binding; RUNBOOK 3.16)
         run: node --no-warnings scripts/qa/schet_worker_test.mjs
       - name: World forms take every language of the world layer (reports, check-ins, widget views; RUNBOOK 3.48)

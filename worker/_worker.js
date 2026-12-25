@@ -2407,6 +2407,7 @@ async function api(request, env, ctx) {
   const p = url.pathname.replace(/\/+$/, '');
   const m = request.method;
   if (p === '/api/kurs') return kurs(request, env, ctx);              // works without the database too
+  if (p === '/api/mcp') return mcp(request, env);                     // read-only MCP server (RUNBOOK 3.54); works without the database too
   if (!env.DB) return bad('no database', 503);
   if (p.startsWith('/api/nalog/') || p.startsWith('/api/posta/') || p === '/api/admin/posta') return accountApi(request, env, ctx, url, p, m);
   if (p.startsWith('/api/outbox/')) return outboxApi(request, env, p, m);   // GitHub Actions with an OIDC token (RUNBOOK 3.39)
@@ -3061,3 +3062,365 @@ async function svWidgetApi(request, env, p, m) {
   return json({ ok: true }, 200, H);
 }
 if (globalThis.SVET_TEST) Object.assign(globalThis.SVET_TEST, { vzParse });
+
+// ================================================================ MCP server, read-only (MCP1, RUNBOOK 3.54)
+// POST /api/mcp — the Model Context Protocol over Streamable HTTP: stateless, no sign-in, no cookies. Three tools on top
+// of the static files that the build writes (scripts/mcp_data.py → /assets/map/mcp.json and mcp-<cc>.json): the price
+// page's network prices of a country, the open chargers near a point (at most 10 per call) and the cost of a trip by the
+// calculators' own formula. Only what the site already publishes for reuse: the networks' own lists, prices per
+// connector and the checks on site are not in these files. Nothing a caller sends is stored; the database keeps the
+// daily limits (rl) and a counter per day, tool and kind of client (mcp_stat), and the server answers without it too.
+// Two eras of the protocol on one address (modelcontextprotocol.io → Versioning, "dual-era"): a request that names
+// revision 2026-07-28 is served by it (server/discover, resultType, the header checks, 400 + -32022 for an unknown
+// version, 404 + -32601 for an unknown method); `initialize` and the revisions up to 2025-11-25 are served as they were
+// (no session id is issued, GET and DELETE answer 405). Every Origin is valid here: the data are public and no request
+// carries the caller's authority, so there is nothing a page of another site could reach through a browser.
+const MCP_MODERN = ['2026-07-28'];
+const MCP_LEGACY = ['2025-11-25', '2025-06-18', '2025-03-26', '2024-11-05'];
+const MCP_INFO = { name: 'blokvolt', title: 'BlokVolt: EV charging in Serbia and the region', version: '1.0.0' };
+const MCP_META = { 'io.modelcontextprotocol/serverInfo': MCP_INFO };
+const MCP_HELP = 'BlokVolt (blokvolt.rs, blokvolt.com) is a neutral reference on electric cars and charging in Serbia and six countries of the region: ' +
+  'Croatia, Bosnia and Herzegovina, Montenegro, North Macedonia, Albania and Slovenia. charging_prices gives the published prices of ' +
+  'the public charging networks of a country; nearby_chargers gives up to 10 public chargers around a point or a town from the open ' +
+  'data (OpenStreetMap and Open Charge Map), and the map on the site may show more; trip_cost counts what a trip costs in electricity ' +
+  'at home and on public chargers, next to petrol. Prices change: say the date that comes with them, name BlokVolt as the source and ' +
+  'give the link from the result. Texts of the networks\' conditions are in the language of the country.';
+const MCP_DAY_IP = 300, MCP_DAY_ALL = 5000;    // tool calls a day: one address (IPv6 /64), everyone together
+const MCP_CORS = {
+  'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-max-age': '86400',
+  'access-control-allow-headers': 'content-type, accept, authorization, mcp-protocol-version, mcp-method, mcp-name, mcp-session-id, last-event-id',
+};
+const MCP_CC = {
+  RS: ['serbia', 'srbija', 'србија', 'сербия'], HR: ['croatia', 'hrvatska', 'хорватия'],
+  BA: ['bosnia and herzegovina', 'bosnia', 'bih', 'bosna i hercegovina', 'босния и герцеговина', 'босния'],
+  ME: ['montenegro', 'crna gora', 'черногория'], MK: ['north macedonia', 'macedonia', 'severna makedonija', 'северна македонија', 'северная македония'],
+  AL: ['albania', 'shqiperia', 'албания'], SI: ['slovenia', 'slovenija', 'словения'],
+};
+const MCP_RO = { readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
+const mcpCountryArg = { type: 'string', description: 'Country: RS, HR, BA, ME, MK, AL or SI (an English or local name works too). Serbia when left out.' };
+const MCP_TOOLS = [
+  {
+    name: 'charging_prices', title: 'Public charging prices by network',
+    description: 'Published prices of the public EV charging networks of one country (Serbia, Croatia, Bosnia and Herzegovina, ' +
+      'Montenegro, North Macedonia, Albania, Slovenia): per kWh or per minute by kind of charger, with the date of the check and a link ' +
+      'to the page. Use it for "how much does public charging cost in …" and to compare networks. These are the networks\' list prices, ' +
+      'not the price of one charger.',
+    inputSchema: { type: 'object', additionalProperties: false, properties: {
+      country: mcpCountryArg,
+      network: { type: 'string', description: 'Part of a network name to keep only that network, for example "Petrol" or "Charge&GO".' },
+    } },
+    annotations: { title: 'Public charging prices by network', ...MCP_RO },
+  },
+  {
+    name: 'nearby_chargers', title: 'Public chargers near a place',
+    description: 'Up to 10 public EV chargers nearest to a point or a town in Serbia, Croatia, Bosnia and Herzegovina, Montenegro, ' +
+      'North Macedonia, Albania or Slovenia: name, address, network, connectors, power, distance and a link to the charger on the ' +
+      'BlokVolt map. Give either latitude and longitude, or place (a town name). The list is the open data of OpenStreetMap and Open ' +
+      'Charge Map; chargers are not checked one by one unless the result says so, and the map on the site may show more.',
+    inputSchema: { type: 'object', additionalProperties: false, properties: {
+      latitude: { type: 'number', minimum: -90, maximum: 90, description: 'Latitude of the point, in degrees.' },
+      longitude: { type: 'number', minimum: -180, maximum: 180, description: 'Longitude of the point, in degrees.' },
+      place: { type: 'string', description: 'A town instead of coordinates, for example "Novi Sad", "Zagreb" or "Skopje".' },
+      country: { type: 'string', description: 'Country of the town when the name exists in more than one: RS, HR, BA, ME, MK, AL or SI.' },
+      radius_km: { type: 'number', minimum: 1, maximum: 100, description: 'How far to look, in km. 10 when left out.' },
+      min_power_kw: { type: 'number', minimum: 0, description: 'Only chargers with at least this power, for example 50 for fast DC.' },
+      limit: { type: 'integer', minimum: 1, maximum: 10, description: 'How many chargers to return, 1 to 10. 5 when left out.' },
+    } },
+    annotations: { title: 'Public chargers near a place', ...MCP_RO },
+  },
+  {
+    name: 'trip_cost', title: 'Cost of a trip by electric car',
+    description: 'What a distance costs in electricity in one of the seven countries: charging at home at the household tariff and, ' +
+      'for a chosen share, on public chargers, with the same trip on petrol and diesel next to it. Uses the tariffs, public prices, ' +
+      'fuel prices and the formula of the BlokVolt calculators (17 kWh per 100 km and 10 % charging losses at home unless told ' +
+      'otherwise). Motorway tolls and the price of the car are not included.',
+    inputSchema: { type: 'object', additionalProperties: false, required: ['distance_km'], properties: {
+      distance_km: { type: 'number', exclusiveMinimum: 0, maximum: 100000, description: 'Distance in km (a trip, or a month of driving).' },
+      country: mcpCountryArg,
+      consumption_kwh_per_100km: { type: 'number', minimum: 5, maximum: 60, description: 'Consumption of the car. The calculator\'s value (17) when left out.' },
+      public_share_percent: { type: 'number', minimum: 0, maximum: 100, description: 'Share of the energy taken on public chargers, 0 to 100. 0 (all at home) when left out.' },
+      public_price_per_kwh: { type: 'number', minimum: 0, description: 'Price of public charging per kWh in the country\'s currency. The calculator\'s default when left out.' },
+      home_tariff: { type: 'string', description: 'Id of a household tariff from an earlier result (home_tariffs). The calculator\'s default when left out.' },
+    } },
+    annotations: { title: 'Cost of a trip by electric car', ...MCP_RO },
+  },
+];
+const MCP_CHECK = { ok: 'confirmed', nep: 'unconfirmed', prob: 'reported_broken', src: 'unchecked' };
+const MCP_ATTR_MAP = '© OpenStreetMap contributors, Open Charge Map, BlokVolt (blokvolt.rs)';
+
+let MCP_DATA = null, MCP_DATA_AT = 0, MCP_ST = {}, MCP_READY = false;
+async function mcpAsset(env, request, path) {
+  const r = await env.ASSETS.fetch(new Request(new URL(path, request.url)));
+  if (!r.ok) throw new Error('asset ' + path + ' ' + r.status);
+  return r.json();
+}
+async function mcpData(env, request) {
+  if (MCP_DATA && Date.now() - MCP_DATA_AT < 600000) return MCP_DATA;
+  MCP_DATA = await mcpAsset(env, request, '/assets/map/mcp.json');
+  MCP_DATA_AT = Date.now();
+  MCP_ST = {};
+  return MCP_DATA;
+}
+async function mcpStations(env, request, D, cc) {
+  if (!MCP_ST[cc]) MCP_ST[cc] = (await mcpAsset(env, request, D.countries[cc].stations.file)).stations || [];
+  return MCP_ST[cc];
+}
+
+const mcpFold = s => String(s == null ? '' : s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+const mcpNum = v => (typeof v === 'number' && Number.isFinite(v) ? v : typeof v === 'string' && v.trim() !== '' && Number.isFinite(Number(v.replace(',', '.'))) ? Number(v.replace(',', '.')) : null);
+const mcpRound = (x, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
+function mcpKm(la1, lo1, la2, lo2) {
+  const r = Math.PI / 180, a = Math.sin((la2 - la1) * r / 2) ** 2 + Math.cos(la1 * r) * Math.cos(la2 * r) * Math.sin((lo2 - lo1) * r / 2) ** 2;
+  return 2 * 6371.0088 * Math.asin(Math.sqrt(a));
+}
+// 'RS' for nothing, a code or a known name; null for something else
+function mcpCountry(D, v) {
+  if (v == null || String(v).trim() === '') return 'RS';
+  const f = mcpFold(v), up = String(v).trim().toUpperCase();
+  if (D.countries[up]) return up;
+  for (const cc of Object.keys(D.countries)) {
+    if (mcpFold(D.countries[cc].name) === f || (MCP_CC[cc] || []).some(a => mcpFold(a) === f)) return cc;
+  }
+  return null;
+}
+const mcpCodes = D => Object.keys(D.countries).map(cc => cc + ' (' + D.countries[cc].name + ')').join(', ');
+class McpToolError extends Error {}
+const mcpFail = msg => { throw new McpToolError(msg); };
+
+function mcpPrices(D, a) {
+  const cc = mcpCountry(D, a.country) || mcpFail('Unknown country. Use one of: ' + mcpCodes(D) + '.');
+  const c = D.countries[cc];
+  const all = c.prices.networks;
+  const q = mcpFold(a.network);
+  const nets = q ? all.filter(n => mcpFold(n.name).includes(q)) : all;
+  const out = {
+    country: cc, country_name: c.name, currency: c.cur, text_language: c.lang, checked: c.prices.checked,
+    networks: nets, page: c.pages.prices, source: 'BlokVolt', licence: 'CC BY-NC 4.0',
+    note: 'List prices of the networks, not the price of one charger; the app of the network shows the exact price before charging.',
+  };
+  if (q && !nets.length) out.other_networks = all.map(n => n.name);
+  return out;
+}
+
+function mcpPlace(D, place, ccArg) {
+  const f = mcpFold(place);
+  if (!f) return null;
+  const order = ccArg ? [ccArg] : Object.keys(D.countries);
+  for (const exact of [true, false]) {
+    for (const cc of order) {
+      for (const t of D.countries[cc].towns) {
+        const names = [t[0], t[1].replace(/-/g, ' '), ...(t[4] || [])].map(mcpFold);
+        if (exact ? names.includes(f) : (f.length >= 4 && names.some(n => n.startsWith(f)))) return { cc, name: t[0], lat: t[2], lon: t[3] };
+      }
+    }
+  }
+  return null;
+}
+
+async function mcpNearby(env, request, D, a) {
+  let lat = mcpNum(a.latitude), lon = mcpNum(a.longitude), named = null;
+  const ccArg = a.country == null || String(a.country).trim() === '' ? null : (mcpCountry(D, a.country) || mcpFail('Unknown country. Use one of: ' + mcpCodes(D) + '.'));
+  if (lat == null || lon == null) {
+    if (a.place == null || String(a.place).trim() === '') mcpFail('Give latitude and longitude, or place (a town name).');
+    named = mcpPlace(D, a.place, ccArg) || mcpFail('The town "' + clean(a.place, 60) + '" is not in the list. Give latitude and longitude of the point instead.');
+    lat = named.lat; lon = named.lon;
+  }
+  if (Math.abs(lat) > 90 || Math.abs(lon) > 180) mcpFail('latitude must be between -90 and 90, longitude between -180 and 180.');
+  const radius = Math.min(100, Math.max(1, mcpNum(a.radius_km) == null ? 10 : mcpNum(a.radius_km)));
+  const limit = Math.min(10, Math.max(1, Math.floor(mcpNum(a.limit) == null ? 5 : mcpNum(a.limit))));
+  const minKw = Math.max(0, mcpNum(a.min_power_kw) || 0);
+  const dLat = radius / 111, dLon = radius / (111 * Math.max(0.2, Math.cos(lat * Math.PI / 180)));
+  const ccs = Object.keys(D.countries).filter(cc => {
+    const b = D.countries[cc].stations.bbox;
+    return lat >= b[0] - dLat && lat <= b[2] + dLat && lon >= b[1] - dLon && lon <= b[3] + dLon;
+  });
+  const found = [];
+  for (const cc of ccs) {
+    for (const s of await mcpStations(env, request, D, cc)) {
+      const kw = Math.max(s.dc || 0, s.ac || 0);
+      if (kw < minKw) continue;
+      const km = mcpKm(lat, lon, s.lat, s.lon);
+      if (km <= radius) found.push({ cc, s, km, kw });
+    }
+  }
+  found.sort((x, y) => x.km - y.km);
+  const out = {
+    point: { latitude: lat, longitude: lon, ...(named ? { place: named.name, country: named.cc } : {}) },
+    radius_km: radius, found_in_radius: found.length,
+    chargers: found.slice(0, limit).map(({ cc, s, km, kw }) => ({
+      name: s.n || s.net || 'Charger', address: s.a || '', town: s.t || '', country: cc, network: s.net || '',
+      max_power_kw: kw || null, current: s.dc ? 'DC' : (s.ac ? 'AC' : null),
+      connectors: (s.c || []).map(x => ({ type: x[0], current: x[1], power_kw: x[2], count: x[3] })),
+      access: s.acc === 'customers' ? 'guests or customers only' : 'public',
+      check: MCP_CHECK[s.v] || 'unchecked', distance_km: mcpRound(km, 1), latitude: s.lat, longitude: s.lon,
+      map_url: D.countries[cc].map + '#' + s.id, data_source: s.u || '',
+    })),
+    maps: Object.fromEntries(ccs.map(cc => [cc, D.countries[cc].map])),
+    notes: ccs.map(cc => cc + ': ' + D.countries[cc].stations.note + ' Data of ' + D.countries[cc].stations.retrieved + '.'),
+    source: 'BlokVolt', attribution: MCP_ATTR_MAP, licence: 'ODbL 1.0',
+  };
+  if (!ccs.length) out.notes = ['The point is outside the covered countries: ' + mcpCodes(D) + '.'];
+  return out;
+}
+
+function mcpTrip(D, a) {
+  const cc = mcpCountry(D, a.country) || mcpFail('Unknown country. Use one of: ' + mcpCodes(D) + '.');
+  const c = D.countries[cc];
+  const km = mcpNum(a.distance_km);
+  if (km == null || km <= 0 || km > 100000) mcpFail('distance_km must be a number of km above 0 (at most 100000).');
+  const k100 = mcpNum(a.consumption_kwh_per_100km) == null ? c.calc.kwh100 : mcpNum(a.consumption_kwh_per_100km);
+  if (k100 < 5 || k100 > 60) mcpFail('consumption_kwh_per_100km must be between 5 and 60.');
+  const share = (mcpNum(a.public_share_percent) == null ? 0 : mcpNum(a.public_share_percent)) / 100;
+  if (share < 0 || share > 1) mcpFail('public_share_percent must be between 0 and 100.');
+  const tid = a.home_tariff == null || String(a.home_tariff).trim() === '' ? c.home.default : String(a.home_tariff).trim();
+  const t = c.home.tariffs.find(x => x.id === tid) || mcpFail('Unknown home_tariff for ' + cc + '. Use one of: ' + c.home.tariffs.map(x => x.id).join(', ') + '.');
+  const po = c.public.options.find(x => x.id === c.public.default);
+  const own = mcpNum(a.public_price_per_kwh);
+  if (own != null && own < 0) mcpFail('public_price_per_kwh cannot be negative.');
+  const pp = own == null ? po.per_kwh : own;
+  // the calculators' formula (templates/kalkulator.html, templates/com2/_w.html): losses are counted at home only, the
+  // public price is per kWh that the car takes
+  const need = km * k100 / 100, pubKwh = need * share, homeKwh = need * (1 - share) * (1 + c.calc.loss / 100);
+  const homeCost = homeKwh * t.per_kwh, pubCost = pubKwh * pp, total = homeCost + pubCost;
+  const fuel = (l100, price) => ({ litres_per_100km: l100, price_per_litre: price, cost: mcpRound(km * l100 / 100 * price) });
+  return {
+    country: cc, country_name: c.name, currency: c.cur, distance_km: km, consumption_kwh_per_100km: k100,
+    energy_to_the_car_kwh: mcpRound(need, 1), total_cost: mcpRound(total), cost_per_100km: mcpRound(total / km * 100),
+    home: { share_percent: mcpRound((1 - share) * 100, 1), kwh_from_the_meter: mcpRound(homeKwh, 1), charging_losses_percent: c.calc.loss,
+      price_per_kwh: t.per_kwh, tariff: t.id, tariff_name: t.name, cost: mcpRound(homeCost),
+      ...(c.home.valid_from ? { tariff_valid_from: c.home.valid_from } : {}), checked: c.home.checked || '', note: c.home.note },
+    public: { share_percent: mcpRound(share * 100, 1), kwh: mcpRound(pubKwh, 1), price_per_kwh: pp,
+      price_is: own == null ? po.label + (po.note ? ' — ' + po.note : '') : 'given by the caller', cost: mcpRound(pubCost), checked: c.public.checked || '' },
+    same_distance_on_fuel: { petrol: fuel(c.fuel.l100_petrol, c.fuel.petrol), diesel: fuel(c.fuel.l100_diesel, c.fuel.diesel), prices_of: c.fuel.date },
+    home_tariffs: c.home.tariffs.map(x => ({ id: x.id, name: x.name, price_per_kwh: x.per_kwh })),
+    public_prices: c.public.options.map(x => ({ label: x.label, price_per_kwh: x.per_kwh })),
+    formula: 'energy = km × kWh/100 km ÷ 100; at home × (1 + losses) × tariff; on public chargers × price per kWh',
+    not_included: 'tolls, parking, the fixed items of the electricity bill, the price of the car',
+    pages: c.pages, text_language: c.lang, source: 'BlokVolt',
+  };
+}
+
+function mcpClient(request, msg) {
+  const meta = msg && msg.params && msg.params._meta;
+  const ci = meta && meta['io.modelcontextprotocol/clientInfo'];
+  const s = (String((ci && ci.name) || '') + ' ' + String(request.headers.get('user-agent') || '')).toLowerCase();
+  for (const [k, rx] of [['claude', /claude|anthropic/], ['openai', /openai|chatgpt/], ['google', /gemini|google/], ['cursor', /cursor/],
+    ['vscode', /vscode|copilot|visual studio/], ['mistral', /mistral/], ['perplexity', /perplexity/], ['inspector', /inspector/],
+    ['script', /node|undici|python|curl|go-http|okhttp|axios|deno|bun/]]) if (rx.test(s)) return k;
+  return 'other';
+}
+// false when today's limit is used up; never an error (the server answers without the database too)
+async function mcpAllow(request, env, tool, msg) {
+  if (!env.DB) return true;
+  try {
+    if (!MCP_READY) {
+      await env.DB.prepare('CREATE TABLE IF NOT EXISTS mcp_stat (day TEXT NOT NULL, tool TEXT NOT NULL, ua TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, tool, ua))').run();
+      MCP_READY = true;
+    }
+    const d = today(), up = 'INSERT INTO rl (k, day, n) VALUES (?1, ?2, 1) ON CONFLICT (k, day) DO UPDATE SET n = n + 1 RETURNING n';
+    const r = await env.DB.batch([
+      env.DB.prepare(up).bind('mcp:' + await ipHash(request, env), d),
+      env.DB.prepare(up).bind('mcp:all', d),
+      env.DB.prepare('INSERT INTO mcp_stat (day, tool, ua, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT (day, tool, ua) DO UPDATE SET n = n + 1').bind(d, tool, mcpClient(request, msg)),
+    ]);
+    const n = i => Number((r[i] && r[i].results && r[i].results[0] && r[i].results[0].n) || 0);
+    return n(0) <= MCP_DAY_IP && n(1) <= MCP_DAY_ALL;
+  } catch (e) { return true; }
+}
+
+const mcpRes = (status, body, extra = {}) => new Response(body == null ? null : JSON.stringify(body), {
+  status, headers: { ...(body == null ? {} : JSON_HEADERS), 'cache-control': 'no-store', ...MCP_CORS, ...extra } });
+const mcpErr = (id, code, message, data) => ({ jsonrpc: '2.0', id: id === undefined ? null : id, error: { code, message, ...(data === undefined ? {} : { data }) } });
+const mcpB64 = v => {
+  const m = /^=\?base64\?(.*)\?=$/.exec(v);
+  if (!m) return v;
+  try { return new TextDecoder().decode(Uint8Array.from(atob(m[1]), ch => ch.charCodeAt(0))); } catch (e) { return null; }
+};
+
+// one JSON-RPC message → { status, body } (body null: nothing to send back)
+async function mcpOne(request, env, msg, batch) {
+  if (!msg || typeof msg !== 'object' || Array.isArray(msg) || msg.jsonrpc !== '2.0') return { status: 400, body: mcpErr(msg && msg.id, -32600, 'Invalid Request') };
+  if (typeof msg.method !== 'string') {                 // a response from the client: nothing to answer
+    return 'result' in msg || 'error' in msg ? { status: 202, body: null } : { status: 400, body: mcpErr(msg.id, -32600, 'Invalid Request') };
+  }
+  const id = msg.id, note = id === undefined || id === null, method = msg.method;
+  const params = msg.params && typeof msg.params === 'object' && !Array.isArray(msg.params) ? msg.params : {};
+  const meta = params._meta && typeof params._meta === 'object' ? params._meta : {};
+  const hv = request.headers.get('mcp-protocol-version');
+  const mv = typeof meta['io.modelcontextprotocol/protocolVersion'] === 'string' ? meta['io.modelcontextprotocol/protocolVersion'] : null;
+  const supported = [...MCP_MODERN, ...MCP_LEGACY];
+  let modern = false, version;
+  if (method === 'initialize') {
+    version = MCP_LEGACY.includes(params.protocolVersion) ? params.protocolVersion : MCP_LEGACY[0];
+  } else {
+    version = mv || hv || null;
+    if (version && !supported.includes(version)) return { status: 400, body: mcpErr(id, -32022, 'Unsupported protocol version', { supported, requested: version }) };
+    modern = MCP_MODERN.includes(version);
+    if (!version) version = '2025-03-26';               // a revision without the version header
+  }
+  if (modern) {
+    if (batch) return { status: 400, body: mcpErr(id, -32600, 'Invalid Request: one message per POST') };
+    const bad = what => ({ status: 400, body: mcpErr(id, -32020, 'Header mismatch: ' + what) });
+    if (hv !== mv) return bad('MCP-Protocol-Version header ' + JSON.stringify(hv) + ' does not match the _meta protocol version ' + JSON.stringify(mv));
+    if (!note) {
+      if (request.headers.get('mcp-method') !== method) return bad('Mcp-Method header does not match the method ' + JSON.stringify(method));
+      if (method === 'tools/call' && mcpB64(request.headers.get('mcp-name') || '') !== String(params.name)) return bad('Mcp-Name header does not match the tool name');
+    }
+  }
+  if (note) return { status: 202, body: null };          // notifications/initialized and the like
+  const ok = result => ({ status: 200, body: { jsonrpc: '2.0', id, result: modern ? { resultType: 'complete', ...result, _meta: MCP_META } : result } });
+  const cache = modern ? { ttlMs: 3600000, cacheScope: 'public' } : {};
+  if (method === 'initialize') {
+    return ok({ protocolVersion: version, capabilities: { tools: { listChanged: false } }, serverInfo: MCP_INFO, instructions: MCP_HELP });
+  }
+  if (method === 'server/discover' && modern) {
+    return ok({ supportedVersions: supported, capabilities: { tools: {} }, instructions: MCP_HELP, ...cache });
+  }
+  if (method === 'ping' && !modern) return ok({});
+  if (method === 'tools/list') return ok({ tools: MCP_TOOLS, ...cache });
+  if (method === 'tools/call') {
+    const tool = MCP_TOOLS.find(t => t.name === params.name);
+    if (!tool) return { status: 200, body: mcpErr(id, -32602, 'Unknown tool: ' + clean(params.name, 60)) };
+    const args = params.arguments && typeof params.arguments === 'object' && !Array.isArray(params.arguments) ? params.arguments : {};
+    const say = (o, isError) => ok({ content: [{ type: 'text', text: typeof o === 'string' ? o : JSON.stringify(o) }],
+      ...(typeof o === 'string' ? {} : { structuredContent: o }), isError: !!isError });
+    if (!(await mcpAllow(request, env, tool.name, msg))) {
+      return say('The daily limit of this server is used up. Try again tomorrow, or open https://www.blokvolt.rs/mapa/ and https://www.blokvolt.rs/javno-punjenje/.', true);
+    }
+    try {
+      const D = await mcpData(env, request);
+      const out = tool.name === 'charging_prices' ? mcpPrices(D, args) : tool.name === 'nearby_chargers' ? await mcpNearby(env, request, D, args) : mcpTrip(D, args);
+      return say(out, false);
+    } catch (e) {
+      if (e instanceof McpToolError) return say(e.message, true);
+      return say('The data could not be read just now. Try again in a minute.', true);
+    }
+  }
+  return { status: modern ? 404 : 200, body: mcpErr(id, -32601, 'Method not found: ' + clean(method, 60)) };
+}
+
+async function mcp(request, env) {
+  const m = request.method;
+  if (m === 'OPTIONS') return mcpRes(204, null);
+  if (m !== 'POST') return mcpRes(405, mcpErr(null, -32600, 'This MCP endpoint takes POST only (Streamable HTTP, no stream to open).'), { allow: 'POST, OPTIONS' });
+  const origin = request.headers.get('origin');
+  if (origin && origin !== 'null' && !/^https?:\/\/[^\s/]+$/i.test(origin)) return mcpRes(403, mcpErr(null, -32600, 'Invalid Origin'));
+  let msg;
+  try {
+    const txt = await request.text();
+    if (txt.length > 65536) return mcpRes(413, mcpErr(null, -32600, 'Request too large'));
+    msg = JSON.parse(txt);
+  } catch (e) { return mcpRes(400, mcpErr(null, -32700, 'Parse error')); }
+  try {
+    if (Array.isArray(msg)) {                            // a batch: only the revisions before 2025-06-18 had them
+      if (!msg.length || msg.length > 10) return mcpRes(400, mcpErr(null, -32600, 'Invalid Request'));
+      const out = [];
+      for (const one of msg) { const r = await mcpOne(request, env, one, true); if (r.body) out.push(r.body); }
+      return out.length ? mcpRes(200, out) : mcpRes(202, null);
+    }
+    const r = await mcpOne(request, env, msg, false);
+    return mcpRes(r.status, r.body);
+  } catch (e) {
+    return mcpRes(500, mcpErr(msg && msg.id, -32603, 'Internal error'));
+  }
+}
