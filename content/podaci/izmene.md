@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 25.12.2026
+updated: 26.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-25
+modified: 2026-12-26
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 26. decembar 2026
+
+- Novi vodič [Baterija posle 100.000 km](/degradacija-baterije-100000-km.html): koliko kapaciteta zadrže baterije po modelima na 50.000, 100.000 i 150.000 km i koliki je minimum za polovan auto po ADAC-u.
+
 ## 25. decembar 2026
 
 - Cena struje u susednim zemljama na blokvolt.com: unete su cene od 1. januara 2027. U [Severnoj Makedoniji](https://blokvolt.com/mk/cena-na-struja/) kilovat-sat poskupljuje za 3,3 % u nižoj i za 2,9–13,3 % u višoj tarifi. U [Crnoj Gori](https://blokvolt.com/me/cijena-struje/) ukupna cena ostaje gotovo ista, jer je energija skuplja, a mreža jeftinija. U [Federaciji BiH](https://blokvolt.com/ba/cijena-struje/) raste samo naknada za obnovljive izvore, a u [Albaniji](https://blokvolt.com/al/cmimi-i-energjise/) cene ostaju iste.
