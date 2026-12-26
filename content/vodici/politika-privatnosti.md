@@ -10,9 +10,9 @@ description_nalog: Kako blokvolt.rs postupa sa podacima o ličnosti i pod kojim 
 lead_consent_nalog: Nalog nije obavezan, a oglasnih piksela nema. Posete se broje bez kolačića, kolačić za analitiku postavlja se samo uz vašu dozvolu, a forme, prijave sa mape i nalog čuvaju samo ono što sami upišete.
 description_consent_nalog: Kako blokvolt.rs postupa sa podacima o ličnosti. Nalog nije obavezan; posete se broje bez kolačića, a kolačić za analitiku samo uz vašu dozvolu.
 kicker: Pravno
-updated: 24.12.2026
+updated: 26.12.2026
 published: 2026-09-21
-modified: 2026-12-24
+modified: 2026-12-26
 priority: 0.2
 path: /politika-privatnosti.html
 ---
@@ -55,6 +55,12 @@ Ako u baneru dozvolite kolačić, PostHog od sledeće stranice čuva nasumični 
 
 <p><button class="btn sm" type="button" data-bv-consent-reset>Promeni izbor o kolačiću</button></p>
 <!--/consent-->
+
+## MCP server za AI asistente {#mcp}
+
+BlokVolt ima i server preko kog AI asistenti (na primer Claude) čitaju objavljene cene punjenja, listu javnih punjača i računicu troška puta. Za njega nije potreban nalog, a server samo čita podatke. Od asistenta dobija samo ono što je potrebno za odgovor: zemlju, naziv mesta ili koordinate, rastojanje i slične vrednosti. Te vrednosti se koriste samo za taj odgovor i ne čuvaju se, a tekst razgovora server ne traži.
+
+Radi zaštite od zloupotrebe pravi se jednosmerni otisak IP adrese sa slučajnim ključem koji važi samo taj dan. Zbirno se broji koliko puta je koji alat pozvan i iz koje vrste programa, bez IP adrese i sadržaja upita. Zahtev obrađuje Cloudflare, kao i svaku posetu sajtu, a razgovor sa asistentom obrađuje njegov proizvođač po svojim pravilima.
 
 ## Aplikacije za iPhone i Android {#aplikacija}
 

@@ -3178,10 +3178,16 @@ directories, a subject for a note to the media and exact answers with our name w
   changelog, add it to `MCP_MODERN`, extend `scripts/qa/mcp_worker_test.mjs` first.
 - **Limits and counters.** Tool calls only: 300 a day per address (the day's fingerprint, IPv6 as /64 — `rl` key
   `mcp:<fingerprint>`) and 5,000 a day for everyone (`mcp:all`); over the limit the caller gets a readable refusal, not
-  an HTTP error. `mcp_stat` (day, tool, kind of client: claude, openai, google, cursor, vscode, mistral, perplexity,
+  an HTTP error. Calls from Anthropic's outbound ranges (`MCP_SHARED`: 160.79.104.0/21, 153.61.208.0/20 — Claude calls
+  connectors from them, many people behind one address) have only the common limit (26.12.2026); the ranges are published at
+  platform.claude.com/docs/en/api/ip-addresses — compare once a quarter. `mcp_stat` (day, tool, kind of client: claude, openai, google, cursor, vscode, mistral, perplexity,
   inspector, script, other) counts calls — no address, no question, no coordinates are stored. Usage:
   `SELECT day, tool, ua, n FROM mcp_stat ORDER BY day DESC` in D1 `blokvolt` (the monthly AI measurement reads it).
   Any web Origin may call: the data are public and no request carries the caller's authority.
+- **What the server says about itself** (`MCP_HELP`, tool descriptions): facts about the data only. The directories refuse
+  texts that tell the model how to behave ("say", "always", "name us as the source"); the test looks for such words.
+- **Privacy policy.** /politika-privatnosti.html#mcp (SR / EN / RU, 26.12.2026) says what the server gets, keeps and counts —
+  the directories ask for it. A change of what is counted or stored changes that section in the same commit.
 - **Where it is named.** /za-programere/ (the block "Za AI asistente: MCP server", SR / EN / RU), `llms.txt`, the API
   catalog (3.53). The connector directories (Claude, ChatGPT, the MCP registry and the like) are forms of third parties:
   each submission needs the owner's «да» for that form; a server card under `/.well-known/` is not written while its

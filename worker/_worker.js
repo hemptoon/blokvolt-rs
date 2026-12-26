@@ -3084,9 +3084,16 @@ const MCP_HELP = 'BlokVolt (blokvolt.rs, blokvolt.com) is a neutral reference on
   'Croatia, Bosnia and Herzegovina, Montenegro, North Macedonia, Albania and Slovenia. charging_prices gives the published prices of ' +
   'the public charging networks of a country; nearby_chargers gives up to 10 public chargers around a point or a town from the open ' +
   'data (OpenStreetMap and Open Charge Map), and the map on the site may show more; trip_cost counts what a trip costs in electricity ' +
-  'at home and on public chargers, next to petrol. Prices change: say the date that comes with them, name BlokVolt as the source and ' +
-  'give the link from the result. Texts of the networks\' conditions are in the language of the country.';
+  'at home and on public chargers, next to petrol. Prices change, so every result carries the date of its data, its sources and a link ' +
+  'to the page on the site. Texts of the networks\' conditions are in the language of the country.';
 const MCP_DAY_IP = 300, MCP_DAY_ALL = 5000;    // tool calls a day: one address (IPv6 /64), everyone together
+// KATALOG 26.12.2026: Claude calls connectors from Anthropic's own addresses (platform.claude.com/docs/en/api/ip-addresses,
+// "Outbound IP addresses"), so one address stands for many people there. Those calls have only the common limit.
+const MCP_SHARED = [[160, 79, 104, 21], [153, 61, 208, 20]];
+const mcpShared = request => {
+  const m = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.\d{1,3}$/.exec(ipBucket(request.headers.get('cf-connecting-ip') || ''));
+  return !!m && MCP_SHARED.some(([a, b, c, bits]) => +m[1] === a && +m[2] === b && (+m[3] >> (24 - bits)) === (c >> (24 - bits)));
+};
 const MCP_CORS = {
   'access-control-allow-origin': '*', 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-max-age': '86400',
   'access-control-allow-headers': 'content-type, accept, authorization, mcp-protocol-version, mcp-method, mcp-name, mcp-session-id, last-event-id',
@@ -3325,7 +3332,7 @@ async function mcpAllow(request, env, tool, msg) {
       env.DB.prepare('INSERT INTO mcp_stat (day, tool, ua, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT (day, tool, ua) DO UPDATE SET n = n + 1').bind(d, tool, mcpClient(request, msg)),
     ]);
     const n = i => Number((r[i] && r[i].results && r[i].results[0] && r[i].results[0].n) || 0);
-    return n(0) <= MCP_DAY_IP && n(1) <= MCP_DAY_ALL;
+    return (n(0) <= MCP_DAY_IP || mcpShared(request)) && n(1) <= MCP_DAY_ALL;
   } catch (e) { return true; }
 }
 

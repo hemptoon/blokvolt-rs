@@ -272,9 +272,22 @@ t = await tool('charging_prices', { country: 'SI' }, { ip: '10.9.9.10' });
 check(t.res.isError === false, 'limits: other addresses keep working');
 r = await modern('tools/list', {}, { ip: '10.9.9.9' });
 check(r.status === 200 && r.j.result.tools.length === 3, 'limits: the list of tools is not limited');
+// Claude's connectors call from Anthropic's published outbound ranges: many people behind one address, only the common limit
+for (const [ip, free] of [['160.79.104.10', true], ['160.79.111.255', true], ['153.61.208.1', true], ['153.61.223.9', true], ['::ffff:160.79.106.7', true],
+  ['160.79.112.1', false], ['160.79.103.1', false], ['153.61.224.1', false], ['153.61.207.1', false]]) {
+  sqlite.prepare("DELETE FROM rl WHERE k LIKE 'mcp:%' AND k <> 'mcp:all'").run();
+  await tool('charging_prices', { country: 'SI' }, { ip });
+  sqlite.prepare("UPDATE rl SET n = 300 WHERE k LIKE 'mcp:%' AND k <> 'mcp:all'").run();
+  t = await tool('charging_prices', { country: 'SI' }, { ip });
+  check(t.res.isError === !free, `limits: ${ip} ${free ? 'has only the common limit' : 'has the limit of one address'}`, t.res);
+}
 sqlite.prepare("UPDATE rl SET n = 5000 WHERE k = 'mcp:all'").run();
 t = await tool('charging_prices', {}, { ip: '10.9.9.11' });
 check(t.res.isError === true && /daily limit/.test(t.res.content[0].text), 'limits: 5000 calls a day for everyone together');
+t = await tool('charging_prices', {}, { ip: '160.79.104.10' });
+check(t.res.isError === true, 'limits: the common limit holds for the shared addresses too');
+r = await modern('server/discover', {}, { ip: '10.9.9.12' });
+check(!/\b(say|name BlokVolt|give the link|you must|always)\b/i.test(r.j.result.instructions), 'instructions: they describe the server and do not tell the model how to behave', r.j.result.instructions);
 const noDb = { ASSETS };
 t = await tool('nearby_chargers', { place: 'Beograd' }, { e: noDb });
 check(t.status === 200 && t.res.isError === false && t.out.chargers.length > 0, 'without the database the server still answers');
