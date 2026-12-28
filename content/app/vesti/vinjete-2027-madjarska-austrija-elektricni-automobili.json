@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "6.990 Ft", "label": "deset dana u Mađarskoj, od 1. januara"},
+    "brief": [
+      "U Austriji desetodnevna vinjeta od 1. januara košta 13 €, a godišnja 108,90 €",
+      "Električni automobili nisu oslobođeni ni u jednoj od te dve zemlje"
+    ]
+  },
+  "en": {
+    "hero": {"value": "6.990 Ft", "label": "ten days in Hungary, from 1 January"},
+    "brief": [
+      "In Austria a ten-day vignette costs 13 € from 1 January, an annual one 108,90 €",
+      "Electric cars are not exempt in either country"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "6.990 Ft", "label": "десять дней в Венгрии, с 1 января"},
+    "brief": [
+      "В Австрии десятидневная виньетка с 1 января стоит 13 €, годовая — 108,90 €",
+      "Электромобили не освобождены ни в одной из двух стран"
+    ]
+  }
+}

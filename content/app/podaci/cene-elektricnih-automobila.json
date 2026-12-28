@@ -4,12 +4,12 @@
     "hero": {"value": "17.990 €", "label": "najjeftiniji nov: Dacia Spring"},
     "brief": [
       "Prijem zahteva za subvenciju od 5.000 € za 2026. završen je 1. decembra",
-      "88 modela 26 marki imaju javnu cenu, 18 je ispod 30.000 €",
+      "92 modela 26 marki imaju javnu cenu, 19 je ispod 30.000 €",
       "„Cena od“ je najniža cena uvoznika, po pravilu sa PDV-om, ponegde akcijska"
     ],
     "keys": [
-      {"value": "88", "label": "modela sa javnom cenom", "icon": "car"},
-      {"value": "18", "label": "modela ispod 30.000 €", "icon": "coins"}
+      {"value": "92", "label": "modela sa javnom cenom", "icon": "car"},
+      {"value": "19", "label": "modela ispod 30.000 €", "icon": "coins"}
     ],
     "bars": {
       "title": "Najjeftiniji novi, cena od",
@@ -28,12 +28,12 @@
     "hero": {"value": "17.990 €", "label": "cheapest new car: Dacia Spring"},
     "brief": [
       "Applications for the 5.000 € subsidy for 2026 closed on 1 December",
-      "88 models from 26 brands have a public price, 18 cost under 30.000 €",
+      "92 models from 26 brands have a public price, 19 cost under 30.000 €",
       "“Price from” is the importer's lowest price, as a rule incl. VAT, some promotional"
     ],
     "keys": [
-      {"value": "88", "label": "models with a public price", "icon": "car"},
-      {"value": "18", "label": "models under 30.000 €", "icon": "coins"}
+      {"value": "92", "label": "models with a public price", "icon": "car"},
+      {"value": "19", "label": "models under 30.000 €", "icon": "coins"}
     ],
     "bars": {
       "title": "Cheapest new cars, price from",
@@ -52,12 +52,12 @@
     "hero": {"value": "17.990 €", "label": "самый дешёвый новый: Dacia Spring"},
     "brief": [
       "Приём заявок на субсидию 5.000 € за 2026 год завершён 1 декабря",
-      "Публичная цена есть у 88 моделей 26 марок, 18 — дешевле 30.000 €",
+      "Публичная цена есть у 92 моделей 26 марок, 19 — дешевле 30.000 €",
       "«Цена от» — самая низкая цена импортёра, как правило с НДС, местами акционная"
     ],
     "keys": [
-      {"value": "88", "label": "моделей с публичной ценой", "icon": "car"},
-      {"value": "18", "label": "моделей дешевле 30.000 €", "icon": "coins"}
+      {"value": "92", "label": "моделей с публичной ценой", "icon": "car"},
+      {"value": "19", "label": "моделей дешевле 30.000 €", "icon": "coins"}
     ],
     "bars": {
       "title": "Самые дешёвые новые, цена от",

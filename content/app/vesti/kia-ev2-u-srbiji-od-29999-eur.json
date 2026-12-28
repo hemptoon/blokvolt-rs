@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "29.999 €", "label": "Kia EV2 LITE, 42,2 kWh, četiri sedišta"},
+    "brief": [
+      "Petosed košta od 31.899 €, verzija sa baterijom od 61 kWh od 36.999 €",
+      "Pet zvezdica na Euro NCAP testu važi za obe baterije"
+    ]
+  },
+  "en": {
+    "hero": {"value": "29.999 €", "label": "Kia EV2 LITE, 42,2 kWh, four seats"},
+    "brief": [
+      "The five-seater costs from 31.899 €, the version with the 61 kWh battery from 36.999 €",
+      "The five-star Euro NCAP rating covers both batteries"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "29.999 €", "label": "Kia EV2 LITE, 42,2 кВт·ч, четыре места"},
+    "brief": [
+      "Пятиместная стоит от 31.899 €, версия с батареей 61 кВт·ч — от 36.999 €",
+      "Пять звёзд Euro NCAP относятся к обеим батареям"
+    ]
+  }
+}

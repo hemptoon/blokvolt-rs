@@ -732,71 +732,71 @@
           "version": "",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": null,
+          "price_regular": 36999,
           "price_promo": null,
           "currency": "EUR",
           "vat": "nije navedeno",
           "subsidy_note": "nije navedeno",
           "price_includes_subsidy": null,
           "promo_note": "",
-          "source_type": "official",
-          "url": "https://www.kia.rs/ev4",
-          "seen": "22.09.2026",
-          "note": "cena nije objavljena / nije dostupna za preuzimanje (cena na upit); akcijski cenovnik samo kao PDF na cdn.kmag.net (robots.txt blokira). Baterije 58,3 / 81,4 kWh, do 630 km WLTP."
+          "source_type": "official_retailer",
+          "url": "https://www.kiaveljaauto.rs/vehicles/kia-ev4",
+          "seen": "28.12.2026",
+          "note": "Kia Velja Auto, Niš (ovlašćeni prodavac): „36.999 €“, PDV nije naveden. Na kia.rs akcijski cenovnik je PDF na cdn.kmag.net (robots.txt blokira čitanje). Verzija uz cenu nije navedena. Baterije 58,3 / 81,4 kWh, do 630 km WLTP (81,4 kWh)."
         },
         {
           "model": "EV6",
           "version": "",
           "battery_kwh": null,
           "range_wltp_km": null,
-          "price_regular": null,
+          "price_regular": 52499,
           "price_promo": null,
           "currency": "EUR",
           "vat": "nije navedeno",
           "subsidy_note": "nije navedeno",
           "price_includes_subsidy": null,
           "promo_note": "",
-          "source_type": "official",
-          "url": "https://www.kia.rs/ev6",
-          "seen": "22.09.2026",
-          "note": "cena nije objavljena / nije dostupna za preuzimanje (cena na upit)"
+          "source_type": "official_retailer",
+          "url": "https://www.kiaveljaauto.rs/vehicles/kia-ev6",
+          "seen": "28.12.2026",
+          "note": "Kia Velja Auto, Niš (ovlašćeni prodavac): „52.499 €“, PDV nije naveden. Na kia.rs akcijski cenovnik je PDF na cdn.kmag.net (robots.txt blokira čitanje). Verzija uz cenu nije navedena."
         },
         {
           "model": "EV9",
           "version": "",
           "battery_kwh": 99.8,
           "range_wltp_km": null,
-          "price_regular": null,
+          "price_regular": 84999,
           "price_promo": null,
           "currency": "EUR",
           "vat": "nije navedeno",
           "subsidy_note": "nije navedeno",
           "price_includes_subsidy": null,
           "promo_note": "",
-          "source_type": "official",
-          "url": "https://www.kia.rs/ev9",
-          "seen": "22.09.2026",
-          "note": "cena nije objavljena / nije dostupna za preuzimanje (cena na upit); akcijski cenovnik samo kao PDF na cdn.kmag.net (robots.txt blokira)."
+          "source_type": "official_retailer",
+          "url": "https://www.kiaveljaauto.rs/vehicles/kia-ev9",
+          "seen": "28.12.2026",
+          "note": "Kia Velja Auto, Niš (ovlašćeni prodavac): „84.999 €“, PDV nije naveden. Na kia.rs akcijski cenovnik je PDF na cdn.kmag.net (robots.txt blokira čitanje). Verzija uz cenu nije navedena."
         },
         {
           "model": "EV2",
-          "version": "",
-          "battery_kwh": null,
-          "range_wltp_km": null,
-          "price_regular": null,
+          "version": "LITE, 42,2 kWh",
+          "battery_kwh": 42.2,
+          "range_wltp_km": 317,
+          "price_regular": 29999,
           "price_promo": null,
           "currency": "EUR",
           "vat": "nije navedeno",
           "subsidy_note": "nije navedeno",
           "price_includes_subsidy": null,
           "promo_note": "",
-          "source_type": "official",
-          "url": "https://www.kia.rs/ev2",
-          "seen": "22.09.2026",
-          "note": "Stranica bez cene i bez cenovnika ('do 453 km')."
+          "source_type": "official_retailer",
+          "url": "https://www.kiaveljaauto.rs/vehicles/kia-ev2",
+          "seen": "28.12.2026",
+          "note": "Kia Velja Auto, Niš (ovlašćeni prodavac): „29.999 €“, PDV nije naveden. Na kia.rs akcijski cenovnik je PDF na cdn.kmag.net (robots.txt blokira čitanje). Verzije po autobaza.app 28.12.2026: 42,2 kWh LITE (4 sedišta) 29.999, PULSE 31.899, AIR 32.499, SKY 33.999; 61 kWh SKY 36.999, GT-LINE 41.499 €. Cenovnik uvoznika u nazivu ima 22.12.2026."
         }
       ],
-      "notes": "Kia objavljuje cene EV3 i Niro EV UMANJENE za državnu subvenciju — nije uporedivo sa cenama drugih brendova bez korekcije. Lokator zastupnika je dinamički (gradovi nisu dostupni). PV5 na sajtu samo kao Cargo (N1) — isključen."
+      "notes": "Kia objavljuje cene EV3 i Niro EV UMANJENE za državnu subvenciju — nije uporedivo sa cenama drugih brendova bez korekcije. EV2, EV4, EV6 i EV9: cene sa sajta ovlašćenog prodavca (Niš), 28.12.2026. EV3 je na istom sajtu 37.999 €, bez reči o subvenciji, a na kia.rs/ev3 36.999 € sa uračunatom subvencijom — nerazjašnjeno. Lokator zastupnika je dinamički (gradovi nisu dostupni). PV5 na sajtu samo kao Cargo (N1) — isključen."
     },
     {
       "brand": "Toyota",
@@ -2792,5 +2792,5 @@
       "date": "18.03.2026"
     }
   ],
-  "updated": "25.12.2026"
+  "updated": "28.12.2026"
 }
