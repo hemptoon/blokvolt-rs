@@ -357,7 +357,7 @@
   {
    "what": "Household energy price, higher tariff, block 1 (up to 210 kWh)",
    "price": "4.8347 MKD/kWh from 01.01.2027 (≈ €0.079, approx.); 4.7074 until 31.12.2026",
-   "note": "Regulated price of the universal supplier EVN Home for households, in force from 01.01.2027 (regulator's decision УП1 No. 08-413/26 of 25.12.2026, which obliges EVN Home to bring its price list into line by 28.12.2026). Energy component only: the transmission and distribution fee (2.1025 MKD/kWh), the network access fee (200 MKD a month), the municipal public-lighting fee and VAT (18%) are added on the bill; see the rows below.",
+   "note": "Regulated price of the universal supplier EVN Home for households, in force from 01.01.2027 (regulator's decision УП1 No. 08-413/26 of 25.12.2026; the regulator's own price list shows the same prices, checked 29.12.2026). Energy component only: the transmission and distribution fee (2.1025 MKD/kWh), the network access fee (200 MKD a month), the municipal public-lighting fee and VAT (18%) are added on the bill; see the rows below.",
    "source": "https://www.erc.org.mk/odluki/2026.12.25%20ODLUKA%20-%20EVN%20HOME%202027.pdf",
    "source_title": "Одлука за ЕВН Хоум – цени за 2027 (РКЕ, 25.12.2026)",
    "source_date": "25.12.2026 (applies from 01.01.2027)",
@@ -600,7 +600,7 @@
   "lawesgo.mk (title 'Electric chargers and cards') did not load (robots.txt timeout); its role (public chargers, cards or sales) is unknown.",
   "Home chargers: loging.mk ('chargers for electric cars' category) returned 403 and e-vozila.apptree.mk did not load; large electronics retailers and car importers' wallbox offers were not checked. Charge&GO MK sells no home chargers locally and links to its Serbian shop (elektropunjaci.com), whose delivery or installation in North Macedonia was not checked.",
   "Installation prices: no company publishes a fixed installation price; the only range (€100–300) comes from an import-advice site without a cited source.",
-  "Electricity: the 2027 all-in household price per kWh is calculated from the regulated energy price, the transmission and distribution fee (2.1025 MKD/kWh, the regulator's decisions of 21.12.2026) and 18% VAT; EVN Home's own price list for 2027 had not been published on 25.12.2026. The municipal public-lighting fee is set by each municipality and was not found.",
+  "Electricity: the 2027 all-in household price per kWh is calculated from the regulated energy price, the transmission and distribution fee (2.1025 MKD/kWh, the regulator's decisions of 21.12.2026) and 18% VAT; the regulator's price list shows the same prices (checked 29.12.2026), while EVN Home's own page still listed the prices of 2026 on that day. The municipal public-lighting fee is set by each municipality and was not found.",
   "Subsidies: no source explicitly confirms or rules out support for home chargers; the City of Skopje's public calls were checked on 27.10.2026, other municipalities were not; the September 2025 taxi-subsidy announcement has a reported share (15%) and total (about €840,000), but no published rules, dates or call.",
   "Method: the web-search quota ran out during the check; the remaining items were verified by fetching known URLs only."
  ]
