@@ -653,7 +653,7 @@
    ],
    "notes": [
     "Kia cenu EV3 objavljuje već umanjenu za subvenciju od 5.000 €, a uz Niro EV piše da su u cenu uključeni popust i mogućnost subvencije. U tabeli je cena pre subvencije.",
-    "Cenovnici EV2, EV4, EV6 i EV9 su PDF dokumenti koji nisu dostupni za čitanje."
+    "Cene modela EV2, EV4, EV6 i EV9 su sa sajta ovlašćenog prodavca iz Niša, koji ne navodi da li je PDV uračunat."
    ],
    "sources": [
     {
@@ -665,6 +665,11 @@
      "label": "Kia — akcija (Niro EV)",
      "url": "https://www.kia.rs/akcija",
      "date": "24.10.2026"
+    },
+    {
+     "label": "Kia Velja Auto, Niš — cene EV2, EV4, EV6 i EV9",
+     "url": "https://www.kiaveljaauto.rs/",
+     "date": "28.12.2026"
     },
     {
      "label": "Kia — zastupnici",
