@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 28.12.2026
+updated: 29.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-28
+modified: 2026-12-29
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 29. decembar 2026
+
+- Novi vodič [Servis električnog auta](/servis-elektricnog-auta-cena.html): šta se menja, koliko često po markama, koliko košta radni sat u Srbiji i kako sačuvati kočnice od rđe.
+
 ## 28. decembar 2026
 
 - [Registracija i porezi](/podaci/registracija-i-porezi/): dodat je broj Službenog lista grada Beograda u kome su objavljene komunalne takse za 2027. (114/2026).
