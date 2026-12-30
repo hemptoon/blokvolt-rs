@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 29.12.2026
+updated: 30.12.2026
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-29
+modified: 2026-12-30
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 30. decembar 2026
+
+- [Registracija i porezi](/podaci/registracija-i-porezi/): dodati su iznosi poreza na upotrebu vozila za 2027 (Sl. glasnik RS 134/2026), na primer 17.670 RSD za motor od 1.600 do 2.000 cm³, i umanjenja po starosti. Električni i hibridni automobili ga i dalje ne plaćaju.
+
 ## 29. decembar 2026
 
 - Novi vodič [Servis električnog auta](/servis-elektricnog-auta-cena.html): šta se menja, koliko često po markama, koliko košta radni sat u Srbiji i kako sačuvati kočnice od rđe.

@@ -4,7 +4,7 @@
     "hero": {"value": "0 RSD", "label": "porez na upotrebu vozila, i za hibride"},
     "brief": [
       "Registracija ide istom procedurom kao za svaki automobil, samo bez poreza na upotrebu",
-      "Za benzinac 1.600–2.000 cm³ isti porez je 16.890 RSD (2026)",
+      "Za benzinac 1.600–2.000 cm³ isti porez je od 1. januara 2027. 17.670 RSD",
       "Zelenih tablica nema; jedina povlastica je 10 % popusta na putarinu uz elektronsku naplatu"
     ],
     "keys": [
@@ -14,12 +14,12 @@
     ],
     "bars": {
       "title": "Porez na upotrebu vozila",
-      "note": "RSD, 2026, za automobile proizvedene 2021–2026",
+      "note": "RSD, od 1. januara 2027, automobili iz 2022–2027",
       "items": [
         {"label": "Električni", "value": 0, "display": "0", "accent": true},
-        {"label": "do 1.150 cm³", "value": 1910, "display": "1.910"},
-        {"label": "1.300–1.600 cm³", "value": 8230, "display": "8.230"},
-        {"label": "1.600–2.000 cm³", "value": 16890, "display": "16.890"}
+        {"label": "do 1.150 cm³", "value": 2000, "display": "2.000"},
+        {"label": "1.300–1.600 cm³", "value": 8610, "display": "8.610"},
+        {"label": "1.600–2.000 cm³", "value": 17670, "display": "17.670"}
       ]
     },
     "important": "Iznosi nisu iz zvaničnog cenovnika: tačan račun dobijate na tehničkom pregledu"
@@ -28,7 +28,7 @@
     "hero": {"value": "0 RSD", "label": "vehicle use tax, for hybrids too"},
     "brief": [
       "Same registration procedure as for any car, only without the vehicle use tax",
-      "For a 1.600–2.000 cm³ petrol car the same tax is 16.890 RSD (2026)",
+      "For a 1.600–2.000 cm³ petrol car the same tax is 17.670 RSD from 1 January 2027",
       "No green plates; the only benefit is a 10 % toll discount with electronic toll collection"
     ],
     "keys": [
@@ -38,12 +38,12 @@
     ],
     "bars": {
       "title": "Vehicle use tax",
-      "note": "RSD, 2026, for cars made in 2021–2026",
+      "note": "RSD, from 1 January 2027, cars made in 2022–2027",
       "items": [
         {"label": "Electric", "value": 0, "display": "0", "accent": true},
-        {"label": "up to 1.150 cm³", "value": 1910, "display": "1.910"},
-        {"label": "1.300–1.600 cm³", "value": 8230, "display": "8.230"},
-        {"label": "1.600–2.000 cm³", "value": 16890, "display": "16.890"}
+        {"label": "up to 1.150 cm³", "value": 2000, "display": "2.000"},
+        {"label": "1.300–1.600 cm³", "value": 8610, "display": "8.610"},
+        {"label": "1.600–2.000 cm³", "value": 17670, "display": "17.670"}
       ]
     },
     "important": "The amounts are not from an official price list: you get the exact bill at the technical inspection"
@@ -52,7 +52,7 @@
     "hero": {"value": "0 RSD", "label": "налог на использование ТС, и для гибридов"},
     "brief": [
       "Регистрация по той же процедуре, что и любой автомобиль, только без налога на использование",
-      "Для бензинового автомобиля 1.600–2.000 см³ тот же налог — 16.890 RSD (2026)",
+      "Для бензинового автомобиля 1.600–2.000 см³ тот же налог с 1 января 2027 — 17.670 RSD",
       "Зелёных номеров нет; единственная льгота — скидка 10 % на проезд при электронной оплате"
     ],
     "keys": [
@@ -62,12 +62,12 @@
     ],
     "bars": {
       "title": "Налог на использование ТС",
-      "note": "RSD, 2026, для автомобилей 2021–2026 годов выпуска",
+      "note": "RSD, с 1 января 2027, автомобили 2022–2027 годов",
       "items": [
         {"label": "Электромобиль", "value": 0, "display": "0", "accent": true},
-        {"label": "до 1.150 см³", "value": 1910, "display": "1.910"},
-        {"label": "1.300–1.600 см³", "value": 8230, "display": "8.230"},
-        {"label": "1.600–2.000 см³", "value": 16890, "display": "16.890"}
+        {"label": "до 1.150 см³", "value": 2000, "display": "2.000"},
+        {"label": "1.300–1.600 см³", "value": 8610, "display": "8.610"},
+        {"label": "1.600–2.000 см³", "value": 17670, "display": "17.670"}
       ]
     },
     "important": "Суммы взяты не из официального прайс-листа: точный счёт вы получите на техосмотре"

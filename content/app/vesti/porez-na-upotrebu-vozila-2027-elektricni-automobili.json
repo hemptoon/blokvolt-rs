@@ -1,0 +1,32 @@
+{
+  "sr": {
+    "hero": {
+      "value": "17.670 RSD",
+      "label": "porez za 1.600–2.000 cm³; električni bez poreza"
+    },
+    "brief": [
+      "Od 1. januara 2027. porez za benzinac 1.600–2.000 cm³ raste sa 16.890 na 17.670 RSD",
+      "Oslobođeni su i hibridi; tehnički pregled, osiguranje i komunalna taksa se plaćaju"
+    ]
+  },
+  "en": {
+    "hero": {
+      "value": "17.670 RSD",
+      "label": "tax for 1.600–2.000 cm³; electric cars exempt"
+    },
+    "brief": [
+      "From 1 January 2027 the tax on a 1.600–2.000 cm³ petrol car rises from 16.890 to 17.670 RSD",
+      "Hybrids are exempt too; the inspection, insurance and municipal fee are still paid"
+    ]
+  },
+  "ru": {
+    "hero": {
+      "value": "17.670 RSD",
+      "label": "налог за 1.600–2.000 см³; электро не платят"
+    },
+    "brief": [
+      "С 1 января 2027 налог на бензиновый авто 1.600–2.000 см³ растёт с 16.890 до 17.670 RSD",
+      "Гибриды тоже освобождены; техосмотр, страховка и коммунальный сбор остаются"
+    ]
+  }
+}
