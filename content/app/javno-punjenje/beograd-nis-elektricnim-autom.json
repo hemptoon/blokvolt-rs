@@ -10,8 +10,8 @@
       "Ka Beogradu državni punjači na putu ne rade, a radi OMV Lapovo Sever"
     ],
     "keys": [
-      {"value": "1.170 RSD", "label": "putarina do izlaza Niš sever", "icon": "road"},
-      {"value": "990 RSD", "label": "električni auto uz elektronsku naplatu", "icon": "receipt"},
+      {"value": "1.210 RSD", "label": "putarina do izlaza Niš sever", "icon": "road"},
+      {"value": "1.020 RSD", "label": "električni auto uz elektronsku naplatu", "icon": "receipt"},
       {"value": "42 kWh", "label": "VW ID.3 Pro za ceo put leti", "icon": "battery"},
       {"value": "54 kWh", "label": "VW ID.3 Pro za ceo put zimi", "icon": "battery"}
     ],
@@ -28,8 +28,8 @@
       "Towards Belgrade the state chargers on the way are not working; OMV Lapovo Sever is working"
     ],
     "keys": [
-      {"value": "1.170 RSD", "label": "toll to the Niš North exit", "icon": "road"},
-      {"value": "990 RSD", "label": "electric car, electronic toll collection", "icon": "receipt"},
+      {"value": "1.210 RSD", "label": "toll to the Niš North exit", "icon": "road"},
+      {"value": "1.020 RSD", "label": "electric car, electronic toll collection", "icon": "receipt"},
       {"value": "42 kWh", "label": "VW ID.3 Pro, whole trip in summer", "icon": "battery"},
       {"value": "54 kWh", "label": "VW ID.3 Pro, whole trip in winter", "icon": "battery"}
     ],
@@ -46,8 +46,8 @@
       "В сторону Белграда государственные зарядки на пути не работают, работает OMV Lapovo Sever"
     ],
     "keys": [
-      {"value": "1.170 RSD", "label": "плата за дорогу до съезда Ниш-север", "icon": "road"},
-      {"value": "990 RSD", "label": "электромобиль с электронной оплатой", "icon": "receipt"},
+      {"value": "1.210 RSD", "label": "плата за дорогу до съезда Ниш-север", "icon": "road"},
+      {"value": "1.020 RSD", "label": "электромобиль с электронной оплатой", "icon": "receipt"},
       {"value": "42 кВт·ч", "label": "VW ID.3 Pro, весь путь летом", "icon": "battery"},
       {"value": "54 кВт·ч", "label": "VW ID.3 Pro, весь путь зимой", "icon": "battery"}
     ],

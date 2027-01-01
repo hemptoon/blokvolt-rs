@@ -4,11 +4,11 @@ h1: Električni auto za taksi i dostavu
 description: Od koje cene kilovat-sata je struja jeftinija od dizela za taksi i dostavni kombi, koliko košta 100 km po vrsti punjenja i ko odbija PDV.
 lead: Struja je za taksi i kombi jeftinija od dizela samo dok kilovat-sat košta manje od oko četvrtine litra dizela.
 kicker: Vodič
-updated: 16.12.2026
+updated: 01.01.2027
 next_check: 15.01.2027
 path: /elektricni-auto-za-taksi-i-dostavu.html
 published: 2026-12-16
-modified: 2026-12-16
+modified: 2027-01-01
 priority: 0.7
 image: automobil-i-novac
 image_alt: Žuti model automobila ispod svežnjeva novčanica
@@ -100,7 +100,7 @@ Vreme i cena za još 12 modela: [cena punjenja po modelu](/javno-punjenje/cena-p
 
 - **Taksi:** obveznik PDV-a koji auto koristi isključivo za prevoz lica ima pravo na odbitak PDV-a i za putnički auto.
 - **Ostale firme:** za putnički auto i gorivo za njega po pravilu nema odbitka. Teretna vozila nisu u toj zabrani.
-- **Registracija:** električno vozilo ne plaća [porez na upotrebu](/podaci/registracija-i-porezi/). Za dizel od 2.0 litra to je 16.890 RSD godišnje.
+- **Registracija:** električno vozilo ne plaća [porez na upotrebu](/podaci/registracija-i-porezi/). Za dizel od 2.0 litra to je 17.670 RSD godišnje u 2027.
 - **Subvencija:** prijem zahteva za 2026. završen je 1. decembra. Stanje i uredba za 2027: [subvencije](/podaci/subvencije-2026/).
 
 <details markdown="1">

@@ -13,6 +13,8 @@ disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
 ## 1. januar 2027
 
+- [Putarina i parking](/podaci/putarina-i-parking/) i vodiči [Beograd–Niš](/javno-punjenje/beograd-nis-elektricnim-autom/) i [Beograd–Novi Sad–Subotica](/javno-punjenje/beograd-novi-sad-subotica-punjaci/): cene putarine su po cenovniku od 1. januara 2027, na primer 1.210 RSD do izlaza Niš sever i 880 RSD do Subotice.
+- [Registracija i porezi](/podaci/registracija-i-porezi/), [Uvoz i carina](/podaci/uvoz-i-carina/) i vodič [Električni auto za taksi i dostavu](/elektricni-auto-za-taksi-i-dostavu.html): ostali su samo iznosi i stope koji važe u 2027.
 - [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 31.12.2026 — evrodizel 223 RSD, benzin BMB 95 184 RSD (nedelju ranije 226 i 187 RSD).
 
 ## 31. decembar 2026

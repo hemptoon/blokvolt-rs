@@ -1,0 +1,23 @@
+{
+  "sr": {
+    "hero": {"value": "1.210 RSD", "label": "putarina Beograd–Niš sever od 1. januara 2027"},
+    "brief": [
+      "Od Beograda do Novog Sada putarina je 350 RSD, do Subotice 880, a do Preševa 2.120 RSD",
+      "Električni automobil ima popust od 10 %, ali samo uz elektronsku naplatu"
+    ]
+  },
+  "en": {
+    "hero": {"value": "1.210 RSD", "label": "Belgrade–Niš North toll from 1 January 2027"},
+    "brief": [
+      "From Belgrade the toll is 350 RSD to Novi Sad, 880 to Subotica and 2.120 RSD to Preševo",
+      "An electric car gets a 10 % discount, but only with electronic toll collection"
+    ]
+  },
+  "ru": {
+    "hero": {"value": "1.210 RSD", "label": "проезд Белград–Ниш-север с 1 января 2027"},
+    "brief": [
+      "От Белграда до Нови-Сада проезд стоит 350 RSD, до Суботицы 880, до Прешево 2.120 RSD",
+      "Скидка 10 % для электромобиля действует только при электронной оплате"
+    ]
+  }
+}

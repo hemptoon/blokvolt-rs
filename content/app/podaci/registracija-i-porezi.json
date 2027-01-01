@@ -4,7 +4,7 @@
     "hero": {"value": "0 RSD", "label": "porez na upotrebu vozila, i za hibride"},
     "brief": [
       "Registracija ide istom procedurom kao za svaki automobil, samo bez poreza na upotrebu",
-      "Za benzinac 1.600–2.000 cm³ isti porez je od 1. januara 2027. 17.670 RSD",
+      "Za benzinac 1.600–2.000 cm³ isti porez je 17.670 RSD",
       "Zelenih tablica nema; jedina povlastica je 10 % popusta na putarinu uz elektronsku naplatu"
     ],
     "keys": [
@@ -14,7 +14,7 @@
     ],
     "bars": {
       "title": "Porez na upotrebu vozila",
-      "note": "RSD, od 1. januara 2027, automobili iz 2022–2027",
+      "note": "RSD, u 2027, automobili iz 2022–2027",
       "items": [
         {"label": "Električni", "value": 0, "display": "0", "accent": true},
         {"label": "do 1.150 cm³", "value": 2000, "display": "2.000"},
@@ -28,7 +28,7 @@
     "hero": {"value": "0 RSD", "label": "vehicle use tax, for hybrids too"},
     "brief": [
       "Same registration procedure as for any car, only without the vehicle use tax",
-      "For a 1.600–2.000 cm³ petrol car the same tax is 17.670 RSD from 1 January 2027",
+      "For a 1.600–2.000 cm³ petrol car the same tax is 17.670 RSD",
       "No green plates; the only benefit is a 10 % toll discount with electronic toll collection"
     ],
     "keys": [
@@ -38,7 +38,7 @@
     ],
     "bars": {
       "title": "Vehicle use tax",
-      "note": "RSD, from 1 January 2027, cars made in 2022–2027",
+      "note": "RSD, in 2027, cars made in 2022–2027",
       "items": [
         {"label": "Electric", "value": 0, "display": "0", "accent": true},
         {"label": "up to 1.150 cm³", "value": 2000, "display": "2.000"},
@@ -52,7 +52,7 @@
     "hero": {"value": "0 RSD", "label": "налог на использование ТС, и для гибридов"},
     "brief": [
       "Регистрация по той же процедуре, что и любой автомобиль, только без налога на использование",
-      "Для бензинового автомобиля 1.600–2.000 см³ тот же налог с 1 января 2027 — 17.670 RSD",
+      "Для бензинового автомобиля 1.600–2.000 см³ тот же налог — 17.670 RSD",
       "Зелёных номеров нет; единственная льгота — скидка 10 % на проезд при электронной оплате"
     ],
     "keys": [
@@ -62,7 +62,7 @@
     ],
     "bars": {
       "title": "Налог на использование ТС",
-      "note": "RSD, с 1 января 2027, автомобили 2022–2027 годов",
+      "note": "RSD, в 2027, автомобили 2022–2027 годов",
       "items": [
         {"label": "Электромобиль", "value": 0, "display": "0", "accent": true},
         {"label": "до 1.150 см³", "value": 2000, "display": "2.000"},

@@ -4,19 +4,19 @@ h1: Beograd–Niš električnim autom
 description: Gde puniti na autoputu A1 od Beograda do Niša, da li auto stiže bez punjenja i koliko košta put sa putarinom i strujom.
 lead: Auto sa baterijom od oko 60 kWh leti stiže do Niša bez punjenja, a zimi mu treba jedna dopuna.
 kicker: Vodič
-updated: 14.11.2026
+updated: 01.01.2027
 next_check: 14.12.2026
 path: /javno-punjenje/beograd-nis-elektricnim-autom/
 published: 2026-11-14
-modified: 2026-11-14
+modified: 2027-01-01
 priority: 0.7
 image: vest-beograd-autoput-vece
 image_alt: Saobraćaj na autoputu kroz Beograd u sumrak
-sources: CenaGoriva, 03.11.2026 — putarina i rastojanje Beograd–Niš (cenovnik od 1. jula 2026), gorivo za 240 km :: https://www.cenagoriva.com/blog/putarine-srbija-cenovnik-2026 | B92, 03.01.2026 — putarina Beograd–Niš od 1. januara 2026 :: https://www.b92.net/biz/srbija/vesti/195630/cena-putarina-srbija-2026-novi-cenovnik/vest | Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 — popust 6 % i 10 % za električna vozila :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | Wikipedia — autoput A1, kilometraža čvorova :: https://en.wikipedia.org/wiki/A1_motorway_(Serbia) | JP „Putevi Srbije“ — punjači za električna vozila (36 instalirano, punjenje za sada besplatno), provereno 14.11.2026 :: https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di | OMV Srbija — lokacije električnih punjača (Lapovo Jug i Sever, Ražanj, Jagodina, Doljevac), provereno 14.11.2026 :: https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije | Charge&GO — cene po minutu u aplikaciji, 05.10.2026 :: https://chargego.rs/ | EV Database — VW ID.3 Pro (59 kWh), potrošnja na autoputu :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro
+sources: JP „Putevi Srbije“ — cenovnik putarine po naplatnim stanicama (važi od 1. januara 2027) :: https://www.putevi-srbije.rs/images/pdf/cene_putarina_lat.pdf | CenaGoriva, 03.11.2026 — rastojanje Beograd–Niš, putarina do kraja 2026, gorivo za 240 km :: https://www.cenagoriva.com/blog/putarine-srbija-cenovnik-2026 | Odluka o visini posebne naknade za upotrebu javnog puta (putarina), izmene do Sl. glasnika 57/2026 — popust 6 % i 10 % za električna vozila :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | Wikipedia — autoput A1, kilometraža čvorova :: https://en.wikipedia.org/wiki/A1_motorway_(Serbia) | JP „Putevi Srbije“ — punjači za električna vozila (36 instalirano, punjenje za sada besplatno), provereno 14.11.2026 :: https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di | OMV Srbija — lokacije električnih punjača (Lapovo Jug i Sever, Ražanj, Jagodina, Doljevac), provereno 14.11.2026 :: https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije | Charge&GO — cene po minutu u aplikaciji, 05.10.2026 :: https://chargego.rs/ | EV Database — VW ID.3 Pro (59 kWh), potrošnja na autoputu :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro
 ---
 <div class="sum" markdown="1">
 - Od centra Beograda do centra Niša ima oko **240 km**, od toga oko 220 km autoputa A1
-- Putarina do izlaza Niš sever: **1.170 RSD**, a za električni auto uz elektronsku naplatu oko **990 RSD**
+- Putarina do izlaza Niš sever: **1.210 RSD**, a za električni auto uz elektronsku naplatu oko **1.020 RSD**
 - Državni punjači na putu ka Nišu (naplatna stanica Beograd, Jerina, plato kod Niša) su **za sada besplatni**
 - Ka Beogradu državni punjači na putu ne rade, a radi **OMV Lapovo Sever** (Charge&GO, 101,67 RSD/min)
 - VW ID.3 Pro (59 kWh) za ceo put potroši oko **42 kWh** leti i oko **54 kWh** zimi
@@ -93,18 +93,18 @@ Državni punjači za smer Niš–Beograd na platou kod Niša i na naplatnoj stan
 
 | Stavka | Iznos |
 |---|---|
-| Putarina do izlaza Niš sever | **1.170 RSD** |
-| Isto, električni auto uz elektronsku naplatu | oko **990 RSD** |
+| Putarina do izlaza Niš sever | **1.210 RSD** |
+| Isto, električni auto uz elektronsku naplatu | oko **1.020 RSD** |
 | Struja kod kuće noću za 42 kWh | oko **190–260 RSD** |
 | Dopuna od 20 kWh u Lapovu na 100 kW | oko **1.220 RSD** |
 
-Leti, sa baterijom napunjenom kod kuće, put u jednom smeru košta oko **1.180–1.250 RSD** sa putarinom uz popust. Benzinac koji troši 7 l/100 km za 240 km potroši gorivo od oko **3.478 RSD**.
+Leti, sa baterijom napunjenom kod kuće, put u jednom smeru košta oko **1.220–1.290 RSD** sa putarinom uz popust. Benzinac koji troši 7 l/100 km za 240 km potroši gorivo od oko **3.478 RSD**.
 
 <details markdown="1">
 <summary>Detalji: putarina i računica</summary>
 
-- Cena od 1.170 RSD je za kategoriju I po cenovniku od 1. jula 2026. Po cenovniku od 1. januara 2026 put do Niša je koštao 1.180 RSD.
-- Uz elektronsku naplatu putarine popust je 6 %. Električno vozilo ima još 10 %, obračunato na iznos posle tih 6 %: 1.170 × 0,94 × 0,90 = 989,8 RSD. Uslovi: [putarina i parking](/podaci/putarina-i-parking/).
+- Cena od 1.210 RSD je za kategoriju I po cenovniku od 1. januara 2027. Do izlaza Niš jug je 1.220 RSD. Do kraja 2026. put do izlaza Niš sever koštao je 1.170 RSD.
+- Uz elektronsku naplatu putarine popust je 6 %. Električno vozilo ima još 10 %, obračunato na iznos posle tih 6 %: 1.210 × 0,94 × 0,90 = 1.023,7 RSD. Uslovi: [putarina i parking](/podaci/putarina-i-parking/).
 - Struja kod kuće: 42 kWh i 10 % gubitaka, po 4,2 RSD/kWh u zelenoj i 5,7 RSD/kWh u plavoj zoni noću. Cene: [cena goriva i struje](/podaci/cena-goriva-i-struje/).
 - Dopuna u Lapovu: 20 kWh na 100 kW traje 12 minuta, × 101,67 RSD/min.
 - Benzin: 16,8 l po 207 RSD za BMB 95, cena od 13.11.2026.

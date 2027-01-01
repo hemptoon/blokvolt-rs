@@ -4,21 +4,21 @@ h1: Beograd–Novi Sad–Subotica: punjači
 description: Gde puniti na autoputu A1 od Beograda do Novog Sada i Subotice, da li auto stiže bez punjenja i koliko košta put sa putarinom i strujom.
 lead: Auto sa baterijom od oko 60 kWh stiže od Beograda do Subotice bez punjenja, a za povratak mu treba dopuna.
 kicker: Vodič
-updated: 19.11.2026
+updated: 01.01.2027
 next_check: 19.12.2026
 path: /javno-punjenje/beograd-novi-sad-subotica-punjaci/
 published: 2026-11-19
-modified: 2026-11-19
+modified: 2027-01-01
 priority: 0.7
 image: vest-novi-beograd-autoput
 image_alt: Autoput kroz Novi Beograd, pravac ka Novom Sadu
-sources: JP „Putevi Srbije“ — punjači za električna vozila (punjenje za sada besplatno), provereno 19.11.2026 :: https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di | BlokVolt — državni punjači po lokacijama i smeru (spisak JP „Putevi Srbije“, 16.11.2026) :: https://www.blokvolt.rs/javno-punjenje/putevi-srbije/ | OMV Srbija — lokacije električnih punjača (Bačka Topola 1, Beška 1), provereno 19.11.2026 :: https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije | Charge&GO — lokacije, snaga i cene po minutu sa PDV-om, 16.11.2026 :: https://client.chargego.rs/ | CenaGoriva, 03.11.2026 — putarina i rastojanja Beograd–Novi Sad–Subotica (cenovnik od 1. jula 2026) :: https://www.cenagoriva.com/blog/putarine-srbija-cenovnik-2026 | Odluka o visini posebne naknade za upotrebu javnog puta (putarina), Sl. glasnik 57/2026 — popust 6 % i 10 % za električna vozila :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | EV Database — VW ID.3 Pro (59 kWh), potrošnja na autoputu :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro
+sources: JP „Putevi Srbije“ — punjači za električna vozila (punjenje za sada besplatno), provereno 19.11.2026 :: https://www.putevi-srbije.rs/index.php/sr/elektropunja%C4%8Di | BlokVolt — državni punjači po lokacijama i smeru (spisak JP „Putevi Srbije“, 16.11.2026) :: https://www.blokvolt.rs/javno-punjenje/putevi-srbije/ | OMV Srbija — lokacije električnih punjača (Bačka Topola 1, Beška 1), provereno 19.11.2026 :: https://www.omv.rs/sr/mobilnost/elektricni-punjaci/lokacije | Charge&GO — lokacije, snaga i cene po minutu sa PDV-om, 16.11.2026 :: https://client.chargego.rs/ | JP „Putevi Srbije“ — cenovnik putarine po naplatnim stanicama (važi od 1. januara 2027) :: https://www.putevi-srbije.rs/images/pdf/cene_putarina_lat.pdf | CenaGoriva, 03.11.2026 — rastojanja Beograd–Novi Sad–Subotica :: https://www.cenagoriva.com/blog/putarine-srbija-cenovnik-2026 | Odluka o visini posebne naknade za upotrebu javnog puta (putarina), izmene do Sl. glasnika 57/2026 — popust 6 % i 10 % za električna vozila :: https://www.paragraf.rs/propisi/odluka-visina-naknade-za-upotrebu-puta-putarina.html | EV Database — VW ID.3 Pro (59 kWh), potrošnja na autoputu :: https://ev-database.org/car/2213/Volkswagen-ID3-Pro
 ---
 <div class="sum" markdown="1">
 - Od Beograda do Subotice ima oko **188 km**, a do Novog Sada oko **94 km**
 - Državni punjači u Staroj Pazovi i Subotici su **za sada besplatni**, ali samo u smeru ka Beogradu
 - Najjači punjač uz autoput je **OMV Bačka Topola 1**: 2 × 180 kW, Charge&GO, 114,17 RSD/min
-- Putarina Beograd–Subotica: **850 RSD**, a za električni auto uz elektronsku naplatu oko **720 RSD**
+- Putarina Beograd–Subotica: **880 RSD**, a za električni auto uz elektronsku naplatu oko **740 RSD**
 - VW ID.3 Pro (59 kWh) do Subotice potroši oko **33 kWh** leti i oko **43 kWh** zimi
 </div>
 
@@ -97,18 +97,18 @@ Svi punjači u tabeli su Charge&GO. Sve stanice i trenutno stanje su na [mapi pu
 
 | Stavka | Iznos |
 |---|---|
-| Putarina Beograd–Subotica | **850 RSD** |
-| Isto, električni auto uz elektronsku naplatu | oko **720 RSD** |
-| Putarina Beograd–Novi Sad | **340 RSD** |
+| Putarina Beograd–Subotica | **880 RSD** |
+| Isto, električni auto uz elektronsku naplatu | oko **740 RSD** |
+| Putarina Beograd–Novi Sad | **350 RSD** |
 | Struja kod kuće noću za 33 kWh | oko **150–210 RSD** |
 
-Sa baterijom napunjenom kod kuće put do Subotice u jednom smeru košta oko **870–930 RSD** sa putarinom uz popust. Benzinac koji troši 7 l/100 km za 188 km potroši gorivo od oko **2.720 RSD**.
+Sa baterijom napunjenom kod kuće put do Subotice u jednom smeru košta oko **900–950 RSD** sa putarinom uz popust. Benzinac koji troši 7 l/100 km za 188 km potroši gorivo od oko **2.720 RSD**.
 
 <details markdown="1">
 <summary>Detalji: putarina i računica</summary>
 
-- Cene putarine su za kategoriju I po cenovniku od 1. jula 2026. Obilaznica oko Beograda je za putničke automobile besplatna.
-- Uz elektronsku naplatu putarine popust je 6 %. Električno vozilo ima još 10 %, obračunato na iznos posle tih 6 %: 850 × 0,94 × 0,90 = 719,1 RSD. Uslovi: [putarina i parking](/podaci/putarina-i-parking/).
+- Cene putarine su za kategoriju I po cenovniku od 1. januara 2027. Obilaznica oko Beograda je za putničke automobile besplatna.
+- Uz elektronsku naplatu putarine popust je 6 %. Električno vozilo ima još 10 %, obračunato na iznos posle tih 6 %: 880 × 0,94 × 0,90 = 744,5 RSD. Uslovi: [putarina i parking](/podaci/putarina-i-parking/).
 - Struja kod kuće: 33 kWh i 10 % gubitaka, po 4,2 RSD/kWh u zelenoj i 5,7 RSD/kWh u plavoj zoni noću. Cene: [cena goriva i struje](/podaci/cena-goriva-i-struje/).
 - Benzin: 13,2 l po 207 RSD za BMB 95, cena od 13.11.2026.
 

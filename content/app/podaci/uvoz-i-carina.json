@@ -4,7 +4,7 @@
     "hero": {"value": "0 %", "label": "carina iz EU, uz EUR.1 ili izjavu o poreklu"},
     "brief": [
       "Uvek se plaća PDV 20 %, na carinsku vrednost uvećanu za carinu",
-      "Iz Kine od 1. januara 2027: nov električni 3 %, polovan 1 %; bez dokaza o poreklu 5 %",
+      "Iz Kine u 2027: nov električni 3 %, polovan 1 %; bez dokaza o poreklu 5 %",
       "Polovni se uvoze bez starosnog ograničenja"
     ],
     "keys": [
@@ -27,7 +27,7 @@
     "hero": {"value": "0 %", "label": "duty from the EU, with EUR.1 or a declaration"},
     "brief": [
       "VAT of 20 % is always paid, on the customs value plus the customs duty",
-      "From China from 1 January 2027: new electric 3 %, used 1 %; without proof of origin 5 %",
+      "From China in 2027: new electric 3 %, used 1 %; without proof of origin 5 %",
       "Used cars are imported with no age limit"
     ],
     "keys": [
@@ -50,7 +50,7 @@
     "hero": {"value": "0 %", "label": "пошлина из ЕС при EUR.1 или декларации"},
     "brief": [
       "НДС 20 % платится всегда — на таможенную стоимость, увеличенную на пошлину",
-      "Из Китая с 1 января 2027: новый электромобиль 3 %, подержанный 1 %; без преференций 5 %",
+      "Из Китая в 2027: новый электромобиль 3 %, подержанный 1 %; без преференций 5 %",
       "Подержанные автомобили ввозятся без ограничения по возрасту"
     ],
     "keys": [
