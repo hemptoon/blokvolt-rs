@@ -4,13 +4,17 @@ h1: Izmene na sajtu
 description: Šta je i kada promenjeno na sajtu BlokVolt — nove firme, ispravljene cene, ažurirani propisi. Javni zapis, najnovije na vrhu.
 kicker: O sajtu · dnevnik izmena
 lead: Ispravke i veće izmene na sajtu, najnovije na vrhu.
-updated: 31.12.2026
+updated: 01.01.2027
 path: /izmene/
 published: 2026-09-22
-modified: 2026-12-31
+modified: 2027-01-01
 priority: 0.3
 disclaimer: Propuštenu izmenu ili grešku prijavite na
 ---
+## 1. januar 2027
+
+- [Cena goriva i struje](/podaci/cena-goriva-i-struje/): najviše cene od 31.12.2026 — evrodizel 223 RSD, benzin BMB 95 184 RSD (nedelju ranije 226 i 187 RSD).
+
 ## 31. decembar 2026
 
 - Novi vodič [Gume za električni auto](/gume-za-elektricni-auto.html): šta znači oznaka „EV“, koju nosivost tražiti, koliko gume utiču na potrošnju, šta važi zimi i koje lance dozvoljavaju Kia i Tesla.

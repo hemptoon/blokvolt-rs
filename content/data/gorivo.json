@@ -9,6 +9,7 @@
   "url": "https://www.021.rs/info/biznis-i-ekonomija/465863/ponovo-pojeftinilo-gorivo-ovo-su-nove-cene"
  },
  "weeks": [
+  {"from": "31.12.2026", "to": "08.01.2027", "dizel": 223, "benzin": 184, "source": "Insajder, 31.12.2026 — saopštenje Ministarstva unutrašnje i spoljne trgovine", "url": "https://insajder.net/prenosimo/objavljene-nove-cene-goriva-u-srbiji-vazice-do-8-januara"},
   {"from": "25.12.2026", "to": "31.12.2026", "dizel": 226, "benzin": 187, "source": "Novosti, 25.12.2026 — saopštenje Ministarstva unutrašnje i spoljne trgovine", "url": "https://www.novosti.rs/ekonomija/vesti/1684147/pojeftinili-dizel-benzin-ovo-nove-cene-goriva-srbiji"},
   {"from": "18.12.2026", "to": "25.12.2026", "dizel": 227, "benzin": 190, "source": "Moj Novi Sad, 18.12.2026", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-25-decembra/"},
   {"from": "11.12.2026", "to": "18.12.2026", "dizel": 232, "benzin": 195, "source": "Moj Novi Sad, 11.12.2026", "url": "https://www.mojnovisad.com/objavljene-cene-goriva-koje-ce-vaziti-do-18-decembra/"},
